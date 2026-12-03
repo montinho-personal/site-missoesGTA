@@ -1150,5 +1150,112 @@
   ],
   "seo_title": "Missão secreta Capri Cops em GTA 6: como ser preso e pegar a escopeta",
   "seo_description": "A missão secreta dos policiais corruptos de Capri em GTA 6: onde se deixar prender, como fugir da jaula e pegar a escopeta CPD Moreland 850."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "Capítulo 3, depois da missão Meet the Heders (ferramenta de corte)",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [
+   "Ir antes do Capítulo 3: sem a ferramenta de corte o contêiner não abre.",
+   "Confundir o Bullion Gauntlet com o carro do Dom, que fica em Grayson."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T19:30:00Z",
+  "created_at": "2026-12-03T19:30:00Z",
+  "updated_at": "2026-12-03T19:30:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de um reel do Facebook enviado pelo dono, conferida em fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-conteineres-millport",
+  "category_id": "gta6-armas-e-itens",
+  "slug": "conteineres-de-millport",
+  "title": "Contêineres de Millport: o fuzil Copperheads W-14 e o Bullion Gauntlet",
+  "direct_answer": "No porto de Millport, a nordeste da cidade, dois contêineres trancados guardam itens únicos: o fuzil Copperheads W-14, num contêiner amarelo cheio de artigos esportivos, e o Bullion Gauntlet, um '69 inspirado no Dodge Challenger. Para abrir, você precisa da ferramenta de corte, que vem na missão Meet the Heders, no Capítulo 3.",
+  "location_text": "Porto de Millport, a nordeste da cidade, no sul de Lummox County (o Lake Tallaloko fica logo ao norte)",
+  "steps": [
+   "Avance até a missão Meet the Heders, no Capítulo 3: é nela que você ganha a ferramenta de corte de contêiner.",
+   "Vá ao porto de Millport, a nordeste da cidade. Dá para ir de helicóptero: tem um no heliponto do Lake Tallaloko, logo ao norte.",
+   "Ache o contêiner amarelo cheio de artigos esportivos e abra com a ferramenta: dentro está o fuzil Copperheads W-14.",
+   "Procure o contêiner com o Bullion Gauntlet no mesmo porto, abra e saia dirigindo."
+  ],
+  "reward": "Fuzil Copperheads W-14 (variante única) e o carro Bullion Gauntlet",
+  "reward_type": "arma",
+  "body_md": "## O que tem dentro\n\n| Item | O que é |\n|---|---|\n| Copperheads W-14 | Fuzil tático da Wortham, variante única do W-14, com pente de 20 tiros. Não aceita modificação. |\n| Bullion Gauntlet | Muscle car Bravado de 1969, versão do Gauntlet Custom '69 inspirada no Dodge Challenger. Faz parte do conjunto de carros \"Ripped & Shredded\". |\n\n## Não é o carro do Dom\n\nO Bullion Gauntlet usa a mesma carroceria do [Charger do Dom](/gta-6/veiculos/gauntlet-dom/), mas é outro carro: o do Dom é o DriveShaft Gauntlet, enferrujado, atrás da casa de Sid Thompson em Grayson.\n\n## O que ainda não tem fonte\n\nUm vídeo que circula fala em quatro contêineres. Estes dois detalhes não confirmamos:\n\n- Um relógio Novak Laurent Haute Grandeur num contêiner em Millport. O relógio existe, mas não conseguimos ler uma fonte com esse local.\n- A carta do Tusi Taufua num contêiner. As fontes põem as cartas dele em outros lugares.\n\nTambém não achamos fonte para seguranças no porto nem para a necessidade de caminhão ou retroescavadeira.\n\n## Veja também\n\n- [Lake Tallaloko: helicóptero, estufa e faca](/gta-6/veiculos/tallaloko/)",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: Copperheads W-14",
+    "url": "https://www.gtabase.com/gta-6/weapons/copperheads-w-14",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: como encontrar a Copperheads W-14",
+    "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-wortham-copperheads-w-14/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Mesmo roteiro do GTABase"
+   },
+   {
+    "nome": "GTABase: Bullion Gauntlet",
+    "url": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: o carro do Dom e os outros Gauntlet '69",
+    "url": "https://allthings.how/?p=370763",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Traz a descrição do jogo: \"descoberto num contêiner de carga em Millport\""
+   },
+   {
+    "nome": "VGC: ferramenta de corte",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-cut-off-tool/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: ferramenta de corte e contêineres",
+    "url": "https://insider-gaming.com/where-to-find-gta-6-cut-off-tool-containers/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "armas",
+   "carros",
+   "contêiner",
+   "millport",
+   "lummox",
+   "ferramenta de corte"
+  ],
+  "seo_title": "Contêineres de Millport em GTA 6: Copperheads W-14 e Bullion Gauntlet",
+  "seo_description": "Onde ficam os contêineres do porto de Millport em GTA 6: o fuzil único Copperheads W-14 e o Bullion Gauntlet. Precisa da ferramenta de corte do Capítulo 3."
  }
 ]
