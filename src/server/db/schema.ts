@@ -443,4 +443,9 @@ alter table licenses add column if not exists expires_at timestamptz;
     id: "022_guia_bloco_1",
     sql: `select 1;`,
   },
+  {
+    // Bloco 2 de artigos do Guia do jogador (03/12/2026): PC, trailers e mapa. Só faz o seed rodar.
+    id: "023_guia_bloco_2",
+    sql: `select 1;`,
+  },
 ];
