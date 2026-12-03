@@ -300,7 +300,7 @@
  {
   "app_ref": null,
   "game_id": "gta6",
-  "region_id": null,
+  "region_id": "gta6-vice-city",
   "author_id": "redacao",
   "kind": "descoberta",
   "coords": null,
@@ -396,7 +396,7 @@
  {
   "app_ref": null,
   "game_id": "gta6",
-  "region_id": null,
+  "region_id": "gta6-vice-city",
   "author_id": "redacao",
   "kind": "descoberta",
   "coords": null,
@@ -796,7 +796,7 @@
  {
   "app_ref": null,
   "game_id": "gta6",
-  "region_id": null,
+  "region_id": "gta6-vice-city",
   "author_id": "redacao",
   "kind": "descoberta",
   "coords": null,
@@ -886,7 +886,7 @@
  {
   "app_ref": null,
   "game_id": "gta6",
-  "region_id": null,
+  "region_id": "gta6-vice-beach",
   "author_id": "redacao",
   "kind": "descoberta",
   "coords": null,
@@ -1067,7 +1067,7 @@
  {
   "app_ref": null,
   "game_id": "gta6",
-  "region_id": null,
+  "region_id": "gta6-capri",
   "author_id": "redacao",
   "kind": "descoberta",
   "coords": null,
@@ -1154,7 +1154,7 @@
  {
   "app_ref": null,
   "game_id": "gta6",
-  "region_id": null,
+  "region_id": "gta6-mount-kalaga-e-lummox",
   "author_id": "redacao",
   "kind": "descoberta",
   "coords": null,

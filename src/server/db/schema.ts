@@ -538,4 +538,18 @@ insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, 
   on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
 `,
   },
+  {
+    // 03/12/2026: fichas nascidas no site ganham a região do mapa, pela mesma regra das fichas do app
+    // (Downtown, Bayside e Peacock Bay = Vice City; Ocean/Vice Beach = Vice Beach; Millport = Mount Kalaga e Lummox).
+    // Decor District, Yasmani, cartas e caixas eletrônicos ficam sem região: lugar sem referência ou espalhado pelo mapa.
+    id: "031_regiao_das_fichas_do_site",
+    sql: `
+update entries set region_id = 'gta6-capri', updated_at = now() where id = 'gta6-policiais-de-capri' and region_id is null;
+update entries set region_id = 'gta6-mount-kalaga-e-lummox', updated_at = now() where id = 'gta6-conteineres-millport' and region_id is null;
+update entries set region_id = 'gta6-vice-city', updated_at = now() where id = 'gta6-richardson' and region_id is null;
+update entries set region_id = 'gta6-vice-city', updated_at = now() where id = 'gta6-carta-vanessa-dourada' and region_id is null;
+update entries set region_id = 'gta6-vice-city', updated_at = now() where id = 'gta6-donovan-banks' and region_id is null;
+update entries set region_id = 'gta6-vice-beach', updated_at = now() where id = 'gta6-casa-de-empeno' and region_id is null;
+`,
+  },
 ];
