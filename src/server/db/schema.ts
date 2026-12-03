@@ -609,6 +609,8 @@ insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, 
   {
     id: "034_relogios_e_reel_do_tingo",
     sql: `
+update entries set workflow_status = 'publicado'
+  where id in ('gta6-relogio-argonaut-catalan', 'gta6-relogio-ambassador-vespucci', 'gta6-relogio-kaleidoscope-casanova', 'gta6-relogio-ark-royal-vespucci');
 insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, theme, note, status, sort, approved_at)
   select v.*, 'aprovado', 0, now() from (values
     ('gta6-yasmani-joias', 'facebook', '1631870154829143', 'https://www.facebook.com/reel/1631870154829143/', 'Mecânica de assalto do jeito certo no GTA', 'É o Tingo', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: joalheria do Yasmani com silenciador, código do cofre, segurança desligada e gravações destruídas.')
