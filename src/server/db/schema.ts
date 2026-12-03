@@ -552,4 +552,43 @@ update entries set region_id = 'gta6-vice-city', updated_at = now() where id = '
 update entries set region_id = 'gta6-vice-beach', updated_at = now() where id = 'gta6-casa-de-empeno' and region_id is null;
 `,
   },
+  {
+    // 03/12/2026: um segundo reel (Max Vianna) mostra os mesmos contêineres de Millport com mais detalhe:
+    // helicóptero, caminhão e veículo de carga para chegar; dinheiro, relógio e lança-granadas. Atualiza a ficha e liga o vídeo.
+    id: "032_conteineres_millport_segundo_reel",
+    sql: `
+update entries set title = 'Contêineres de Millport: fuzil Copperheads W-14, Bullion Gauntlet, dinheiro e relógio', direct_answer = 'No porto de Millport, a nordeste da cidade, contêineres trancados guardam itens raros: o fuzil Copperheads W-14, o carro Bullion Gauntlet (um ''69 inspirado no Dodge Challenger), dinheiro, um relógio de luxo e um lança-granadas. Cada um pede um jeito de chegar: helicóptero, caminhão ou o veículo de carga do porto. Para abrir, você precisa da ferramenta de corte, que vem na missão Meet the Heders, no Capítulo 3.', steps = '["Avance até a missão Meet the Heders, no Capítulo 3: é nela que você ganha a ferramenta de corte de contêiner.", "Pegue um helicóptero (tem um no heliponto do Lake Tallaloko, logo ao norte) e voe até o porto de Millport.", "Contêiner do alto: pouse o helicóptero em cima da pilha, abra e pegue o dinheiro e o relógio.", "Contêiner do fuzil: estacione um caminhão do porto encostado na pilha, suba por ele e abra o contêiner amarelo de artigos esportivos: dentro está o Copperheads W-14.", "Contêiner do carro: use o veículo de carga amarelo do porto para tirar o que bloqueia a porta, abra e saia com o Bullion Gauntlet.", "No outro lado do porto, um quarto contêiner guarda um lança-granadas.", "Os trabalhadores chamam a segurança se virem você: seja rápido."]'::jsonb, reward = 'Fuzil Copperheads W-14, carro Bullion Gauntlet, dinheiro (até uns US$ 10 mil), relógio de luxo e lança-granadas', body_md = '## O que tem dentro
+
+| Contêiner | Como chegar | O que tem |
+|---|---|---|
+| No alto da pilha | Pousando o helicóptero em cima | Dinheiro (até uns US$ 10 mil, em maços de US$ 2 mil) e um relógio de luxo |
+| Amarelo, de artigos esportivos | Subindo por um caminhão encostado | Fuzil Copperheads W-14 |
+| Bloqueado | Tirando o bloqueio com o veículo de carga amarelo | Carro Bullion Gauntlet |
+| Do outro lado do porto | A pé | Lança-granadas |
+
+- **Copperheads W-14:** fuzil tático da Wortham, variante única do W-14, com silenciador e pente de 20 tiros. Não aceita modificação.
+- **Bullion Gauntlet:** muscle car Bravado de 1969, versão do Gauntlet Custom ''69 inspirada no Dodge Challenger, com faixas douradas e neon amarelo embaixo. Faz parte do conjunto de carros "Ripped & Shredded".
+
+## Não é o carro do Dom
+
+O Bullion Gauntlet usa a mesma carroceria do [Charger do Dom](/gta-6/veiculos/gauntlet-dom/), mas é outro carro: o do Dom é o DriveShaft Gauntlet, enferrujado, atrás da casa de Sid Thompson em Grayson.
+
+## Grau de certeza
+
+- O fuzil, o carro, o porto de Millport e a ferramenta de corte estão em guias escritos.
+- O jeito de chegar em cada contêiner (helicóptero, caminhão, veículo de carga), o dinheiro e o relógio aparecem em vídeos de dois criadores diferentes, mas ainda não em guias escritos.
+- O lança-granadas aparece em um vídeo só, sem o nome da arma.
+- O nome do relógio ainda não tem fonte: um vídeo fala em Novak Laurent Haute Grandeur.
+- A carta do Tusi Taufua, citada num vídeo, não tem fonte que a ponha num contêiner.
+
+## Veja também
+
+- [Lake Tallaloko: helicóptero, estufa e faca](/gta-6/veiculos/tallaloko/)', sources = '[{"nome": "GTABase: Copperheads W-14", "url": "https://www.gtabase.com/gta-6/weapons/copperheads-w-14", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Critical Hits: como encontrar a Copperheads W-14", "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-wortham-copperheads-w-14/", "tipo": "imprensa", "data": null, "nota": "Mesmo roteiro do GTABase"}, {"nome": "GTABase: Bullion Gauntlet", "url": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "All Things How: o carro do Dom e os outros Gauntlet ''69", "url": "https://allthings.how/?p=370763", "tipo": "imprensa", "data": null, "nota": "Traz a descrição do jogo: \\"descoberto num contêiner de carga em Millport\\""}, {"nome": "VGC: ferramenta de corte", "url": "https://www.videogameschronicle.com/guide/gta-6-cut-off-tool/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Insider Gaming: ferramenta de corte e contêineres", "url": "https://insider-gaming.com/where-to-find-gta-6-cut-off-tool-containers/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Rosk: 4 containers secretos no GTA 6", "url": "https://www.facebook.com/reel/2167739943919390/", "tipo": "video", "data": null, "nota": "Reel no Facebook, em português"}, {"nome": "Max Vianna: 4 contêineres secretos no GTA 6", "url": "https://www.facebook.com/reel/1186104250586594/", "tipo": "video", "data": null, "nota": "Reel no Facebook, em português"}]'::jsonb, tags = '["armas", "carros", "contêiner", "dinheiro", "ferramenta de corte", "helicóptero", "lummox", "millport", "relógio"]'::jsonb, seo_title = 'Contêineres secretos de Millport em GTA 6: fuzil, carro e dinheiro', seo_description = 'Os contêineres do porto de Millport em GTA 6: Copperheads W-14, Bullion Gauntlet, dinheiro, relógio e lança-granadas. Como chegar em cada um e abrir.', common_mistakes = '["Ir antes do Capítulo 3: sem a ferramenta de corte o contêiner não abre.", "Tentar subir a pé no contêiner do alto: o jeito é pousar o helicóptero em cima.", "Confundir o Bullion Gauntlet com o carro do Dom, que fica em Grayson."]'::jsonb, updated_at = now() where id = 'gta6-conteineres-millport';
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note, status, sort, approved_at)
+  select 'gta6-conteineres-millport', 'facebook', '1186104250586594', 'https://www.facebook.com/reel/1186104250586594/', 'Você já encontrou esses 4 contêineres secretos no GTA 6?',
+    'Max Vianna', null, 'combate', 'Link do dono em 03/12/2026. Assistido inteiro.', 'aprovado', 1, now()
+  where exists (select 1 from entries where id = 'gta6-conteineres-millport')
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
 ];
