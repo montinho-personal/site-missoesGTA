@@ -430,22 +430,36 @@
   "category_id": "gta6-armas-e-itens",
   "slug": "carta-vanessa-dourada",
   "title": "Carta Vanessa dourada (coleção Jack of Hearts)",
-  "direct_answer": "A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica na loja de bebidas Uncle Jack's Liquor, em Bayside. A coleção tem 36 cartas: 12 dançarinas, cada uma em 3 cores. Recompensa: carta colecionável.",
+  "direct_answer": "A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica dentro do cofre da sala dos fundos da loja de bebidas Uncle Jack's Liquor, em Bayside (Vice City). Recompensa: carta colecionável.",
   "location_text": "Loja Uncle Jack's Liquor, em Bayside",
-  "landmark": "Procure nos fundos da loja: as fontes divergem entre o cofre da sala dos fundos e uma caixa trancada perto dele.",
+  "landmark": "Dentro do cofre da sala dos fundos da loja.",
   "steps": [
    "Vá até a Uncle Jack's Liquor, em Bayside.",
-   "Procure nos fundos da loja: o cofre da sala dos fundos ou a caixa trancada perto dele.",
+   "Entre na sala dos fundos e abra o cofre.",
    "Pegue a carta Vanessa dourada."
   ],
   "reward": "Carta colecionável Vanessa (dourada)",
   "reward_type": "item",
-  "body_md": "## Bom saber\n\n- A coleção Jack of Hearts tem 36 cartas (12 dançarinas, cada uma em 3 cores). A Vanessa prateada fica em outro lugar: Juliet Terrace Apartments, em South Salton.\n- Ao todo, o jogo tem 18 coleções de cartas. Ninguém confirmou ainda qual é o prêmio por completar uma coleção.\n- O ponto exato dentro da loja ainda diverge entre as fontes.",
-  "verification_status": "provavel",
+  "body_md": "## Bom saber\n\n- A coleção Jack of Hearts tem 36 cartas (12 dançarinas em 3 versões cada). A Vanessa prateada fica em outro lugar: Juliet Terrace Apartments, em South Salton.\n- O código do cofre que circula aparece num único comentário de leitor, então não está confirmado.\n- Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).",
+  "verification_status": "confirmado",
   "sources": [
    {
     "nome": "KeenGamer: todas as cartas colecionáveis",
     "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "The Click: cartas do Jack of Hearts",
+    "url": "https://www.theclick.gg/?p=126419",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABoss: cartas colecionáveis",
+    "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards",
     "tipo": "imprensa",
     "data": null,
     "nota": null
@@ -481,5 +495,295 @@
   ],
   "seo_title": "Carta Vanessa dourada em GTA 6: onde achar (Jack of Hearts)",
   "seo_description": "A carta dourada da Vanessa fica na Uncle Jack's Liquor, em Bayside. A coleção Jack of Hearts tem 36 cartas: veja onde procurar e o que se sabe."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "A partir do Capítulo 3, depois dos trabalhos de joalheria do Yasmani",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T10:00:00Z",
+  "created_at": "2026-12-03T10:00:00Z",
+  "updated_at": "2026-12-03T10:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-covgari",
+  "category_id": "gta6-dinheiro",
+  "slug": "joalheria-covgari",
+  "title": "Roubo da joalheria Covgari",
+  "direct_answer": "Joalheria pequena e de alto padrão em Belville (alguns mapas dizem Decor District, em Vice-Dale), no mesmo grupo das lojas Blanc & Giroux e Roval. É um roubo livre, liberado depois dos trabalhos de joalheria do Yasmani, no Capítulo 3. Segurança média. Recompensa: de US$ 14 mil a 25 mil em joias.",
+  "location_text": "Joalheria Covgari, em Belville, ao lado das joalherias Blanc & Giroux e Roval",
+  "steps": [
+   "Entre e ameace os funcionários para ninguém apertar o alarme.",
+   "Vá à sala dos fundos e desligue a segurança, ou destrua a gravação das câmeras.",
+   "Quebre as vitrines e pegue as joias.",
+   "Abra o cofre dos fundos: só as vitrines não contam como roubo concluído.",
+   "Fuja antes da polícia chegar e venda as joias num receptador."
+  ],
+  "reward": "De US$ 14 mil a 25 mil em joias",
+  "reward_type": "dinheiro",
+  "body_md": "## Bom saber\n\n- O passo a passo acima é a regra geral das joalherias; porta dos fundos, posição do alarme e código do cofre da Covgari ainda não foram confirmados.\n- O bairro diverge entre as fontes: Belville ou Decor District, em Vice-Dale.\n- O teto do valor também diverge: a maioria fala em US$ 25 mil, um guia diz US$ 35 mil.\n- Não é a Donovan Banks: o reel que circulou com \"US$ 14 a 25 mil\" mostrava a loja errada.\n\n## Risco\n\nMédio: segurança média e polícia se o alarme tocar.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: mapa de roubos de joalheria",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GAMES.GG: guia das joalherias",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MeowDB: roubos de GTA 6",
+    "url": "https://meowdb.com/gta6/robberies",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: guia de roubos",
+    "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA 6: Covgari Jewelry Robbery Safe Location & Loot",
+    "url": "https://www.youtube.com/watch?v=InzO8DdeUf4",
+    "tipo": "video",
+    "data": null,
+    "nota": "Em inglês"
+   }
+  ],
+  "tags": [
+   "dinheiro",
+   "joalheria",
+   "roubo",
+   "belville"
+  ],
+  "seo_title": "Roubo da joalheria Covgari em GTA 6: onde fica e quanto rende",
+  "seo_description": "Covgari, em Belville: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "A partir do Capítulo 3, depois de \"Boobie Time\"",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não, é único",
+  "missable": null,
+  "common_mistakes": [],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T10:00:00Z",
+  "created_at": "2026-12-03T10:00:00Z",
+  "updated_at": "2026-12-03T10:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-yasmani-joias",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "trabalhos-de-joalheria-do-yasmani",
+  "title": "Trabalhos de joalheria do Yasmani: as 3 lojas, peças e códigos",
+  "direct_answer": "Depois da missão \"Boobie Time\", no Capítulo 3, o Yasmani liga encomendando três peças, uma de cada loja: a corrente com caveira de búfalo da Casa de Empeño, o anel de diamante da Richardson Jewelry & Diamonds e o colar de ametista da Donovan Banks & Co. Recompensa: US$ 20 mil e a Snap Gun, que abre portas trancadas sem alarme.",
+  "location_text": "Casa de Empeño (Ocean Beach ou Vice Beach, as fontes divergem), Richardson Jewelry & Diamonds (Downtown) e Donovan Banks & Co. (Peacock Bay)",
+  "steps": [
+   "Faça a missão \"Boobie Time\": depois dela, o Yasmani liga com a encomenda.",
+   "Comece pela Casa de Empeño, que não tem porta dos fundos: abra o cofre com o código 1680 e pegue a corrente com caveira de búfalo.",
+   "Entregue a primeira peça ao Yasmani: ele já te dá a Snap Gun, que abre portas dos fundos sem alarme.",
+   "Na Richardson Jewelry & Diamonds, em Downtown, entre pelos fundos com a Snap Gun, desligue o painel de segurança e abra o cofre com o código 6815: anel de diamante.",
+   "Na Donovan Banks & Co., em Peacock Bay, entre pelos fundos, desligue a segurança e abra o cofre com o código 0104: colar de ametista.",
+   "Venda as três peças ao Yasmani para encerrar."
+  ],
+  "reward": "US$ 20 mil e a Snap Gun (mais o pagamento por peça)",
+  "reward_type": "dinheiro",
+  "body_md": "## O que o Yasmani paga por peça\n\n| Loja | Peça | Código do cofre | Pagamento |\n|---|---|---|---|\n| Casa de Empeño | Corrente com caveira de búfalo | 1680 | US$ 6.300 |\n| Richardson Jewelry & Diamonds | Anel de diamante | 6815 | pelo menos US$ 9.000 |\n| Donovan Banks & Co. | Colar de ametista | 0104 | US$ 4.700 |\n\nOs valores por peça aparecem em duas fontes; os códigos e as peças, em várias.\n\n## Bom saber\n\n- Dá para fazer as três lojas em qualquer ordem, mas começar pela Casa de Empeño garante a Snap Gun antes das outras duas.\n- Morrer ou ser preso antes de vender faz perder o que foi roubado.\n- Depois dessa série, as outras joalherias ficam liberadas para roubo livre, como a [Covgari](/gta-6/dinheiro/joalheria-covgari/).\n- Detalhes da [Donovan Banks](/gta-6/dinheiro/joalheria-donovan-banks/) na ficha própria.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: Yasmani's Jewelry Jobs",
+    "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PowerPyx: passo a passo",
+    "url": "https://powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: passo a passo",
+    "url": "https://metaforge.app/gta-6/gta-6-yasmanis-jewelry-jobs-walkthrough",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "FinalBoss: trabalhos do Yasmani",
+    "url": "https://finalboss.io/gta-6-yasmani-jobs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA 6 - Yasmani's Jewelery Job 100% Stealth Walkthrough (No Police)",
+    "url": "https://www.youtube.com/watch?v=l_6jwAstCP8",
+    "tipo": "video",
+    "data": null,
+    "nota": "Em inglês"
+   }
+  ],
+  "tags": [
+   "missao",
+   "joalheria",
+   "yasmani",
+   "codigo",
+   "cofre",
+   "snap gun",
+   "unico"
+  ],
+  "seo_title": "Trabalhos de joalheria do Yasmani em GTA 6: lojas e códigos",
+  "seo_description": "As 3 lojas do Yasmani em GTA 6, as peças, os códigos dos cofres (1680, 6815 e 0104), quanto ele paga e como ganhar a Snap Gun primeiro."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": null,
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T10:00:00Z",
+  "created_at": "2026-12-03T10:00:00Z",
+  "updated_at": "2026-12-03T10:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-cartas-jack-of-hearts",
+  "category_id": "gta6-armas-e-itens",
+  "slug": "cartas-jack-of-hearts",
+  "title": "Cartas das dançarinas do Jack of Hearts: como completar a coleção",
+  "direct_answer": "A coleção das dançarinas do clube Jack of Hearts tem 36 cartas: 12 dançarinas, cada uma em 3 versões. Seis vêm em bronze, prata e ouro; as outras seis em rosa, roxo e vermelho-escuro. Os lugares são fixos, em mesas, telhados, casas, lojas e cofres. Recompensa: cartas colecionáveis, que valem de uns US$ 20 a mais de US$ 1.000 nas lojas de penhores.",
+  "location_text": "Espalhadas por Leonida, em lugares fixos",
+  "steps": [
+   "Comece pelas confirmadas: a Vanessa dourada, no cofre dos fundos da Uncle Jack's Liquor, em Bayside, e a MonaLi$a dourada, numa ilhota ao sul de Abismo Key, nas Leonida Keys.",
+   "Abra cofres e caixas trancadas: uma carta de caixa também conta, mas só o lugar fixo garante.",
+   "Venda as repetidas nas lojas de penhores que compram colecionáveis: a carta vendida continua contando no progresso."
+  ],
+  "reward": "Cartas colecionáveis (de uns US$ 20 a mais de US$ 1.000 cada nas lojas de penhores)",
+  "reward_type": "item",
+  "body_md": "## As 12 dançarinas\n\n| Versões | Dançarinas |\n|---|---|\n| Bronze, prata e ouro | MonaLi$a, Pricilla Pace, Jada Watts, Vanessa, Zaria \"RI RI\" Luckett e Lexi Campbell |\n| Rosa, roxo e vermelho-escuro | Brianna Blue, Kadisha, Jemila, Kelly, Christel e Malena |\n\n## Bom saber\n\n- O jogo tem 18 coleções e cerca de 480 cartas no total. Completar 3 coleções dá o troféu \"Don't Touch My Deck\", e os 100% do jogo pedem 15 das 18.\n- Ninguém confirmou ainda o prêmio por completar só esta coleção.\n- A Brianna Blue vermelho-escuro, segundo uma fonte, só aparece durante a caçada ao Skunk Ape, no Capítulo 1: fique de olho para não perder.\n- Os guias divergem no lugar de várias cartas, então aqui entram só as que batem em mais de uma fonte. A lista completa está nos mapas da GTABase e da PowerPyx, nas fontes abaixo.\n- Ficha da [carta Vanessa dourada](/gta-6/armas-e-itens/carta-vanessa-dourada/) com o passo a passo.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: mapa das cartas do Jack of Hearts",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=card-jack-of-hearts",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: todas as cartas colecionáveis",
+    "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PowerPyx: as 36 cartas",
+    "url": "https://powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "The Click: lista das cartas",
+    "url": "https://www.theclick.gg/?p=126419",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA 6 - All 36 Jack of Hearts Dancers Card Locations",
+    "url": "https://www.youtube.com/watch?v=LTbw8B0DQHA",
+    "tipo": "video",
+    "data": null,
+    "nota": "Em inglês"
+   }
+  ],
+  "tags": [
+   "carta",
+   "colecionavel",
+   "jack of hearts",
+   "colecao"
+  ],
+  "seo_title": "Cartas do Jack of Hearts em GTA 6: as 36 dançarinas",
+  "seo_description": "A coleção do Jack of Hearts tem 36 cartas de 12 dançarinas. Quais são, onde achar as confirmadas, quanto valem e o que se ganha completando."
  }
 ]

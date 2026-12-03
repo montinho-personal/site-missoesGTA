@@ -466,4 +466,16 @@ insert into entry_changes (entry_id, kind, note)
     and not exists (select 1 from entry_changes c where c.entry_id = e.id);
 `,
   },
+  {
+    // Bloco 2 de fichas (03/12/2026): Covgari, trabalhos do Yasmani e coleção do Jack of Hearts, em revisão até o Montinho aprovar.
+    // E a carta Vanessa dourada passa a Confirmado (três fontes põem a carta no cofre dos fundos).
+    id: "026_fichas_bloco_2",
+    sql: `
+update entries set verification_status = 'confirmado', landmark = 'Dentro do cofre da sala dos fundos da loja.', direct_answer = 'A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica dentro do cofre da sala dos fundos da loja de bebidas Uncle Jack''s Liquor, em Bayside (Vice City). Recompensa: carta colecionável.', steps = '["Vá até a Uncle Jack''s Liquor, em Bayside.", "Entre na sala dos fundos e abra o cofre.", "Pegue a carta Vanessa dourada."]'::jsonb, body_md = '## Bom saber
+
+- A coleção Jack of Hearts tem 36 cartas (12 dançarinas em 3 versões cada). A Vanessa prateada fica em outro lugar: Juliet Terrace Apartments, em South Salton.
+- O código do cofre que circula aparece num único comentário de leitor, então não está confirmado.
+- Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).', sources = '[{"nome": "KeenGamer: todas as cartas colecionáveis", "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "The Click: cartas do Jack of Hearts", "url": "https://www.theclick.gg/?p=126419", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: cartas colecionáveis", "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "LibertyCity: caixa com carta na loja", "url": "https://libertycity.net/map/gta6/3653-lockbox-may-hold-a-card.html", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: Uncle Jack''s Liquor, Bayside", "url": "https://www.gtaboss.gg/gta-6/map/liquor-stores-uncle-jack-s-liquor-bayside", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6 - All 36 Jack of Hearts Dancers Card Locations", "url": "https://www.youtube.com/watch?v=LTbw8B0DQHA", "tipo": "video", "data": null, "nota": "Em inglês"}]'::jsonb, updated_at = now() where id = 'gta6-carta-vanessa-dourada';
+`,
+  },
 ];
