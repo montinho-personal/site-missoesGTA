@@ -454,4 +454,16 @@ alter table licenses add column if not exists expires_at timestamptz;
     id: "024_fichas_bloco_1",
     sql: `select 1;`,
   },
+  {
+    // O Montinho aprovou o bloco 1 de fichas (03/12/2026): saem da revisão e vão ao ar.
+    id: "025_publica_fichas_bloco_1",
+    sql: `
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now(), updated_at = now()
+  where id in ('gta6-caixa-no-guincho', 'gta6-donovan-banks', 'gta6-carta-vanessa-dourada') and workflow_status = 'revisao';
+insert into entry_changes (entry_id, kind, note)
+  select e.id, 'criacao', 'Ficha criada a partir de pistas conferidas em fontes independentes.' from entries e
+  where e.id in ('gta6-caixa-no-guincho', 'gta6-donovan-banks', 'gta6-carta-vanessa-dourada')
+    and not exists (select 1 from entry_changes c where c.entry_id = e.id);
+`,
+  },
 ];

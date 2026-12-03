@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T09:47:59.233Z",
+ "quando": "2026-12-03T10:06:56.715Z",
  "total": 127,
  "falhas": 0,
  "results": [
@@ -176,7 +176,7 @@
   {
    "name": "imagem de compartilhamento em /gta-6/dinheiro/",
    "pass": true,
-   "detail": "185576 bytes"
+   "detail": "185520 bytes"
   },
   {
    "name": "imagem de compartilhamento em /sobre/",
@@ -421,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "149 → 18"
+   "detail": "152 → 18"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",
@@ -581,7 +581,7 @@
   {
    "name": "teste grátis vale e o prazo de 24 horas começa no primeiro uso",
    "pass": true,
-   "detail": "{\"valido\":true,\"expira_em\":\"2026-12-04T09:47:56.876Z\"}"
+   "detail": "{\"valido\":true,\"expira_em\":\"2026-12-04T10:06:54.328Z\"}"
   },
   {
    "name": "painel mostra o teste e até quando vale",
