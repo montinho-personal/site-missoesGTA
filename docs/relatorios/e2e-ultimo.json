@@ -1,5 +1,5 @@
 {
- "quando": "2026-11-28T18:20:23.200Z",
+ "quando": "2026-12-03T08:36:56.115Z",
  "total": 127,
  "falhas": 0,
  "results": [
@@ -421,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "143 → 18"
+   "detail": "146 → 18"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",
@@ -581,7 +581,7 @@
   {
    "name": "teste grátis vale e o prazo de 24 horas começa no primeiro uso",
    "pass": true,
-   "detail": "{\"valido\":true,\"expira_em\":\"2026-11-29T18:20:21.205Z\"}"
+   "detail": "{\"valido\":true,\"expira_em\":\"2026-12-04T08:36:53.991Z\"}"
   },
   {
    "name": "painel mostra o teste e até quando vale",

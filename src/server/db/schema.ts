@@ -438,4 +438,9 @@ alter table licenses add column if not exists expires_at timestamptz;
     id: "021_retrato_do_app_28_11",
     sql: `select 1;`,
   },
+  {
+    // Bloco 1 de artigos do Guia do jogador (03/12/2026): plataformas, Xbox Series S e PS5. Só faz o seed rodar.
+    id: "022_guia_bloco_1",
+    sql: `select 1;`,
+  },
 ];
