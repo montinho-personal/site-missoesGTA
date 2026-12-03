@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Antes de baixar um vídeo: lê o título/legenda do link (de graça) e procura se o segredo já existe.
 
-Uso: python3 scripts/conferir-link.py <link do YouTube ou Instagram>
+Uso: python3 scripts/conferir-link.py <link do YouTube, Instagram ou Facebook>
 
 Procura nas fichas do site (content/seed) e nas do app (/dados/v1/fichas.json publicado).
 Só baixe o vídeo (scripts/baixar-video.sh, que custa crédito da Apify) se o segredo for novo
@@ -48,6 +48,17 @@ def titulo_do_link(url):
         pagina = curl(url, UA_PREVIA)
         m = re.search(r'<meta property="og:title" content="([^"]*)', pagina)
         return html.unescape(m.group(1)) if m else ""
+    if "facebook.com" in url or "fb.watch" in url:
+        # O Facebook fica fora da rede liberada: a legenda vem pela Apify (≈ US$ 0,005, o único passo pago da conferência).
+        corpo = json.dumps({"videoUrls": [url]})
+        saida = subprocess.run(["curl", "-s", "--max-time", "200", "-X", "POST",
+            "https://api.apify.com/v2/acts/apple_yang~facebook-video-audio-downloader/run-sync-get-dataset-items?timeout=180&maxTotalChargeUsd=0.5",
+            "-H", "Content-Type: application/json", "-d", corpo], capture_output=True, text=True).stdout
+        try:
+            d = json.loads(saida)
+            return (d[0] if isinstance(d, list) else d).get("title") or ""
+        except (ValueError, IndexError, AttributeError):
+            return ""
     if "youtu" in url:
         dados = curl("https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe=""))
         try:
