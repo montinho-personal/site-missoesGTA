@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T23:32:05.750Z",
+ "quando": "2026-12-03T23:38:31.564Z",
  "total": 103,
  "falhas": 0,
  "results": [
@@ -176,7 +176,7 @@
   {
    "name": "imagem de compartilhamento em /gta-6/dinheiro/",
    "pass": true,
-   "detail": "185585 bytes"
+   "detail": "185602 bytes"
   },
   {
    "name": "imagem de compartilhamento em /sobre/",
@@ -421,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "160 → 18"
+   "detail": "180 → 19"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",

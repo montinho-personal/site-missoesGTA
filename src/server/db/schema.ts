@@ -619,4 +619,17 @@ insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, 
   on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
 `,
   },
+  {
+    // Retrato novo do app (151 fichas). As cinco que o site já tinha com ficha própria não viram página nova:
+    // a ficha do site ganha o app_ref. O Flusher mudou de categoria no app, então a URL antiga redireciona.
+    id: "035_retrato_do_app_sem_duplicar",
+    sql: `
+update entries set app_ref = v.app from (values
+  ('gta6-growler-vanessa', 'growler-vanessa'), ('gta6-bones-mario', 'bones-mario'), ('gta6-carta-vanessa-dourada', 'carta-vanessa'),
+  ('gta6-caixa-no-guincho', 'atm-guincho'), ('gta6-cartas-jack-of-hearts', 'cartas-jack-of-hearts')
+) as v(id, app) where entries.id = v.id;
+insert into redirects (from_path, to_path, code) values ('/gta-6/lugares-secretos/flusher/', '/gta-6/veiculos/flusher/', 301)
+  on conflict (from_path) do update set to_path = excluded.to_path;
+`,
+  },
 ];

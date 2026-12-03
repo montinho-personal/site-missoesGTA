@@ -1,7 +1,7 @@
 [
  {
   "id": "gta6-bones-mario",
-  "app_ref": null,
+  "app_ref": "bones-mario",
   "game_id": "gta6",
   "category_id": "gta6-easter-eggs",
   "region_id": "gta6-mount-kalaga-e-lummox",
@@ -100,7 +100,7 @@
  },
  {
   "id": "gta6-growler-vanessa",
-  "app_ref": null,
+  "app_ref": "growler-vanessa",
   "game_id": "gta6",
   "category_id": "gta6-veiculos",
   "region_id": "gta6-vice-city",
@@ -199,7 +199,7 @@
   "_change_note": "Ficha criada a partir do pedido do Montinho em 28/11/2026, com fontes listadas. Ainda não está no guia do aplicativo."
  },
  {
-  "app_ref": null,
+  "app_ref": "atm-guincho",
   "game_id": "gta6",
   "region_id": null,
   "author_id": "redacao",
@@ -394,7 +394,7 @@
   "seo_description": "Donovan Banks & Co., em Peacock Bay: como roubar sem disparar o alarme, o colar de ametista da missão do Yasmani e o código do cofre."
  },
  {
-  "app_ref": null,
+  "app_ref": "carta-vanessa",
   "game_id": "gta6",
   "region_id": "gta6-vice-city",
   "author_id": "redacao",
@@ -700,7 +700,7 @@
   "seo_description": "As 3 lojas do Yasmani em GTA 6, as peças, os códigos dos cofres (1680, 6815 e 0104), quanto ele paga e como ganhar a Snap Gun primeiro."
  },
  {
-  "app_ref": null,
+  "app_ref": "cartas-jack-of-hearts",
   "game_id": "gta6",
   "region_id": null,
   "author_id": "redacao",
