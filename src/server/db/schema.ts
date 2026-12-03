@@ -591,4 +591,19 @@ insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, 
   on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
 `,
   },
+  {
+    // 03/12/2026: três reels do Facebook mandados pelo dono eram de fichas que já existem (Carrier, mansão de Watson Bay, Sunrise Motel).
+    // Só liga os vídeos; o que eles trazem de novo foi como recado para a rotina do app, que é a fonte dessas fichas.
+    id: "033_videos_de_fichas_do_app",
+    sql: `
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, theme, note, status, sort, approved_at)
+  select v.*, 'aprovado', 0, now() from (values
+    ('gta6-carrier', 'facebook', '1505256434889847', 'https://www.facebook.com/reel/1505256434889847/', 'Best loot spot early in GTA 6', 'Nahvigate', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: armazém com vários fuzis, lança-mísseis, cofre de US$ 20 mil e a picape que arranca caixa eletrônico.'),
+    ('gta6-watson-mansao', 'facebook', '1514661524126199', 'https://www.facebook.com/reel/1514661524126199/', 'Do NOT miss this hidden safehouse in Watson Bay', 'Whel Gaming', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: fuzil VF-G1, relógio, cofre e a picape Black Moth Kamacho na garagem.'),
+    ('gta6-sunrise-motel', 'facebook', '1828548721412834', 'https://www.facebook.com/reel/1828548721412834/', 'Cómo conseguir el fusil de asalto M4 legendario en GTA 6', 'Kitos', 'combate', 'Link do dono em 03/12/2026. Em espanhol. Assistido inteiro: depósito atrás de porta de enrolar perto do Sunrise Motel, em Tequesta.')
+  ) as v(entry_id, platform, video_id, url, title, creator_name, theme, note)
+  where exists (select 1 from entries e where e.id = v.entry_id)
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
 ];
