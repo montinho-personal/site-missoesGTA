@@ -533,8 +533,8 @@
   "category_id": "gta6-dinheiro",
   "slug": "joalheria-covgari",
   "title": "Roubo da joalheria Covgari",
-  "direct_answer": "Joalheria pequena e de alto padrão em Belville (alguns mapas dizem Decor District, em Vice-Dale), no mesmo grupo das lojas Blanc & Giroux e Roval. É um roubo livre, liberado depois dos trabalhos de joalheria do Yasmani, no Capítulo 3. Segurança média. Recompensa: de US$ 14 mil a 25 mil em joias.",
-  "location_text": "Joalheria Covgari, em Belville, ao lado das joalherias Blanc & Giroux e Roval",
+  "direct_answer": "Joalheria pequena e de alto padrão no Decor District, em Vice-Dale: é a mais ao norte do grupo, em frente ao Leaf Links, ao lado das joalherias Blanc & Giroux e Roval. É um roubo livre, liberado depois dos trabalhos de joalheria do Yasmani, no Capítulo 3. Segurança média. Recompensa: de US$ 14 mil a 25 mil em joias.",
+  "location_text": "Decor District, Vice-Dale: a mais ao norte do grupo de joalherias, em frente ao Leaf Links",
   "steps": [
    "Entre e ameace os funcionários para ninguém apertar o alarme.",
    "Vá à sala dos fundos e desligue a segurança, ou destrua a gravação das câmeras.",
@@ -544,7 +544,7 @@
   ],
   "reward": "De US$ 14 mil a 25 mil em joias",
   "reward_type": "dinheiro",
-  "body_md": "## Bom saber\n\n- O passo a passo acima é a regra geral das joalherias; porta dos fundos, posição do alarme e código do cofre da Covgari ainda não foram confirmados.\n- O bairro diverge entre as fontes: Belville ou Decor District, em Vice-Dale.\n- O teto do valor também diverge: a maioria fala em US$ 25 mil, um guia diz US$ 35 mil.\n- Não é a Donovan Banks: o reel que circulou com \"US$ 14 a 25 mil\" mostrava a loja errada.\n\n## Risco\n\nMédio: segurança média e polícia se o alarme tocar.",
+  "body_md": "## Bom saber\n\n- O passo a passo acima é a regra geral das joalherias; porta dos fundos, posição do alarme e código do cofre da Covgari ainda não foram confirmados.\n- Veja as vizinhas [Blanc & Giroux e Roval](/gta-6/dinheiro/joalherias-blanc-giroux-e-roval/).\n- O teto do valor também diverge: a maioria fala em US$ 25 mil, um guia diz US$ 35 mil.\n- Não é a Donovan Banks: o reel que circulou com \"US$ 14 a 25 mil\" mostrava a loja errada.\n\n## Risco\n\nMédio: segurança média e polícia se o alarme tocar.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -581,6 +581,13 @@
     "tipo": "video",
     "data": null,
     "nota": "Em inglês"
+   },
+   {
+    "nome": "KeenGamer: as 20 joalherias",
+    "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
    }
   ],
   "tags": [
@@ -590,7 +597,7 @@
    "belville"
   ],
   "seo_title": "Roubo da joalheria Covgari em GTA 6: onde fica e quanto rende",
-  "seo_description": "Covgari, em Belville: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme."
+  "seo_description": "Covgari, no Decor District: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme."
  },
  {
   "app_ref": null,
@@ -785,5 +792,276 @@
   ],
   "seo_title": "Cartas do Jack of Hearts em GTA 6: as 36 dançarinas",
   "seo_description": "A coleção do Jack of Hearts tem 36 cartas de 12 dançarinas. Quais são, onde achar as confirmadas, quanto valem e o que se ganha completando."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "A partir do Capítulo 3, depois dos trabalhos de joalheria do Yasmani",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T11:00:00Z",
+  "created_at": "2026-12-03T11:00:00Z",
+  "updated_at": "2026-12-03T11:00:00Z",
+  "summary": "",
+  "reward_type": "dinheiro",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-richardson",
+  "category_id": "gta6-dinheiro",
+  "slug": "joalheria-richardson",
+  "title": "Roubo da joalheria Richardson Jewelry & Diamonds",
+  "direct_answer": "Joalheria no lado sudoeste de Downtown, logo ao norte da Interstate 397 e a noroeste da Icegem Diamonds & Watches. Fora da missão do Yasmani, é um roubo livre de segurança média. Recompensa: de US$ 4.500 a 12.000 em joias.",
+  "location_text": "Lado sudoeste de Downtown, ao norte da Interstate 397 e a noroeste da Icegem Diamonds & Watches",
+  "steps": [
+   "Entre pela porta dos funcionários com a Snap Gun: arrombar sem ela dispara o alarme.",
+   "Na sala central, desarme o painel de segurança, à direita da porta.",
+   "Destrua as gravações das câmeras na mesma sala.",
+   "Abra o cofre, no canto nordeste. Fora da missão, o código muda: procure o bilhete ou ameace um funcionário.",
+   "Saia sem chamar a polícia e venda as joias num receptador."
+  ],
+  "reward": "De US$ 4.500 a 12.000 em joias (o anel de diamante da missão do Yasmani vale US$ 9.000)",
+  "body_md": "## Bom saber\n\n- O código 6815 vale só para a missão dos [trabalhos de joalheria do Yasmani](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/). No roubo livre, o código do cofre muda.\n- Roubar sem ser visto pode contar para a conquista \"Invisible\", segundo uma fonte.\n- A rua exata da loja ainda não apareceu em nenhuma fonte.\n\n## Risco\n\nMédio: alarme, câmeras e polícia se você for visto.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "KeenGamer: as 20 joalherias",
+    "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: trabalhos do Yasmani e códigos",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Mobalytics: valores e segurança dos roubos",
+    "url": "https://mobalytics.gg/gamebase/profile/mobalytics/guides/gta-6-smash-n-grabs-locations-values-and-security-levels-draft",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA 6 Richardson Jewelry Robbery",
+    "url": "https://www.youtube.com/watch?v=TpNFnk_iy_k",
+    "tipo": "video",
+    "data": null,
+    "nota": "Em inglês"
+   }
+  ],
+  "tags": [
+   "dinheiro",
+   "joalheria",
+   "roubo",
+   "downtown",
+   "yasmani"
+  ],
+  "seo_title": "Roubo da joalheria Richardson em GTA 6: onde fica e como fazer",
+  "seo_description": "Richardson Jewelry & Diamonds, em Downtown: segurança média, de US$ 4.500 a 12.000 em joias, como desarmar o alarme e onde fica o cofre."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "A partir do Capítulo 3, depois dos trabalhos de joalheria do Yasmani",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T11:00:00Z",
+  "created_at": "2026-12-03T11:00:00Z",
+  "updated_at": "2026-12-03T11:00:00Z",
+  "summary": "",
+  "reward_type": "item",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-casa-de-empeno",
+  "category_id": "gta6-dinheiro",
+  "slug": "casa-de-empeno",
+  "title": "Casa de Empeño: a loja de penhores do roubo e das cartas",
+  "direct_answer": "Loja de penhores da primeira peça dos trabalhos do Yasmani: o cofre do escritório dos fundos abre com o código 1680 e guarda a corrente com caveira de búfalo (US$ 6.300). O bairro ainda diverge entre as fontes: Vice Beach, em Vice-Dale, ou Ocean Beach. Ela também compra cartas colecionáveis.",
+  "location_text": "Vice Beach, em Vice-Dale, segundo os mapas de fãs; um guia diz Ocean Beach",
+  "steps": [
+   "Antes de qualquer roubo, venda aqui as cartas colecionáveis repetidas: os serviços da loja fecham quando o roubo começa.",
+   "Na missão do Yasmani, entre pela frente: a loja não tem porta dos fundos.",
+   "No escritório dos fundos, destrua as gravações (a caixa fica à esquerda do cofre).",
+   "Abra o cofre com o código 1680 e pegue a corrente com caveira de búfalo."
+  ],
+  "reward": "Corrente com caveira de búfalo (US$ 6.300 com o Yasmani); no roubo livre, joias das vitrines e do cofre",
+  "body_md": "## Bom saber\n\n- É a loja ideal para começar os [trabalhos de joalheria do Yasmani](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/): a primeira entrega já te dá a Snap Gun, que abre as portas dos fundos das outras lojas.\n- No roubo livre, a regra é quebrar as vitrines e depois esvaziar o cofre; o valor ainda não está confirmado (uma fonte só fala em US$ 4.500 a 12.000).\n- O lugar exato ainda precisa ser conferido no mapa do jogo: por isso a ficha está como Não verificado.\n\n## Risco\n\nMédio: só tem a porta da frente.",
+  "verification_status": "nao_verificado",
+  "sources": [
+   {
+    "nome": "KeenGamer: trabalhos do Yasmani e códigos",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABoss: Casa de Empeño",
+    "url": "https://www.gtaboss.gg/gta-6/map/smash-and-grabs-casa-de-empeno",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: cartas colecionáveis e onde vender",
+    "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA 6 Casa de Empeno Safe Code",
+    "url": "https://www.youtube.com/watch?v=dgOgrGJGjrs",
+    "tipo": "video",
+    "data": null,
+    "nota": "Em inglês"
+   }
+  ],
+  "tags": [
+   "dinheiro",
+   "penhores",
+   "roubo",
+   "yasmani",
+   "cartas",
+   "codigo",
+   "cofre"
+  ],
+  "seo_title": "Casa de Empeño em GTA 6: código 1680, roubo e venda de cartas",
+  "seo_description": "A loja de penhores do Yasmani em GTA 6: cofre com código 1680, a corrente com caveira de búfalo e a dica de vender as cartas antes do roubo."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "A partir do Capítulo 3, depois dos trabalhos de joalheria do Yasmani",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T11:00:00Z",
+  "created_at": "2026-12-03T11:00:00Z",
+  "updated_at": "2026-12-03T11:00:00Z",
+  "summary": "",
+  "reward_type": "dinheiro",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-joalherias-decor",
+  "category_id": "gta6-dinheiro",
+  "slug": "joalherias-blanc-giroux-e-roval",
+  "title": "Roubo das joalherias Blanc & Giroux e Roval, no Decor District",
+  "direct_answer": "As joalherias Blanc & Giroux e Roval ficam no Decor District, em Vice-Dale, no mesmo grupo da Covgari. São roubos livres de segurança média, liberados depois dos trabalhos do Yasmani. Recompensa: de US$ 14 mil a 25 mil em joias cada.",
+  "location_text": "Decor District, Vice-Dale: a Blanc & Giroux é a loja do sudeste do grupo, e a Roval fica na beira oeste do distrito",
+  "steps": [
+   "Na Blanc & Giroux, entre sem arma à mostra e suba ao segundo andar.",
+   "Abra a porta escondida com a Snap Gun e renda o segurança sem matar.",
+   "No escritório, desligue o alarme e destrua as gravações das câmeras.",
+   "Abra o cofre: o código muda de um roubo para outro, procure o bilhete perto dele.",
+   "Só depois renda os seguranças do salão, quebre as vitrines e fuja."
+  ],
+  "reward": "De US$ 14 mil a 25 mil em joias por loja",
+  "body_md": "## As três joalherias do Decor District\n\n| Loja | Onde | Segurança | Valor |\n|---|---|---|---|\n| Blanc & Giroux | Sudeste do grupo, subindo para o norte a partir de Stockyard | Média, dois seguranças | US$ 14 mil a 25 mil |\n| Roval | Esquina na beira oeste do distrito, só porta da frente | Média, três seguranças | US$ 14 mil a 25 mil |\n| [Covgari](/gta-6/dinheiro/joalheria-covgari/) | A mais ao norte, em frente ao Leaf Links | Média | US$ 14 mil a 25 mil |\n\n## Bom saber\n\n- Os códigos de cofre que circulam para a Blanc & Giroux não batem entre si (8426, 4505, 1632): o jogo muda o código, então use o bilhete perto do cofre.\n- A garagem subterrânea da Blanc & Giroux dá acesso aos fundos, mas os guias recomendam não usar.\n- A Snap Gun vem dos [trabalhos de joalheria do Yasmani](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/).\n\n## Risco\n\nMédio: alarme, câmeras e dois ou três seguranças.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "KeenGamer: as 20 joalherias",
+    "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: roubo da Blanc & Giroux",
+    "url": "https://criticalhits.com.br/dicas/gta-6-como-fazer-o-assalto-a-blanc-giroux-e-abrir-o-cofre/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: como funcionam os roubos",
+    "url": "https://allthings.how/gta-6-robberies-how-store-diner-and-jewelry-heists-work/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA 6 - How to ROB BLANC & GIROUX EASILY!",
+    "url": "https://www.youtube.com/watch?v=tG1qZGAp0b8",
+    "tipo": "video",
+    "data": null,
+    "nota": "Em inglês"
+   }
+  ],
+  "tags": [
+   "dinheiro",
+   "joalheria",
+   "roubo",
+   "decor district",
+   "vice-dale"
+  ],
+  "seo_title": "Roubo da Blanc & Giroux e da Roval em GTA 6",
+  "seo_description": "As joalherias do Decor District em GTA 6: Blanc & Giroux e Roval, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo sem alarme."
  }
 ]

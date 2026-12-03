@@ -490,4 +490,21 @@ insert into entry_changes (entry_id, kind, note)
     and not exists (select 1 from entry_changes c where c.entry_id = e.id);
 `,
   },
+  {
+    // Bloco 3 de fichas (03/12/2026), em revisão: Richardson, Casa de Empeño, Blanc & Giroux e Roval.
+    // E a Covgari passa para o Decor District (Vice-Dale): duas fontes lidas, nenhuma cita Belville.
+    id: "028_fichas_bloco_3",
+    sql: `
+update entries set direct_answer = 'Joalheria pequena e de alto padrão no Decor District, em Vice-Dale: é a mais ao norte do grupo, em frente ao Leaf Links, ao lado das joalherias Blanc & Giroux e Roval. É um roubo livre, liberado depois dos trabalhos de joalheria do Yasmani, no Capítulo 3. Segurança média. Recompensa: de US$ 14 mil a 25 mil em joias.', location_text = 'Decor District, Vice-Dale: a mais ao norte do grupo de joalherias, em frente ao Leaf Links', body_md = '## Bom saber
+
+- O passo a passo acima é a regra geral das joalherias; porta dos fundos, posição do alarme e código do cofre da Covgari ainda não foram confirmados.
+- Veja as vizinhas [Blanc & Giroux e Roval](/gta-6/dinheiro/joalherias-blanc-giroux-e-roval/).
+- O teto do valor também diverge: a maioria fala em US$ 25 mil, um guia diz US$ 35 mil.
+- Não é a Donovan Banks: o reel que circulou com "US$ 14 a 25 mil" mostrava a loja errada.
+
+## Risco
+
+Médio: segurança média e polícia se o alarme tocar.', sources = '[{"nome": "GTABase: mapa de roubos de joalheria", "url": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GAMES.GG: guia das joalherias", "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MeowDB: roubos de GTA 6", "url": "https://meowdb.com/gta6/robberies", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MetaForge: guia de roubos", "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6: Covgari Jewelry Robbery Safe Location & Loot", "url": "https://www.youtube.com/watch?v=InzO8DdeUf4", "tipo": "video", "data": null, "nota": "Em inglês"}, {"nome": "KeenGamer: as 20 joalherias", "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, seo_description = 'Covgari, no Decor District: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme.', updated_at = now() where id = 'gta6-covgari';
+`,
+  },
 ];
