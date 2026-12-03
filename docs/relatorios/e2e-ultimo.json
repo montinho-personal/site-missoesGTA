@@ -1,6 +1,6 @@
 {
- "quando": "2026-11-28T01:06:27.079Z",
- "total": 122,
+ "quando": "2026-11-28T18:20:23.200Z",
+ "total": 127,
  "falhas": 0,
  "results": [
   {
@@ -15,6 +15,11 @@
   },
   {
    "name": "200 /gta-6/segredos/",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "200 /gta-6/perdiveis/",
    "pass": true,
    "detail": ""
   },
@@ -156,12 +161,12 @@
   {
    "name": "imagem de compartilhamento em /",
    "pass": true,
-   "detail": "199276 bytes"
+   "detail": "199338 bytes"
   },
   {
    "name": "imagem de compartilhamento em /app/",
    "pass": true,
-   "detail": "197622 bytes"
+   "detail": "197660 bytes"
   },
   {
    "name": "imagem de compartilhamento em /gta-6/easter-eggs/skunk-ape/",
@@ -171,7 +176,7 @@
   {
    "name": "imagem de compartilhamento em /gta-6/dinheiro/",
    "pass": true,
-   "detail": "185541 bytes"
+   "detail": "185576 bytes"
   },
   {
    "name": "imagem de compartilhamento em /sobre/",
@@ -416,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "136 → 16"
+   "detail": "143 → 18"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",
@@ -560,6 +565,26 @@
   },
   {
    "name": "lista do app traz a dica com vídeo, resumo curto e link rastreável para o site",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "teste grátis: mensagem do WhatsApp fala das 24 horas e do preço depois",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "teste grátis: mensagem do direct sem asteriscos, com origem do Instagram",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "teste grátis vale e o prazo de 24 horas começa no primeiro uso",
+   "pass": true,
+   "detail": "{\"valido\":true,\"expira_em\":\"2026-11-29T18:20:21.205Z\"}"
+  },
+  {
+   "name": "painel mostra o teste e até quando vale",
    "pass": true,
    "detail": ""
   },

@@ -418,4 +418,24 @@ insert into entry_changes (entry_id, kind, note)
     and not exists (select 1 from entry_changes c where c.entry_id = e.id);
 `,
   },
+  {
+    // Duas fichas novas pedidas pelo Montinho em 28/11/2026 (bonés do Mario e Growler rosa da Vanessa), no conteúdo-semente
+    // (content/seed/radar-entries.json). Sem mudança de tabela: só faz o seed rodar de novo.
+    id: "019_fichas_do_radar_28_11",
+    sql: `select 1;`,
+  },
+  {
+    // Teste grátis com prazo (ideia vinda da análise do Clube GTA 6, 28/11/2026): o código vale X horas a partir do primeiro uso.
+    id: "020_teste_gratis",
+    sql: `
+alter table licenses add column if not exists trial_hours int;
+alter table licenses add column if not exists expires_at timestamptz;
+`,
+  },
+  {
+    // Retrato do guia do app de 28/11/2026 (130 fichas): 5 fichas novas e 49 revisadas. Sem mudança de tabela:
+    // faz o seed rodar, que agora também atualiza as fichas vindas do app (os campos do site ficam como estão).
+    id: "021_retrato_do_app_28_11",
+    sql: `select 1;`,
+  },
 ];
