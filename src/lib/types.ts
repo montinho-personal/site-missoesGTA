@@ -45,4 +45,6 @@ export interface EntryCardData {
   cat: string; catName: string; icon: string; region: string | null; regionName: string | null;
   status: VerificationStatus; spoiler: SpoilerLevel; rewardType: string | null; character: string | null;
   updated: string; tags: string[];
+  /** Tem relógio entre as recompensas (filtro "Relógios"). */
+  watch?: boolean;
 }
