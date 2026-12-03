@@ -606,4 +606,15 @@ insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, 
   on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
 `,
   },
+  {
+    id: "034_relogios_e_reel_do_tingo",
+    sql: `
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, theme, note, status, sort, approved_at)
+  select v.*, 'aprovado', 0, now() from (values
+    ('gta6-yasmani-joias', 'facebook', '1631870154829143', 'https://www.facebook.com/reel/1631870154829143/', 'Mecânica de assalto do jeito certo no GTA', 'É o Tingo', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: joalheria do Yasmani com silenciador, código do cofre, segurança desligada e gravações destruídas.')
+  ) as v(entry_id, platform, video_id, url, title, creator_name, theme, note)
+  where exists (select 1 from entries e where e.id = v.entry_id)
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
 ];
