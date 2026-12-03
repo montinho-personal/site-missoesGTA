@@ -1,5 +1,5 @@
-// Reconhece links de vídeo (YouTube, TikTok, Instagram) e monta o player. Só incorporamos: nunca baixamos o vídeo de ninguém.
-export type Platform = "youtube" | "tiktok" | "instagram";
+// Reconhece links de vídeo (YouTube, TikTok, Instagram, Facebook) e monta o player. Só incorporamos: nunca baixamos o vídeo de ninguém.
+export type Platform = "youtube" | "tiktok" | "instagram" | "facebook";
 export interface VideoRef { platform: Platform; id: string; url: string }
 
 export function parseVideoUrl(raw: string): VideoRef | null {
@@ -23,10 +23,14 @@ export function parseVideoUrl(raw: string): VideoRef | null {
     const m = /^\/(?:[\w.]+\/)?(reel|reels|p)\/([A-Za-z0-9_-]{5,40})/.exec(u.pathname);
     return m ? { platform: "instagram", id: m[2], url: `https://www.instagram.com/reel/${m[2]}/` } : null;
   }
+  if (host === "facebook.com") {
+    const id = /^\/reels?\/(\d{6,25})/.exec(u.pathname)?.[1] ?? (u.pathname === "/watch/" || u.pathname === "/watch" ? u.searchParams.get("v") : null);
+    return id && /^\d{6,25}$/.test(id) ? { platform: "facebook", id, url: `https://www.facebook.com/reel/${id}/` } : null;
+  }
   return null;
 }
 
-/** Endereço do player (só YouTube e TikTok tocam dentro do site; Instagram vira cartão com link). */
+/** Endereço do player (só YouTube e TikTok tocam dentro do site; Instagram e Facebook viram cartão com link). */
 export function embedUrl(v: { platform: Platform; id: string }): string | null {
   if (v.platform === "youtube") return `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&playsinline=1&rel=0&modestbranding=1`;
   if (v.platform === "tiktok") return `https://www.tiktok.com/player/v1/${v.id}?autoplay=1&rel=0&description=0&music_info=0`;
@@ -36,7 +40,7 @@ export function embedUrl(v: { platform: Platform; id: string }): string | null {
 /** Miniatura estável (o YouTube tem; a do TikTok expira, então o site usa um cartão próprio). */
 export const thumbUrl = (v: { platform: Platform; id: string }) => (v.platform === "youtube" ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : null);
 
-export const platformName: Record<Platform, string> = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram" };
+export const platformName: Record<Platform, string> = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" };
 
 /** Os temas do Treino de Leonida. Ficam como etiqueta "tema:<chave>" nas dicas. */
 export const TIP_THEMES = [

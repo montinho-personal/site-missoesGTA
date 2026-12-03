@@ -523,4 +523,19 @@ insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, 
   on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
 `,
   },
+  {
+    // 03/12/2026: o dono passou a mandar reels do Facebook. Publica a ficha dos contêineres de Millport com o reel.
+    id: "030_videos_do_facebook_e_conteineres",
+    sql: `
+alter table tip_videos drop constraint if exists tip_videos_platform_check;
+alter table tip_videos add constraint tip_videos_platform_check check (platform in ('youtube','tiktok','instagram','facebook'));
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now() - interval '1 minute', updated_at = now()
+  where id = 'gta6-conteineres-millport' and workflow_status = 'revisao';
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note, status, sort, approved_at)
+  select 'gta6-conteineres-millport', 'facebook', '2167739943919390', 'https://www.facebook.com/reel/2167739943919390/', '4 containers secretos no GTA 6',
+    'Rosk (@renatorosk)', null, 'combate', 'Link do dono em 03/12/2026. Assistido inteiro. Dos quatro contêineres, só dois têm fonte.', 'aprovado', 0, now()
+  where exists (select 1 from entries where id = 'gta6-conteineres-millport')
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
 ];
