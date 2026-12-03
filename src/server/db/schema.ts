@@ -448,4 +448,10 @@ alter table licenses add column if not exists expires_at timestamptz;
     id: "023_guia_bloco_2",
     sql: `select 1;`,
   },
+  {
+    // Bloco 1 de fichas novas (03/12/2026): caixa eletrônico no guincho, joalheria Donovan Banks e carta Vanessa dourada.
+    // Entram em revisão (não aparecem no site) até o Montinho aprovar.
+    id: "024_fichas_bloco_1",
+    sql: `select 1;`,
+  },
 ];
