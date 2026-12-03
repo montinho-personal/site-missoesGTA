@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # Baixa um vídeo do YouTube ou do Instagram pela Apify e tira quadros para leitura.
-# Uso: scripts/baixar-video.sh <link> [pasta]
+# Uso: scripts/baixar-video.sh <link> [pasta]   (links /share/ do Instagram são resolvidos antes)
 # A chave da Apify fica nos segredos de rede do ambiente (o proxy injeta); nunca neste arquivo.
 # Custo aproximado (plano FREE): YouTube US$ 0,006 por MB (um short de 480p ≈ US$ 0,01); Instagram US$ 0,005 por vídeo.
 # Os quadros servem só para entender a dica: nada de imagem da Rockstar vai para o site ou o app.
 set -euo pipefail
 url="$1"; dir="${2:-$(mktemp -d)}"; mkdir -p "$dir"; cd "$dir"
 api="https://api.apify.com/v2/acts"; q="timeout=280&maxTotalChargeUsd=0.5"
+case "$url" in */instagram.com/share/*|*www.instagram.com/share/*) url=$(curl -sIL -A "Mozilla/5.0" "$url" | grep -i "^location: .*/reel/" | tail -1 | sed -E 's/^[Ll]ocation: //; s/\?.*//; s/\r//');; esac
 case "$url" in
   *instagram.com*)
     body=$(python3 -c 'import json,sys;print(json.dumps({"postUrls":[sys.argv[1]],"saveFiles":True}))' "$url")
@@ -19,19 +20,10 @@ esac
 link=$(python3 - <<'PY'
 import json
 d=json.load(open("resultado.json")); d=d[0] if isinstance(d,list) and d else d
-def busca(o):
-    if isinstance(o,dict):
-        for k in ("downloadedFileUrl","savedUrl","videoUrl","downloadUrl","url"):
-            v=o.get(k)
-            if isinstance(v,str) and v.startswith("http") and "instagram.com/reel" not in v and "youtube.com/" not in v: return v
-        for v in o.values():
-            r=busca(v)
-            if r: return r
-    if isinstance(o,list):
-        for v in o:
-            r=busca(v)
-            if r: return r
-print(busca(d) or "")
+import re
+# Só o arquivo guardado na Apify: os links diretos do Instagram/YouTube ficam fora da rede liberada.
+m=re.search(r'https://api\.apify\.com/v2/key-value-stores/[^"\s]+', json.dumps(d))
+print(m.group(0) if m else "")
 PY
 )
 [ -n "$link" ] || { echo "A Apify não devolveu o arquivo; veja $dir/resultado.json" >&2; exit 3; }
