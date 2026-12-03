@@ -507,4 +507,20 @@ update entries set direct_answer = 'Joalheria pequena e de alto padrão no Decor
 Médio: segurança média e polícia se o alarme tocar.', sources = '[{"nome": "GTABase: mapa de roubos de joalheria", "url": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GAMES.GG: guia das joalherias", "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MeowDB: roubos de GTA 6", "url": "https://meowdb.com/gta6/robberies", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MetaForge: guia de roubos", "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6: Covgari Jewelry Robbery Safe Location & Loot", "url": "https://www.youtube.com/watch?v=InzO8DdeUf4", "tipo": "video", "data": null, "nota": "Em inglês"}, {"nome": "KeenGamer: as 20 joalherias", "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, seo_description = 'Covgari, no Decor District: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme.', updated_at = now() where id = 'gta6-covgari';
 `,
   },
+  {
+    // O dono aprovou em 03/12/2026: publica o bloco 3 e a Capri Cops, e liga os vídeos que ele mandou por link.
+    id: "029_publica_bloco_3_e_videos_de_link",
+    sql: `
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now() - interval '1 minute', updated_at = now()
+  where id in ('gta6-richardson', 'gta6-casa-de-empeno', 'gta6-joalherias-decor', 'gta6-policiais-de-capri') and workflow_status = 'revisao';
+-- Banco novo: as fichas ainda não existem aqui (o seed vem depois e traz os vídeos); só liga o que já existe.
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note, status, sort, approved_at)
+  select v.*, 'aprovado', 0, now() from (values
+  ('gta6-policiais-de-capri', 'instagram', 'DgSJtjMpGNt', 'https://www.instagram.com/reel/DgSJtjMpGNt/', 'A missão secreta da milícia no GTA 6', 'LukZ (@lukazegames)', 'https://www.instagram.com/lukazegames/', 'combate', 'Link do dono em 03/12/2026. Assistido inteiro. O foco permanente e a roupa que o reel cita não têm fonte: a ficha diz isso.'),
+  ('gta6-cascara', 'youtube', 'VpXhWJdGRjY', 'https://www.youtube.com/watch?v=VpXhWJdGRjY', 'GTA 6 Solo Stealth Raid – Abandoned Motel (La Cascara Motel)', 'Golden Wombat', 'https://www.youtube.com/@GoldenWombat', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: invasão furtiva e fuga de barco. Na venda, narcóticos deram US$ 20.780 (uma partida só, não é fonte).')
+  ) as v(entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note)
+  where exists (select 1 from entries e where e.id = v.entry_id)
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
 ];
