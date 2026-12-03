@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-03T10:23:38.431Z",
+ "quando": "2026-12-03T10:28:44.017Z",
  "total": 127,
  "falhas": 0,
  "results": [
@@ -581,7 +581,7 @@
   {
    "name": "teste grátis vale e o prazo de 24 horas começa no primeiro uso",
    "pass": true,
-   "detail": "{\"valido\":true,\"expira_em\":\"2026-12-04T10:23:36.364Z\"}"
+   "detail": "{\"valido\":true,\"expira_em\":\"2026-12-04T10:28:41.951Z\"}"
   },
   {
    "name": "painel mostra o teste e até quando vale",

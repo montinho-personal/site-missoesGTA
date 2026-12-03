@@ -478,4 +478,16 @@ update entries set verification_status = 'confirmado', landmark = 'Dentro do cof
 - Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).', sources = '[{"nome": "KeenGamer: todas as cartas colecionáveis", "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "The Click: cartas do Jack of Hearts", "url": "https://www.theclick.gg/?p=126419", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: cartas colecionáveis", "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "LibertyCity: caixa com carta na loja", "url": "https://libertycity.net/map/gta6/3653-lockbox-may-hold-a-card.html", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: Uncle Jack''s Liquor, Bayside", "url": "https://www.gtaboss.gg/gta-6/map/liquor-stores-uncle-jack-s-liquor-bayside", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6 - All 36 Jack of Hearts Dancers Card Locations", "url": "https://www.youtube.com/watch?v=LTbw8B0DQHA", "tipo": "video", "data": null, "nota": "Em inglês"}]'::jsonb, updated_at = now() where id = 'gta6-carta-vanessa-dourada';
 `,
   },
+  {
+    // O Montinho aprovou o bloco 2 de fichas (03/12/2026): saem da revisão e vão ao ar.
+    id: "027_publica_fichas_bloco_2",
+    sql: `
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now(), updated_at = now()
+  where id in ('gta6-covgari', 'gta6-yasmani-joias', 'gta6-cartas-jack-of-hearts') and workflow_status = 'revisao';
+insert into entry_changes (entry_id, kind, note)
+  select e.id, 'criacao', 'Ficha criada a partir de fontes independentes.' from entries e
+  where e.id in ('gta6-covgari', 'gta6-yasmani-joias', 'gta6-cartas-jack-of-hearts')
+    and not exists (select 1 from entry_changes c where c.entry_id = e.id);
+`,
+  },
 ];
