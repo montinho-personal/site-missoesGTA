@@ -1063,5 +1063,92 @@
   ],
   "seo_title": "Roubo da Blanc & Giroux e da Roval em GTA 6",
   "seo_description": "As joalherias do Decor District em GTA 6: Blanc & Giroux e Roval, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo sem alarme."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": "Jason ou Lucia, segundo uma fonte",
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "Capítulo 3, segundo uma fonte; a outra não fala em capítulo",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [
+   "Revidar ou fugir: aí vem a prisão comum, sem a cena.",
+   "Sair do galpão sem abrir o porta-malas e perder a escopeta."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "revisao",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-03T16:30:00Z",
+  "created_at": "2026-12-03T16:30:00Z",
+  "updated_at": "2026-12-03T16:30:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 03/12/2026 a partir de um reel enviado pelo dono e conferida em fontes independentes. Ainda não está no guia do aplicativo.",
+  "id": "gta6-policiais-de-capri",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "missao-secreta-policiais-de-capri",
+  "title": "Capri Cops: a missão secreta dos policiais corruptos de Capri",
+  "direct_answer": "Missão secreta, sem marcador no mapa, chamada \"Capri Cops (By Invitation Only)\". Vá ao pavilhão de Beacon Circle, no centro de Capri, perto da estátua viva dourada em frente ao Bean Machine, e se deixe prender sem revidar. Em vez do \"Busted\", vem uma cena: você acorda numa jaula de policiais corruptos. Fuja e pegue a escopeta CPD Moreland 850 no porta-malas da viatura.",
+  "location_text": "Pavilhão de Beacon Circle, no centro de Capri, perto da estátua viva dourada em frente ao Bean Machine. Depois da prisão, a missão segue num galpão ao norte de Capri",
+  "steps": [
+   "Vá ao pavilhão de Beacon Circle, no centro de Capri.",
+   "Se deixe prender sem revidar: provoque um policial até ele dar voz de prisão, ou cometa um delito leve (1 ou 2 estrelas) e se renda. Uma fonte diz que um tapa desarmado num policial também serve.",
+   "Em vez da tela de \"Busted\", vem uma cena e você acorda numa jaula.",
+   "Saia da jaula: chute a porta ou derrube o guarda e pegue a chave.",
+   "Abra o porta-malas da viatura e pegue a escopeta CPD Moreland 850 com o seu equipamento.",
+   "Limpe o galpão e solte os outros presos."
+  ],
+  "reward": "Escopeta CPD Moreland 850 (só se você pegar no porta-malas)",
+  "reward_type": "arma",
+  "body_md": "## Bom saber\n\n- A escopeta não vem sozinha no fim: quem sai sem abrir o porta-malas da viatura fica sem ela.\n- A missão não aparece no mapa e ninguém te passa: você só descobre se deixando prender ali.\n\n## O que ainda não tem fonte\n\nCirculam nas redes estes detalhes, que nenhuma fonte independente confirmou até agora:\n\n- Um aumento permanente no foco do Jason. As fontes só citam a escopeta.\n- Ter de estar de roupa barata ou de banho.\n- Que só o Jason faz a missão. Uma fonte diz Jason ou Lucia.\n- Que ela some depois do Capítulo 3. Nenhuma fonte diz se dá para perder ou repetir.\n\nSe você testar no seu jogo, conta pra gente.\n\n## Risco\n\nBaixo para começar, mas a fuga do galpão tem tiroteio.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: Capri Cops (By Invitation Only)",
+    "url": "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "VGC: a missão secreta de Capri",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: Capri Cops (Só por Convite)",
+    "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-concluir-a-missao-capri-cops-so-por-convite",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Segue o mesmo roteiro do GTABase"
+   }
+  ],
+  "tags": [
+   "missão secreta",
+   "capri",
+   "polícia",
+   "escopeta",
+   "strangers and freaks"
+  ],
+  "seo_title": "Missão secreta Capri Cops em GTA 6: como ser preso e pegar a escopeta",
+  "seo_description": "A missão secreta dos policiais corruptos de Capri em GTA 6: onde se deixar prender, como fugir da jaula e pegar a escopeta CPD Moreland 850."
  }
 ]
