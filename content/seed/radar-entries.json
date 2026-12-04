@@ -1773,5 +1773,121 @@
   ],
   "seo_title": "Finais de GTA 6: quantos são e como conseguir o melhor final",
   "seo_description": "Quantos finais tem GTA 6, o que decide cada um (relacionamento, perfil criminal e US$ 2 milhões) e o passo a passo do melhor final, Two Years Later."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-mount-kalaga-e-lummox",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": null,
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada item se pega uma vez",
+  "missable": "Nenhuma fonte diz que algo aqui se perde",
+  "common_mistakes": [
+   "Procurar uma escopeta: a Arras Bullhead é o arpão de mergulho, não uma arma de fogo.",
+   "Procurar a revista dentro do navio: ela fica num contêiner azul na praia."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-04",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-04T00:00:00Z",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-navio-meerwunder",
+  "category_id": "gta6-lugares-secretos",
+  "slug": "navio-encalhado-meerwunder-featherstone-islands",
+  "title": "Navio encalhado Meerwunder: o que tem nas Featherstone Islands",
+  "direct_answer": "O navio encalhado é o Wreck of the Meerwunder, nas Featherstone Islands, em Lummox County. Vá de barco até a praia norte da ilha sudeste. Ali você acha a revista da tatuagem Beached Cargo, num contêiner azul na praia; flamingos de cocaína na areia; e, no alto do navio, uma carta das dançarinas do Jack of Hearts.",
+  "location_text": "Praia norte da ilha sudeste das Featherstone Islands, em Lummox County. Só se chega de barco ou nadando",
+  "steps": [
+   "Vá de barco até as Featherstone Islands, em Lummox County. O navio fica na praia da ponta norte da ilha sudeste.",
+   "Escaneie o navio com o app WAiNK: ele é a curiosidade nº 2, Wreck of the Meerwunder.",
+   "Revista: entre no grande contêiner azul da praia e procure na área de assentos abandonada. Escaneie a revista com o WAiNK para liberar a tatuagem Beached Cargo.",
+   "Flamingos de cocaína: há alguns na areia, ao lado do navio. Quebre cada um para pegar o pacote.",
+   "Carta: suba pelas escadas e passarelas do navio até a sala de controle, no topo. A carta está lá."
+  ],
+  "reward": "Tatuagem Beached Cargo, uma carta prata das dançarinas do Jack of Hearts, pacotes de cocaína dos flamingos e a curiosidade nº 2 do WAiNK",
+  "reward_type": "item",
+  "body_md": "## O que o vídeo diz e o que as fontes confirmam\n\nUm vídeo que circula promete 5 itens neste navio. Conferimos cada um em fontes escritas:\n\n- **Revista da tatuagem:** confirmada por várias fontes. Fica num contêiner azul na praia, não dentro do navio.\n- **Carta no topo do navio:** confirmada. É a carta nº 23 prata da coleção das dançarinas do Jack of Hearts; um mapa a lista como MonaLi$a prata.\n- **US$ 600 junto da carta:** nenhuma fonte escrita fala desse dinheiro.\n- **Caminho pelo guindaste:** as fontes falam de escadas, passarelas e alguns saltos, não de guindaste. O vídeo mostra o guindaste, então ele pode ser só um dos caminhos.\n- **Flamingos de cocaína:** o jogo tem 125 espalhados pelo mapa, e há alguns na praia do navio. Cada um guarda um pacote de cocaína. Nenhuma fonte diz que é meio tijolo.\n- **Meteorito nos destroços:** só uma fonte, que não conseguimos abrir, cita um meteorito junto ao mastro caído. Fica como não confirmado. Meteoritos se vendem ao Kenton.\n- **\"Escopeta Arras Bullhead\" e detector de metal numa caixa:** a Arras Bullhead é o arpão de mergulho, não uma escopeta. Nenhuma fonte escrita fala de uma caixa com arpão e detector nesta praia.\n\n## A tatuagem Beached Cargo\n\nÉ da Lucia. Depois de escanear a revista, ela aparece em qualquer estúdio de tatuagem por US$ 1.540, na aba Award da perna direita, segundo uma fonte.\n\n## Bom saber\n\n- As fontes não concordam sobre a ilha. A maioria fala da ilha sudeste; uma fala da maior ilha do arquipélago. O navio é enorme e se vê de longe.\n- Veja as outras cartas na ficha das cartas das dançarinas do Jack of Hearts.\n\n## Risco\n\nBaixo: ninguém vigia o navio. Cuidado com as quedas lá no alto.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "Dexerto: tatuagem Beached Cargo",
+    "url": "https://www.dexerto.com/wikis/gta-6/tattoos/beached-cargo/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: curiosidades do WAiNK",
+    "url": "https://www.pushsquare.com/guides/gta-6-waink-curiosities-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: todas as revistas de tatuagem",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-magazine-locations-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: todas as revistas de tatuagem",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-tattoo-magazine-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: onde encontrar todas as tatuagens de revista",
+    "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-todas-as-tatuagens-de-revista",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: flamingos de cocaína",
+    "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: tesouros submarinos do Kenton (o arpão Arras Bullhead)",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "navio",
+   "meerwunder",
+   "featherstone islands",
+   "lummox",
+   "tatuagem",
+   "carta",
+   "flamingo"
+  ],
+  "seo_title": "Navio encalhado em GTA 6: o que tem no Meerwunder",
+  "seo_description": "O navio encalhado das Featherstone Islands: onde fica, a revista da tatuagem Beached Cargo, a carta do Jack of Hearts no topo e o que o vídeo viral erra."
  }
 ]

@@ -753,4 +753,9 @@ O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada 
 Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argonaut-catalan';
 `,
   },
+  {
+    // Ficha nova do navio Meerwunder (radar-entries.json) e o reel do yPauloC: sem mudança de tabela, só faz o seed rodar de novo.
+    id: "041_ficha_navio_meerwunder",
+    sql: `select 1;`,
+  },
 ];
