@@ -1,6 +1,6 @@
 {
- "quando": "2026-11-28T18:20:23.200Z",
- "total": 127,
+ "quando": "2026-12-04T07:45:54.138Z",
+ "total": 103,
  "falhas": 0,
  "results": [
   {
@@ -161,12 +161,12 @@
   {
    "name": "imagem de compartilhamento em /",
    "pass": true,
-   "detail": "199338 bytes"
+   "detail": "199186 bytes"
   },
   {
    "name": "imagem de compartilhamento em /app/",
    "pass": true,
-   "detail": "197660 bytes"
+   "detail": "197739 bytes"
   },
   {
    "name": "imagem de compartilhamento em /gta-6/easter-eggs/skunk-ape/",
@@ -176,7 +176,7 @@
   {
    "name": "imagem de compartilhamento em /gta-6/dinheiro/",
    "pass": true,
-   "detail": "185576 bytes"
+   "detail": "185520 bytes"
   },
   {
    "name": "imagem de compartilhamento em /sobre/",
@@ -421,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "143 → 18"
+   "detail": "188 → 21"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",
@@ -505,126 +505,6 @@
   },
   {
    "name": "landing não exibe avaliações inventadas",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "login recusa senha errada",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "login com a senha correta",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "painel mostra indicadores",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "envio chega à moderação",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "texto enviado é exibido como texto, não executado",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "moderação muda o estado do envio",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "painel de vídeos recusa link que não é vídeo",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "vídeo de dica entra como rascunho, com crédito",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "rascunho não aparece no site",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "aprovado, o vídeo aparece na dica com o crédito do criador",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "dica com vídeo tem o botão Treinar no app, apontando para a tela do Treino",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "lista do app traz a dica com vídeo, resumo curto e link rastreável para o site",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "teste grátis: mensagem do WhatsApp fala das 24 horas e do preço depois",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "teste grátis: mensagem do direct sem asteriscos, com origem do Instagram",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "teste grátis vale e o prazo de 24 horas começa no primeiro uso",
-   "pass": true,
-   "detail": "{\"valido\":true,\"expira_em\":\"2026-11-29T18:20:21.205Z\"}"
-  },
-  {
-   "name": "painel mostra o teste e até quando vale",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "conteúdo-semente exige assinatura de revisor humano ao ser editado",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "painel bloqueia 'Confirmado' com menos de três fontes",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "mudar slug cria redirecionamento 301",
-   "pass": true,
-   "detail": "308 → /gta-6/dicas/como-salvar-o-jogo-novo/, /gta-6/dicas/como-salvar-o-jogo-novo/"
-  },
-  {
-   "name": "novo endereço responde 200 após revalidação",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "alteração aparece no Radar",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "rascunho não vaza para o site público",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "publicar sem resposta, fonte e revisor é bloqueado",
-   "pass": true,
-   "detail": ""
-  },
-  {
-   "name": "banco de palavras-chave acessível no painel",
    "pass": true,
    "detail": ""
   },

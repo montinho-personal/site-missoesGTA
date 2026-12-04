@@ -15,7 +15,29 @@ interface Ficha {
   codigos?: { c: string; onde: string }[]; obs?: string[]; tags?: string[]; depende?: string; fontes: string[];
   midia?: { t: string; n: string; u: string; i?: string; o?: string }[]; criado: string; mudou: string; rev: string;
 }
-const fichas: Ficha[] = ler("segredos.json");
+// Fichas do app que o site já tem com ficha própria (outra URL, já publicada e indexada).
+// Não entram de novo: a ficha do site guarda o app_ref, para não haver duas páginas do mesmo segredo.
+const JA_NO_SITE: Record<string, string> = {
+  "growler-vanessa": "gta6-growler-vanessa", "bones-mario": "gta6-bones-mario", "carta-vanessa": "gta6-carta-vanessa-dourada",
+  "atm-guincho": "gta6-caixa-no-guincho", "cartas-jack-of-hearts": "gta6-cartas-jack-of-hearts",
+  "relogio-argonaut": "gta6-relogio-argonaut-catalan",
+  "relogio-ambassador-vespucci": "gta6-relogio-ambassador-vespucci",
+  "relogio-kaleidoscope": "gta6-relogio-kaleidoscope-casanova",
+  "relogio-ark-royal-vespucci": "gta6-relogio-ark-royal-vespucci",
+  "capri-cops": "gta6-policiais-de-capri",
+  "covgari": "gta6-covgari",
+  "yasmani-joias": "gta6-yasmani-joias",
+  "conteineres-millport": "gta6-conteineres-millport",
+};
+const todas: Ficha[] = ler("segredos.json");
+const fichas = todas.filter((f) => !(f.id in JA_NO_SITE));
+const radar = JSON.parse(fs.readFileSync("content/seed/radar-entries.json", "utf8")) as { id: string; app_ref?: string | null }[];
+for (const [app, site] of Object.entries(JA_NO_SITE)) {
+  if (!todas.some((f) => f.id === app)) console.warn(`Aviso: ${app} saiu do app; reveja JA_NO_SITE.`);
+  const r = radar.find((e) => e.id === site);
+  if (!r) throw new Error(`Ficha do site ${site} não existe (JA_NO_SITE).`);
+  if (r.app_ref !== app) throw new Error(`Ponha app_ref "${app}" em ${site} (radar-entries.json) e numa migração.`);
+}
 const meta = ler("meta.json") as { jogo: string; regioes: string[]; fontes: Record<string, { n: string; u: string }>; colecoes: { id: string; itens: string[] }[] };
 
 const slug = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -24,7 +46,7 @@ const SELO = { C: "confirmado", P: "provavel", N: "nao_verificado", X: "desmenti
 const PREMIO: Record<string, string> = { dinheiro: "dinheiro", arma: "arma", veiculo: "veiculo", colecionavel: "item", bonus: "item", trofeu: "conquista", historia: "cena" };
 const corta = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…");
 const ponto = (s: string) => (/[.!?…]$/.test(s.trim()) ? s.trim() : s.trim() + ".");
-const nomeDe = new Map(fichas.map((f) => [f.id, f.nome]));
+const nomeDe = new Map(todas.map((f) => [f.id, f.nome]));
 const destaque = new Set(meta.colecoes.find((c) => c.id === "comece")?.itens ?? []);
 const versao = /vers[aã]o\s+([\d.]+)/i.exec(meta.jogo)?.[1] ?? null;
 const plataforma = /PS5|Xbox[^,]*/i.exec(meta.jogo)?.[0] ?? null;

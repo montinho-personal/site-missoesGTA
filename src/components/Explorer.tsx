@@ -18,6 +18,8 @@ const LABELS: Record<Key, string> = { cat: "Tipo de descoberta", status: "Verifi
 export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Key[] }) {
   const [sel, setSel] = useState<Partial<Record<Key, string>>>({});
   const [noSpoilers, setNoSpoilers] = useState(false);
+  const [soRelogios, setSoRelogios] = useState(false);
+  const comRelogio = entries.filter((e) => e.watch).length;
   const [open, setOpen] = useState(false);
 
   const facets = useMemo(() => {
@@ -37,6 +39,7 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
 
   const visible = entries.filter((e) => {
     if (noSpoilers && e.spoiler !== "nenhum") return false;
+    if (soRelogios && !e.watch) return false;
     for (const k of show) {
       const want = sel[k]; if (!want) continue;
       const have = k === "cat" ? e.cat : k === "status" ? e.status : k === "region" ? e.region : k === "rewardType" ? e.rewardType : e.character;
@@ -45,7 +48,7 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
     return true;
   });
 
-  const active = Object.values(sel).filter(Boolean).length + (noSpoilers ? 1 : 0);
+  const active = Object.values(sel).filter(Boolean).length + (noSpoilers ? 1 : 0) + (soRelogios ? 1 : 0);
   const usable = show.filter((k) => facets[k].length > 1);
   const pick = (k: Key, v: string) => {
     setSel((s) => ({ ...s, [k]: s[k] === v ? undefined : v }));
@@ -63,6 +66,11 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
         <button type="button" className="chip" aria-pressed={noSpoilers} onClick={() => { setNoSpoilers(!noSpoilers); track("filter_use", { filter: "sem_spoilers", value: String(!noSpoilers) }); }}>
           <Icon name="shield" size={16} />Só sem spoilers
         </button>
+        {comRelogio > 0 && (
+          <button type="button" className="chip" aria-pressed={soRelogios} onClick={() => { setSoRelogios(!soRelogios); track("filter_use", { filter: "relogios", value: String(!soRelogios) }); }}>
+            <Icon name="clock" size={16} />Relógios<span className="opacity-60 text-xs">{comRelogio}</span>
+          </button>
+        )}
         <SpoilerToggle compact />
         <p className="ml-auto text-sm text-fg-subtle" aria-live="polite">{visible.length} de {entries.length}</p>
       </div>
@@ -81,7 +89,7 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
               </div>
             </fieldset>
           ))}
-          {active > 0 && <button type="button" className="link self-start py-1" onClick={() => { setSel({}); setNoSpoilers(false); }}>Limpar filtros</button>}
+          {active > 0 && <button type="button" className="link self-start py-1" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); }}>Limpar filtros</button>}
         </div>
       )}
 
@@ -91,7 +99,7 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
         </ul>
       ) : entries.length > 0 ? (
         <EmptyState title="Nada com essa combinação de filtros">
-          <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); }}>limpe todos</button>.</p>
+          <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); }}>limpe todos</button>.</p>
         </EmptyState>
       ) : (
         <EmptyState title="Esta pasta do arquivo ainda está vazia">

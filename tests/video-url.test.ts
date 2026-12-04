@@ -10,6 +10,13 @@ describe("links de vídeo", () => {
     expect(parseVideoUrl("https://www.tiktok.com/@criador.br/video/7312345678901234567?lang=pt")).toEqual({ platform: "tiktok", id: "7312345678901234567", url: "https://www.tiktok.com/@criador.br/video/7312345678901234567" });
     expect(parseVideoUrl("https://www.instagram.com/reel/C1a2B3c4D5e/?igsh=x")?.platform).toBe("instagram");
   });
+  it("Facebook (reel e watch)", () => {
+    const fb = { platform: "facebook", id: "2167739943919390", url: "https://www.facebook.com/reel/2167739943919390/" };
+    expect(parseVideoUrl("https://www.facebook.com/reel/2167739943919390/?mibextid=x")).toEqual(fb);
+    expect(parseVideoUrl("https://m.facebook.com/watch/?v=2167739943919390")).toEqual(fb);
+    expect(parseVideoUrl("https://www.facebook.com/reel/abc")).toBeNull();
+    expect(embedUrl({ platform: "facebook", id: "2167739943919390" })).toBeNull();
+  });
   it("recusa o que não é vídeo", () => {
     for (const u of ["javascript:alert(1)", "https://evil.com/watch?v=5ust0uuEm50", "https://youtube.com/watch?v=curto", "nada"]) expect(parseVideoUrl(u)).toBeNull();
   });

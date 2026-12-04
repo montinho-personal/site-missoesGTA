@@ -49,9 +49,10 @@ export async function seed(db: Db) {
   await syncAppEntries(db, entries as Record<string, unknown>[]);
   // Treino de Leonida: rascunhos para o dono revisar (nada disso é público até ser aprovado no painel).
   await insertRows(db, "entries", tipsEntries as Record<string, unknown>[]);
-  await insertRows(db, "tip_videos", tipVideos as Record<string, unknown>[]);
   // Fichas que vieram do radar e ainda não estão no guia do app (o importador não apaga: sem app_ref).
   await insertRows(db, "entries", radarEntries as Record<string, unknown>[]);
+  // Vídeos depois de todas as fichas: um vídeo pode apontar para ficha do radar.
+  await insertRows(db, "tip_videos", tipVideos as Record<string, unknown>[]);
   for (const e of [...entries, ...radarEntries] as { id: string; published_at?: string; _change_note?: string }[]) {
     const has = await db.query(`select 1 from entry_changes where entry_id = $1 limit 1`, [e.id]);
     if (has.length === 0) {

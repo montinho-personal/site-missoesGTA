@@ -38,7 +38,7 @@ function OneVideo({ v, context }: { v: PublicTipVideo; context: string }) {
           </button>
         ) : (
           <a href={v.url} target="_blank" rel="noopener noreferrer nofollow" className="absolute inset-0 grid place-items-center p-4 text-center" onClick={() => track("cta_click", { cta_key: "video_externo", placement: "dica", context })}>
-            <span className="flex flex-col items-center gap-3"><Play /><span className="text-sm font-semibold">{v.title || "Assistir no Instagram"}</span><span className="text-xs text-fg-subtle">Abre no Instagram</span></span>
+            <span className="flex flex-col items-center gap-3"><Play /><span className="text-sm font-semibold">{v.title || `Assistir no ${platformName[v.platform]}`}</span><span className="text-xs text-fg-subtle">Abre no {platformName[v.platform]}</span></span>
           </a>
         )}
       </div>

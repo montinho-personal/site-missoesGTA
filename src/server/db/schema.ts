@@ -438,4 +438,294 @@ alter table licenses add column if not exists expires_at timestamptz;
     id: "021_retrato_do_app_28_11",
     sql: `select 1;`,
   },
+  {
+    // Bloco 1 de artigos do Guia do jogador (03/12/2026): plataformas, Xbox Series S e PS5. Só faz o seed rodar.
+    id: "022_guia_bloco_1",
+    sql: `select 1;`,
+  },
+  {
+    // Bloco 2 de artigos do Guia do jogador (03/12/2026): PC, trailers e mapa. Só faz o seed rodar.
+    id: "023_guia_bloco_2",
+    sql: `select 1;`,
+  },
+  {
+    // Bloco 1 de fichas novas (03/12/2026): caixa eletrônico no guincho, joalheria Donovan Banks e carta Vanessa dourada.
+    // Entram em revisão (não aparecem no site) até o Montinho aprovar.
+    id: "024_fichas_bloco_1",
+    sql: `select 1;`,
+  },
+  {
+    // O Montinho aprovou o bloco 1 de fichas (03/12/2026): saem da revisão e vão ao ar.
+    id: "025_publica_fichas_bloco_1",
+    sql: `
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now(), updated_at = now()
+  where id in ('gta6-caixa-no-guincho', 'gta6-donovan-banks', 'gta6-carta-vanessa-dourada') and workflow_status = 'revisao';
+insert into entry_changes (entry_id, kind, note)
+  select e.id, 'criacao', 'Ficha criada a partir de pistas conferidas em fontes independentes.' from entries e
+  where e.id in ('gta6-caixa-no-guincho', 'gta6-donovan-banks', 'gta6-carta-vanessa-dourada')
+    and not exists (select 1 from entry_changes c where c.entry_id = e.id);
+`,
+  },
+  {
+    // Bloco 2 de fichas (03/12/2026): Covgari, trabalhos do Yasmani e coleção do Jack of Hearts, em revisão até o Montinho aprovar.
+    // E a carta Vanessa dourada passa a Confirmado (três fontes põem a carta no cofre dos fundos).
+    id: "026_fichas_bloco_2",
+    sql: `
+update entries set verification_status = 'confirmado', landmark = 'Dentro do cofre da sala dos fundos da loja.', direct_answer = 'A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica dentro do cofre da sala dos fundos da loja de bebidas Uncle Jack''s Liquor, em Bayside (Vice City). Recompensa: carta colecionável.', steps = '["Vá até a Uncle Jack''s Liquor, em Bayside.", "Entre na sala dos fundos e abra o cofre.", "Pegue a carta Vanessa dourada."]'::jsonb, body_md = '## Bom saber
+
+- A coleção Jack of Hearts tem 36 cartas (12 dançarinas em 3 versões cada). A Vanessa prateada fica em outro lugar: Juliet Terrace Apartments, em South Salton.
+- O código do cofre que circula aparece num único comentário de leitor, então não está confirmado.
+- Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).', sources = '[{"nome": "KeenGamer: todas as cartas colecionáveis", "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "The Click: cartas do Jack of Hearts", "url": "https://www.theclick.gg/?p=126419", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: cartas colecionáveis", "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "LibertyCity: caixa com carta na loja", "url": "https://libertycity.net/map/gta6/3653-lockbox-may-hold-a-card.html", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: Uncle Jack''s Liquor, Bayside", "url": "https://www.gtaboss.gg/gta-6/map/liquor-stores-uncle-jack-s-liquor-bayside", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6 - All 36 Jack of Hearts Dancers Card Locations", "url": "https://www.youtube.com/watch?v=LTbw8B0DQHA", "tipo": "video", "data": null, "nota": "Em inglês"}]'::jsonb, updated_at = now() where id = 'gta6-carta-vanessa-dourada';
+`,
+  },
+  {
+    // O Montinho aprovou o bloco 2 de fichas (03/12/2026): saem da revisão e vão ao ar.
+    id: "027_publica_fichas_bloco_2",
+    sql: `
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now(), updated_at = now()
+  where id in ('gta6-covgari', 'gta6-yasmani-joias', 'gta6-cartas-jack-of-hearts') and workflow_status = 'revisao';
+insert into entry_changes (entry_id, kind, note)
+  select e.id, 'criacao', 'Ficha criada a partir de fontes independentes.' from entries e
+  where e.id in ('gta6-covgari', 'gta6-yasmani-joias', 'gta6-cartas-jack-of-hearts')
+    and not exists (select 1 from entry_changes c where c.entry_id = e.id);
+`,
+  },
+  {
+    // Bloco 3 de fichas (03/12/2026), em revisão: Richardson, Casa de Empeño, Blanc & Giroux e Roval.
+    // E a Covgari passa para o Decor District (Vice-Dale): duas fontes lidas, nenhuma cita Belville.
+    id: "028_fichas_bloco_3",
+    sql: `
+update entries set direct_answer = 'Joalheria pequena e de alto padrão no Decor District, em Vice-Dale: é a mais ao norte do grupo, em frente ao Leaf Links, ao lado das joalherias Blanc & Giroux e Roval. É um roubo livre, liberado depois dos trabalhos de joalheria do Yasmani, no Capítulo 3. Segurança média. Recompensa: de US$ 14 mil a 25 mil em joias.', location_text = 'Decor District, Vice-Dale: a mais ao norte do grupo de joalherias, em frente ao Leaf Links', body_md = '## Bom saber
+
+- O passo a passo acima é a regra geral das joalherias; porta dos fundos, posição do alarme e código do cofre da Covgari ainda não foram confirmados.
+- Veja as vizinhas [Blanc & Giroux e Roval](/gta-6/dinheiro/joalherias-blanc-giroux-e-roval/).
+- O teto do valor também diverge: a maioria fala em US$ 25 mil, um guia diz US$ 35 mil.
+- Não é a Donovan Banks: o reel que circulou com "US$ 14 a 25 mil" mostrava a loja errada.
+
+## Risco
+
+Médio: segurança média e polícia se o alarme tocar.', sources = '[{"nome": "GTABase: mapa de roubos de joalheria", "url": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GAMES.GG: guia das joalherias", "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MeowDB: roubos de GTA 6", "url": "https://meowdb.com/gta6/robberies", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MetaForge: guia de roubos", "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6: Covgari Jewelry Robbery Safe Location & Loot", "url": "https://www.youtube.com/watch?v=InzO8DdeUf4", "tipo": "video", "data": null, "nota": "Em inglês"}, {"nome": "KeenGamer: as 20 joalherias", "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, seo_description = 'Covgari, no Decor District: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme.', updated_at = now() where id = 'gta6-covgari';
+`,
+  },
+  {
+    // O dono aprovou em 03/12/2026: publica o bloco 3 e a Capri Cops, e liga os vídeos que ele mandou por link.
+    id: "029_publica_bloco_3_e_videos_de_link",
+    sql: `
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now() - interval '1 minute', updated_at = now()
+  where id in ('gta6-richardson', 'gta6-casa-de-empeno', 'gta6-joalherias-decor', 'gta6-policiais-de-capri') and workflow_status = 'revisao';
+-- Banco novo: as fichas ainda não existem aqui (o seed vem depois e traz os vídeos); só liga o que já existe.
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note, status, sort, approved_at)
+  select v.*, 'aprovado', 0, now() from (values
+  ('gta6-policiais-de-capri', 'instagram', 'DgSJtjMpGNt', 'https://www.instagram.com/reel/DgSJtjMpGNt/', 'A missão secreta da milícia no GTA 6', 'LukZ (@lukazegames)', 'https://www.instagram.com/lukazegames/', 'combate', 'Link do dono em 03/12/2026. Assistido inteiro. O foco permanente e a roupa que o reel cita não têm fonte: a ficha diz isso.'),
+  ('gta6-cascara', 'youtube', 'VpXhWJdGRjY', 'https://www.youtube.com/watch?v=VpXhWJdGRjY', 'GTA 6 Solo Stealth Raid – Abandoned Motel (La Cascara Motel)', 'Golden Wombat', 'https://www.youtube.com/@GoldenWombat', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: invasão furtiva e fuga de barco. Na venda, narcóticos deram US$ 20.780 (uma partida só, não é fonte).')
+  ) as v(entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note)
+  where exists (select 1 from entries e where e.id = v.entry_id)
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
+  {
+    // 03/12/2026: o dono passou a mandar reels do Facebook. Publica a ficha dos contêineres de Millport com o reel.
+    id: "030_videos_do_facebook_e_conteineres",
+    sql: `
+alter table tip_videos drop constraint if exists tip_videos_platform_check;
+alter table tip_videos add constraint tip_videos_platform_check check (platform in ('youtube','tiktok','instagram','facebook'));
+update entries set workflow_status = 'publicado', reviewed_by = 'Montinho', published_at = now() - interval '1 minute', updated_at = now()
+  where id = 'gta6-conteineres-millport' and workflow_status = 'revisao';
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note, status, sort, approved_at)
+  select 'gta6-conteineres-millport', 'facebook', '2167739943919390', 'https://www.facebook.com/reel/2167739943919390/', '4 containers secretos no GTA 6',
+    'Rosk (@renatorosk)', null, 'combate', 'Link do dono em 03/12/2026. Assistido inteiro. Dos quatro contêineres, só dois têm fonte.', 'aprovado', 0, now()
+  where exists (select 1 from entries where id = 'gta6-conteineres-millport')
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
+  {
+    // 03/12/2026: fichas nascidas no site ganham a região do mapa, pela mesma regra das fichas do app
+    // (Downtown, Bayside e Peacock Bay = Vice City; Ocean/Vice Beach = Vice Beach; Millport = Mount Kalaga e Lummox).
+    // Decor District, Yasmani, cartas e caixas eletrônicos ficam sem região: lugar sem referência ou espalhado pelo mapa.
+    id: "031_regiao_das_fichas_do_site",
+    sql: `
+update entries set region_id = 'gta6-capri', updated_at = now() where id = 'gta6-policiais-de-capri' and region_id is null;
+update entries set region_id = 'gta6-mount-kalaga-e-lummox', updated_at = now() where id = 'gta6-conteineres-millport' and region_id is null;
+update entries set region_id = 'gta6-vice-city', updated_at = now() where id = 'gta6-richardson' and region_id is null;
+update entries set region_id = 'gta6-vice-city', updated_at = now() where id = 'gta6-carta-vanessa-dourada' and region_id is null;
+update entries set region_id = 'gta6-vice-city', updated_at = now() where id = 'gta6-donovan-banks' and region_id is null;
+update entries set region_id = 'gta6-vice-beach', updated_at = now() where id = 'gta6-casa-de-empeno' and region_id is null;
+`,
+  },
+  {
+    // 03/12/2026: um segundo reel (Max Vianna) mostra os mesmos contêineres de Millport com mais detalhe:
+    // helicóptero, caminhão e veículo de carga para chegar; dinheiro, relógio e lança-granadas. Atualiza a ficha e liga o vídeo.
+    id: "032_conteineres_millport_segundo_reel",
+    sql: `
+update entries set title = 'Contêineres de Millport: fuzil Copperheads W-14, Bullion Gauntlet, dinheiro e relógio', direct_answer = 'No porto de Millport, a nordeste da cidade, contêineres trancados guardam itens raros: o fuzil Copperheads W-14, o carro Bullion Gauntlet (um ''69 inspirado no Dodge Challenger), dinheiro, um relógio de luxo e um lança-granadas. Cada um pede um jeito de chegar: helicóptero, caminhão ou o veículo de carga do porto. Para abrir, você precisa da ferramenta de corte, que vem na missão Meet the Heders, no Capítulo 3.', steps = '["Avance até a missão Meet the Heders, no Capítulo 3: é nela que você ganha a ferramenta de corte de contêiner.", "Pegue um helicóptero (tem um no heliponto do Lake Tallaloko, logo ao norte) e voe até o porto de Millport.", "Contêiner do alto: pouse o helicóptero em cima da pilha, abra e pegue o dinheiro e o relógio.", "Contêiner do fuzil: estacione um caminhão do porto encostado na pilha, suba por ele e abra o contêiner amarelo de artigos esportivos: dentro está o Copperheads W-14.", "Contêiner do carro: use o veículo de carga amarelo do porto para tirar o que bloqueia a porta, abra e saia com o Bullion Gauntlet.", "No outro lado do porto, um quarto contêiner guarda um lança-granadas.", "Os trabalhadores chamam a segurança se virem você: seja rápido."]'::jsonb, reward = 'Fuzil Copperheads W-14, carro Bullion Gauntlet, dinheiro (até uns US$ 10 mil), relógio de luxo e lança-granadas', body_md = '## O que tem dentro
+
+| Contêiner | Como chegar | O que tem |
+|---|---|---|
+| No alto da pilha | Pousando o helicóptero em cima | Dinheiro (até uns US$ 10 mil, em maços de US$ 2 mil) e um relógio de luxo |
+| Amarelo, de artigos esportivos | Subindo por um caminhão encostado | Fuzil Copperheads W-14 |
+| Bloqueado | Tirando o bloqueio com o veículo de carga amarelo | Carro Bullion Gauntlet |
+| Do outro lado do porto | A pé | Lança-granadas |
+
+- **Copperheads W-14:** fuzil tático da Wortham, variante única do W-14, com silenciador e pente de 20 tiros. Não aceita modificação.
+- **Bullion Gauntlet:** muscle car Bravado de 1969, versão do Gauntlet Custom ''69 inspirada no Dodge Challenger, com faixas douradas e neon amarelo embaixo. Faz parte do conjunto de carros "Ripped & Shredded".
+
+## Não é o carro do Dom
+
+O Bullion Gauntlet usa a mesma carroceria do [Charger do Dom](/gta-6/veiculos/gauntlet-dom/), mas é outro carro: o do Dom é o DriveShaft Gauntlet, enferrujado, atrás da casa de Sid Thompson em Grayson.
+
+## Grau de certeza
+
+- O fuzil, o carro, o porto de Millport e a ferramenta de corte estão em guias escritos.
+- O jeito de chegar em cada contêiner (helicóptero, caminhão, veículo de carga), o dinheiro e o relógio aparecem em vídeos de dois criadores diferentes, mas ainda não em guias escritos.
+- O lança-granadas aparece em um vídeo só, sem o nome da arma.
+- O nome do relógio ainda não tem fonte: um vídeo fala em Novak Laurent Haute Grandeur.
+- A carta do Tusi Taufua, citada num vídeo, não tem fonte que a ponha num contêiner.
+
+## Veja também
+
+- [Lake Tallaloko: helicóptero, estufa e faca](/gta-6/veiculos/tallaloko/)', sources = '[{"nome": "GTABase: Copperheads W-14", "url": "https://www.gtabase.com/gta-6/weapons/copperheads-w-14", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Critical Hits: como encontrar a Copperheads W-14", "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-wortham-copperheads-w-14/", "tipo": "imprensa", "data": null, "nota": "Mesmo roteiro do GTABase"}, {"nome": "GTABase: Bullion Gauntlet", "url": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "All Things How: o carro do Dom e os outros Gauntlet ''69", "url": "https://allthings.how/?p=370763", "tipo": "imprensa", "data": null, "nota": "Traz a descrição do jogo: \\"descoberto num contêiner de carga em Millport\\""}, {"nome": "VGC: ferramenta de corte", "url": "https://www.videogameschronicle.com/guide/gta-6-cut-off-tool/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Insider Gaming: ferramenta de corte e contêineres", "url": "https://insider-gaming.com/where-to-find-gta-6-cut-off-tool-containers/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Rosk: 4 containers secretos no GTA 6", "url": "https://www.facebook.com/reel/2167739943919390/", "tipo": "video", "data": null, "nota": "Reel no Facebook, em português"}, {"nome": "Max Vianna: 4 contêineres secretos no GTA 6", "url": "https://www.facebook.com/reel/1186104250586594/", "tipo": "video", "data": null, "nota": "Reel no Facebook, em português"}]'::jsonb, tags = '["armas", "carros", "contêiner", "dinheiro", "ferramenta de corte", "helicóptero", "lummox", "millport", "relógio"]'::jsonb, seo_title = 'Contêineres secretos de Millport em GTA 6: fuzil, carro e dinheiro', seo_description = 'Os contêineres do porto de Millport em GTA 6: Copperheads W-14, Bullion Gauntlet, dinheiro, relógio e lança-granadas. Como chegar em cada um e abrir.', common_mistakes = '["Ir antes do Capítulo 3: sem a ferramenta de corte o contêiner não abre.", "Tentar subir a pé no contêiner do alto: o jeito é pousar o helicóptero em cima.", "Confundir o Bullion Gauntlet com o carro do Dom, que fica em Grayson."]'::jsonb, updated_at = now() where id = 'gta6-conteineres-millport';
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, creator_url, theme, note, status, sort, approved_at)
+  select 'gta6-conteineres-millport', 'facebook', '1186104250586594', 'https://www.facebook.com/reel/1186104250586594/', 'Você já encontrou esses 4 contêineres secretos no GTA 6?',
+    'Max Vianna', null, 'combate', 'Link do dono em 03/12/2026. Assistido inteiro.', 'aprovado', 1, now()
+  where exists (select 1 from entries where id = 'gta6-conteineres-millport')
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
+  {
+    // 03/12/2026: três reels do Facebook mandados pelo dono eram de fichas que já existem (Carrier, mansão de Watson Bay, Sunrise Motel).
+    // Só liga os vídeos; o que eles trazem de novo foi como recado para a rotina do app, que é a fonte dessas fichas.
+    id: "033_videos_de_fichas_do_app",
+    sql: `
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, theme, note, status, sort, approved_at)
+  select v.*, 'aprovado', 0, now() from (values
+    ('gta6-carrier', 'facebook', '1505256434889847', 'https://www.facebook.com/reel/1505256434889847/', 'Best loot spot early in GTA 6', 'Nahvigate', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: armazém com vários fuzis, lança-mísseis, cofre de US$ 20 mil e a picape que arranca caixa eletrônico.'),
+    ('gta6-watson-mansao', 'facebook', '1514661524126199', 'https://www.facebook.com/reel/1514661524126199/', 'Do NOT miss this hidden safehouse in Watson Bay', 'Whel Gaming', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: fuzil VF-G1, relógio, cofre e a picape Black Moth Kamacho na garagem.'),
+    ('gta6-sunrise-motel', 'facebook', '1828548721412834', 'https://www.facebook.com/reel/1828548721412834/', 'Cómo conseguir el fusil de asalto M4 legendario en GTA 6', 'Kitos', 'combate', 'Link do dono em 03/12/2026. Em espanhol. Assistido inteiro: depósito atrás de porta de enrolar perto do Sunrise Motel, em Tequesta.')
+  ) as v(entry_id, platform, video_id, url, title, creator_name, theme, note)
+  where exists (select 1 from entries e where e.id = v.entry_id)
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
+  {
+    id: "034_relogios_e_reel_do_tingo",
+    sql: `
+update entries set workflow_status = 'publicado'
+  where id in ('gta6-relogio-argonaut-catalan', 'gta6-relogio-ambassador-vespucci', 'gta6-relogio-kaleidoscope-casanova', 'gta6-relogio-ark-royal-vespucci');
+insert into tip_videos (entry_id, platform, video_id, url, title, creator_name, theme, note, status, sort, approved_at)
+  select v.*, 'aprovado', 0, now() from (values
+    ('gta6-yasmani-joias', 'facebook', '1631870154829143', 'https://www.facebook.com/reel/1631870154829143/', 'Mecânica de assalto do jeito certo no GTA', 'É o Tingo', 'assaltos', 'Link do dono em 03/12/2026. Assistido inteiro: joalheria do Yasmani com silenciador, código do cofre, segurança desligada e gravações destruídas.')
+  ) as v(entry_id, platform, video_id, url, title, creator_name, theme, note)
+  where exists (select 1 from entries e where e.id = v.entry_id)
+  on conflict (platform, video_id) do update set entry_id = excluded.entry_id, status = 'aprovado', approved_at = coalesce(tip_videos.approved_at, now());
+`,
+  },
+  {
+    // Retrato novo do app (151 fichas). As cinco que o site já tinha com ficha própria não viram página nova:
+    // a ficha do site ganha o app_ref. O Flusher mudou de categoria no app, então a URL antiga redireciona.
+    id: "035_retrato_do_app_sem_duplicar",
+    sql: `
+update entries set app_ref = v.app from (values
+  ('gta6-growler-vanessa', 'growler-vanessa'), ('gta6-bones-mario', 'bones-mario'), ('gta6-carta-vanessa-dourada', 'carta-vanessa'),
+  ('gta6-caixa-no-guincho', 'atm-guincho'), ('gta6-cartas-jack-of-hearts', 'cartas-jack-of-hearts')
+) as v(id, app) where entries.id = v.id;
+insert into redirects (from_path, to_path, code) values ('/gta-6/lugares-secretos/flusher/', '/gta-6/veiculos/flusher/', 301)
+  on conflict (from_path) do update set to_path = excluded.to_path;
+`,
+  },
+  {
+    // Vídeos do lote de 03/12/2026 ligados a fichas que já existiam (os vídeos entram pelo seed).
+    // Textos de ficha que já está no banco não mudam pelo seed: atualiza aqui.
+    id: "036_videos_do_lote_e_truques_do_parceiro",
+    sql: `
+update entries set body_md = $c$Carro roubado some em três situações: se você abandonar, se ele for destruído ou se você sair do jogo sem cuidar dele. A única forma de virar dono é o registro.
+
+## Onde registrar
+
+| Quando | Quem registra | O que aceita |
+|---|---|---|
+| Capítulo 2 | Moses, em Port Gellhorn | Veículos sem rastreador |
+| Capítulo 3 | Qualquer Pay 'N' Spray | Carros sem rastreador avançado |
+| Depois de conhecer Randy | Randy, em Vice City | Até os carros de luxo com rastreador |
+
+A taxa depende do valor do carro e vai de alguns milhares a dezenas de milhares de dólares, segundo a Polygon. Não temos tabela de valores verificada. Como exemplo, o Detonated cita um carro registrado por 14 mil no Moses.
+
+## E a garagem?
+
+A garagem é um cofre, não um cartório. Estacionar lá guarda o carro, mas não muda o dono. Se estiver sem dinheiro, deixe o carro na garagem e só tire quando puder pagar o registro.
+
+## Antes de roubar
+
+Segundo o Voxel, o app WAiNK escaneia o carro e mostra se ele tem alarme e rastreador. Carro com ícone vermelho de GPS pode ser rastreado pela polícia quando você reduz a velocidade ou para.
+
+## Dois truques com o parceiro
+
+Dois vídeos de criadores diferentes mostram o mesmo comando: com o parceiro por perto, **segure o direcional para a direita** e escolha o que ele deve fazer.
+
+- **Levar dois carros de uma vez.** Entre com Jason e Lucia no primeiro carro, segure o direcional e mande o parceiro esperar. Saia, segure de novo e escolha "você dirige": ele passa para o banco do motorista. Entre no segundo carro, segure de novo e escolha "me siga". O parceiro vem atrás com o primeiro carro.
+- **Entregar ao Randy sem bater o carro.** Com o carro roubado e o parceiro dentro, mande ele esperar. Marque a oficina do Randy no mapa, chame um táxi pelo celular e use a viagem rápida. Na porta da oficina, mande o parceiro dirigir até lá: segundo o vídeo, o carro chega inteiro e sem o rastreador chamar a polícia. O clonador de chave, que o Randy libera no Capítulo 3, ajuda a levar carros trancados.
+
+Os dois truques estão nos vídeos desta página. Nenhuma fonte escrita os confirma ainda.
+
+## De onde vem a referência
+
+As lojas Pay 'N' Spray são velhas conhecidas da série. Antes serviam para despistar a polícia com uma pintura nova.$c$, updated_at = now() where id = 'gta6-0017';
+update entries set body_md = $c$## Bom saber
+
+- Uma imagem que circula põe este relógio no noroeste de **Vespucci Island**. As fontes dizem **Casanova Island**.
+- As fontes divergem sobre o móvel: mesinha de cabeceira ou mesa ao lado de uma poltrona vermelha. Os dois estão no quarto de cima.
+- Dá para pegar desde o começo do jogo.
+- Um vídeo mostra a casa sem guarda e sem alarme, e uma carta colecionável com um pacote no primeiro quarto à direita de quem sobe a escada.
+
+## A coleção
+
+O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.$c$, updated_at = now() where id = 'gta6-relogio-kaleidoscope-casanova';
+insert into entry_changes (entry_id, changed_at, kind, note)
+  select 'gta6-0017', now(), 'atualizacao', 'Novos truques com o parceiro: levar dois carros de uma vez e entregar ao Randy sem bater o carro, vistos em dois vídeos.'
+  where exists (select 1 from entries where id = 'gta6-0017');
+`,
+  },
+  {
+    // Ficha nova dos finais (radar-entries.json): sem mudança de tabela, só faz o seed rodar de novo.
+    id: "037_ficha_dos_finais",
+    sql: `
+update entries set steps = $s$["Vá ao norte de Vespucci Island.", "Entre na casa grande à beira d'água.", "Procure o relógio no quarto do andar de cima. As fontes divergem sobre o móvel: mesa à direita ou mesinha de cabeceira.", "Aproveite: a casa também tem uma carta colecionável e uma revista."]$s$::jsonb, updated_at = now() where id = 'gta6-relogio-ambassador-vespucci';
+`,
+  },
+  {
+    // Retrato do app de 04/12 (165 fichas): seis fichas novas entram pelo seed; as oito que o site já tinha
+    // com ficha própria ganham o app_ref, sem página nova.
+    id: "038_retrato_do_app_0412",
+    sql: `
+update entries set app_ref = v.app from (values
+  ('gta6-relogio-argonaut-catalan', 'relogio-argonaut'),
+  ('gta6-relogio-ambassador-vespucci', 'relogio-ambassador-vespucci'),
+  ('gta6-relogio-kaleidoscope-casanova', 'relogio-kaleidoscope'),
+  ('gta6-relogio-ark-royal-vespucci', 'relogio-ark-royal-vespucci'),
+  ('gta6-policiais-de-capri', 'capri-cops'),
+  ('gta6-covgari', 'covgari'),
+  ('gta6-yasmani-joias', 'yasmani-joias'),
+  ('gta6-conteineres-millport', 'conteineres-millport')
+) as v(id, app) where entries.id = v.id;
+`,
+  },
+  {
+    // Dois reels do Instagram de 04/12 (entram pelo seed) e o caminho do Argonaut visto em vídeo.
+    id: "039_reels_argonaut_e_thrax",
+    sql: `
+update entries set body_md = $c$## Bom saber
+
+- Uma imagem que circula chama este relógio de "Nautilus cravejado". No jogo o nome é Novak Laurent Argonaut.
+- Há outros Argonaut no mapa, como o do Kamar Devon Community Center e o do cofre da Augie's Accounting Solutions.
+- Um vídeo mostra o caminho: pular o portão, passar pelo guarda, subir no telhado da garagem e descer na varanda dos fundos, onde está o relógio. A tela do jogo mostra o relógio cravejado valendo cerca de US$ 1,15 milhão.
+- O vídeo diz que a garagem da mesma casa tem três carros caros. Nenhuma fonte escrita confirma quais.
+
+## A coleção
+
+O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.
+
+## Risco
+
+Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argonaut-catalan';
+`,
+  },
 ];
