@@ -1453,7 +1453,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-03T21:00:00Z",
   "created_at": "2026-12-03T21:00:00Z",
-  "updated_at": "2026-12-04T03:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z",
   "summary": "",
   "_change_note": "Ficha criada em 03/12/2026 a partir de uma imagem enviada pelo dono, conferida em fontes independentes.",
   "id": "gta6-relogio-kaleidoscope-casanova",
@@ -1573,5 +1573,101 @@
   ],
   "seo_title": "Relógio Ark Royal (AP Royal Oak) em GTA 6: Vespucci Island",
   "seo_description": "Onde pegar o B&G Ark Royal Ashore Chrono, o Audemars Piguet Royal Oak de GTA 6: casa na ponta sudeste de Vespucci Island, mesa do andar de cima."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-port-gellhorn-e-kelly",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": "Lucia",
+  "requirements": null,
+  "chapter": 2,
+  "progress_required": "Capítulo 2, antes da missão Checking Out",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não, é único",
+  "missable": "Sim: a cozinha fecha depois da missão Checking Out",
+  "common_mistakes": [
+   "Revidar ou fugir: aí vem a prisão comum, sem a cena.",
+   "Sair do galpão sem abrir o porta-malas e perder a escopeta."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-04T00:00:00Z",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em quatro fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-starlet-motel-capitulo-2",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "starlet-motel-o-que-fazer-antes-de-sair-capitulo-2",
+  "title": "Starlet Motel: o que fazer antes de sair no Capítulo 2",
+  "direct_answer": "No Capítulo 2, antes da missão Checking Out, faça três coisas no Starlet Motel, em Port Gellhorn: ajude o Wyman com o carro quebrado no estacionamento, pegue as cartas colecionáveis do motel (a da geladeira da cozinha é a que se perde) e pague à Linda para recuperar o colar da Lucia.",
+  "location_text": "Starlet Motel, em Port Gellhorn: estacionamento, cozinha comunitária, lavanderia e recepção",
+  "steps": [
+   "Wyman: no estacionamento, fale com ele como Lucia, escolha \"Car Trouble\", sente ao volante e mantenha a rotação do motor enquanto ele mexe no carro.",
+   "Carta Victor Maravilla: presa na porta da geladeira da cozinha comunitária. É a mais urgente: a cozinha fecha depois de Checking Out.",
+   "Carta Vicki: no chão do banheiro da recepção, ao lado do vaso.",
+   "Carta Bryson Powers: em cima de uma máquina de lavar, na lavanderia.",
+   "Colar da Lucia: fale com a Linda na recepção, como Lucia, e pague a dívida do quarto (missão Behind on Payments). Pague cedo: a conta sobe."
+  ],
+  "reward": "Foco extra para a Lucia e US$ 50 do Wyman (segundo uma fonte), três cartas colecionáveis e o colar da Lucia de volta",
+  "reward_type": "item",
+  "body_md": "## O colar da Lucia\n\nA Linda, gerente do motel, fica com o colar como garantia do aluguel. Ele só existe se o Jason comprou o colar no Capítulo 1, na joalheria The Siren's Chest, em Key Lento (US$ 475, segundo uma fonte).\n\n- Se a Lucia falar com a Linda logo na chegada, a dívida é de US$ 900.\n- Se você for às compras antes e a Linda cobrar no quarto, sobe para US$ 1.080.\n- Uma fonte manda pagar antes da missão Slam Dunk.\n\nNenhuma fonte que lemos diz que o colar se perde de vez se você não pagar.\n\n## O Wyman e o carro\n\n- Uma fonte diz que a Lucia ganha 3% de foco e que o Wyman depois manda US$ 50 pelo BuckMe. As outras não falam de recompensa.\n- O carro muda de fonte para fonte: Dominator para duas, Mamba GT para outra.\n- Ele aparece nas listas do que se perde no Capítulo 2, mas nenhuma fonte diz com clareza que some depois.\n\n## As cartas\n\n- Só a da geladeira é perda certa: a cozinha fecha depois de Checking Out.\n- O banheiro da recepção continua aberto depois da mudança, segundo uma fonte. Então a carta Vicki provavelmente não se perde, ao contrário do que diz um vídeo que circula.\n\n## Dois livros de quebra\n\n- \"Help Me Help You Help Me\": na mesa da recepção.\n- \"Children of Wizard Wang\": no balcão do refeitório.\n\n## Risco\n\nNenhum: não há luta.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "games.gg: todos os perdíveis do Capítulo 2",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-chapter-2-missables-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: guia do Capítulo 2 e o que fazer antes de Checking Out",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: tudo o que fazer antes da missão final do Capítulo 2",
+    "url": "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Game Over Drive: como recuperar o colar da Lucia",
+    "url": "https://gameoverdrive.com.br/gta-6-como-recuperar-colar-lucia-starlet-motel/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "perdível",
+   "capítulo 2",
+   "starlet motel",
+   "port gellhorn",
+   "colar",
+   "cartas",
+   "lucia",
+   "foco"
+  ],
+  "seo_title": "GTA 6 Capítulo 2: o que fazer no Starlet Motel antes de sair",
+  "seo_description": "Wyman e o carro quebrado, as cartas do Starlet Motel e o colar da Lucia com a Linda: o que fazer antes da missão Checking Out em GTA 6."
  }
 ]
