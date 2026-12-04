@@ -728,4 +728,29 @@ O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada 
 Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argonaut-catalan';
 `,
   },
+  {
+    // Terceiro reel do Argonaut (Rota Gamer, 04/12) entra pelo seed; o texto ganha o cofre de código sorteado.
+    id: "040_argonaut_cofre_e_reel",
+    sql: `
+update entries set body_md = $c$## Bom saber
+
+- Uma imagem que circula chama este relógio de "Nautilus cravejado". No jogo o nome é Novak Laurent Argonaut.
+- Há outros Argonaut no mapa, como o do Kamar Devon Community Center e o do cofre da Augie's Accounting Solutions.
+- Um vídeo mostra o caminho: pular o portão, passar pelo guarda, subir no telhado da garagem e descer na varanda dos fundos, onde está o relógio. A tela do jogo mostra o relógio cravejado valendo cerca de US$ 1,15 milhão.
+- O vídeo diz que a garagem da mesma casa tem três carros caros. Nenhuma fonte escrita confirma quais.
+- Outro vídeo mostra a mesma casa, mas chama a ilha de Corsair Key. O portão preto e dourado, o guarda, o telhado da garagem e o relógio na sacada são os desta casa.
+
+## O cofre da casa
+
+Uma fonte (repetida por outro site) fala de um cofre no escritório do andar de cima de uma casa vigiada de Catalan Key. **O código muda a cada jogo:** procure o bilhete numa mesa do térreo, perto da entrada. Por isso não publicamos um código fixo. Um dos vídeos mostra o cofre, mas nenhuma fonte escrita diz quanto ele guarda nem confirma que é esta mesma casa.
+
+## A coleção
+
+O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.
+
+## Risco
+
+Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argonaut-catalan';
+`,
+  },
 ];
