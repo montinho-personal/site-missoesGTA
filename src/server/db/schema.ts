@@ -708,4 +708,24 @@ update entries set app_ref = v.app from (values
 ) as v(id, app) where entries.id = v.id;
 `,
   },
+  {
+    // Dois reels do Instagram de 04/12 (entram pelo seed) e o caminho do Argonaut visto em vídeo.
+    id: "039_reels_argonaut_e_thrax",
+    sql: `
+update entries set body_md = $c$## Bom saber
+
+- Uma imagem que circula chama este relógio de "Nautilus cravejado". No jogo o nome é Novak Laurent Argonaut.
+- Há outros Argonaut no mapa, como o do Kamar Devon Community Center e o do cofre da Augie's Accounting Solutions.
+- Um vídeo mostra o caminho: pular o portão, passar pelo guarda, subir no telhado da garagem e descer na varanda dos fundos, onde está o relógio. A tela do jogo mostra o relógio cravejado valendo cerca de US$ 1,15 milhão.
+- O vídeo diz que a garagem da mesma casa tem três carros caros. Nenhuma fonte escrita confirma quais.
+
+## A coleção
+
+O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.
+
+## Risco
+
+Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argonaut-catalan';
+`,
+  },
 ];
