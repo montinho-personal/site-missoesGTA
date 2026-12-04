@@ -1889,5 +1889,108 @@
   ],
   "seo_title": "Navio encalhado em GTA 6: o que tem no Meerwunder",
   "seo_description": "O navio encalhado das Featherstone Islands: onde fica, a revista da tatuagem Beached Cargo, a carta do Jack of Hearts no topo e o que o vídeo viral erra."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-leonida-keys",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": "O relógio só aparece depois do Capítulo 1, segundo uma fonte",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada item se pega uma vez",
+  "missable": "Nenhuma fonte diz que algo aqui se perde",
+  "common_mistakes": [
+   "Digitar 92319: o zero do começo faz parte do código, segundo relatos.",
+   "Entrar pela porta da garagem: a entrada da casa é pela escada de fora, no andar de cima."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-04",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-04T00:00:00Z",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-spiderweb-coquette",
+  "category_id": "gta6-veiculos",
+  "slug": "spiderweb-coquette-casa-da-festa-key-lento-codigo-garagem",
+  "title": "Spiderweb Coquette: a casa da festa de Key Lento e o código da garagem",
+  "direct_answer": "Na casa da festa da Dolphin Dr, no nordeste de Key Lento, ninguém vigia. Suba a escada de fora e pegue o relógio Novak Laurent Alcázar no quarto e a carta Lionel Taber no banheiro. Na sala, perto da cozinha, uma foto traz o código da garagem: 092319. Embaixo está o Spiderweb Coquette, que vale US$ 11.200 na venda.",
+  "location_text": "Casa da festa na Dolphin Dr, nordeste de Key Lento, perto da ponte. A caixa de correio é uma foca com um cone na cabeça",
+  "steps": [
+   "Vá à Dolphin Dr, no nordeste de Key Lento. Procure a casa de dois andares com a caixa de correio em forma de foca usando um cone.",
+   "Suba a escada de fora e entre no andar de cima. A casa está bagunçada depois de uma festa e ninguém vigia.",
+   "Relógio: no primeiro quarto à esquerda, ao lado de uma revista. É o Novak Laurent Alcázar.",
+   "Carta: no banheiro à esquerda da entrada, largada no vaso. É a Lionel Taber, da coleção Los Santos Pounders.",
+   "Código: na sala, perto da cozinha, há uma foto de um carro. A data no canto é o código da garagem: 092319.",
+   "Desça, digite 092319 no teclado ao lado da porta da garagem e leve o Spiderweb Coquette."
+  ],
+  "reward": "Spiderweb Coquette (vende por US$ 11.200), relógio Novak Laurent Alcázar e a carta Lionel Taber dos Los Santos Pounders",
+  "reward_type": "veiculo",
+  "body_md": "## O carro\n\nO Spiderweb Coquette é um Invetero Coquette com pintura de teia de aranha. É um veículo de destaque, da série Retro, e conta para a coleção de destaques. Uma fonte dá a venda em US$ 11.200 e o registro em US$ 8.750.\n\n## O código\n\nUma fonte escrita e o vídeo mostram o mesmo código: **092319**. Nenhuma fonte diz que ele muda de jogo para jogo. Se a porta não abrir, confira a data na foto da sala.\n\n## Bom saber\n\n- O vídeo diz que a casa é amarela e tem um lagarto pintado na parede. As fontes escritas a reconhecem pela caixa de correio em forma de foca e, segundo outra, por uma estátua verde de morsa na frente.\n- Também há mercadoria para vender pela casa. O vídeo mostra cerca de US$ 1.377, mas nenhuma fonte escrita confirma o valor.\n- Uma fonte chama o bairro de Marbles. É a mesma casa.\n\n## Risco\n\nNenhum: a casa está vazia.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: Spiderweb Coquette",
+    "url": "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: mapa dos relógios de luxo",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: onde achar o Novak Laurent Alcazar",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/novak-laurent-alcazar-location-grand-theft-auto-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: cartas dos Los Santos Pounders",
+    "url": "https://www.pushsquare.com/guides/gta-6-los-santos-pounders-card-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: Spiderweb Coquette",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/retro/spiderweb-coquette/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "coquette",
+   "spiderweb coquette",
+   "veiculo de destaque",
+   "codigo da garagem",
+   "key lento",
+   "relógio",
+   "carta"
+  ],
+  "seo_title": "Spiderweb Coquette em GTA 6: código 092319 e a casa da festa",
+  "seo_description": "Onde fica a casa da festa de Key Lento, o código da garagem 092319, o Spiderweb Coquette de US$ 11.200, o relógio Alcázar e a carta Lionel Taber."
  }
 ]

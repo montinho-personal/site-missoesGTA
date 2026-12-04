@@ -758,4 +758,9 @@ Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argo
     id: "041_ficha_navio_meerwunder",
     sql: `select 1;`,
   },
+  {
+    // Ficha nova do Spiderweb Coquette (radar-entries.json) e o reel do Adriel Maia: só faz o seed rodar de novo.
+    id: "042_ficha_spiderweb_coquette",
+    sql: `select 1;`,
+  },
 ];
