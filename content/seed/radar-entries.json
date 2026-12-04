@@ -497,7 +497,7 @@
   "seo_description": "A carta dourada da Vanessa fica na Uncle Jack's Liquor, em Bayside. A coleção Jack of Hearts tem 36 cartas: veja onde procurar e o que se sabe."
  },
  {
-  "app_ref": null,
+  "app_ref": "covgari",
   "game_id": "gta6",
   "region_id": null,
   "author_id": "redacao",
@@ -600,7 +600,7 @@
   "seo_description": "Covgari, no Decor District: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme."
  },
  {
-  "app_ref": null,
+  "app_ref": "yasmani-joias",
   "game_id": "gta6",
   "region_id": null,
   "author_id": "redacao",
@@ -1065,7 +1065,7 @@
   "seo_description": "As joalherias do Decor District em GTA 6: Blanc & Giroux e Roval, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo sem alarme."
  },
  {
-  "app_ref": null,
+  "app_ref": "capri-cops",
   "game_id": "gta6",
   "region_id": "gta6-capri",
   "author_id": "redacao",
@@ -1152,7 +1152,7 @@
   "seo_description": "A missão secreta dos policiais corruptos de Capri em GTA 6: onde se deixar prender, como fugir da jaula e pegar a escopeta CPD Moreland 850."
  },
  {
-  "app_ref": null,
+  "app_ref": "conteineres-millport",
   "game_id": "gta6",
   "region_id": "gta6-mount-kalaga-e-lummox",
   "author_id": "redacao",
@@ -1280,7 +1280,7 @@
   "seo_description": "Os contêineres do porto de Millport em GTA 6: Copperheads W-14, Bullion Gauntlet, dinheiro, relógio e lança-granadas. Como chegar em cada um e abrir."
  },
  {
-  "app_ref": null,
+  "app_ref": "relogio-argonaut",
   "game_id": "gta6",
   "region_id": "gta6-vice-city",
   "author_id": "redacao",
@@ -1350,7 +1350,7 @@
   "seo_description": "Onde pegar o relógio Novak Laurent Argonaut, o Patek Philippe Nautilus de GTA 6: mansão na ponta sul de Catalan Key, entrando pelo telhado."
  },
  {
-  "app_ref": null,
+  "app_ref": "relogio-ambassador-vespucci",
   "game_id": "gta6",
   "region_id": "gta6-vice-beach",
   "author_id": "redacao",
@@ -1421,7 +1421,7 @@
   "seo_description": "Onde pegar o Crowex Ambassador, o Rolex Day-Date dourado de GTA 6: casa no norte de Vespucci Island, com carta colecionável e revista."
  },
  {
-  "app_ref": null,
+  "app_ref": "relogio-kaleidoscope",
   "game_id": "gta6",
   "region_id": "gta6-vice-beach",
   "author_id": "redacao",
@@ -1498,7 +1498,7 @@
   "seo_description": "Onde pegar o Crowex Octane Kaleidoscope, o Rolex Daytona arco-íris de GTA 6: mansão no norte de Casanova Island, quarto do andar de cima."
  },
  {
-  "app_ref": null,
+  "app_ref": "relogio-ark-royal-vespucci",
   "game_id": "gta6",
   "region_id": "gta6-vice-beach",
   "author_id": "redacao",

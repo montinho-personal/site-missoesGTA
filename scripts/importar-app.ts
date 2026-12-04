@@ -20,6 +20,14 @@ interface Ficha {
 const JA_NO_SITE: Record<string, string> = {
   "growler-vanessa": "gta6-growler-vanessa", "bones-mario": "gta6-bones-mario", "carta-vanessa": "gta6-carta-vanessa-dourada",
   "atm-guincho": "gta6-caixa-no-guincho", "cartas-jack-of-hearts": "gta6-cartas-jack-of-hearts",
+  "relogio-argonaut": "gta6-relogio-argonaut-catalan",
+  "relogio-ambassador-vespucci": "gta6-relogio-ambassador-vespucci",
+  "relogio-kaleidoscope": "gta6-relogio-kaleidoscope-casanova",
+  "relogio-ark-royal-vespucci": "gta6-relogio-ark-royal-vespucci",
+  "capri-cops": "gta6-policiais-de-capri",
+  "covgari": "gta6-covgari",
+  "yasmani-joias": "gta6-yasmani-joias",
+  "conteineres-millport": "gta6-conteineres-millport",
 };
 const todas: Ficha[] = ler("segredos.json");
 const fichas = todas.filter((f) => !(f.id in JA_NO_SITE));

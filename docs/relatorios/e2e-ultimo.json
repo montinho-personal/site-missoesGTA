@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T00:37:53.470Z",
+ "quando": "2026-12-04T07:19:35.101Z",
  "total": 103,
  "falhas": 0,
  "results": [
@@ -161,12 +161,12 @@
   {
    "name": "imagem de compartilhamento em /",
    "pass": true,
-   "detail": "199113 bytes"
+   "detail": "199186 bytes"
   },
   {
    "name": "imagem de compartilhamento em /app/",
    "pass": true,
-   "detail": "197507 bytes"
+   "detail": "197739 bytes"
   },
   {
    "name": "imagem de compartilhamento em /gta-6/easter-eggs/skunk-ape/",
@@ -176,7 +176,7 @@
   {
    "name": "imagem de compartilhamento em /gta-6/dinheiro/",
    "pass": true,
-   "detail": "185602 bytes"
+   "detail": "185520 bytes"
   },
   {
    "name": "imagem de compartilhamento em /sobre/",
@@ -421,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "182 → 19"
+   "detail": "188 → 21"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",

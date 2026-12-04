@@ -691,4 +691,21 @@ insert into entry_changes (entry_id, changed_at, kind, note)
 update entries set steps = $s$["Vá ao norte de Vespucci Island.", "Entre na casa grande à beira d'água.", "Procure o relógio no quarto do andar de cima. As fontes divergem sobre o móvel: mesa à direita ou mesinha de cabeceira.", "Aproveite: a casa também tem uma carta colecionável e uma revista."]$s$::jsonb, updated_at = now() where id = 'gta6-relogio-ambassador-vespucci';
 `,
   },
+  {
+    // Retrato do app de 04/12 (165 fichas): seis fichas novas entram pelo seed; as oito que o site já tinha
+    // com ficha própria ganham o app_ref, sem página nova.
+    id: "038_retrato_do_app_0412",
+    sql: `
+update entries set app_ref = v.app from (values
+  ('gta6-relogio-argonaut-catalan', 'relogio-argonaut'),
+  ('gta6-relogio-ambassador-vespucci', 'relogio-ambassador-vespucci'),
+  ('gta6-relogio-kaleidoscope-casanova', 'relogio-kaleidoscope'),
+  ('gta6-relogio-ark-royal-vespucci', 'relogio-ark-royal-vespucci'),
+  ('gta6-policiais-de-capri', 'capri-cops'),
+  ('gta6-covgari', 'covgari'),
+  ('gta6-yasmani-joias', 'yasmani-joias'),
+  ('gta6-conteineres-millport', 'conteineres-millport')
+) as v(id, app) where entries.id = v.id;
+`,
+  },
 ];
