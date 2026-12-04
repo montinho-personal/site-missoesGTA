@@ -684,4 +684,9 @@ insert into entry_changes (entry_id, changed_at, kind, note)
   where exists (select 1 from entries where id = 'gta6-0017');
 `,
   },
+  {
+    // Ficha nova dos finais (radar-entries.json): sem mudança de tabela, só faz o seed rodar de novo.
+    id: "037_ficha_dos_finais",
+    sql: `select 1;`,
+  },
 ];

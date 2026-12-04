@@ -1669,5 +1669,109 @@
   ],
   "seo_title": "GTA 6 Capítulo 2: o que fazer no Starlet Motel antes de sair",
   "seo_description": "Wyman e o carro quebrado, as cartas do Starlet Motel e o colar da Lucia com a Linda: o que fazer antes da missão Checking Out em GTA 6."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 5,
+  "progress_required": "Capítulo 5: as decisões são nas missões Protective Custody e The End of the Road",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [
+   "Revidar ou fugir: aí vem a prisão comum, sem a cena.",
+   "Sair do galpão sem abrir o porta-malas e perder a escopeta."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-03",
+  "evidence_type": "relatos",
+  "spoiler_level": "historia",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-04T00:30:00Z",
+  "created_at": "2026-12-04T00:30:00Z",
+  "updated_at": "2026-12-04T00:30:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em cinco páginas de quatro sites.",
+  "id": "gta6-finais",
+  "category_id": "gta6-guia",
+  "slug": "finais",
+  "title": "Finais de GTA 6: quantos são e como conseguir o melhor",
+  "direct_answer": "As fontes documentam 8 ou 9 finais em GTA 6, e a Rockstar não dá um número oficial. Três coisas decidem qual você vê: o relacionamento de Jason e Lucia, o perfil criminal de cada um e os US$ 2 milhões guardados na poupança da família. O melhor final, \"Two Years Later\", pede tudo no máximo: Hot Together, perfil Professional e os US$ 2 milhões antes de Protective Custody.",
+  "location_text": null,
+  "steps": [
+   "Suba o relacionamento até o nível máximo, Hot Together (4/4).",
+   "Mantenha o perfil criminal dos dois em Professional: o que muda o perfil é o jeito como você comete os crimes.",
+   "Junte US$ 2.000.000 na poupança da família, no BuckMe, antes da missão Protective Custody.",
+   "Em Protective Custody, atire no Méndez em vez de aceitar o acordo.",
+   "Em The End of the Road, na ponte, escolha \"Swim for It\" e depois aperte \"Exit\"."
+  ],
+  "reward": "Cena final: o final \"Two Years Later\", com a família junta",
+  "reward_type": "cena",
+  "body_md": "## O que decide o final\n\n- **Relacionamento de Jason e Lucia.** O nível máximo é Hot Together (4/4). Com o relacionamento forte, a história termina na ponte; com ele fraco, na torre.\n- **Perfil criminal de cada um:** Professional, Hardened, Violent, Psycho ou Irredeemable.\n- **Poupança da família, no BuckMe:** US$ 2 milhões mudam vários finais. Um final pede US$ 500 mil.\n- **A escolha em Protective Custody:** atirar no Méndez ou aceitar o acordo.\n\n## Os finais documentados\n\n| Final | Como chegar |\n|---|---|\n| Two Years Later (o melhor) | Hot Together, perfis Professional (duas fontes aceitam Hardened), US$ 2 milhões, atirar no Méndez, \"Swim for It\" e \"Exit\". O Jason vai preso; dois anos depois a Lucia paga para soltá-lo e a família vai embora junta. |\n| Jason Takes the Fall | \"Swim for It\" sem os US$ 2 milhões. A Lucia escapa, o Jason vai preso e recebe o filho através do vidro. |\n| No Surrender | Na ponte, escolha \"No Surrender\": os dois morrem de mãos dadas e o Tomás fica com a tia da Lucia. Com os US$ 2 milhões, o advogado Abe leva o dinheiro e o Tomás cresce numa casa maior. |\n| Failed Escape | \"Swim for It\" com perfil Violent, Psycho ou Irredeemable, deixando o \"Exit\" passar: os dois morrem. |\n| Defend Jason | Na base da torre, com o relacionamento fraco: os dois morrem. |\n| Stay Down | Na base da torre, fique abaixada: o Jason morre, a Lucia faz um acordo, deixa o Tomás com a tia e sai armada para assaltar uma lanchonete. |\n| O pântano | Aceitar o acordo do Méndez: ele leva o casal para o pântano. |\n| Jason Escapes with Rocco | Com o casal separado: a Lucia se entrega, o Jason foge com o cachorro Rocco e deixa uma sacola de dinheiro na porta dela. |\n\nNos finais da ponte, depois dos créditos, o Cal espera o laptop decifrar o HD.\n\n## Onde as fontes divergem\n\n- **Final do Rocco.** Uma fonte pede atirar no Méndez, terminar o relacionamento, os dois perfis em Professional e US$ 500 mil. Outras duas falam em aceitar o acordo.\n- **Final do pântano.** Uma fonte pede o casal junto e o perfil Professional. Outra só especula.\n- **Contagem.** As fontes falam em 8 ou 9 finais. Uma diz que pode haver mais.\n- **Final oficial.** A Rockstar não disse qual final é o oficial. \"Two Years Later\" é o melhor, não o oficial.\n\n## Cuidado com o vídeo dos \"16 finais\"\n\nUm vídeo que circula fala em 16 finais. Ele acerta os três fatores e várias cenas, mas erra a contagem e o caminho até cada final. Também traz detalhes que nenhuma fonte confirma, como uma pena de 25 anos para o Jason.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: os finais de GTA 6 explicados",
+    "url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PC Gamer: os finais de GTA 6",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: todos os finais e como conseguir o melhor",
+    "url": "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: como conseguir o final verdadeiro",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-true-ending-how-to-get/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: a missão The End of the Road",
+    "url": "https://www.gtabase.com/gta-6/missions/the-end-of-the-road",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "finais",
+   "final",
+   "melhor final",
+   "capítulo 5",
+   "lucia",
+   "jason",
+   "perfil criminal",
+   "relacionamento",
+   "spoiler"
+  ],
+  "seo_title": "Finais de GTA 6: quantos são e como conseguir o melhor final",
+  "seo_description": "Quantos finais tem GTA 6, o que decide cada um (relacionamento, perfil criminal e US$ 2 milhões) e o passo a passo do melhor final, Two Years Later."
  }
 ]

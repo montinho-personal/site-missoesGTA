@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-04T00:21:48.128Z",
+ "quando": "2026-12-04T00:37:53.470Z",
  "total": 103,
  "falhas": 0,
  "results": [
@@ -421,7 +421,7 @@
   {
    "name": "filtro por tipo reduz a lista",
    "pass": true,
-   "detail": "181 → 19"
+   "detail": "182 → 19"
   },
   {
    "name": "filtro não muda a URL (nada de combinações indexáveis)",
