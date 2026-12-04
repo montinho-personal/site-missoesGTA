@@ -687,6 +687,8 @@ insert into entry_changes (entry_id, changed_at, kind, note)
   {
     // Ficha nova dos finais (radar-entries.json): sem mudança de tabela, só faz o seed rodar de novo.
     id: "037_ficha_dos_finais",
-    sql: `select 1;`,
+    sql: `
+update entries set steps = $s$["Vá ao norte de Vespucci Island.", "Entre na casa grande à beira d'água.", "Procure o relógio no quarto do andar de cima. As fontes divergem sobre o móvel: mesa à direita ou mesinha de cabeceira.", "Aproveite: a casa também tem uma carta colecionável e uma revista."]$s$::jsonb, updated_at = now() where id = 'gta6-relogio-ambassador-vespucci';
+`,
   },
 ];
