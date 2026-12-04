@@ -632,4 +632,56 @@ insert into redirects (from_path, to_path, code) values ('/gta-6/lugares-secreto
   on conflict (from_path) do update set to_path = excluded.to_path;
 `,
   },
+  {
+    // Vídeos do lote de 03/12/2026 ligados a fichas que já existiam (os vídeos entram pelo seed).
+    // Textos de ficha que já está no banco não mudam pelo seed: atualiza aqui.
+    id: "036_videos_do_lote_e_truques_do_parceiro",
+    sql: `
+update entries set body_md = $c$Carro roubado some em três situações: se você abandonar, se ele for destruído ou se você sair do jogo sem cuidar dele. A única forma de virar dono é o registro.
+
+## Onde registrar
+
+| Quando | Quem registra | O que aceita |
+|---|---|---|
+| Capítulo 2 | Moses, em Port Gellhorn | Veículos sem rastreador |
+| Capítulo 3 | Qualquer Pay 'N' Spray | Carros sem rastreador avançado |
+| Depois de conhecer Randy | Randy, em Vice City | Até os carros de luxo com rastreador |
+
+A taxa depende do valor do carro e vai de alguns milhares a dezenas de milhares de dólares, segundo a Polygon. Não temos tabela de valores verificada. Como exemplo, o Detonated cita um carro registrado por 14 mil no Moses.
+
+## E a garagem?
+
+A garagem é um cofre, não um cartório. Estacionar lá guarda o carro, mas não muda o dono. Se estiver sem dinheiro, deixe o carro na garagem e só tire quando puder pagar o registro.
+
+## Antes de roubar
+
+Segundo o Voxel, o app WAiNK escaneia o carro e mostra se ele tem alarme e rastreador. Carro com ícone vermelho de GPS pode ser rastreado pela polícia quando você reduz a velocidade ou para.
+
+## Dois truques com o parceiro
+
+Dois vídeos de criadores diferentes mostram o mesmo comando: com o parceiro por perto, **segure o direcional para a direita** e escolha o que ele deve fazer.
+
+- **Levar dois carros de uma vez.** Entre com Jason e Lucia no primeiro carro, segure o direcional e mande o parceiro esperar. Saia, segure de novo e escolha "você dirige": ele passa para o banco do motorista. Entre no segundo carro, segure de novo e escolha "me siga". O parceiro vem atrás com o primeiro carro.
+- **Entregar ao Randy sem bater o carro.** Com o carro roubado e o parceiro dentro, mande ele esperar. Marque a oficina do Randy no mapa, chame um táxi pelo celular e use a viagem rápida. Na porta da oficina, mande o parceiro dirigir até lá: segundo o vídeo, o carro chega inteiro e sem o rastreador chamar a polícia. O clonador de chave, que o Randy libera no Capítulo 3, ajuda a levar carros trancados.
+
+Os dois truques estão nos vídeos desta página. Nenhuma fonte escrita os confirma ainda.
+
+## De onde vem a referência
+
+As lojas Pay 'N' Spray são velhas conhecidas da série. Antes serviam para despistar a polícia com uma pintura nova.$c$, updated_at = now() where id = 'gta6-0017';
+update entries set body_md = $c$## Bom saber
+
+- Uma imagem que circula põe este relógio no noroeste de **Vespucci Island**. As fontes dizem **Casanova Island**.
+- As fontes divergem sobre o móvel: mesinha de cabeceira ou mesa ao lado de uma poltrona vermelha. Os dois estão no quarto de cima.
+- Dá para pegar desde o começo do jogo.
+- Um vídeo mostra a casa sem guarda e sem alarme, e uma carta colecionável com um pacote no primeiro quarto à direita de quem sobe a escada.
+
+## A coleção
+
+O jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.$c$, updated_at = now() where id = 'gta6-relogio-kaleidoscope-casanova';
+insert into entry_changes (entry_id, changed_at, kind, note)
+  select 'gta6-0017', now(), 'atualizacao', 'Novos truques com o parceiro: levar dois carros de uma vez e entregar ao Randy sem bater o carro, vistos em dois vídeos.'
+  where exists (select 1 from entries where id = 'gta6-0017');
+`,
+  },
 ];
