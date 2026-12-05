@@ -1992,5 +1992,193 @@
   ],
   "seo_title": "Spiderweb Coquette em GTA 6: código 092319 e a casa da festa",
   "seo_description": "Onde fica a casa da festa de Key Lento, o código da garagem 092319, o Spiderweb Coquette de US$ 11.200, o relógio Alcázar e a carta Lionel Taber."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-mount-kalaga-e-lummox",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 4,
+  "progress_required": "Capítulo 4, depois da missão Party Hard e antes de Power Play",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: a escolha é uma só",
+  "missable": "Sim: a missão some quando você começa Power Play",
+  "common_mistakes": [
+   "Começar Power Play antes: a missão some de vez.",
+   "Esperar dinheiro por poupar: quem poupa só ganha o carro."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-05",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-05T00:00:00Z",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 05/12/2026 a partir do radar diário, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-bad-driver-felipe",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "bad-driver-poupar-ou-matar-felipe",
+  "title": "Bad Driver: poupar ou matar o Felipe (e o Impaler único)",
+  "direct_answer": "Bad Driver é uma missão opcional do Capítulo 4. A Andrea acha o Felipe, o motorista de fuga que sumiu no golpe do cartel, num bar de Millport. Matar rende US$ 20.000. Poupar não paga nada na hora, mas depois o Felipe manda mensagem e deixa para você um Declasse Impaler '80 único. Faça antes de começar Power Play, senão a missão some.",
+  "location_text": "Bar em Millport, no interior. Uma fonte o chama de Jacob's Tavern",
+  "steps": [
+   "Termine a missão Party Hard, no Capítulo 4. Depois a Andrea liga e pede para cuidar do Felipe.",
+   "Vá ao bar marcado em Millport e espere o Felipe perto do banheiro.",
+   "Escolha: matar ou deixar ir, nas opções de conversa.",
+   "Se matar: a Andrea manda US$ 20.000.",
+   "Se poupar: espere a mensagem do Felipe. Ela abre a missão Collect Felipe's Gift, em que você busca o carro que ele deixou."
+  ],
+  "reward": "US$ 20.000 se matar; um Declasse Impaler '80 único se poupar",
+  "reward_type": "veiculo",
+  "body_md": "## O que muda com a escolha\n\n- **Matar:** US$ 20.000 da Andrea. Uma fonte diz que isso agrada a gangue do Raul.\n- **Poupar:** nada na hora. Depois o Felipe agradece por mensagem e deixa o carro para você. Uma fonte diz que a Andrea aceita a decisão sem problema.\n\nNenhuma fonte fala de outra consequência na história.\n\n## O carro do Felipe\n\nÉ um Declasse Impaler '80 único. Uma fonte o descreve todo preto e com nitro já instalado. Outra diz que ele fica no cemitério Lost Heaven, em Millport, ao lado da capela. Ele não aparece como veículo de destaque nas fontes que lemos.\n\n## Quando a missão aparece\n\nEla só existe porque o Felipe fugiu com o caminhão no golpe do cartel, no fim do Capítulo 3. Uma fonte diz que, se o golpe sai perfeito, o Felipe não foge e esta missão não aparece.\n\n## Bom saber\n\n- Uma fonte chama o lugar de \"bar do interior\". Outra dá o nome: Jacob's Tavern, em Millport.\n- Escolha pelo que você quer: dinheiro na hora ou um carro que ninguém mais tem.\n\n## Risco\n\nBaixo: o Felipe tenta fugir pelos fundos, segundo relatos.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: Bad Driver!",
+    "url": "https://www.gtabase.com/gta-6/strangers/bad-driver",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: matar ou poupar o Felipe",
+    "url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: missões paralelas do GTA 6",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-side-missions/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: a Andrea morre? (e o paradeiro do Felipe)",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/does-andrea-die-in-gta-6-what-happens-to-her-after-raul/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "bad driver",
+   "felipe",
+   "andrea",
+   "impaler",
+   "escolha",
+   "capitulo 4",
+   "perdivel"
+  ],
+  "seo_title": "Bad Driver no GTA 6: matar ou poupar o Felipe?",
+  "seo_description": "Matar o Felipe rende US$ 20.000; poupar dá um Declasse Impaler '80 único. Onde está o bar em Millport, quando a missão some e o que cada escolha muda."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-city",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 5,
+  "progress_required": "Capítulo 5, ao fim da missão Operation Savage Glory",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "É um esconderijo: fica com você",
+  "missable": "Nenhuma fonte diz que ela se perde",
+  "common_mistakes": [
+   "Procurar como comprar: ela não está à venda, vem pela história."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-05",
+  "evidence_type": "relatos",
+  "spoiler_level": "historia",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-05T00:00:00Z",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 05/12/2026 a partir do radar diário, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-cobertura-giorgio",
+  "category_id": "gta6-lugares-secretos",
+  "slug": "cobertura-do-giorgio-pegassi-towers-esconderijo",
+  "title": "Cobertura do Giorgio nas Pegassi Towers: o esconderijo do Capítulo 5",
+  "direct_answer": "Ao fim da missão Operation Savage Glory, no Capítulo 5, a cobertura do Giorgio nas Pegassi Towers vira esconderijo do Jason e da Lucia, de graça. Fica na ilhota Tequesta Retreat, em Vice City. As roupas e as armas de antes voltam, e a missão paga US$ 50.000 e dá o troféu Snow Storm.",
+  "location_text": "Pegassi Towers, na ilhota Tequesta Retreat, em Vice City. Uma ponte liga a ilhota a Tequesta, e o prédio tem heliponto",
+  "steps": [
+   "Jogue a história até o Capítulo 5.",
+   "Termine a missão Operation Savage Glory.",
+   "A cobertura passa a ser seu esconderijo: dá para salvar ali.",
+   "Pegue de volta as roupas e as armas de antes do Capítulo 5.",
+   "Use a garagem do prédio para guardar seus carros."
+  ],
+  "reward": "Esconderijo de luxo com garagem, US$ 50.000 do Giorgio e o troféu Snow Storm",
+  "reward_type": "item",
+  "body_md": "## O que tem na cobertura\n\nSão três andares, com academia. Uma fonte cita também sala, piscina no terraço e um armário de armas na oficina do andar de baixo. Outra fala de mesa de sinuca, spa e funcionários do Giorgio.\n\nO elevador vai do estacionamento ao heliponto. Uma fonte lista 13 paradas, com a garagem do alto (\"Sky Garage\").\n\n## Os carros do Giorgio\n\nUma fonte diz que a garagem tem os carros esportivos do Giorgio e que dá para usá-los. **Nenhuma fonte diz quais são** nem se ficam seus. Também é só de uma fonte que os carros guardados ali não são roubados.\n\n## O que mais a missão dá\n\n- US$ 50.000 do Giorgio e o troféu Snow Storm: confirmados.\n- Uma fonte diz que a conta BuckMe volta, com cerca de US$ 448 mil, e que a procura da polícia em Leonida é zerada.\n\n## Depois dos créditos\n\nDepois do fim, o jogo volta a um ponto pouco antes da última missão. Nenhuma fonte firme diz se a cobertura continua como esconderijo.\n\n## Risco\n\nNenhum: é um esconderijo.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: Pegassi Towers Residence",
+    "url": "https://www.gtabase.com/gta-6/properties/pegassi-towers-residence",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "allthings.how: a cobertura do Giorgio",
+    "url": "https://allthings.how/gta-6-giorgios-penthouse-safehouse/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "allthings.how: Operation Savage Glory",
+    "url": "https://allthings.how/gta-6-operation-savage-glory-walkthrough/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Giorgio Gallo",
+    "url": "https://www.gtabase.com/gta-6/characters/giorgio-gallo",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "esconderijo",
+   "giorgio",
+   "pegassi towers",
+   "tequesta retreat",
+   "operation savage glory",
+   "capitulo 5"
+  ],
+  "seo_title": "Cobertura do Giorgio no GTA 6: como liberar o esconderijo",
+  "seo_description": "A cobertura do Giorgio nas Pegassi Towers vira esconderijo ao fim de Operation Savage Glory, no Capítulo 5. Onde fica, o que tem e o que a missão paga."
  }
 ]

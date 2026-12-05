@@ -763,4 +763,9 @@ Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argo
     id: "042_ficha_spiderweb_coquette",
     sql: `select 1;`,
   },
+  {
+    // Duas fichas novas do radar de 05/12 (radar-entries.json): Bad Driver e a cobertura do Giorgio. Só faz o seed rodar de novo.
+    id: "043_fichas_bad_driver_e_cobertura",
+    sql: `select 1;`,
+  },
 ];
