@@ -768,4 +768,9 @@ Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argo
     id: "043_fichas_bad_driver_e_cobertura",
     sql: `select 1;`,
   },
+  {
+    // Ficha nova da Weed Grow da M7 (radar-entries.json) e o reel do ganbit.games: só faz o seed rodar de novo.
+    id: "044_ficha_weed_grow_m7",
+    sql: `select 1;`,
+  },
 ];

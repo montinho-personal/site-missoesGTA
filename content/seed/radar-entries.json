@@ -2180,5 +2180,109 @@
   ],
   "seo_title": "Cobertura do Giorgio no GTA 6: como liberar o esconderijo",
   "seo_description": "A cobertura do Giorgio nas Pegassi Towers vira esconderijo ao fim de Operation Savage Glory, no Capítulo 5. Onde fica, o que tem e o que a missão paga."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-mount-kalaga-e-lummox",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": null,
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: os itens únicos se pegam uma vez",
+  "missable": "Nenhuma fonte diz que se perde",
+  "common_mistakes": [
+   "Procurar código para os cofres: os dois abrem com Break Open."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-05",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-05T00:00:00Z",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 05/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. O guia do aplicativo cita esta estufa só de passagem, na ficha do Lake Tallaloko.",
+  "id": "gta6-weed-grow-m7",
+  "category_id": "gta6-armas-e-itens",
+  "slug": "weed-grow-m7-lake-tallaloko-type-9-dourada",
+  "title": "Weed Grow da M7 no Lake Tallaloko: a Type 9 dourada e o Verdant Buccaneer",
+  "direct_answer": "A Weed Grow é uma operação ilegal da gangue M7 na margem nordeste do Lake Tallaloko, ao norte de Millport. Lá estão a Marabunta Grande Type 9, uma metralhadora de mão dourada e única, o lowrider Verdant Buccaneer, dois cofres e 16 pacotes de droga. Uma fonte estima o total entre US$ 17.600 e US$ 36.200.",
+  "location_text": "Margem nordeste do Lake Tallaloko, em East Lummox County, um pouco ao norte da represa de Millport",
+  "steps": [
+   "Vá à margem nordeste do Lake Tallaloko, ao norte de Millport. O lugar é cercado e tem estufas.",
+   "Pule a cerca. Há dois guardas na entrada do galpão, um no barraco do lado oeste e outros rondando as estufas.",
+   "Type 9 dourada: na parede do escritório do galpão do sul, a sala marcada M7. Colete e granadas estão na mesma sala.",
+   "Cofre do galpão: na sala ao lado do escritório da arma. Abre com Break Open, sem código.",
+   "Cofre do trailer: dentro do trailer perto da escavadeira e dos caminhões frigoríficos, junto ao portão.",
+   "Droga: 9 pacotes na mesa em frente ao cofre do galpão e 7 no barraco da cerca oeste.",
+   "Verdant Buccaneer: o lowrider verde estacionado em frente às estufas."
+  ],
+  "reward": "Marabunta Grande Type 9 (arma única dourada), lowrider Verdant Buccaneer, dois cofres e 16 pacotes de droga",
+  "reward_type": "arma",
+  "body_md": "## A arma\n\nA **Marabunta Grande Type 9** é uma versão única e banhada a ouro da Zhang Wu Type 9. Não aceita modificações. Apesar do nome, ela é roubada da M7, não da Marabunta Grande.\n\n## O carro\n\nO **Verdant Buccaneer** é um lowrider feito a partir de um Albany Buccaneer '65. É um veículo de destaque e vem sem rastreador e sem alarme, segundo uma fonte.\n\n## O que o vídeo diz e o que as fontes confirmam\n\n- **\"Até 40 mil\":** a única faixa escrita vai de US$ 17.600 a US$ 36.200.\n- **Cofres de US$ 5.000 e US$ 2.000:** as fontes confirmam os dois cofres, mas não dizem quanto cada um guarda. Um relato fala em uns US$ 3.500 no do galpão.\n- **Lança-granadas num contêiner:** nenhuma fonte escrita cita.\n- **Carro verde e dourado perto da entrada:** as fontes confirmam o verde e põem o carro em frente às estufas.\n- **Abertura na cerca:** as fontes falam em pular a cerca.\n\n## Bom saber\n\n- Não confunda com a Industrial Weed Grow, outra operação, no norte de Mariana County.\n- A ficha do Lake Tallaloko cita esta estufa só de passagem.\n\n## Risco\n\nAlto: a M7 está armada e espalhada pelo terreno.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "KeenGamer: todos os roubos da M7",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-m7-robbery-locations-safe-code-and-loot/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: todas as operações ilegais",
+    "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Marabunta Grande Type 9",
+    "url": "https://www.gtabase.com/gta-6/weapons/marabunta-grande-type-9",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Verdant Buccaneer",
+    "url": "https://www.gtabase.com/gta-6/vehicles/verdant-buccaneer",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: Marabunta Grande Type 9",
+    "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/marabunta-grande-type-9/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "weed grow",
+   "m7",
+   "operacao ilegal",
+   "lake tallaloko",
+   "type 9",
+   "arma dourada",
+   "verdant buccaneer",
+   "veiculo de destaque"
+  ],
+  "seo_title": "Weed Grow da M7 no GTA 6: Type 9 dourada e Verdant Buccaneer",
+  "seo_description": "Onde fica a Weed Grow da M7 no Lake Tallaloko, como pegar a Marabunta Grande Type 9 dourada, o lowrider Verdant Buccaneer e os dois cofres."
  }
 ]
