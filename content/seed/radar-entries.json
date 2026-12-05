@@ -1329,7 +1329,7 @@
   ],
   "reward": "Relógio Novak Laurent Argonaut",
   "reward_type": "item",
-  "body_md": "## Bom saber\n\n- Uma imagem que circula chama este relógio de \"Nautilus cravejado\". No jogo o nome é Novak Laurent Argonaut.\n- Há outros Argonaut no mapa, como o do Kamar Devon Community Center e o do cofre da Augie's Accounting Solutions.\n- Um vídeo mostra o caminho: pular o portão, passar pelo guarda, subir no telhado da garagem e descer na varanda dos fundos, onde está o relógio. A tela do jogo mostra o relógio cravejado valendo cerca de US$ 1,15 milhão.\n- O vídeo diz que a garagem da mesma casa tem três carros caros. Nenhuma fonte escrita confirma quais.\n\n## A coleção\n\nO jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.\n\n## Risco\n\nMédio: tem guarda na casa.",
+  "body_md": "## Bom saber\n\n- Uma imagem que circula chama este relógio de \"Nautilus cravejado\". No jogo o nome é Novak Laurent Argonaut.\n- Há outros Argonaut no mapa, como o do Kamar Devon Community Center e o do cofre da Augie's Accounting Solutions.\n- Um vídeo mostra o caminho: pular o portão, passar pelo guarda, subir no telhado da garagem e descer na varanda dos fundos, onde está o relógio. A tela do jogo mostra o relógio cravejado valendo cerca de US$ 1,15 milhão.\n- O vídeo diz que a garagem da mesma casa tem três carros caros. Nenhuma fonte escrita confirma quais.\n- Outro vídeo mostra a mesma casa, mas chama a ilha de Corsair Key. O portão preto e dourado, o guarda, o telhado da garagem e o relógio na sacada são os desta casa.\n\n## O cofre da casa\n\nUma fonte (repetida por outro site) fala de um cofre no escritório do andar de cima de uma casa vigiada de Catalan Key. **O código muda a cada jogo:** procure o bilhete numa mesa do térreo, perto da entrada. Por isso não publicamos um código fixo. Um dos vídeos mostra o cofre, mas nenhuma fonte escrita diz quanto ele guarda nem confirma que é esta mesma casa.\n\n## A coleção\n\nO jogo tem cerca de 34 relógios de luxo (as contagens variam de 30 a 36). Cada um que você equipa entra em Progresso > Estilos descobertos. Veja todos com o filtro **Relógios** nas listas do site.\n\n## Risco\n\nMédio: tem guarda na casa.",
   "verification_status": "nao_verificado",
   "sources": [
    {
@@ -1773,5 +1773,224 @@
   ],
   "seo_title": "Finais de GTA 6: quantos são e como conseguir o melhor final",
   "seo_description": "Quantos finais tem GTA 6, o que decide cada um (relacionamento, perfil criminal e US$ 2 milhões) e o passo a passo do melhor final, Two Years Later."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-mount-kalaga-e-lummox",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": null,
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada item se pega uma vez",
+  "missable": "Nenhuma fonte diz que algo aqui se perde",
+  "common_mistakes": [
+   "Procurar uma escopeta: a Arras Bullhead é o arpão de mergulho, não uma arma de fogo.",
+   "Procurar a revista dentro do navio: ela fica num contêiner azul na praia."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-04",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-04T00:00:00Z",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-navio-meerwunder",
+  "category_id": "gta6-lugares-secretos",
+  "slug": "navio-encalhado-meerwunder-featherstone-islands",
+  "title": "Navio encalhado Meerwunder: o que tem nas Featherstone Islands",
+  "direct_answer": "O navio encalhado é o Wreck of the Meerwunder, nas Featherstone Islands, em Lummox County. Vá de barco até a praia norte da ilha sudeste. Ali você acha a revista da tatuagem Beached Cargo, num contêiner azul na praia; flamingos de cocaína na areia; e, no alto do navio, uma carta das dançarinas do Jack of Hearts.",
+  "location_text": "Praia norte da ilha sudeste das Featherstone Islands, em Lummox County. Só se chega de barco ou nadando",
+  "steps": [
+   "Vá de barco até as Featherstone Islands, em Lummox County. O navio fica na praia da ponta norte da ilha sudeste.",
+   "Escaneie o navio com o app WAiNK: ele é a curiosidade nº 2, Wreck of the Meerwunder.",
+   "Revista: entre no grande contêiner azul da praia e procure na área de assentos abandonada. Escaneie a revista com o WAiNK para liberar a tatuagem Beached Cargo.",
+   "Flamingos de cocaína: há alguns na areia, ao lado do navio. Quebre cada um para pegar o pacote.",
+   "Carta: suba pelas escadas e passarelas do navio até a sala de controle, no topo. A carta está lá."
+  ],
+  "reward": "Tatuagem Beached Cargo, uma carta prata das dançarinas do Jack of Hearts, pacotes de cocaína dos flamingos e a curiosidade nº 2 do WAiNK",
+  "reward_type": "item",
+  "body_md": "## O que o vídeo diz e o que as fontes confirmam\n\nUm vídeo que circula promete 5 itens neste navio. Conferimos cada um em fontes escritas:\n\n- **Revista da tatuagem:** confirmada por várias fontes. Fica num contêiner azul na praia, não dentro do navio.\n- **Carta no topo do navio:** confirmada. É a carta nº 23 prata da coleção das dançarinas do Jack of Hearts; um mapa a lista como MonaLi$a prata.\n- **US$ 600 junto da carta:** nenhuma fonte escrita fala desse dinheiro.\n- **Caminho pelo guindaste:** as fontes falam de escadas, passarelas e alguns saltos, não de guindaste. O vídeo mostra o guindaste, então ele pode ser só um dos caminhos.\n- **Flamingos de cocaína:** o jogo tem 125 espalhados pelo mapa, e há alguns na praia do navio. Cada um guarda um pacote de cocaína. Nenhuma fonte diz que é meio tijolo.\n- **Meteorito nos destroços:** só uma fonte, que não conseguimos abrir, cita um meteorito junto ao mastro caído. Fica como não confirmado. Meteoritos se vendem ao Kenton.\n- **\"Escopeta Arras Bullhead\" e detector de metal numa caixa:** a Arras Bullhead é o arpão de mergulho, não uma escopeta. Nenhuma fonte escrita fala de uma caixa com arpão e detector nesta praia.\n\n## A tatuagem Beached Cargo\n\nÉ da Lucia. Depois de escanear a revista, ela aparece em qualquer estúdio de tatuagem por US$ 1.540, na aba Award da perna direita, segundo uma fonte.\n\n## Bom saber\n\n- As fontes não concordam sobre a ilha. A maioria fala da ilha sudeste; uma fala da maior ilha do arquipélago. O navio é enorme e se vê de longe.\n- Veja as outras cartas na ficha das cartas das dançarinas do Jack of Hearts.\n\n## Risco\n\nBaixo: ninguém vigia o navio. Cuidado com as quedas lá no alto.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "Dexerto: tatuagem Beached Cargo",
+    "url": "https://www.dexerto.com/wikis/gta-6/tattoos/beached-cargo/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: curiosidades do WAiNK",
+    "url": "https://www.pushsquare.com/guides/gta-6-waink-curiosities-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: todas as revistas de tatuagem",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/all-tattoo-magazine-locations-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: todas as revistas de tatuagem",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-tattoo-magazine-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: onde encontrar todas as tatuagens de revista",
+    "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-todas-as-tatuagens-de-revista",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: flamingos de cocaína",
+    "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: tesouros submarinos do Kenton (o arpão Arras Bullhead)",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "navio",
+   "meerwunder",
+   "featherstone islands",
+   "lummox",
+   "tatuagem",
+   "carta",
+   "flamingo"
+  ],
+  "seo_title": "Navio encalhado em GTA 6: o que tem no Meerwunder",
+  "seo_description": "O navio encalhado das Featherstone Islands: onde fica, a revista da tatuagem Beached Cargo, a carta do Jack of Hearts no topo e o que o vídeo viral erra."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-leonida-keys",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": "O relógio só aparece depois do Capítulo 1, segundo uma fonte",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada item se pega uma vez",
+  "missable": "Nenhuma fonte diz que algo aqui se perde",
+  "common_mistakes": [
+   "Digitar 92319: o zero do começo faz parte do código, segundo relatos.",
+   "Entrar pela porta da garagem: a entrada da casa é pela escada de fora, no andar de cima."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-04",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-04T00:00:00Z",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-spiderweb-coquette",
+  "category_id": "gta6-veiculos",
+  "slug": "spiderweb-coquette-casa-da-festa-key-lento-codigo-garagem",
+  "title": "Spiderweb Coquette: a casa da festa de Key Lento e o código da garagem",
+  "direct_answer": "Na casa da festa da Dolphin Dr, no nordeste de Key Lento, ninguém vigia. Suba a escada de fora e pegue o relógio Novak Laurent Alcázar no quarto e a carta Lionel Taber no banheiro. Na sala, perto da cozinha, uma foto traz o código da garagem: 092319. Embaixo está o Spiderweb Coquette, que vale US$ 11.200 na venda.",
+  "location_text": "Casa da festa na Dolphin Dr, nordeste de Key Lento, perto da ponte. A caixa de correio é uma foca com um cone na cabeça",
+  "steps": [
+   "Vá à Dolphin Dr, no nordeste de Key Lento. Procure a casa de dois andares com a caixa de correio em forma de foca usando um cone.",
+   "Suba a escada de fora e entre no andar de cima. A casa está bagunçada depois de uma festa e ninguém vigia.",
+   "Relógio: no primeiro quarto à esquerda, ao lado de uma revista. É o Novak Laurent Alcázar.",
+   "Carta: no banheiro à esquerda da entrada, largada no vaso. É a Lionel Taber, da coleção Los Santos Pounders.",
+   "Código: na sala, perto da cozinha, há uma foto de um carro. A data no canto é o código da garagem: 092319.",
+   "Desça, digite 092319 no teclado ao lado da porta da garagem e leve o Spiderweb Coquette."
+  ],
+  "reward": "Spiderweb Coquette (vende por US$ 11.200), relógio Novak Laurent Alcázar e a carta Lionel Taber dos Los Santos Pounders",
+  "reward_type": "veiculo",
+  "body_md": "## O carro\n\nO Spiderweb Coquette é um Invetero Coquette com pintura de teia de aranha. É um veículo de destaque, da série Retro, e conta para a coleção de destaques. Uma fonte dá a venda em US$ 11.200 e o registro em US$ 8.750.\n\n## O código\n\nUma fonte escrita e o vídeo mostram o mesmo código: **092319**. Nenhuma fonte diz que ele muda de jogo para jogo. Se a porta não abrir, confira a data na foto da sala.\n\n## Bom saber\n\n- O vídeo diz que a casa é amarela e tem um lagarto pintado na parede. As fontes escritas a reconhecem pela caixa de correio em forma de foca e, segundo outra, por uma estátua verde de morsa na frente.\n- Também há mercadoria para vender pela casa. O vídeo mostra cerca de US$ 1.377, mas nenhuma fonte escrita confirma o valor.\n- Uma fonte chama o bairro de Marbles. É a mesma casa.\n\n## Risco\n\nNenhum: a casa está vazia.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: Spiderweb Coquette",
+    "url": "https://www.gtabase.com/gta-6/vehicles/spiderweb-coquette",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: mapa dos relógios de luxo",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: onde achar o Novak Laurent Alcazar",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/novak-laurent-alcazar-location-grand-theft-auto-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: cartas dos Los Santos Pounders",
+    "url": "https://www.pushsquare.com/guides/gta-6-los-santos-pounders-card-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: Spiderweb Coquette",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/retro/spiderweb-coquette/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "coquette",
+   "spiderweb coquette",
+   "veiculo de destaque",
+   "codigo da garagem",
+   "key lento",
+   "relógio",
+   "carta"
+  ],
+  "seo_title": "Spiderweb Coquette em GTA 6: código 092319 e a casa da festa",
+  "seo_description": "Onde fica a casa da festa de Key Lento, o código da garagem 092319, o Spiderweb Coquette de US$ 11.200, o relógio Alcázar e a carta Lionel Taber."
  }
 ]

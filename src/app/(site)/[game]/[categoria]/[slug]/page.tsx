@@ -7,6 +7,8 @@ import { ShareSheet } from "@/components/ShareSheet";
 import { Icon } from "@/components/Icon";
 import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, nearbyEntries, relatedEntries, toCard } from "@/server/content";
 import { TipVideos } from "@/components/TipVideos";
+import { MontinhoTreino } from "@/components/MontinhoTreino";
+import { ehTreino } from "@/lib/treino";
 import { videosFor } from "@/server/tips";
 import { appUrl } from "@/server/access";
 import { saleConfig } from "@/server/mercadopago";
@@ -175,6 +177,9 @@ export default async function EntryPage({ params }: Props) {
                 </ol>
               </section>
             )}
+
+            {/* Só nas dicas do Treino de Leonida: o link para o site do Montinho. */}
+            {ehTreino(entry.tags) && <MontinhoTreino context={entry.id} />}
 
             {hasPitch && <AppPitch entry={entry} nearby={nearby} sameRegion={sameRegion} sale={sale} />}
 
