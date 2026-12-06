@@ -118,7 +118,8 @@ export default async function CodigosDeCofres({ params }: Props) {
         </section>
       )}
 
-      <p className="mt-10 max-w-3xl text-fg-muted">Ainda não achou o cofre? <Link className="link" href={`/${g.slug}/dinheiro-escondido/`}>O localizador de dinheiro escondido</Link> mostra, por região, onde ficam os cofres, o dinheiro solto e os itens valiosos, e o que você ainda não pegou.</p>
+      <p className="mt-10 max-w-3xl text-fg-muted">O cofre faz parte de uma missão? <Link className="link" href={`/${g.slug}/missoes-e-eventos/`}>O localizador de missões e eventos</Link> mostra o que precisa para ela abrir.</p>
+      <p className="mt-3 max-w-3xl text-fg-muted">Ainda não achou o cofre? <Link className="link" href={`/${g.slug}/dinheiro-escondido/`}>O localizador de dinheiro escondido</Link> mostra, por região, onde ficam os cofres, o dinheiro solto e os itens valiosos, e o que você ainda não pegou.</p>
 
       <section className="mt-14 max-w-3xl" aria-labelledby="h-faq">
         <h2 id="h-faq" className="text-2xl sm:text-3xl font-extrabold mb-5">Perguntas sobre cofres e códigos</h2>

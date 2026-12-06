@@ -17,11 +17,11 @@ import {
 } from "@/lib/grana";
 
 const TOOL = "grana";
-const sub = (...nomes: string[]) => (cb: () => void) => {
+export const sub = (...nomes: string[]) => (cb: () => void) => {
   for (const n of nomes) window.addEventListener(n, cb); window.addEventListener("storage", cb);
   return () => { for (const n of nomes) window.removeEventListener(n, cb); window.removeEventListener("storage", cb); };
 };
-const lerLocal = (k: string, vazio: string) => () => { try { return localStorage.getItem(k) ?? vazio; } catch { return vazio; } };
+export const lerLocal = (k: string, vazio: string) => () => { try { return localStorage.getItem(k) ?? vazio; } catch { return vazio; } };
 
 /** O garimpo do jogador: registro manual, guardado só neste aparelho. */
 export function useGarimpo(): Garimpo {
@@ -37,7 +37,7 @@ function useDinheiro(): EstadoDinheiro {
   const raw = useSyncExternalStore(sub("gs:dinheiro"), lerLocal("gs:dinheiro", ""), () => "");
   return useMemo(() => dinheiro.ler(raw || null), [raw]);
 }
-function useCapitulo(): number {
+export function useCapitulo(): number {
   return Number(useSyncExternalStore(sub("gs:capitulo"), lerLocal("gs:capitulo", "0"), () => "0")) || 0;
 }
 const semAssinatura = () => () => {};
@@ -57,27 +57,19 @@ export function ImpactoNaMeta({ valor, dependeDeVenda }: { valor: number | null;
   return <p className="text-sm text-cyan"><Icon name="target" size={14} className="inline -mt-0.5 mr-1" />Até {fmtPorcento(Math.round(r.fatiaDoQueFalta * 10) / 10)} do que falta para a sua meta{e.nomeDaMeta ? ` (${e.nomeDaMeta})` : ""}. {dependeDeVenda ? "Parte só conta depois de vender. " : ""}É projeção: o seu saldo só muda quando você registrar.</p>;
 }
 
+const tirarLancamentoDe = (id: string) => { const atual = dinheiro.get(); const m = atual.movs.find((x) => x.id === idDoLancamento(id)); if (m) dinheiro.set({ movs: atual.movs.filter((x) => x.id !== m.id), saldo: ajustarSaldo(atual, -m.valor) }); };
+/** Desfaz o lançamento de uma recompensa, se houver. Usado também quando uma missão concluída é desmarcada. */
+export const desfazerLancamento = tirarLancamentoDe;
+
 /**
- * Os botões do garimpo. Usados na ferramenta e no quadro da ficha: o registro é o mesmo.
- * Achar o lugar e pegar a recompensa são coisas diferentes, e nenhuma delas mexe no saldo: só o "lançar" explícito, uma vez, com desfazer.
+ * "Quanto veio de verdade?": o único jeito de uma recompensa entrar no saldo. Aparece depois da coleta (ou da missão concluída),
+ * lança uma vez só com o id fixo `achado:<ficha>` e dá para desfazer. O mesmo quadro serve ao Faro de Grana e às missões.
  */
-export function BotoesDoAchado({ a, origem, aoMudar }: { a: Pick<Achado, "id" | "titulo" | "valor" | "repete">; origem: string; aoMudar?: (id: string, coletou: boolean) => void }) {
-  const g = useGarimpo(), fora = useFeitosFora(), e = useDinheiro();
-  const estado = estadoDe(a.id, g, fora);
+export function LancarRecebido({ a, origem }: { a: Pick<Achado, "id" | "valor" | "repete">; origem: string }) {
+  const e = useDinheiro();
   const [recebido, setRecebido] = useState("");
   const [aviso, setAviso] = useState("");
   const lancado = e.movs.find((m) => m.id === idDoLancamento(a.id)) ?? null;
-  const tirarLancamento = () => { const atual = dinheiro.get(); const m = atual.movs.find((x) => x.id === idDoLancamento(a.id)); if (m) dinheiro.set({ movs: atual.movs.filter((x) => x.id !== m.id), saldo: ajustarSaldo(atual, -m.valor) }); };
-  const marcar = (novo: Estado | null) => {
-    if (estado === "coletei" && novo !== "coletei") { tirarLancamento(); feitos.tirar(a.id); track("hidden_reward_collection_undone", { tool: TOOL, entry_id: a.id, placement: origem }); }
-    // Sem registro, uma coleta marcada nas outras ferramentas voltaria a valer: quem desfaz fica como "achei o lugar".
-    garimpoStore.set(a.id, novo === null && estado === "coletei" ? "achei" : novo);
-    if (novo === "quero") track("hidden_reward_favorited", { tool: TOOL, entry_id: a.id, placement: origem });
-    else if (novo === "achei") track("hidden_reward_marked_found", { tool: TOOL, entry_id: a.id, placement: origem });
-    else if (novo === "coletei") { track("hidden_reward_collected", { tool: TOOL, entry_id: a.id, placement: origem }); setAviso(FRASES[a.id.length % FRASES.length]); }
-    if (novo !== "coletei") setAviso("");
-    aoMudar?.(a.id, novo === "coletei");
-  };
   const lancar = () => {
     const v = lerDinheiro(recebido); const atual = dinheiro.get();
     const mov = lancamentoDaColeta(a.id, v, atual.movs);
@@ -87,6 +79,40 @@ export function BotoesDoAchado({ a, origem, aoMudar }: { a: Pick<Achado, "id" | 
     track("hidden_reward_income_registered", { tool: TOOL, entry_id: a.id, placement: origem });
   };
   return (
+    <div className="rounded-xl border border-ink-600 bg-ink-900/60 p-3">
+      {lancado ? (
+        <p className="text-sm text-fg-muted">Você lançou <strong className="text-ok">{fmtDinheiro(lancado.valor)}</strong> no seu controle da <Link className="link" href="/gta-6/calculadora-de-dinheiro/?aba=controle">calculadora de dinheiro</Link>. <button type="button" className="underline underline-offset-4 hover:text-fg" onClick={() => { tirarLancamentoDe(a.id); garimpoStore.set(a.id, "coletei"); setAviso("Lançamento desfeito."); }}>Desfazer o lançamento</button></p>
+      ) : (
+        <div className="flex flex-wrap items-end gap-2">
+          <div className="grow min-w-[11rem]"><Campo label="Quanto veio de verdade? (opcional)" dica={a.valor ? `A ficha fala em até ${fmtDinheiro(a.valor)}.` : "Nenhuma fonte dá o valor: o seu número ajuda."} valor={recebido} onChange={setRecebido} placeholder="Ex.: 2.300" placement={origem} aoComecar={() => {}} /></div>
+          <button type="button" className="btn btn-ghost btn-sm mb-6" disabled={!(lerDinheiro(recebido) ?? 0)} onClick={lancar}>Lançar no meu controle</button>
+        </div>
+      )}
+      <p className="mt-1 text-xs text-fg-subtle">Marcar não mexe no seu saldo. Só entra na conta o valor que você lançar aqui, e uma vez só.{a.repete === true ? " A ficha diz que esta recompensa volta, mas não diz quando: desmarque quando ela voltar no seu jogo." : ""}</p>
+      <p aria-live="polite" className={aviso ? "mt-1 text-sm text-ok font-semibold" : "sr-only"}>{aviso}</p>
+    </div>
+  );
+}
+
+/**
+ * Os botões do garimpo. Usados na ferramenta e no quadro da ficha: o registro é o mesmo.
+ * Achar o lugar e pegar a recompensa são coisas diferentes, e nenhuma delas mexe no saldo: só o "lançar" explícito, uma vez, com desfazer.
+ */
+export function BotoesDoAchado({ a, origem, aoMudar }: { a: Pick<Achado, "id" | "titulo" | "valor" | "repete">; origem: string; aoMudar?: (id: string, coletou: boolean) => void }) {
+  const g = useGarimpo(), fora = useFeitosFora();
+  const estado = estadoDe(a.id, g, fora);
+  const [aviso, setAviso] = useState("");
+  const marcar = (novo: Estado | null) => {
+    if (estado === "coletei" && novo !== "coletei") { tirarLancamentoDe(a.id); feitos.tirar(a.id); track("hidden_reward_collection_undone", { tool: TOOL, entry_id: a.id, placement: origem }); }
+    // Sem registro, uma coleta marcada nas outras ferramentas voltaria a valer: quem desfaz fica como "achei o lugar".
+    garimpoStore.set(a.id, novo === null && estado === "coletei" ? "achei" : novo);
+    if (novo === "quero") track("hidden_reward_favorited", { tool: TOOL, entry_id: a.id, placement: origem });
+    else if (novo === "achei") track("hidden_reward_marked_found", { tool: TOOL, entry_id: a.id, placement: origem });
+    else if (novo === "coletei") { track("hidden_reward_collected", { tool: TOOL, entry_id: a.id, placement: origem }); setAviso(FRASES[a.id.length % FRASES.length]); }
+    if (novo !== "coletei") setAviso("");
+    aoMudar?.(a.id, novo === "coletei");
+  };
+  return (
     <div className="flex flex-col gap-2.5">
       <div className="flex flex-wrap items-center gap-2">
         {!jaVisitou(estado) && <button type="button" className="chip" aria-pressed={estado === "quero"} onClick={() => marcar(estado === "quero" ? null : "quero")} aria-label={`Quero visitar: ${a.titulo}`}><Icon name="star" size={16} />{estado === "quero" ? "Na minha lista" : "Quero visitar"}</button>}
@@ -94,19 +120,7 @@ export function BotoesDoAchado({ a, origem, aoMudar }: { a: Pick<Achado, "id" | 
         <button type="button" className="abri-btn chip" aria-pressed={estado === "coletei"} onClick={() => marcar(estado === "coletei" ? null : "coletei")} aria-label={`${estado === "coletei" ? "Desfazer a coleta" : "Peguei a recompensa"}: ${a.titulo}`}><Icon name="check" size={16} />{estado === "coletei" ? "Recompensa coletada" : "Peguei a recompensa"}</button>
         {!jaVisitou(estado) && <button type="button" className="chip" aria-pressed={estado === "travado"} onClick={() => marcar(estado === "travado" ? null : "travado")} aria-label={`Não consegui entrar: ${a.titulo}`}>{estado === "travado" ? "Marcado: não consegui entrar" : "Não consegui entrar"}</button>}
       </div>
-      {estado === "coletei" && (
-        <div className="rounded-xl border border-ink-600 bg-ink-900/60 p-3">
-          {lancado ? (
-            <p className="text-sm text-fg-muted">Você lançou <strong className="text-ok">{fmtDinheiro(lancado.valor)}</strong> no seu controle da <Link className="link" href="/gta-6/calculadora-de-dinheiro/?aba=controle">calculadora de dinheiro</Link>. <button type="button" className="underline underline-offset-4 hover:text-fg" onClick={() => { tirarLancamento(); garimpoStore.set(a.id, "coletei"); setAviso("Lançamento desfeito."); }}>Desfazer o lançamento</button></p>
-          ) : (
-            <div className="flex flex-wrap items-end gap-2">
-              <div className="grow min-w-[11rem]"><Campo label="Quanto veio de verdade? (opcional)" dica={a.valor ? `A ficha fala em até ${fmtDinheiro(a.valor)}.` : "Nenhuma fonte dá o valor: o seu número ajuda."} valor={recebido} onChange={setRecebido} placeholder="Ex.: 2.300" placement={origem} aoComecar={() => {}} /></div>
-              <button type="button" className="btn btn-ghost btn-sm mb-6" disabled={!(lerDinheiro(recebido) ?? 0)} onClick={lancar}>Lançar no meu controle</button>
-            </div>
-          )}
-          <p className="mt-1 text-xs text-fg-subtle">Marcar a coleta não mexe no seu saldo. Só entra na conta o valor que você lançar aqui, e uma vez só.{a.repete === true ? " A ficha diz que esta recompensa volta, mas não diz quando: desmarque quando ela voltar no seu jogo." : ""}</p>
-        </div>
-      )}
+      {estado === "coletei" && <LancarRecebido a={a} origem={origem} />}
       <p role="status" aria-live="polite" className={aviso ? "text-sm text-ok font-semibold" : "sr-only"}>{aviso}</p>
     </div>
   );

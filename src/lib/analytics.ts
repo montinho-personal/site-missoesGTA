@@ -25,7 +25,12 @@ export type TrackEvent =
   // Faro de Grana, o localizador de dinheiro escondido (docs/23). Nenhum valor digitado sai do aparelho: só modo, filtro, lugar e id de ficha.
   | "hidden_money_search" | "hidden_money_search_no_results" | "hidden_money_filter_used" | "hidden_money_region_selected" | "hidden_money_checklist_viewed"
   | "hidden_reward_viewed" | "hidden_reward_favorited" | "hidden_reward_marked_found" | "hidden_reward_collected" | "hidden_reward_collection_undone"
-  | "hidden_reward_income_registered" | "hidden_reward_goal_linked" | "hidden_reward_report_clicked" | "treasure_hunt_started" | "safe_tool_clicked";
+  | "hidden_reward_income_registered" | "hidden_reward_goal_linked" | "hidden_reward_report_clicked" | "treasure_hunt_started" | "safe_tool_clicked"
+  // Corre Fora do Radar, o localizador de missões e eventos (docs/24). Só modo, filtro, degrau da dica, passo e id de ficha: nada do que identifica a pessoa.
+  | "secret_mission_search" | "secret_mission_search_no_results" | "mission_filter_used" | "mission_availability_checked" | "mission_details_viewed"
+  | "mission_favorited" | "mission_guide_started" | "mission_guide_resumed" | "mission_step_completed" | "mission_marked_completed" | "mission_hint_revealed"
+  | "mission_failure_help_viewed" | "mission_missable_warning_viewed" | "mission_recommendation_clicked" | "mission_identification_started"
+  | "mission_reward_goal_linked" | "mission_report_submitted";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

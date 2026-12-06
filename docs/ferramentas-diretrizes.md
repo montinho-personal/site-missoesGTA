@@ -1,8 +1,8 @@
 # Diretrizes permanentes das ferramentas
 
-Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros), docs/22 (calculadora de venda de carros) e docs/23 (localizador de dinheiro escondido).
+Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros), docs/22 (calculadora de venda de carros), docs/23 (localizador de dinheiro escondido) e docs/24 (localizador de missões e eventos).
 
-**TODAS AS FERRAMENTAS FUTURAS DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAS ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE DENTRO DO APLICATIVO.**
+**TODAS AS FERRAMENTAS DO PROJETO DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAs ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE, DIDÁTICA E VISUALMENTE LIMPA DENTRO DO APLICATIVO.**
 
 ## Como o ecossistema se encaixa
 
@@ -40,5 +40,12 @@ Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos 
 19. Recompensa que a ficha diz que volta continua fora do "pendente" depois de coletada. O site não presume reaparecimento nem inventa prazo.
 20. Região é a do jogo, escolhida pelo jogador. Nenhuma ferramenta pede a localização de verdade.
 21. Marcar algo numa lista filtrada não faz o cartão sumir na hora: a pessoa ainda precisa terminar o que estava fazendo nele.
+22. Requisito, bloqueio e liberação passam pelo motor de disponibilidade (`src/lib/disponibilidade.ts`). Nenhuma ferramenta escreve a própria regra de "dá para fazer agora".
+23. Desconhecido não é atendido nem não atendido. Requisito que a ficha não registra aparece como desconhecido e nunca bloqueia nem libera.
+24. Dependência entre fichas só entra com a frase da ficha que prova, e o catálogo é testado contra id inexistente e ciclo.
+25. Evento aleatório nunca é ponto fixo. A tela diz onde já foi visto, não dá chance de aparecer e não dá prazo de volta sem fonte.
+26. Ajuda vem em degraus: primeiro o mínimo, a solução só quando a pessoa pede. Nome de atividade com spoiler de história não aparece em lista, seletor, dependência nem dado estruturado.
+27. Concluir uma atividade não mexe no saldo. Missão concluída, lugar achado, recompensa coletada e dinheiro recebido são quatro fatos separados, com o mesmo id de ficha.
+28. Falha do jogador se responde só com o que a ficha registra. Nada de prazo inventado, de "espere e volte" sem fonte, nem de mandar apagar o save.
 
-**TODAS AS FERRAMENTAS FUTURAS DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAS ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE DENTRO DO APLICATIVO.**
+**TODAS AS FERRAMENTAS DO PROJETO DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAs ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE, DIDÁTICA E VISUALMENTE LIMPA DENTRO DO APLICATIVO.**

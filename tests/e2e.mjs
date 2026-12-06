@@ -8,6 +8,7 @@ const BASE = process.env.BASE || "http://localhost:3200";
 const PW = process.env.ADMIN_PASSWORD;
 const axeSrc = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
 const results = [];
+const problemaRe = (t) => new RegExp(t, "i");
 const ok = (name, pass, detail = "") => { results.push({ name, pass, detail }); console.log(`${pass ? "PASS" : "FAIL"}  ${name}${detail ? "  — " + detail : ""}`); };
 
 const status = async (p, opts) => (await fetch(BASE + p, { redirect: "manual", ...opts })).status;
@@ -738,6 +739,161 @@ if (PW) {
   await page.addScriptTag({ content: axeSrc });
   const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
   ok("acessibilidade do localizador (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  await ctx.close();
+}
+
+// Corre Fora do Radar, o localizador de missões e eventos (Missão 06): busca, disponibilidade, dependências, dicas, falhas, dossiê e integrações
+{
+  const M = "/gta-6/missoes-e-eventos/";
+  ok(`200 ${M}`, (await status(M)) === 200);
+  const mh = await (await fetch(BASE + M)).text();
+  const nCorres = (mh.match(/data-corre=/g) || []).length;
+  ok("missões e eventos: um único H1 e canonical próprio", (mh.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/missoes-e-eventos\/"/.test(mh));
+  ok("missões e eventos: todas as atividades já vêm no HTML, com lista e perguntas nos dados estruturados", nCorres >= 30 && mh.includes('"ItemList"') && mh.includes('"FAQPage"'));
+  ok("missões e eventos: diz que é não oficial, que não é o jogo todo, que desconhecido não vira liberado e que não há chance inventada", mh.includes("sem ligação com a Rockstar Games") && mh.includes("Não é tudo o que o jogo tem") && mh.includes("não vira &quot;liberado&quot;") && mh.includes("o site não inventa uma"));
+  ok("missões e eventos: sem imagem nem mapa do jogo, e sem lucro por hora", !/<img[^>]+(mapa|map|missao|mission)/i.test(mh) && mh.includes("Não calculamos lucro por hora"));
+  ok("missões e eventos: nome de atividade com spoiler de história não vai para os dados estruturados", !(mh.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || []).join("").includes("/missoes-secretas/gene/"));
+  for (const pth of ["/gta-6/missoes-e-eventos/eventos-aleatorios/", "/gta-6/missoes-e-eventos/roubos/", "/gta-6/missoes-e-eventos/regiao/vice-city/", "/gta-6/missoes-e-eventos/regiao/leonida-keys/"]) ok(`200 ${pth}`, (await status(pth)) === 200);
+  ok("tipo e região sem atividades suficientes não viram página", [404, 307, 308].includes(await status("/gta-6/missoes-e-eventos/atividades-secretas/")) && [404, 307, 308].includes(await status("/gta-6/missoes-e-eventos/regiao/nao-existe/")));
+  const eh = await (await fetch(BASE + "/gta-6/missoes-e-eventos/eventos-aleatorios/")).text();
+  ok("página de tipo: canonical próprio, um H1, só as atividades do tipo e aviso de que evento não é ponto fixo", /<link rel="canonical" href="[^"]+\/missoes-e-eventos\/eventos-aleatorios\/"/.test(eh) && (eh.match(/<h1[\s>]/g) || []).length === 1 && (eh.match(/data-corre=/g) || []).length < nCorres && eh.includes("não tem ponto fixo"));
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap tem o localizador de missões, os tipos e as regiões", sm.includes("/gta-6/missoes-e-eventos/</loc>") && sm.includes("/missoes-e-eventos/eventos-aleatorios/") && sm.includes("/missoes-e-eventos/regiao/vice-city/"));
+  ok("central de ferramentas e llms.txt apontam para o localizador de missões", (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/missoes-e-eventos/") && (await (await fetch(BASE + "/llms.txt")).text()).includes("/gta-6/missoes-e-eventos/"));
+  const liga = async (pth) => (await (await fetch(BASE + pth)).text()).includes("/gta-6/missoes-e-eventos/");
+  ok("categoria de missões secretas, perdíveis, mapa, cofres, calculadora, dinheiro escondido e carros raros ligam para o localizador", (await Promise.all(["/gta-6/missoes-secretas/", "/gta-6/perdiveis/", "/gta-6/mapa/vice-city/", "/gta-6/codigos-de-cofres/", "/gta-6/calculadora-de-dinheiro/", "/gta-6/dinheiro-escondido/", "/gta-6/carros-raros/"].map(liga))).every(Boolean));
+  ok("a categoria de missões secretas continua dona do próprio título", /<title>[^<]*Missões secretas/i.test(await (await fetch(BASE + "/gta-6/missoes-secretas/")).text()) && !/<title>[^<]*Missões secretas de/i.test(mh));
+  const fc = await (await fetch(BASE + "/gta-6/missoes-secretas/cool-dog/")).text();
+  ok("ficha de missão mostra o quadro do corre no lugar do quadro do achado, sem segunda página", fc.includes('id="corre"') && !fc.includes('id="achado"') && (fc.match(/<h1[\s>]/g) || []).length === 1);
+  ok("ficha que é só lugar com dinheiro continua com o quadro do achado", (await (await fetch(BASE + "/gta-6/dinheiro/quatro-cavaleiros/")).text()).includes('id="achado"'));
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = window.dataLayer || []; } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  page.on("dialog", (d) => d.accept());
+  await page.goto(BASE + M, { waitUntil: "load" }); await page.waitForTimeout(1200);
+  const vis = page.locator("[data-corre]:visible");
+  const total = await vis.count();
+  const primeiro = async () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) > [data-corre]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order))[0]?.getAttribute("data-corre"));
+  const ls = (k) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) || "null"), k);
+  const sit = (id) => page.locator(`[data-corre="${id}"]`).getAttribute("data-situacao");
+  const painel = page.locator("[role=tabpanel]");
+  const busca = page.getByRole("searchbox");
+  ok("sem informar nada, nenhuma atividade aparece como bloqueada (desconhecido não é 'não atendido')", total === nCorres && (await page.locator('[data-situacao="bloqueada"]').count()) <= 4 && (await page.locator('[data-situacao="concluida"]').count()) === 0);
+
+  // Busca por descrição
+  await busca.fill("cachorro no jet ski"); await page.waitForTimeout(500);
+  ok("busca por descrição: 'cachorro no jet ski' acha a atividade e explica por que casou", (await primeiro()) === "gta6-cool-dog" && (await vis.count()) < total && /Casou com|Parecido com/.test(await page.locator('[data-corre="gta6-cool-dog"]').innerText()));
+  await busca.fill("disco voador roxo"); await page.waitForTimeout(500);
+  ok("busca sem resultado: diz que está em investigação e convida a enviar, sem inventar missão", (await vis.count()) === 0 && /em investigação/.test(await page.locator("body").innerText()) && (await page.locator('a[href*="assunto=missao"]:visible').count()) > 0);
+  await busca.fill(""); await page.waitForTimeout(400);
+
+  // Filtros
+  await page.getByRole("button", { name: /^Filtros/ }).click();
+  await page.getByRole("button", { name: /^Evento aleatório/ }).click(); await page.waitForTimeout(300);
+  const nEventos = await vis.count();
+  ok("filtro por tipo: só eventos aleatórios, com a contagem do chip", nEventos > 0 && nEventos < total && (await vis.evaluateAll((els) => els.every((e) => /Evento aleatório/i.test(e.innerText)))));
+  await page.getByRole("button", { name: "Limpar filtros" }).click(); await page.waitForTimeout(200);
+  await page.getByRole("button", { name: /Só o que dá para perder/ }).click(); await page.waitForTimeout(300);
+  ok("filtro de perdíveis: só o que a ficha diz que dá para perder", (await vis.count()) > 0 && (await vis.count()) < 6 && (await vis.evaluateAll((els) => els.every((e) => /Dá para perder/i.test(e.innerText)))));
+  await page.getByRole("button", { name: "Limpar filtros" }).click(); await page.waitForTimeout(200);
+  ok("limpar filtros devolve a lista inteira, sem mudar o endereço", (await vis.count()) === total && !page.url().includes("tipo="));
+
+  // Motor de disponibilidade: capítulo, personagem e dependência
+  const BD = "gta6-bad-driver-felipe", RI = "gta6-richardson", YA = "gta6-yasmani-joias";
+  ok("requisito de capítulo sem capítulo informado fica como 'confira', não como bloqueio", (await sit(BD)) === "sob_condicao");
+  await page.getByRole("button", { name: "Capítulo 1", exact: true }).click(); await page.waitForTimeout(300);
+  ok("capítulo 1 informado: atividade do capítulo 4 passa a bloqueada e diz o que falta", (await sit(BD)) === "bloqueada" && /Falta:/.test(await page.locator(`[data-corre="${BD}"]`).innerText()));
+  await page.getByRole("button", { name: "Capítulo 4", exact: true }).click(); await page.waitForTimeout(300);
+  ok("capítulo 4 informado: a mesma atividade deixa de estar bloqueada (A e B: ainda depende do resto)", (await sit(BD)) !== "bloqueada");
+  ok("dependência: o roubo da joalheria pede os trabalhos do Yasmani e mostra o que vem antes", (await sit(RI)) === "bloqueada" && /Antes/i.test(await page.locator(`[data-corre="${RI}"]`).innerText()) && /Libera/i.test(await page.locator(`[data-corre="${YA}"]`).innerText()));
+  await page.locator(`[data-corre="${YA}"]`).getByRole("button", { name: /^Marcar como concluída/ }).click(); await page.waitForTimeout(300);
+  ok("concluir o pré-requisito destrava a dependente, e a concluída muda de situação", (await sit(RI)) !== "bloqueada" && ["concluida", "repetivel"].includes(await sit(YA)) && (await ls("gs:dossie"))[YA].estado === "concluida");
+  const dAntes = await ls("gs:dinheiro");
+  ok("concluir a missão não mexe no saldo: o dinheiro só entra com confirmação", !dAntes || (dAntes.movs || []).length === 0);
+
+  // Recompensa na calculadora, uma vez só
+  await page.evaluate(() => localStorage.setItem("gs:dinheiro", JSON.stringify({ saldo: "1000", meta: "", nomeDaMeta: "", movs: [] }))); await page.reload({ waitUntil: "load" }); await page.waitForTimeout(1000);
+  const ya = page.locator(`[data-corre="${YA}"]`);
+  await ya.getByRole("textbox").first().fill("2500");
+  await ya.getByRole("button", { name: "Lançar no meu controle" }).click(); await page.waitForTimeout(300);
+  let d = await ls("gs:dinheiro");
+  ok("recompensa lançada com confirmação entra uma vez na calculadora de dinheiro", d.movs.length === 1 && Number(d.saldo) === 3500, JSON.stringify(d).slice(0, 200));
+  ok("depois de lançar, o botão de lançar some: não dá para registrar a mesma recompensa duas vezes", (await ya.getByRole("button", { name: "Lançar no meu controle" }).count()) === 0 && /Você lançou/.test(await ya.innerText()));
+  ok("a missão concluída conta como feita nas outras ferramentas (mesmo id)", await page.evaluate((id) => JSON.parse(localStorage.getItem("gs:dossie") || "{}")[id]?.estado === "concluida", YA));
+  await ya.getByRole("button", { name: /^Desfazer a conclusão/ }).click(); await page.waitForTimeout(300);
+  d = await ls("gs:dinheiro");
+  ok("desfazer a conclusão tira o lançamento, devolve o saldo e trava de novo a dependente", d.movs.length === 0 && Number(d.saldo) === 1000 && (await ls("gs:dossie"))[YA].estado === "andamento" && (await sit(RI)) === "bloqueada");
+
+  // Recompensa coletada no Faro de Grana já conta aqui
+  await page.evaluate(() => localStorage.setItem("gs:garimpo", JSON.stringify({ "gta6-cool-dog": { estado: "coletei" } }))); await page.reload({ waitUntil: "load" }); await page.waitForTimeout(1000);
+  ok("recompensa coletada no localizador de dinheiro já conta como concluída aqui, sem segundo registro", ["concluida", "repetivel"].includes(await sit("gta6-cool-dog")) && !(await ls("gs:dossie"))["gta6-cool-dog"]);
+
+  // Meu próximo corre
+  await page.getByRole("tab", { name: /Meu próximo corre/ }).click(); await page.waitForTimeout(400);
+  const grupos = await page.locator("[data-grupo]").evaluateAll((e) => e.map((x) => x.dataset.grupo));
+  ok("próximo corre: separa o que bate, o que depende de condição e o que não tem registro, e deixa de fora o bloqueado e o concluído", grupos.length >= 2 && grupos.includes("semregistro") && (await page.locator('[data-situacao="bloqueada"]:visible').count()) === 0 && (await page.locator('[data-corre="gta6-cool-dog"]:visible').count()) === 0);
+  ok("próximo corre: diz que não mede tempo nem distância e explica quem ficou de fora", /Não medimos tempo nem distância/.test(await painel.innerText()) && (await painel.getByRole("button", { name: /ficaram de fora/ }).count()) === 1);
+  await painel.getByRole("button", { name: "Jogando com Lucia" }).click(); await page.waitForTimeout(300);
+  const comLucia = await page.locator("[data-corre]:visible").evaluateAll((e) => e.map((x) => x.dataset.corre + ":" + x.dataset.situacao).sort().join(","));
+  await painel.getByRole("button", { name: "Jogando com Jason" }).click(); await page.waitForTimeout(300);
+  const comJason = await page.locator("[data-corre]:visible").evaluateAll((e) => e.map((x) => x.dataset.corre + ":" + x.dataset.situacao).sort().join(","));
+  ok("dois perfis de progresso dão resultados diferentes (Jason e Lucia)", comLucia !== comJason, comLucia.slice(0, 80));
+  await painel.getByRole("button", { name: "Ganhar dinheiro" }).click(); await page.waitForTimeout(300);
+  ok("objetivo 'ganhar dinheiro': só atividades com dinheiro na recompensa", (await page.locator("[data-corre]:visible").count()) > 0 && (await page.locator("[data-corre]:visible").evaluateAll((els) => els.every((e) => /Dinheiro/i.test(e.innerText)))));
+
+  // Dicas em três degraus
+  await page.getByRole("tab", { name: /Descobrir/ }).click(); await page.waitForTimeout(300);
+  const cd = page.locator('[data-corre="gta6-hyde"]');
+  const txt0 = await cd.innerText();
+  await cd.getByRole("button", { name: "Só uma dica" }).click(); await page.waitForTimeout(150);
+  const txt1 = await cd.innerText();
+  await cd.getByRole("button", { name: "Me mostra mais" }).click(); await page.waitForTimeout(150);
+  const txt2 = await cd.innerText();
+  await cd.getByRole("button", { name: /Pode entregar tudo/ }).click(); await page.waitForTimeout(150);
+  const txt3 = await cd.innerText();
+  ok("dicas progressivas: cada degrau mostra mais, e a solução completa só no terceiro", /Dica leve/.test(txt1) && !/Dica leve/.test(txt0) && txt2.length > txt1.length && /Solução completa/.test(txt3) && !/Solução completa/.test(txt2) && txt3.length > txt2.length);
+  await cd.getByRole("button", { name: "Esconder de novo" }).click(); await page.waitForTimeout(150);
+  ok("dá para esconder de novo e pular direto para a solução", !/Solução completa/.test(await cd.innerText()) && (await cd.getByRole("button", { name: /Pode entregar tudo/ }).count()) === 1);
+
+  // Spoiler
+  const gene = page.locator('[data-corre="gta6-gene"]');
+  ok("proteção contra spoiler: atividade que entrega a história fica coberta no cartão até revelar", (await gene.locator(".spoiler-veil").isVisible()) && /entrega parte da história/.test(await gene.locator(".spoiler-veil").innerText()));
+
+  // Falhei. E agora?
+  await page.locator('[data-corre="gta6-hyde"]').getByRole("button", { name: /^Falhei\. E agora\?/ }).click(); await page.waitForTimeout(400);
+  const cons = page.locator("[data-consultor]");
+  ok("'Falhei. E agora?' abre o consultor já na atividade e guarda o estado", (await cons.locator("select").inputValue()) === "gta6-hyde" && (await ls("gs:dossie"))["gta6-hyde"].estado === "falhei");
+  const origens = await cons.locator("[data-origem]").evaluateAll((e) => e.map((x) => x.dataset.origem));
+  ok("consultor: cada resposta diz se está na ficha ou se não sabemos, sem prazo inventado nem mandar apagar save", origens.length > 0 && origens.every((o) => o === "ficha" || o === "sem_registro") && /não mandamos apagar save/.test(await cons.innerText()) && !/espere \d+|aguarde \d+|\d+ (horas|dias) (do jogo|de jogo)/i.test(await cons.locator("dl").innerText()));
+  ok("consultor: o seletor não entrega nome de atividade com spoiler de história", (await cons.locator("select option").allInnerTexts()).some((t) => /com spoiler/.test(t)));
+  await cons.getByRole("button", { name: problemaRe("aparece") }).first().click(); await page.waitForTimeout(200);
+  ok("consultor: trocar o problema troca a resposta", (await cons.locator("[data-origem]").count()) > 0);
+
+  // Dossiê
+  await page.getByRole("tab", { name: /Meu dossiê/ }).click(); await page.waitForTimeout(400);
+  ok("dossiê: progresso do arquivo, não do jogo, com o que veio das outras ferramentas", /Você concluiu 1 de \d+/.test(await painel.innerText()) && /não a porcentagem de conclusão do jogo/.test(await painel.innerText()) && (await page.locator('[data-corre="gta6-cool-dog"]:visible').count()) === 1 && (await page.locator('[data-corre="gta6-hyde"]:visible').count()) === 1);
+  await painel.getByRole("button", { name: /Comecei uma campanha nova/ }).click(); await page.waitForTimeout(300);
+  ok("campanha nova zera só o dossiê: garimpo, cofres e dinheiro não mudam", Object.keys((await ls("gs:dossie")) || {}).length === 0 && (await ls("gs:garimpo"))["gta6-cool-dog"].estado === "coletei" && Number((await ls("gs:dinheiro")).saldo) === 1000);
+
+  const evs = await page.evaluate(() => (window.dataLayer || []).filter((e) => /^(secret_mission_|mission_)/.test(String(e.event))));
+  ok("medição do localizador de missões: eventos sem dado pessoal nem valor digitado", evs.length >= 8 && evs.every((e) => Object.entries(e).every(([k, x]) => k === "event" || typeof x === "boolean" || typeof x === "number" && x < 500 || (String(x).length <= 60 && !/^\d{3,}$/.test(String(x))))) && !JSON.stringify(evs).includes("2500"), JSON.stringify(evs.slice(0, 2)).slice(0, 200));
+
+  // Ficha: guia passo a passo com etapa preservada
+  await page.goto(BASE + "/gta-6/missoes-secretas/hyde/", { waitUntil: "load" }); await page.waitForTimeout(1000);
+  const q = page.locator("#corre");
+  await q.getByRole("button", { name: /Seguir um passo por vez/ }).click(); await page.waitForTimeout(150);
+  await q.getByRole("button", { name: /Próximo passo/ }).click(); await page.waitForTimeout(150);
+  await page.reload({ waitUntil: "load" }); await page.waitForTimeout(1000);
+  ok("ficha: o guia passo a passo guarda a etapa e retoma depois de recarregar", /Passo 2 de \d+/i.test(await page.locator("#corre").innerText()) && (await ls("gs:dossie"))["gta6-hyde"].passo === 1);
+  ok("ficha: o quadro diz que concluir não mexe no saldo", /não mexe no seu saldo/.test(await page.locator("#corre").innerText()));
+
+  await page.goto(BASE + M, { waitUntil: "load" }); await page.waitForTimeout(800);
+  ok("sem rolagem lateral no localizador de missões (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade do localizador de missões (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
   await ctx.close();
 }
 

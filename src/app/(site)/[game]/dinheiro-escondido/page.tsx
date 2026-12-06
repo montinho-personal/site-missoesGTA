@@ -138,6 +138,7 @@ export default async function DinheiroEscondido({ params }: Props) {
         <h2 id="h-leia" className="text-2xl sm:text-3xl font-extrabold mb-3">Para ir mais fundo</h2>
         <ul className="flex flex-col gap-2 list-disc pl-5">
           {guiaDinheiro && <li><Link className="link" href={guiaDinheiro.url}>{guiaDinheiro.titulo}</Link>: <span className="text-fg-muted">os trabalhos do começo e onde guardar o dinheiro.</span></li>}
+          <li><Link className="link" href={`/${g.slug}/missoes-e-eventos/`}>Missões e eventos fora da história</Link>: <span className="text-fg-muted">o dinheiro que vem de roubo, encontro e missão secundária, com o que cada um exige.</span></li>
           <li><Link className="link" href={`/${g.slug}/codigos-de-cofres/`}>Códigos e senhas de cofres</Link>: <span className="text-fg-muted">achou o cofre? Falta só descobrir a combinação.</span></li>
           <li><Link className="link" href={`/${g.slug}/calculadora-de-dinheiro/`}>Calculadora de dinheiro</Link>: <span className="text-fg-muted">quanto falta para a sua meta e quanto cada achado adianta.</span></li>
           <li><Link className="link" href={`/${g.slug}/carros-raros/`}>Localizador de carros raros</Link> e <Link className="link" href={`/${g.slug}/calculadora-de-venda-de-carros/`}>calculadora de venda</Link>: <span className="text-fg-muted">quando o tesouro tem quatro rodas.</span></li>

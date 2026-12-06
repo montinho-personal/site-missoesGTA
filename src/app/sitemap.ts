@@ -4,6 +4,8 @@ import { abs } from "@/lib/site";
 import { getCofres } from "@/server/cofres";
 import { getVeiculos } from "@/server/veiculos";
 import { getAchados } from "@/server/grana";
+import { getCorres } from "@/server/corres";
+import { regioesComPaginaDeCorres, tiposComPagina } from "@/lib/corres";
 import { capitulosComPagina, regioesComPaginaDeAchados } from "@/lib/grana";
 import { filtrar, gruposComPagina, regioesComPaginaDeVeiculos } from "@/lib/veiculos";
 import { regioesComPagina } from "@/lib/cofres";
@@ -36,6 +38,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       out.push({ url: abs(`/${g.slug}/dinheiro-escondido/`), lastModified: dataDos(achados) });
       for (const r of regioesComPaginaDeAchados(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/regiao/${r.slug}/`), lastModified: dataDos(achados.filter((a) => a.regiao === r.slug)) });
       for (const c of capitulosComPagina(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/capitulo-${c.capitulo}/`), lastModified: dataDos(achados.filter((a) => a.capitulo === c.capitulo)) });
+    }
+    const corres = await getCorres(g.slug);
+    if (corres.length > 0) {
+      const dataDos = (cs: typeof corres) => latest(cs.map((c) => c.atualizado));
+      out.push({ url: abs(`/${g.slug}/missoes-e-eventos/`), lastModified: dataDos(corres) });
+      for (const r of regioesComPaginaDeCorres(corres)) out.push({ url: abs(`/${g.slug}/missoes-e-eventos/regiao/${r.slug}/`), lastModified: dataDos(corres.filter((c) => c.regiao === r.slug)) });
+      for (const t of tiposComPagina(corres)) out.push({ url: abs(`/${g.slug}/missoes-e-eventos/${t.slug}/`), lastModified: dataDos(corres.filter((c) => c.tipo === t.tipo)) });
     }
     const veiculos = await getVeiculos(g.slug);
     if (veiculos.length > 0) {

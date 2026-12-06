@@ -101,6 +101,7 @@ export default async function CalculadoraDeDinheiroPage({ params }: Props) {
           {pan.porCapitulo.map((c) => <li key={c.capitulo}><strong className="text-fg">{c.capitulo === 0 ? "Sem capítulo exigido na ficha" : `A partir do capítulo ${c.capitulo}`}:</strong> {c.lugares === 1 ? "1 lugar" : `${c.lugares} lugares`}, somando até {fmtDinheiro(c.teto)}.</li>)}
         </ul>
         <p className="mt-3 text-fg-muted">Diga o seu capítulo na aba O que rende mais e a lista esconde o que ainda não abriu para você.</p>
+        <p className="mt-3 text-fg-muted">Quer saber se a atividade já abriu para você? <Link className="link" href={`/${g.slug}/missoes-e-eventos/?modo=proximo`}>O localizador de missões e eventos</Link> compara o seu capítulo com o que cada ficha pede.</p>
         <p className="mt-3 text-fg-muted">Quer ir atrás desse dinheiro por região? <Link className="link" href={`/${g.slug}/dinheiro-escondido/`}>O localizador de dinheiro escondido</Link> mostra onde fica cada um, inclusive os que nenhuma fonte diz quanto valem, e o que você marcar lá sai da conta daqui.</p>
         <h3 className="mt-8 text-xl font-extrabold mb-2">O que dá para fazer de novo</h3>
         <p className="text-fg-muted">Das {pan.total} fichas com valor, <strong className="text-fg">{pan.repetiveis.length} dizem que dá para repetir</strong>, {pan.unicas} são de uma vez só e {pan.semInformacao} não dizem. Na dúvida, a calculadora conta uma vez só.</p>

@@ -56,9 +56,11 @@ export const capitulo = {
 
 /** Fichas que o jogador marcou como feitas (calculadora de dinheiro). Cofre marcado como aberto no buscador também conta: os ids são os mesmos. */
 export const feitos = {
-  all: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0]), ...Object.entries(garimpo.all()).filter(([, r]) => r.estado === "coletei").map(([id]) => id)])],
-  /** Só o que veio da calculadora e dos cofres, sem o garimpo: é o que o Faro de Grana usa para não contar duas vezes. */
-  fora: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0])])],
+  all: () => [...new Set([...feitos.fora(), ...Object.entries(garimpo.all()).filter(([, r]) => r.estado === "coletei").map(([id]) => id)])],
+  /** O que veio da calculadora, dos cofres e das missões concluídas, sem o garimpo: é o que o Faro de Grana usa para não contar duas vezes. */
+  fora: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0]), ...Object.entries(dossie.all()).filter(([, r]) => r.estado === "concluida").map(([id]) => id)])],
+  /** O que as outras ferramentas sabem, sem o dossiê de missões: é o que o Corre Fora do Radar usa para não contar duas vezes. */
+  foraDoDossie: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0]), ...Object.entries(garimpo.all()).filter(([, r]) => r.estado === "coletei").map(([id]) => id)])],
   tirar(id: string) { const cur = read<string[]>("gs:feitos", []); if (cur.includes(id)) { write("gs:feitos", cur.filter((x) => x !== id)); emit("gs:feitos"); } },
   toggle(id: string) {
     const cur = read<string[]>("gs:feitos", []);
@@ -135,4 +137,26 @@ export const garimpo = {
     write("gs:garimpo", cur); emit("gs:garimpo"); emit("gs:feitos");
     return cur[id] ?? null;
   },
+};
+
+/** Corre Fora do Radar (missões e eventos): o que o jogador marcou em cada atividade e em que passo do guia parou. Só neste aparelho. */
+export type EstadoDoCorreSalvo = "quero" | "andamento" | "concluida" | "falhei";
+export interface RegistroDoCorreSalvo { estado: EstadoDoCorreSalvo; passo?: number }
+export const dossie = {
+  ler: (raw: string | null): Record<string, RegistroDoCorreSalvo> => { try { const p = raw ? JSON.parse(raw) : {}; return p && typeof p === "object" && !Array.isArray(p) ? (p as Record<string, RegistroDoCorreSalvo>) : {}; } catch { return {}; } },
+  all: (): Record<string, RegistroDoCorreSalvo> => { try { return dossie.ler(localStorage.getItem("gs:dossie")); } catch { return {}; } },
+  /** Marca o estado; null apaga o registro. O passo do guia é guardado junto e sobrevive à troca de estado. */
+  set(id: string, estado: EstadoDoCorreSalvo | null, passo?: number) {
+    const cur = { ...dossie.all() };
+    if (estado === null) delete cur[id]; else cur[id] = { estado, ...(typeof (passo ?? cur[id]?.passo) === "number" ? { passo: passo ?? cur[id]?.passo } : {}) };
+    write("gs:dossie", cur); emit("gs:dossie"); emit("gs:feitos"); emit("gs:garimpo");
+    return cur[id] ?? null;
+  },
+  /** Apaga só o progresso das missões (campanha nova). Cofres, dinheiro e garimpo não são tocados. */
+  limpar() { try { localStorage.removeItem("gs:dossie"); } catch {} emit("gs:dossie"); emit("gs:feitos"); emit("gs:garimpo"); },
+};
+/** Personagem que o jogador está usando ("" = não informou). */
+export const personagem = {
+  get: () => read<string>("gs:personagem", ""),
+  set(p: "jason" | "lucia" | "") { write("gs:personagem", p); emit("gs:personagem"); },
 };

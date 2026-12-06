@@ -147,6 +147,7 @@ export default async function CarrosRaros({ params }: Props) {
           <li><Link className="link" href={`/${g.slug}/veiculos/`}>Todas as fichas de veículos do arquivo</Link>: <span className="text-fg-muted">inclui o que ainda não entrou no radar.</span></li>
           <li><Link className="link" href={`/${g.slug}/codigos-de-cofres/`}>Códigos de cofres e garagens trancadas</Link>: <span className="text-fg-muted">algumas garagens com carro raro pedem código.</span></li>
           <li><Link className="link" href={`/${g.slug}/dinheiro-escondido/`}>Dinheiro escondido por região</Link>: <span className="text-fg-muted">já que vai rodar o mapa atrás da nave, veja o que tem de grana no caminho.</span></li>
+          <li><Link className="link" href={`/${g.slug}/missoes-e-eventos/`}>Missões e eventos fora da história</Link>: <span className="text-fg-muted">algumas naves só aparecem no fim de uma missão secundária ou de um evento.</span></li>
           <li><Link className="link" href={`/${g.slug}/perdiveis/`}>O que dá para perder</Link>: <span className="text-fg-muted">confira antes de fechar o capítulo.</span></li>
         </ul>
         {regioes.some((x) => cofresPorRegiao.has(x.slug)) && <p className="mt-4 text-fg-muted">Já que vai rodar o mapa, aproveite a viagem: {regioes.filter((x) => cofresPorRegiao.has(x.slug)).map((x, i) => <span key={x.slug}>{i > 0 ? ", " : ""}<Link className="link" href={`/${g.slug}/codigos-de-cofres/regiao/${x.slug}/`}>cofres em {x.nome}</Link></span>)}.</p>}
