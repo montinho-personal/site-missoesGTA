@@ -176,7 +176,7 @@ describe("buscador de códigos de cofres", () => {
   it("catálogo: sem prateleira vazia, ids únicos e convite por categoria", () => {
     expect(new Set(ferramentas.map((f) => f.id)).size).toBe(ferramentas.length);
     for (const p of prateleiras()) expect(p.itens.length).toBeGreaterThan(0);
-    expect(ferramentasDaCategoria("dinheiro").map((f) => f.id)).toEqual(["cofres"]);
+    expect(ferramentasDaCategoria("dinheiro").map((f) => f.id)).toEqual(["cofres", "dinheiro"]);
     expect(ferramentasDaCategoria("easter-eggs")).toEqual([]);
   });
 });

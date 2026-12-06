@@ -96,6 +96,16 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
           </Link>
         )}
 
+        {/* Quem busca dinheiro, meta ou calculadora ganha o atalho da calculadora de dinheiro. */}
+        {query.trim().length >= 2 && /\b(dinheiro|grana|calculadora|meta|money|ricos?|milh[aã]o|milh[oõ]es)\b/i.test(query) && (
+          <Link href="/gta-6/calculadora-de-dinheiro/" onClick={() => { track("article_tool_cta_clicked", { tool: "dinheiro", placement: "busca_global" }); onNavigate?.(); }}
+            className="card border-gold/50 flex gap-3.5 p-3.5 sm:p-4 items-center mb-2">
+            <span className="text-gold shrink-0"><Icon name="cash" size={22} /></span>
+            <span className="grow"><span className="block font-display font-bold text-lg leading-snug">Calculadora de dinheiro</span><span className="block text-sm text-fg-muted">Veja quanto falta para a sua meta e o que rende mais.</span></span>
+            <Icon name="arrow" size={18} className="text-fg-subtle shrink-0" />
+          </Link>
+        )}
+
         {hits && hits.length > 0 && (
           <ul className="flex flex-col gap-2">
             {hits.map((h) => {

@@ -1,0 +1,27 @@
+# Diretrizes permanentes das ferramentas
+
+Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres) e docs/20 (calculadora de dinheiro).
+
+## Como o ecossistema se encaixa
+
+- **Catálogo:** `src/lib/ferramentas.ts`. A ferramenta entra ali e aparece sozinha na central (`/gta-6/ferramentas/`), na página inicial e nos convites por categoria.
+- **Endereço:** `/gta-6/<nome-da-ferramenta>/`.
+- **Regra do produto:** módulo puro em `src/lib/` (sem tela, rede, relógio ou armazenamento), com teste em `tests/`.
+- **Dados:** saem das fichas publicadas (`getPublishedEntries`). Corrigir a ficha corrige a ferramenta.
+- **Tela:** `src/components/ferramentas/`, com as peças e classes do desenho (docs/04).
+- **Progresso do jogador:** `src/lib/store.ts`, só no aparelho, com ids de ficha compartilhados entre as ferramentas.
+- **Medição:** `track()` em `src/lib/analytics.ts`, só com consentimento.
+- **Aplicativo:** só se fala do que o app já tem, conferido com a sessão do app. O resto é "proposta à espera do ok".
+
+## As dez regras
+
+1. Verifique antes se já existe. Reaproveite catálogo, peças, medição e progresso; não crie sistema paralelo.
+2. Nunca invente dado de jogo. Sem fonte, o campo fica vazio e a tela diz que não sabe. Desconhecido não é zero.
+3. Fórmula e regra moram fora dos componentes, com teste. Nada de NaN, Infinity ou número sem sentido na tela.
+4. O valor de uma ficha é teto relatado, não garantia: a tela escreve "até" e diz que é estimativa.
+5. A resposta vem primeiro: poucos campos, resultado na hora, sem cadastro, celular antes do computador.
+6. Um convite de ferramenta por artigo, com texto ligado ao assunto do artigo.
+7. Filtro e simulação não viram endereço indexável. Uma intenção de busca, uma página.
+8. A medição nunca leva o que o jogador digitou: só modo, lugar e id de ficha.
+9. Toda ferramenta nova liga para as que já existem quando o assunto cruza, pelos mesmos ids.
+10. Nada vai ao ar sem lint, tipos, testes, teste de ponta a ponta, capturas e o ok do Montinho. Lembre: qualquer push gera a prévia, que roda as migrações no banco de produção.

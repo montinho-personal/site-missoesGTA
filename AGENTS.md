@@ -14,3 +14,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Este site usa no máximo **3 chamadas por dia** no Radar diário (~90 por mês) e até **24 na rotina mensal do dia 16** (visão de IA e ideias de artigo).
 - A busca comum (WebSearch) vem primeiro.
 - Se o SerpApi disser que a cota acabou ou der limite de requisições, pare de usá-lo e avise o Renato. Nada de pesquisar às cegas.
+
+## Ferramentas do site
+
+Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md` e `docs/20-calculadora-de-dinheiro.md`.

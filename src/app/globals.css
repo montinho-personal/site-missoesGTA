@@ -128,7 +128,7 @@
     background: transparent; color: var(--color-fg-muted); cursor: pointer; text-decoration: none;
   }
   .chip:hover { border-color: var(--color-cyan); color: var(--color-fg); }
-  .chip[aria-pressed="true"], .chip[aria-current="page"] { background: var(--color-fg); color: var(--color-ink-950); border-color: var(--color-fg); font-weight: 600; }
+  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip[aria-current="page"] { background: var(--color-fg); color: var(--color-ink-950); border-color: var(--color-fg); font-weight: 600; }
 
   .badge {
     display: inline-flex; align-items: center; gap: 0.35rem;

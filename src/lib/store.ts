@@ -53,3 +53,29 @@ export const capitulo = {
   get: () => read<number>("gs:capitulo", 0),
   set(n: number) { write("gs:capitulo", n); emit("gs:capitulo"); },
 };
+
+/** Fichas que o jogador marcou como feitas (calculadora de dinheiro). Cofre marcado como aberto no buscador também conta: os ids são os mesmos. */
+export const feitos = {
+  all: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0])])],
+  toggle(id: string) {
+    const cur = read<string[]>("gs:feitos", []);
+    const next = cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id];
+    write("gs:feitos", next); emit("gs:feitos");
+    return next.includes(id);
+  },
+};
+
+/** O que o jogador digitou na calculadora de dinheiro. Fica só neste aparelho; nada disso vai para servidor nem para a medição. */
+export interface MetaSalva { id: string; nome: string; valor: number; situacao: "ativa" | "concluida" | "arquivada" }
+export interface MovimentoSalvo { id: string; tipo: "receita" | "despesa"; valor: number; categoria: string; minutos?: number; quando: string }
+export interface EstadoDinheiro {
+  saldo: string; meta: string; nomeDaMeta: string; metaId: string | null; ganho: string; minutos: string;
+  conservador: string; otimista: string; plano: { id: string; minutos: number | null }[]; movs: MovimentoSalvo[]; metas: MetaSalva[];
+}
+export const DINHEIRO_VAZIO: EstadoDinheiro = { saldo: "", meta: "", nomeDaMeta: "", metaId: null, ganho: "", minutos: "", conservador: "", otimista: "", plano: [], movs: [], metas: [] };
+export const dinheiro = {
+  ler: (raw: string | null): EstadoDinheiro => { try { return { ...DINHEIRO_VAZIO, ...(raw ? (JSON.parse(raw) as Partial<EstadoDinheiro>) : {}) }; } catch { return DINHEIRO_VAZIO; } },
+  get: (): EstadoDinheiro => { try { return dinheiro.ler(localStorage.getItem("gs:dinheiro")); } catch { return DINHEIRO_VAZIO; } },
+  set(patch: Partial<EstadoDinheiro>) { write("gs:dinheiro", { ...dinheiro.get(), ...patch }); emit("gs:dinheiro"); },
+  limpar() { try { localStorage.removeItem("gs:dinheiro"); } catch {} emit("gs:dinheiro"); },
+};

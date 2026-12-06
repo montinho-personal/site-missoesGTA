@@ -18,6 +18,7 @@ export async function GET() {
     `- [Guia de GTA 6](${abs("/gta-6/")}): ponto de partida, fatos básicos e categorias`,
     `- [Todos os segredos](${abs("/gta-6/segredos/")}): lista completa`,
     `- [Códigos e senhas de cofres](${abs("/gta-6/codigos-de-cofres/")}): buscador dos códigos de cofres, portas e garagens, cada um com o selo da ficha de origem`,
+    `- [Calculadora de dinheiro](${abs("/gta-6/calculadora-de-dinheiro/")}): quanto falta para uma meta, tempo de jogo e sessões, com os valores das fichas verificadas (maior valor relatado, não garantido)`,
     `- [Ferramentas](${abs("/gta-6/ferramentas/")}): central de ferramentas`,
     `- [Como verificamos](${abs("/metodologia/")}): critérios de cada status`,
     `- [Radar](${abs("/radar/")}): histórico de atualizações`, "",

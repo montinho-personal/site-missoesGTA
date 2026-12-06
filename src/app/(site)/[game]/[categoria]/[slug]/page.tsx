@@ -21,6 +21,7 @@ import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, s
 import { abs, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { CodigosDaFicha, ConviteFerramenta } from "@/components/ferramentas/ui";
+import { MiniCalculadora } from "@/components/ferramentas/dinheiro-client";
 import { falaDeCofre, montarLocais, regioesComPagina, semSecaoDeCodigos } from "@/lib/cofres";
 import { ferramenta } from "@/lib/ferramentas";
 
@@ -69,6 +70,7 @@ export default async function EntryPage({ params }: Props) {
   const codigos = (cofres.find((l) => l.id === entry.id)?.itens ?? []).filter((i) => i.codigo);
   const regiaoDosCofres = entry.region_slug && entry.region_name ? { slug: entry.region_slug, nome: entry.region_name, temPagina: regioesComPagina(cofres).some((r) => r.slug === entry.region_slug) } : null;
   const convidaCofres = codigos.length === 0 && falaDeCofre(entry);
+  const guiaDeDinheiro = isGuideKind(entry) && (entry.category_slug === "dinheiro" || entry.tags.some((t) => t === "dinheiro" || t === "tema:dinheiro"));
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
@@ -191,7 +193,12 @@ export default async function EntryPage({ params }: Props) {
               </section>
             )}
 
-            {convidaCofres && <ConviteFerramenta f={ferramenta("cofres")} game={game} placement="ficha_apos_passos" context={entry.id} />}
+            {/* Um convite de ferramenta por ficha. Guia de dinheiro e ficha com valor levam a calculadora compacta; quem fala de cofre sem código leva o buscador. */}
+            {entry.verification_status === "desmentido" ? null
+              : guiaDeDinheiro ? <MiniCalculadora game={game} placement="guia_dinheiro" context={entry.id} />
+              : convidaCofres ? <ConviteFerramenta f={ferramenta("cofres")} game={game} placement="ficha_apos_passos" context={entry.id} />
+              : !isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0 ? <MiniCalculadora game={game} placement="ficha_recompensa" fichaId={entry.id} valor={Math.round(entry.reward_value)} />
+              : null}
 
             {/* Só nas dicas do Treino de Leonida: o link para o site do Montinho. */}
             {ehTreino(entry.tags) && <MontinhoTreino context={entry.id} />}

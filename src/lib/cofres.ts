@@ -26,7 +26,7 @@ export interface LocalDeCofre {
   id: string; url: string; titulo: string;
   regiao: string | null; regiaoNome: string | null;
   capitulo: number; progresso: string | null; personagem: string | null;
-  recompensa: string | null; onde: string | null; referencia: string | null;
+  recompensa: string | null; /** Maior valor em dinheiro citado na ficha (teto, não garantia); null quando a ficha não tem valor. */ valor: number | null; onde: string | null; referencia: string | null;
   selo: VerificationStatus; spoiler: SpoilerLevel;
   conferidoEm: string | null; versao: string | null; atualizado: string;
   tags: string[]; itens: ItemDeCofre[];
@@ -38,7 +38,7 @@ export interface LocalDeCofre {
 export interface FichaBase {
   id: string; app_ref?: string | null; kind: string; title: string; direct_answer: string; summary: string; body_md: string;
   steps: string[]; tags: string[]; chapter: number; progress_required: string | null; character_req: string | null;
-  reward: string | null; location_text: string | null; landmark: string | null;
+  reward: string | null; reward_value?: number | null; location_text: string | null; landmark: string | null;
   verification_status: VerificationStatus; spoiler_level: SpoilerLevel;
   last_verified_on: string | null; game_version: string | null; updated_at: string;
   region_slug: string | null; region_name: string | null; game_slug: string; category_slug: string; slug: string;
@@ -92,7 +92,7 @@ export function montarLocais(fichas: FichaBase[]): LocalDeCofre[] {
       id: f.id, url: `/${f.game_slug}/${f.category_slug}/${f.slug}/`, titulo: f.title,
       regiao: f.region_slug, regiaoNome: f.region_name, capitulo: Number(f.chapter) || 0, progresso: f.progress_required,
       personagem: f.character_req && f.character_req.toLowerCase() !== "n/a" ? f.character_req : null,
-      recompensa: f.reward, onde: f.location_text, referencia: f.landmark,
+      recompensa: f.reward, valor: typeof f.reward_value === "number" && f.reward_value > 0 ? Math.round(f.reward_value) : null, onde: f.location_text, referencia: f.landmark,
       selo: f.verification_status, spoiler: f.spoiler_level, conferidoEm: f.last_verified_on, versao: f.game_version, atualizado: f.updated_at,
       tags: f.tags, itens, appRef: f.app_ref ?? null,
     });

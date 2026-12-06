@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props) {
   const g = (await getGames()).find((x) => x.slug === game);
   if (!g) return {};
   return pageMeta({
-    title: `Ferramentas de ${g.short_name}: códigos de cofres e mais`,
-    description: `As ferramentas do arquivo para usar com o controle na mão: buscador de códigos de cofres do ${g.short_name}, segredos por região e a lista do que dá para perder.`,
+    title: `Ferramentas de ${g.short_name}: códigos de cofres, calculadora de dinheiro e mais`,
+    description: `As ferramentas do arquivo para usar com o controle na mão: buscador de códigos de cofres do ${g.short_name}, calculadora de dinheiro, segredos por região e a lista do que dá para perder.`,
     path: `/${g.slug}/ferramentas/`,
   });
 }

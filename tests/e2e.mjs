@@ -393,6 +393,72 @@ if (PW) {
   await ctx.close();
 }
 
+// Calculadora de dinheiro (Missão 02): conta, integrações e privacidade da medição
+{
+  const C = "/gta-6/calculadora-de-dinheiro/";
+  ok(`200 ${C}`, (await status(C)) === 200);
+  const ch = await (await fetch(BASE + C)).text();
+  ok("calculadora: um único H1 e canonical próprio", (ch.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/calculadora-de-dinheiro\/"/.test(ch));
+  ok("calculadora: dados estruturados (WebApplication, FAQ, trilha)", ["WebApplication", "FAQPage", "BreadcrumbList"].every((t) => ch.includes(`"@type":"${t}"`)));
+  ok("calculadora: atividades saem no HTML do servidor", (ch.match(/data-atividade=/g) || []).length > 30);
+  ok("calculadora: diz que é guia não oficial e que o valor não é garantido", ch.includes("sem ligação com a Rockstar Games") && ch.includes("não um valor garantido"));
+  ok("calculadora no sitemap e no llms.txt", (await (await fetch(BASE + "/sitemap.xml")).text()).includes(C) && (await (await fetch(BASE + "/llms.txt")).text()).includes(C));
+  ok("central de ferramentas lista a calculadora", (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes(C));
+  ok("categoria Dinheiro traz a calculadora compacta", (await (await fetch(BASE + "/gta-6/dinheiro/")).text()).includes("data-mini-dinheiro"));
+  ok("guia de dinheiro traz a calculadora compacta", (await (await fetch(BASE + "/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/")).text()).includes("data-mini-dinheiro"));
+  ok("buscador de cofres liga para a calculadora", (await (await fetch(BASE + "/gta-6/codigos-de-cofres/")).text()).includes("calculadora-de-dinheiro/?somar="));
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(BASE + C, { waitUntil: "networkidle" });
+  const painel = page.locator("#painel-meta");
+  await painel.getByLabel("Quanto tem no bolso?").fill("15.000");
+  await painel.getByLabel("Qual é a meta do corre?").fill("100.000");
+  await painel.getByLabel("Quanto costuma tirar por hora?").fill("25.000");
+  await painel.getByRole("button", { name: "1 h", exact: true }).click();
+  await page.waitForTimeout(200);
+  const txt = await painel.innerText();
+  ok("cenário 1 na tela: faltam US$ 85.000, 15%, 3 h 24 min, 4 sessões", /Faltam\s+US\$ 85\.000/.test(txt) && txt.includes("15%") && txt.includes("3 h 24 min") && /SESS[ÕO]ES\s*4/i.test(txt), txt.slice(0, 200).replace(/\n/g, " "));
+  await painel.getByLabel("Quanto costuma tirar por hora?").fill("0");
+  await page.waitForTimeout(150);
+  ok("ganho zero: sem prazo, com explicação", (await painel.getByText("não existe prazo").count()) === 1);
+  await painel.getByLabel("Quanto tem no bolso?").fill("120.000");
+  await page.waitForTimeout(150);
+  ok("saldo acima da meta: meta batida e sobra à parte", (await painel.getByText("Meta batida").count()) === 1 && (await painel.getByText("US$ 20.000").count()) >= 1 && (await painel.getByRole("progressbar").getAttribute("aria-valuenow")) === "100");
+  await painel.getByLabel("Qual é a meta do corre?").fill("abc");
+  await page.waitForTimeout(150);
+  ok("valor inválido: avisa e não mostra NaN nem Infinity", (await painel.getByText("Escreva só o número").count()) === 1 && !/NaN|Infinity/.test(await page.locator("main").innerText()));
+  await painel.getByLabel("Qual é a meta do corre?").fill("100.000"); await painel.getByLabel("Quanto tem no bolso?").fill("15.000");
+  await page.getByRole("tab", { name: "O que rende mais" }).click();
+  const primeiro = page.locator("#painel-rende [data-atividade]").first();
+  ok("recomendação: a primeira é a de maior valor e diz por quê", (await primeiro.getByText("Melhor entre as atividades verificadas").count()) === 1 && (await primeiro.getByText(/Maior valor registrado/).count()) === 1);
+  const idPrimeiro = await primeiro.getAttribute("data-atividade");
+  await primeiro.getByRole("button", { name: "Pôr no plano" }).click();
+  await primeiro.getByRole("button", { name: "Marcar como feito" }).click(); await page.waitForTimeout(200);
+  const repete = await page.locator(`#painel-rende ol [data-atividade="${idPrimeiro}"]`).count();
+  await page.getByRole("tab", { name: "Sessão de hoje" }).click();
+  const sessao = await page.locator("#painel-sessao").innerText();
+  ok("atividade única já feita sai da recomendação e da soma do plano", repete === 1 ? /Dá para repetir/.test(await page.locator(`#painel-rende ol [data-atividade="${idPrimeiro}"]`).innerText()) : /fora da soma/.test(sessao), `na lista: ${repete}`);
+  const dl = await page.evaluate(() => JSON.stringify(window.dataLayer || []));
+  ok("medição: eventos da calculadora, sem nenhum valor digitado", ["tool_view", "money_calculator_started", "money_session_planned"].every((e) => dl.includes(e)) && !/15\.?000|100\.?000|120\.?000|25\.?000/.test(dl), dl.slice(0, 160));
+  await page.reload({ waitUntil: "networkidle" });
+  ok("o que foi digitado fica guardado no aparelho", (await page.locator("#painel-meta").getByLabel("Qual é a meta do corre?").inputValue()) === "100.000");
+  await page.goto(BASE + C + "?somar=gta6-sunrise", { waitUntil: "networkidle" }); await page.waitForTimeout(300);
+  ok("link ?somar= põe a recompensa no plano e limpa o endereço", (await page.locator("#painel-sessao:visible").count()) === 1 && !page.url().includes("somar"));
+  ok("sem rolagem lateral na calculadora (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade da calculadora (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  // Ficha com valor: "quanto isso me aproxima da meta?" usa o mesmo estado
+  const fichaUrl = await page.evaluate(() => document.querySelector("#painel-rende [data-atividade] a")?.getAttribute("href"));
+  await page.goto(BASE + fichaUrl, { waitUntil: "networkidle" });
+  const mini = page.locator("[data-mini-dinheiro]");
+  ok("ficha com valor: calculadora compacta com a meta já preenchida", (await mini.count()) === 1 && (await mini.getByLabel("Qual é a meta do corre?").inputValue()) === "100.000" && /Faltam/.test(await mini.innerText()), fichaUrl ?? "");
+  await ctx.close();
+}
+
 await browser.close();
 // Falha de rede para recursos de fora (miniaturas do YouTube) depende do ambiente de teste, não do site.
 const relevant = [...new Set(errors)].filter((e) => !/favicon/.test(e) && !/net::ERR_(TUNNEL_CONNECTION_FAILED|NAME_NOT_RESOLVED|PROXY_CONNECTION_FAILED)/.test(e));

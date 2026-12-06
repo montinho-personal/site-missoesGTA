@@ -8,7 +8,11 @@ export type TrackEvent =
   // Ferramentas (docs/19): "tool_*" vale para qualquer ferramenta; "safe_*" é do buscador de códigos de cofres.
   | "tool_view" | "article_tool_cta_clicked"
   | "safe_search" | "safe_search_no_results" | "safe_filter_used" | "safe_result_opened" | "safe_code_copied"
-  | "safe_marked_completed" | "safe_related_clicked" | "safe_report_clicked";
+  | "safe_marked_completed" | "safe_related_clicked" | "safe_report_clicked"
+  // Calculadora de dinheiro (docs/20). NUNCA mande valor digitado, nome de meta nem texto livre: só o modo, o lugar e faixas.
+  | "money_calculator_started" | "money_calculation_completed" | "money_goal_created" | "money_goal_updated" | "money_goal_completed"
+  | "money_session_planned" | "money_session_registered" | "money_activity_compared" | "money_scenario_compared"
+  | "money_recommendation_clicked" | "money_safe_integration_clicked" | "money_history_viewed";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

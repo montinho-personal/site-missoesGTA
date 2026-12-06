@@ -46,6 +46,15 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Travou num cofre?", texto: "Procure o código pelo lugar, pela região ou pela descrição. Sem ler textão.", botao: "Abrir o buscador de códigos" },
   },
   {
+    id: "dinheiro", nome: "Calculadora de dinheiro", finalidade: "dinheiro",
+    descricao: "Diga quanto tem no bolso e quanto quer juntar. A calculadora mostra quanto falta, quantas sessões de jogo e o que rende mais entre as atividades verificadas.",
+    rota: "/calculadora-de-dinheiro/", icone: "cash", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["calculadora de dinheiro gta 6", "gta 6 money calculator", "gta 6 money planner", "quanto falta para comprar gta 6"],
+    entidades: { tags: ["dinheiro", "money", "cofre", "safe"], categorias: ["dinheiro"] },
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem "no bolso" na Carreira e a lista por valor; calculadora lá é proposta à espera do ok (docs/20)
+    convite: { titulo: "Quanto falta para a sua meta?", texto: "Diga o que tem no bolso e o que quer juntar. A conta sai na hora.", botao: "Abrir a calculadora de dinheiro" },
+  },
+  {
     id: "mapa", nome: "Segredos por região", finalidade: "segredos",
     descricao: "Escolha a região onde você está e veja tudo o que já foi achado ali.",
     rota: "/mapa/", icone: "compass", status: "disponivel", tipo: "pagina",
@@ -86,4 +95,6 @@ export const ferramentasDaCategoria = (categoriaSlug: string) =>
 /** O que o site diz do aplicativo dentro das ferramentas. Só o que o app já entrega (docs/13 e docs/19). */
 export const convitesDoApp = {
   cofres: { key: "ferramenta_cofres", eyebrow: "Aplicativo", headline: "Seu próximo corre começa aqui. Leve os segredos de Leonida no bolso.", body: "No aplicativo, todos os códigos ficam numa tela só, cada lugar tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você joga.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): "no bolso" na Carreira e a lista ordenada por valor.
+  dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Planejou o corre? Leve o mapa do dinheiro no bolso.", body: "No aplicativo, você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso. A lista ordena os segredos do que paga mais para o que paga menos, cada um com pino no mapa.", button_label: "Conhecer o aplicativo", active: true },
 };

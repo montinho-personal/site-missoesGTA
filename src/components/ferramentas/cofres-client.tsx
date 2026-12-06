@@ -121,6 +121,7 @@ const Cartao = memo(function Cartao({ l, game, origem, aoAbrirFicha, appBase }: 
       <p className="mt-3.5 flex flex-wrap gap-x-5 gap-y-1 text-[0.95rem]">
         <Link href={`${l.url}#codigos`} className="link inline-flex items-center gap-1.5 py-1.5" onClick={onAbrirFicha}>Como chegar, passo a passo e fontes<Icon name="arrow" size={15} /></Link>
         <Link href={`/enviar-descoberta/?tipo=correcao&assunto=codigo&ref=${l.id}`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" onClick={() => track("safe_report_clicked", { tool: TOOL, entry_id: l.id, placement: origem })}>Não funcionou? Avise a gente</Link>
+        {l.valor && <Link href={`/${game}/calculadora-de-dinheiro/?somar=${encodeURIComponent(l.id)}`} className="link inline-flex items-center gap-1.5 py-1.5" title="Quer saber quanto essa recompensa aproxima você da sua meta? Calcule aqui." onClick={() => track("money_safe_integration_clicked", { tool: "dinheiro", placement: origem, entry_id: l.id })}><Icon name="cash" size={15} />Somar à minha meta</Link>}
         {l.appRef && <a href={`${appBase}/app/s/${encodeURIComponent(l.appRef)}?utm_source=site&utm_medium=ferramenta&utm_campaign=codigos_de_cofres`} rel="noopener" className="py-1.5 text-violet underline underline-offset-4 hover:text-fg" onClick={() => track("cta_click", { cta_key: "ferramenta_cofres_link_direto", placement: origem, context: l.id })}>Abrir no aplicativo</a>}
       </p>
     </article>

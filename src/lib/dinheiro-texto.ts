@@ -1,0 +1,19 @@
+// Os textos da calculadora de dinheiro que dependem dos dados. Nenhum número é escrito à mão.
+import { fmtDinheiro } from "./dinheiro";
+import type { Atividade } from "./dinheiro-atividades";
+
+export function resumoDasAtividades(ats: Atividade[]) {
+  return { total: ats.length, repetiveis: ats.filter((a) => a.repetivel === true).length, maior: ats[0] ?? null, comCodigo: ats.filter((a) => a.temCodigo).length };
+}
+
+export function faqDoDinheiro(ats: Atividade[]) {
+  const r = resumoDasAtividades(ats);
+  return [
+    { q: "Como a calculadora de dinheiro do GTA 6 faz a conta?", a: "O que falta é a meta menos o que você tem. O tempo é o que falta dividido pelo que você tira por hora. As sessões são o que falta dividido pelo que uma sessão rende, arredondado para cima. Você informa os números; o site só faz a conta." },
+    { q: "De onde vêm os valores das atividades?", a: `Das fichas do arquivo. Hoje ${r.total} fichas têm valor em dinheiro registrado, cada uma com fonte e selo de verificação. O número é o maior valor relatado, não um valor garantido.` },
+    { q: "A calculadora mostra dinheiro por hora de cada atividade?", a: "Não. Nenhuma fonte confiável publica o tempo de cada atividade, e o site não inventa. Você diz quanto tempo leva, ou anota seus corres na aba Controle, e a conta usa o seu ritmo de verdade." },
+    ...(r.maior ? [{ q: "O que dá mais dinheiro entre as atividades verificadas?", a: `Pelo maior valor registrado, é "${r.maior.titulo}", com até ${fmtDinheiro(r.maior.valor)}. A aba "O que rende mais" filtra pelo seu capítulo e tira o que você já fez.` }] : []),
+    { q: "Preciso criar conta?", a: "Não. O que você digita fica guardado só no seu aparelho e não é enviado para o site." },
+    { q: "Serve para o modo online?", a: "Não. O jogo saiu só com o modo história, e é para ele que a calculadora foi feita." },
+  ];
+}
