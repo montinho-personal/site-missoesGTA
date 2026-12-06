@@ -26,3 +26,18 @@ export function faqDosCofres(locais: LocalDeCofre[]): { q: string; a: string }[]
     { q: "Preciso instalar alguma coisa ou pagar para ver os códigos?", a: "Não. Os códigos ficam abertos nesta página, sem cadastro. O aplicativo é pago e serve para outra coisa: levar o arquivo inteiro no celular, com o pino de cada lugar no mapa, enquanto você joga." },
   ];
 }
+
+/** Números para as seções de leitura do buscador: tudo contado das fichas. */
+export function panoramaDosCofres(locais: LocalDeCofre[]) {
+  const itens = locais.flatMap((l) => l.itens.map((i) => ({ ...i, local: l })));
+  const porTipo = (["cofre", "porta", "garagem", "computador", "outro"] as const).map((tipo) => ({ tipo, total: itens.filter((i) => i.tipo === tipo).length, comCodigo: itens.filter((i) => i.tipo === tipo && i.codigo).length })).filter((t) => t.total > 0);
+  const caps = [...new Set(locais.map((l) => l.capitulo))].sort((a, b) => a - b);
+  return {
+    porTipo,
+    porCapitulo: caps.map((capitulo) => ({ capitulo, lugares: locais.filter((l) => l.capitulo === capitulo).length })),
+    maisPagam: locais.filter((l) => l.valor).sort((a, b) => (b.valor ?? 0) - (a.valor ?? 0)).slice(0, 8),
+    // só lugares sem spoiler: a frase vem dos passos da ficha e apareceria sem a cobertura
+    semCodigo: itens.filter((i) => !i.codigo && i.local.spoiler === "nenhum").slice(0, 12),
+    comSpoiler: locais.filter((l) => l.spoiler !== "nenhum").length,
+  };
+}

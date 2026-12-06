@@ -17,3 +17,13 @@ export function faqDoDinheiro(ats: Atividade[]) {
     { q: "Serve para o modo online?", a: "Não. O jogo saiu só com o modo história, e é para ele que a calculadora foi feita." },
   ];
 }
+
+/** Números para as seções de leitura da página: tudo contado das fichas, nada digitado. */
+export function panoramaDoDinheiro(ats: Atividade[]) {
+  const soma = (l: Atividade[]) => l.reduce((s, a) => s + a.valor, 0);
+  const grupos = <K,>(chave: (a: Atividade) => K) => { const m = new Map<K, Atividade[]>(); for (const a of ats) m.set(chave(a), [...(m.get(chave(a)) ?? []), a]); return m; };
+  const porRegiao = [...grupos((a) => a.regiao)].filter(([slug]) => slug).map(([slug, l]) => ({ slug: slug!, nome: l[0].regiaoNome ?? slug!, lugares: l.length, teto: soma(l), maior: l[0] })).sort((a, b) => b.teto - a.teto);
+  const porCapitulo = [...grupos((a) => a.capitulo)].map(([capitulo, l]) => ({ capitulo, lugares: l.length, teto: soma(l) })).sort((a, b) => a.capitulo - b.capitulo);
+  return { total: ats.length, teto: soma(ats), top: ats.slice(0, 10), porRegiao, porCapitulo,
+    repetiveis: ats.filter((a) => a.repetivel === true), unicas: ats.filter((a) => a.repetivel === false).length, semInformacao: ats.filter((a) => a.repetivel === null).length };
+}

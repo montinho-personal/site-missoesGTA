@@ -12,7 +12,9 @@ import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { abs } from "@/lib/site";
 import { formatDate } from "@/lib/labels";
 import { regioesComPagina } from "@/lib/cofres";
-import { EXEMPLOS_DE_BUSCA, faqDosCofres, plural, resumoDosCofres } from "@/lib/cofres-texto";
+import { EXEMPLOS_DE_BUSCA, faqDosCofres, panoramaDosCofres, plural, resumoDosCofres } from "@/lib/cofres-texto";
+import { tipoLabel } from "@/lib/cofres";
+import { fmtDinheiro } from "@/lib/dinheiro";
 import { convitesDoApp, ferramentas } from "@/lib/ferramentas";
 
 export const revalidate = 600;
@@ -40,6 +42,7 @@ export default async function CodigosDeCofres({ params }: Props) {
   const r = resumoDosCofres(locais);
   const regioes = regioesComPagina(locais);
   const faq = faqDosCofres(locais);
+  const pan = panoramaDosCofres(locais);
   const crumbs = [{ name: "Início", href: "/" }, { name: g.short_name, href: `/${g.slug}/` }, { name: "Ferramentas", href: `/${g.slug}/ferramentas/` }, { name: "Códigos de cofres" }];
   const outras = ferramentas.filter((f) => f.id !== "cofres" && f.status === "disponivel").slice(0, 3);
   return (
@@ -68,6 +71,49 @@ export default async function CodigosDeCofres({ params }: Props) {
           <p className="text-fg-muted mb-5 max-w-2xl">Está parado num canto do mapa? Veja só o que abre por perto.</p>
           <ul className="flex flex-wrap gap-2.5">
             {regioes.map((x) => <li key={x.slug}><Link className="chip" href={`/${g.slug}/codigos-de-cofres/regiao/${x.slug}/`}><Icon name="pin" size={15} />{x.nome}<span className="opacity-60 text-xs">{x.locais}</span></Link></li>)}
+          </ul>
+        </section>
+      )}
+
+      <section className="mt-14 max-w-3xl" aria-labelledby="h-tipos">
+        <h2 id="h-tipos" className="text-2xl sm:text-3xl font-extrabold mb-3">O que cada código abre</h2>
+        <p className="text-fg-muted">Nem toda senha do {g.short_name} é de cofre. Nas fichas do arquivo, os códigos se dividem assim:</p>
+        <ul className="mt-3 flex flex-col gap-1.5 text-fg-muted list-disc pl-5">
+          {pan.porTipo.map((t) => <li key={t.tipo}><strong className="text-fg">{tipoLabel[t.tipo]}:</strong> {plural(t.total, "registro", "registros")}{t.comCodigo < t.total ? `, ${t.comCodigo} com código e ${t.total - t.comCodigo} que ${t.total - t.comCodigo === 1 ? "abre" : "abrem"} sem código` : t.total === 1 ? ", com código" : ", todos com código"}.</li>)}
+        </ul>
+        <h3 className="mt-8 text-xl font-extrabold mb-2">Em que parte da história cada lugar abre</h3>
+        <ul className="flex flex-col gap-1.5 text-fg-muted list-disc pl-5">
+          {pan.porCapitulo.map((c) => <li key={c.capitulo}><strong className="text-fg">{c.capitulo === 0 ? "Sem capítulo exigido na ficha" : `A partir do capítulo ${c.capitulo}`}:</strong> {plural(c.lugares, "lugar", "lugares")}.</li>)}
+        </ul>
+        {pan.comSpoiler > 0 && <p className="mt-3 text-fg-muted">{plural(pan.comSpoiler, "lugar entrega", "lugares entregam")} parte da história e por isso {pan.comSpoiler === 1 ? "fica coberto" : "ficam cobertos"} enquanto a proteção contra spoilers estiver ligada.</p>}
+      </section>
+
+      {pan.maisPagam.length > 0 && (
+        <section className="mt-14" aria-labelledby="h-pagam">
+          <h2 id="h-pagam" className="text-2xl sm:text-3xl font-extrabold mb-2">Os cofres e lugares trancados que mais pagam</h2>
+          <p className="text-fg-muted mb-5 max-w-3xl">O valor é o maior relatado na ficha de cada lugar. Pode vir menos. Quer saber quanto isso aproxima você da sua meta? <Link className="link" href={`/${g.slug}/calculadora-de-dinheiro/`}>Calcule aqui</Link>.</p>
+          <div className="card overflow-x-auto">
+            <table className="w-full text-[0.95rem] min-w-[32rem]">
+              <thead><tr className="text-left text-fg-subtle"><th className="font-medium p-3">Lugar</th><th className="font-medium p-3">Região</th><th className="font-medium p-3">Valor</th><th className="font-medium p-3">Tem código?</th></tr></thead>
+              <tbody>{pan.maisPagam.map((l) => (
+                <tr key={l.id} className="border-t border-ink-600">
+                  <th scope="row" className="p-3 text-left font-semibold"><Link className="hover:text-pink" href={`${l.url}#codigos`}>{l.titulo}</Link></th>
+                  <td className="p-3 text-fg-muted">{l.regiaoNome ?? "Não informada"}</td>
+                  <td className="p-3 font-display font-black text-gold whitespace-nowrap">até {fmtDinheiro(l.valor ?? 0)}</td>
+                  <td className="p-3 text-fg-muted">{l.itens.some((i) => i.codigo) ? "Sim" : "Abre sem código"}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {pan.semCodigo.length > 0 && (
+        <section className="mt-14 max-w-3xl" aria-labelledby="h-sem">
+          <h2 id="h-sem" className="text-2xl sm:text-3xl font-extrabold mb-3">Cofres que abrem sem código</h2>
+          <p className="text-fg-muted">Nem todo cofre pede senha. Estes são os que as fichas descrevem como abertos de outro jeito, com as palavras da própria ficha:</p>
+          <ul className="mt-3 flex flex-col gap-2 list-disc pl-5">
+            {pan.semCodigo.map((i) => <li key={i.id}><Link className="link" href={i.local.url}>{i.local.titulo}</Link>: <span className="text-fg-muted">{i.abre}</span></li>)}
           </ul>
         </section>
       )}

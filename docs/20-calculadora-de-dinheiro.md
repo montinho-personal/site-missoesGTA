@@ -102,3 +102,12 @@ Só com consentimento. Eventos: `tool_view`, `money_calculator_started`, `money_
 - Histórico com data: o motor não lê relógio e as anotações não guardam o dia.
 - Sincronização entre aparelhos e com o app (o site não tem conta de leitor).
 - Calculadora dentro do app (proposta à espera do ok).
+
+## Conteúdo de leitura (acrescentado em 06/12/2026)
+
+As duas ferramentas ganharam seções de texto abaixo da parte interativa, todas montadas a partir das fichas (`panoramaDoDinheiro` em `src/lib/dinheiro-texto.ts` e `panoramaDosCofres` em `src/lib/cofres-texto.ts`). Nenhum número é digitado à mão: ficha nova ou corrigida muda o texto sozinha.
+
+- Calculadora: os dez maiores valores, dinheiro por região, por capítulo, o que dá para repetir, um exemplo de conta (com números declaradamente inventados) e um glossário.
+- Buscador de cofres: o que cada código abre (por tipo de trava), por capítulo, os lugares trancados que mais pagam e os cofres que abrem sem código (só lugares sem spoiler).
+
+Feito sem pesquisa nova: os títulos das seções não foram validados com dados de busca.
