@@ -15,6 +15,8 @@ Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos 
 
 ## As dez regras
 
+0. Antes de tudo, pesquise as intenções de busca do assunto no SerpApi (regra do Renato, em `AGENTS.md`) e escreva o conteúdo para responder a elas. Vale para ferramenta, artigo e página.
+
 1. Verifique antes se já existe. Reaproveite catálogo, peças, medição e progresso; não crie sistema paralelo.
 2. Nunca invente dado de jogo. Sem fonte, o campo fica vazio e a tela diz que não sabe. Desconhecido não é zero.
 3. Fórmula e regra moram fora dos componentes, com teste. Nada de NaN, Infinity ou número sem sentido na tela.
