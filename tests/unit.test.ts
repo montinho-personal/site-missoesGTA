@@ -154,6 +154,11 @@ describe("buscador de códigos de cofres", () => {
     expect(achar("senha do bunker")).toContain("gta6-russo");
     expect(achar("6769")).toEqual(["gta6-sunrise"]);
     expect(achar("joalheria")).toContain("gta6-richardson");
+    expect(achar("cofre da sala do tenente")[0]).toBe("gta6-cascara");
+    expect(achar("lieutenant room safe")[0]).toBe("gta6-cascara");
+    expect(achar("pelican valley outpost")[0]).toBe("gta6-caranguejo");
+    expect(achar("loja de penhores avery")[0]).toBe("gta6-avery-pawn");
+    expect(achar("avery pawn safe code")[0]).toBe("gta6-avery-pawn");
   });
   it("busca sem resultado devolve lista vazia, e busca vazia devolve tudo", () => {
     expect(buscarCofres(ms, "xyzqwk")).toEqual([]);

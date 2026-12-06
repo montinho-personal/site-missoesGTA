@@ -2472,5 +2472,104 @@
   ],
   "seo_title": "Carros dourados no GTA 6: os 15 da coleção Blinged Up",
   "seo_description": "Onde achar os 15 veículos dourados da coleção Blinged Up: Gold Rush Tempesta, Lustrous Toros, Gold Rope Infernus, Gilded Dubsta e o resto, e quais pedem o clonador."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-port-gellhorn-e-kelly",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 2,
+  "progress_required": "Capítulo 2: um dos quatro trabalhos que aparecem depois de Coffee Break",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": null,
+  "missable": null,
+  "common_mistakes": [
+   "Digitar o código que viu na internet: ele é diferente em cada jogo.",
+   "Nocautear o funcionário antes de o código aparecer.",
+   "Demorar demais na loja: a polícia chega e você leva menos itens."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-06",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-06T00:00:00Z",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 06/12/2026 a partir do radar diário, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-avery-pawn",
+  "category_id": "gta6-dinheiro",
+  "slug": "avery-pawn-cofre",
+  "title": "Avery Pawn: o código do cofre da loja de penhores de Port Gellhorn",
+  "direct_answer": "O cofre da Avery Pawn não tem código fixo: cada jogo sorteia o seu, e quem te dá é o funcionário da loja que você ameaça. Por isso não adianta copiar o número de outra pessoa. A loja fica em Port Gellhorn e o roubo é a missão opcional \"Hit Avery Pawn\", que a Lucia sugere no Capítulo 2.",
+  "location_text": "Loja de penhores Avery Pawn, em Port Gellhorn",
+  "steps": [
+   "No Capítulo 2, depois de Coffee Break, a Lucia sugere a Avery Pawn, em Port Gellhorn.",
+   "Entre, saque a arma e ameace os funcionários. Continue ameaçando até aparecer o código do cofre, e não nocauteie ninguém antes disso.",
+   "O cofre dos fundos não tem código fixo: digite o código que apareceu no seu jogo (cada jogador recebe um).",
+   "Quebre as vitrines para pegar as joias. Quando você arromba uma caixa ou uma porta, a polícia é chamada e você ganha duas estrelas.",
+   "Despiste a polícia e leve a sacola ao trailer do Dunk, em Port Gellhorn, para vender o saque."
+  ],
+  "reward": "Joias das vitrines e o que estiver no cofre (valor não informado pelas fontes)",
+  "reward_type": "dinheiro",
+  "body_md": "## Bom saber\n\n- O código muda de jogo para jogo. Os guias mostram números diferentes: a GTA Base anotou 6943 na partida dela, e a GTABoom, 4768. Use o do seu jogo.\n- Vender as joias não é obrigatório para terminar a missão, mas é o que transforma o saque em dinheiro.\n- Um comentário na GTA Base diz que terminar este roubo libera o da loja de penhores Bucks, na mesma rua. Só uma pessoa diz isso.\n- Não confunda com a [Casa de Empeño](/gta-6/dinheiro/casa-de-empeno/), a loja de penhores dos trabalhos do Yasmani, em Vice City: lá, na missão do Yasmani, o código é 1680.\n- Outro alvo da mesma leva de trabalhos é o [Kingpin Bowling](/gta-6/dinheiro/kingpin/).\n\n## Risco\n\nMédio: arrombar dá duas estrelas de procurado.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTA Base: Hit Avery Pawn",
+    "url": "https://www.gtabase.com/pt/gta-6/estranhos/bater-em-avery-pawn",
+    "tipo": "imprensa",
+    "data": "2026-12-06",
+    "nota": "Lido na íntegra em 06/12/2026."
+   },
+   {
+    "nome": "SoloJugadores: assalto à casa de penhores",
+    "url": "https://www.solojugadores.com/pt/gta-vi-assalto-casa-de-empeno-avery-pawn-cofre/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Visto pelo resumo da busca."
+   },
+   {
+    "nome": "Rackoon: código do cofre da Avery Pawn",
+    "url": "https://rackoon.com.br/blog/gta-6-codigo-cofre-casa-de-penhores",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Visto pelo resumo da busca: diz que o código é aleatório e sai do funcionário."
+   },
+   {
+    "nome": "GTABoom: códigos de cofres, portas e garagens",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Visto pelo resumo da busca: anotou 4768 na partida deles."
+   }
+  ],
+  "tags": [
+   "avery pawn",
+   "loja de penhores",
+   "penhores",
+   "pawn",
+   "hit avery pawn",
+   "cofre",
+   "codigo aleatorio",
+   "port gellhorn",
+   "dunk",
+   "capitulo 2"
+  ],
+  "seo_title": "Código do cofre da Avery Pawn no GTA 6: como pegar o seu",
+  "seo_description": "O cofre da loja de penhores Avery Pawn, em Port Gellhorn, não tem código fixo. Veja como fazer o funcionário te dar o código e onde vender as joias."
  }
 ]

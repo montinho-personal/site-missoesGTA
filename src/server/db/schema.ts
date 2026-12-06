@@ -873,4 +873,10 @@ Uma fonte escrita e o vídeo mostram o mesmo código: **092319**. Nenhuma fonte 
 
 Nenhum: a casa está vazia.$c$ where id = 'gta6-spiderweb-coquette' and body_md not like '## Códigos%';`,
   },
+  {
+    // Ficha nova do radar: a loja de penhores Avery Pawn (Port Gellhorn), cujo cofre tem código diferente em cada jogo.
+    // Só faz o seed rodar; o seed nunca sobrescreve o que já está no banco.
+    id: "048_ficha_avery_pawn",
+    sql: `select 1;`,
+  },
 ];

@@ -143,6 +143,9 @@ const SINONIMOS = [
   ["charuto", "charutos", "cigar"],
   ["ilha", "island", "key"],
   ["caranguejo", "crab", "siri"],
+  ["posto", "outpost"],
+  // "Sala do tenente" é como os guias chamam o cômodo do cofre do La Cascara Motel; a ficha do app ainda não usa a palavra.
+  ["tenente", "lieutenant", "cascara"],
   ["motoqueiro", "motoqueiros", "motoclube", "biker", "bikers"],
   ["policia", "delegacia", "police", "prisao", "presidio", "cadeia"],
   ["teclado", "keypad", "painel"],
