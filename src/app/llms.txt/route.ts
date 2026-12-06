@@ -20,6 +20,7 @@ export async function GET() {
     `- [Códigos e senhas de cofres](${abs("/gta-6/codigos-de-cofres/")}): buscador dos códigos de cofres, portas e garagens, cada um com o selo da ficha de origem`,
     `- [Calculadora de dinheiro](${abs("/gta-6/calculadora-de-dinheiro/")}): quanto falta para uma meta, tempo de jogo e sessões, com os valores das fichas verificadas (maior valor relatado, não garantido)`,
     `- [Localizador de carros raros](${abs("/gta-6/carros-raros/")}): veículos raros catalogados pela equipe, com lugar, requisito, valores relatados de registro e venda e selo da ficha de origem. A raridade é classificação editorial do site, não do jogo`,
+    `- [Calculadora de venda de carros](${abs("/gta-6/calculadora-de-venda-de-carros/")}): simula o lucro da venda de um veículo com os valores relatados nas fichas ou digitados pelo jogador, compara consertar com vender direto e lista os compradores citados nas fichas. Os valores são estimativas relatadas, não preços garantidos; o que nenhuma fonte confirma aparece como desconhecido`,
     `- [Ferramentas](${abs("/gta-6/ferramentas/")}): central de ferramentas`,
     `- [Como verificamos](${abs("/metodologia/")}): critérios de cada status`,
     `- [Radar](${abs("/radar/")}): histórico de atualizações`, "",

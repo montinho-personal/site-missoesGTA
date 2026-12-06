@@ -84,4 +84,12 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("pfister-growler-rosa", "gta6-growler-vanessa", "Pfister Growler rosa da Vanessa", "Pfister", "carro", { unico: true, cores: ["rosa"], versaoDe: "Pfister Growler", marcas: ["laço rosa na porta da garagem"], lembra: "um Porsche (a Pfister é a marca do jogo inspirada na Porsche)" }),
   v("spiderweb-coquette", "gta6-spiderweb-coquette", "Spiderweb Coquette", null, "carro", { venda: um(11200, { umaFonte: true }), registro: um(8750, { umaFonte: true }) }),
   v("declasse-impaler-80", "gta6-bad-driver-felipe", "Declasse Impaler '80", "Declasse", "carro", { unico: true }),
+  // Veículos que vêm dentro de fichas de esconderijo (Missão 04): entram pelo valor de venda ou de registro que a ficha traz.
+  v("vapid-cultivator-sandking", "gta6-weed-big-pine", "Vapid Cultivator Sandking", "Vapid", "carro", { estilo: "picape", alarme: false, registro: um(6300, { umaFonte: true }), venda: um(16170, { umaFonte: true }) }),
+  v("canis-black-moth-kamacho", "gta6-watson-mansao", "Canis Black Moth Kamacho", "Canis", "carro", { estilo: "picape", registro: um(6700, { umaFonte: true }), venda: um(16315, { para: "Moses", umaFonte: true }) }),
+  v("dundreary-cherry-bomb-chino", "gta6-saber", "Dundreary Cherry Bomb Chino", "Dundreary", "carro", { venda: um(11700, { umaFonte: true }) }),
+  v("benefactor-nightlight-schafter", "gta6-casa-guardia", "Benefactor Nightlight Schafter", "Benefactor", "carro", { registro: um(3650), venda: um(8500) }),
+  v("firebug-dominator", "gta6-cascara", "Firebug Dominator", null, "carro", { registro: um(2950, { umaFonte: true }), venda: um(6950, { umaFonte: true }) }),
+  v("vapid-truth-justice-caracara", "gta6-june-warehouse", "Vapid Truth & Justice Caracara", "Vapid", "carro", { estilo: "picape", alarme: false, rastreador: "nao", venda: um(5900, { para: "Moses", umaFonte: true }) }),
+  v("classique-emancipator-stallion", "gta6-tunel-prisao", "Classique Emancipator Stallion", "Classique", "carro", { marcas: ["nitro"], registro: um(10650, { umaFonte: true }), venda: um(2900, { umaFonte: true }) }),
 ];

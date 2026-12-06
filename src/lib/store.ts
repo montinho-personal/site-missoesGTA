@@ -93,3 +93,28 @@ export const garagem = {
     return cur[id] ?? null;
   },
 };
+
+/** Calculadora de venda de carros: a simulação em andamento e os negócios do jogador. Só neste aparelho; nada vai para servidor nem para a medição. */
+export type ChaveDeCustoSalva = "aquisicao" | "reparo" | "registro" | "modificacoes" | "outras";
+export interface EstadoVenda {
+  carro: string | null; venda: string; vendaEditada: boolean; semCustos: boolean; minutos: string;
+  custos: Record<ChaveDeCustoSalva, { valor: string; jaPago: boolean }>;
+  vendaAtual: string; vendaReparado: string; custoReparo: string; minutosReparo: string;
+}
+export const VENDA_VAZIA: EstadoVenda = {
+  carro: null, venda: "", vendaEditada: false, semCustos: false, minutos: "",
+  custos: { aquisicao: { valor: "", jaPago: true }, reparo: { valor: "", jaPago: false }, registro: { valor: "", jaPago: false }, modificacoes: { valor: "", jaPago: false }, outras: { valor: "", jaPago: false } },
+  vendaAtual: "", vendaReparado: "", custoReparo: "", minutosReparo: "",
+};
+export const venda = {
+  ler: (raw: string | null): EstadoVenda => { try { const p = raw ? (JSON.parse(raw) as Partial<EstadoVenda>) : {}; return { ...VENDA_VAZIA, ...p, custos: { ...VENDA_VAZIA.custos, ...(p.custos ?? {}) } }; } catch { return VENDA_VAZIA; } },
+  get: (): EstadoVenda => { try { return venda.ler(localStorage.getItem("gs:venda")); } catch { return VENDA_VAZIA; } },
+  set(patch: Partial<EstadoVenda>) { write("gs:venda", { ...venda.get(), ...patch }); emit("gs:venda"); },
+  limpar() { try { localStorage.removeItem("gs:venda"); } catch {} emit("gs:venda"); },
+};
+export interface NegocioSalvo { id: string; veiculoId: string | null; nome: string; venda: number; custosFuturos: number; custosJaPagos: number; minutos: number | null; situacao: "planejada" | "iniciada" | "concluida" | "cancelada"; recebido: number | null }
+export const negocios = {
+  ler: (raw: string | null): NegocioSalvo[] => { try { const p = raw ? JSON.parse(raw) : []; return Array.isArray(p) ? (p as NegocioSalvo[]) : []; } catch { return []; } },
+  all: (): NegocioSalvo[] => { try { return negocios.ler(localStorage.getItem("gs:negocios")); } catch { return []; } },
+  salvar(lista: NegocioSalvo[]) { write("gs:negocios", lista.slice(0, 100)); emit("gs:negocios"); },
+};

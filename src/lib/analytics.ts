@@ -16,7 +16,12 @@ export type TrackEvent =
   // Radar de carros raros (docs/21). O texto da busca passa por limparTermo; nada de texto livre além disso.
   | "vehicle_search" | "vehicle_search_no_results" | "vehicle_filter_used" | "vehicle_card_clicked" | "vehicle_added_to_wishlist" | "vehicle_marked_found"
   | "vehicle_collection_viewed" | "vehicle_identification_started" | "vehicle_identification_completed" | "vehicle_hunt_started" | "vehicle_goal_created"
-  | "vehicle_report_clicked" | "vehicle_related_clicked";
+  | "vehicle_report_clicked" | "vehicle_related_clicked"
+  // Calculadora de venda de carros (docs/22). Nenhum valor digitado sai do aparelho: só modo, lugar e id de veículo.
+  | "vehicle_sale_calculator_started" | "vehicle_sale_calculation_completed" | "vehicle_sale_vehicle_selected" | "vehicle_sale_manual_values_used"
+  | "vehicle_repair_simulation_completed" | "vehicle_sale_comparison_completed" | "vehicle_sale_ranking_viewed" | "vehicle_sale_location_viewed"
+  | "vehicle_sale_compatibility_checked" | "vehicle_sell_or_keep_compared" | "vehicle_sale_goal_linked" | "vehicle_sale_simulation_saved"
+  | "vehicle_transaction_registered" | "vehicle_sale_report_submitted" | "vehicle_locator_clicked" | "money_calculator_clicked";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

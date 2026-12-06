@@ -85,9 +85,10 @@ export function VeiculosDaFicha({ veiculos, game, somavel }: { veiculos: Veiculo
             <p className="mt-2"><span className={`badge tone-${r.tom}`}>{r.nome}</span> <span className="text-sm text-fg-subtle">{r.porque} Classificação do site, não do jogo.</span></p>
             <div className="mt-3"><DadosDoVeiculo v={v} /></div>
             <div className="mt-3.5 no-print"><BotoesDaColecao id={v.id} nome={v.nome} origem="ficha" /></div>
-            {(meta || (somavel && v.venda)) && (
+            {(meta || v.venda) && (
               <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[0.95rem] no-print">
                 {meta && <TrackLink href={meta} className="link inline-flex items-center gap-1.5 py-1" event="vehicle_goal_created" params={{ tool: "veiculos", vehicle_id: v.id, placement: "ficha", kind: "registro" }}><Icon name="cash" size={15} />Quanto falta para registrar?</TrackLink>}
+                {v.venda && <TrackLink href={`/${game}/calculadora-de-venda-de-carros/?carro=${encodeURIComponent(v.id)}`} className="link inline-flex items-center gap-1.5 py-1" event="article_tool_cta_clicked" params={{ tool: "venda", placement: "ficha_veiculo", context: v.id }}><Icon name="cash" size={15} />Quanto sobra se eu vender?</TrackLink>}
                 {somavel && v.venda && <TrackLink href={`/${game}/calculadora-de-dinheiro/?somar=${encodeURIComponent(v.ficha)}`} className="link inline-flex items-center gap-1.5 py-1" event="vehicle_goal_created" params={{ tool: "veiculos", vehicle_id: v.id, placement: "ficha", kind: "venda" }}><Icon name="cash" size={15} />Simular a venda na minha meta</TrackLink>}
               </p>
             )}

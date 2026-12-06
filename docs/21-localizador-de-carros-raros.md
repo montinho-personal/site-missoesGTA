@@ -11,7 +11,7 @@ Endereço: `/gta-6/carros-raros/`. Nome para o Google: "Localizador de carros ra
 | Minha coleção | Quero encontrar, encontrado, guardado, vendido, perdido. Marcado à mão, só no aparelho |
 
 ## De onde vêm os dados
-- `src/lib/veiculos-catalogo.ts`: 49 veículos tirados de 46 fichas publicadas. Cada um aponta para a ficha de origem.
+- `src/lib/veiculos-catalogo.ts`: 56 veículos tirados de 52 fichas publicadas (eram 49 de 46 até a Missão 04). Cada um aponta para a ficha de origem.
 - Lugar, região, capítulo, requisito, horário, selo e spoiler vêm da ficha na hora (não são copiados).
 - Um teste (`tests/veiculos.test.ts`) confere que nome, fabricante, estilo, cor, "único" e valores estão no texto da ficha. Dado sem fonte quebra o teste.
 - O que a ficha não diz fica como "a ficha não diz". Desconhecido nunca vira "não" nem zero.
@@ -34,7 +34,7 @@ Regra fixa em `raridadeDe`: **Exclusivo** (a ficha diz que é único), **Versão
 ## Onde o radar aparece
 | Lugar | O que entrou | Por quê |
 |---|---|---|
-| Fichas com veículo catalogado (46) | Quadro do veículo | É a página do veículo |
+| Fichas com veículo catalogado (52) | Quadro do veículo | É a página do veículo |
 | Fichas de veículo sem registro e guia "Como guardar carros roubados" | Convite com busca | Mesmo assunto |
 | Categoria Veículos | Convite com busca | Porta de entrada do tema |
 | Regiões do mapa com 3+ veículos | Atalho "Carros raros em …" | Quem está na região |
@@ -44,7 +44,7 @@ Regra fixa em `raridadeDe`: **Exclusivo** (a ficha diz que é único), **Versão
 | Radar → cofres | Links de cofres por região | Aproveitar a viagem |
 
 ## Aplicativo
-Conferido com a sessão do app em 06/12/2026: o app filtra lista e mapa por "veículo" e marca como feito. Não tem coleção, busca por aparência nem campos de veículo. Link direto já filtrado só existe na lista. O convite do site só promete o que existe. A proposta "Carros e veículos" no app está **à espera do ok do Montinho**.
+Conferido com a sessão do app em 06/12/2026: o app filtra lista e mapa por "veículo" e marca como feito. Não tem coleção, busca por aparência nem campos de veículo. Link direto já filtrado só existe na lista. O convite do site só promete o que existe. A proposta "Carros e veículos" no app teve o **ok do Montinho em 06/12/2026**; a ordem do trabalho é combinada com a sessão do app.
 
 ## Medição
 Eventos `vehicle_*` (busca, sem resultado, filtro, cartão, lista de desejos, encontrado, coleção, identificador, caçada, meta, aviso, relacionado). Só com consentimento. O termo buscado passa por limpeza; nenhuma descrição livre, foto ou dado pessoal é enviado.

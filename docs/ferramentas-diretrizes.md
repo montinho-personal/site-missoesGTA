@@ -1,6 +1,8 @@
 # Diretrizes permanentes das ferramentas
 
-Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres) e docs/20 (calculadora de dinheiro).
+Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros) e docs/22 (calculadora de venda de carros).
+
+**TODAS AS FERRAMENTAS FUTURAS DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAS ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE DENTRO DO APLICATIVO.**
 
 ## Como o ecossistema se encaixa
 
@@ -29,3 +31,7 @@ Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos 
 10. Nada vai ao ar sem lint, tipos, testes, teste de ponta a ponta, capturas e o ok do Montinho. Lembre: qualquer push gera a prévia, que roda as migrações no banco de produção.
 11. Entidade com ficha própria não ganha segunda página. A ferramenta põe um quadro na ficha (como o "Veículo desta ficha") em vez de criar outra URL para o mesmo assunto.
 12. Classificação criada pelo site (raridade, por exemplo) aparece sempre como "do site, não do jogo", com a regra escrita na página.
+13. Catálogo de entidade é um só. Ferramenta nova sobre veículos usa `src/lib/veiculos-catalogo.ts` e os mesmos ids; não cria outro banco.
+14. Simulação nunca altera saldo nem progresso. Só uma ação explícita do jogador lança no controle, com id fixo para não duplicar, e dá para desfazer.
+15. Custo já pago e custo futuro aparecem separados. Decisão de agora usa só o futuro.
+16. Mecânica de GTA V ou GTA Online nunca é importada para o GTA 6. Fato visto fora que não está em ficha vai para `docs/pesquisa/` como candidato, não para a tela.

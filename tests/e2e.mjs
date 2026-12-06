@@ -522,6 +522,123 @@ if (PW) {
   await ctx.close();
 }
 
+// ---------- Calculadora de venda de carros (Missão 04) ----------
+{
+  const C = "/gta-6/calculadora-de-venda-de-carros/";
+  const h = await (await fetch(BASE + C)).text();
+  ok("calculadora de venda: título, H1 e descrição pedidos", h.includes("<title>Calculadora de Venda de Carros GTA 6 — Simule Seu Lucro</title>") && /<h1[^>]*>Calculadora de venda de carros do <!-- -->GTA 6<!-- -->: descubra quanto sobra no seu bolso|<h1[^>]*>Calculadora de venda de carros do GTA 6: descubra quanto sobra no seu bolso/.test(h) && /<meta name="description" content="[^"]{80,}/.test(h));
+  const ldv = [...h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((m) => { const j = JSON.parse(m[1]); return (j["@graph"] ?? [j]).map((n) => n["@type"]); });
+  ok("calculadora de venda: dados estruturados sem marcar carro como produto", ldv.includes("WebApplication") && ldv.includes("FAQPage") && ldv.includes("BreadcrumbList") && !ldv.includes("Product"), ldv.join(","));
+  ok("calculadora de venda: tabela de valores, o que não sabemos e aviso de estimativa já vêm no HTML", h.includes("Vapid Cultivator Sandking") && h.includes("O que ainda ninguém confirmou") && h.includes("entre os veículos com dados suficientes para comparação") && h.includes("sem ligação com a Rockstar Games") && h.includes("Manda esse achado pra gente"));
+  ok("calculadora de venda: compradores só com ficha de origem", h.includes("Quem compra carros no") && h.includes("Moses") && h.includes("/gta-6/"));
+  ok("sitemap, central, llms.txt e localizador apontam para a calculadora de venda", sm.includes(C + "</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes(C) && (await (await fetch(BASE + "/llms.txt")).text()).includes(C) && (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes(C) && (await (await fetch(BASE + "/gta-6/carros-raros/para-vender/")).text()).includes(C) && (await (await fetch(BASE + "/gta-6/calculadora-de-dinheiro/")).text()).includes(C));
+  const fichaDoSandking = (h.match(/href="([^"]+)">Vapid Cultivator Sandking/) ?? [])[1] ?? "/nao-achei/";
+  const fv = await (await fetch(BASE + fichaDoSandking)).text();
+  ok("ficha de veículo com valor de venda leva para a calculadora já com o carro e traz a versão compacta", fv.includes("calculadora-de-venda-de-carros/?carro=vapid-cultivator-sandking") && fv.includes("data-mini-venda") && (fv.match(/data-mini-venda/g) ?? []).length === 1, fichaDoSandking);
+  const fr2 = await (await fetch(BASE + "/gta-6/veiculos/ruiner/")).text();
+  ok("ficha de veículo sem valor de venda não ganha a calculadora compacta", !fr2.includes("data-mini-venda"));
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = window.dataLayer || []; } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  page.on("dialog", (d) => d.accept());
+  const painel = page.getByRole("tabpanel");
+  const num = (t) => t.replace(/\s/g, " ");
+  await page.goto(BASE + C, { waitUntil: "load" }); await page.waitForTimeout(800);
+  ok("seis modos na tela", (await page.getByRole("tab").count()) === 6);
+  ok("sem número, a calculadora não inventa resultado", /Escolha a nave ou diga por quanto ela vende/.test(await painel.innerText()));
+
+  // Cenário 1 (valores sintéticos, só de teste): venda 15.000, custos 2.500 → 12.500 no bolso
+  await painel.getByLabel("Quanto vale essa nave?").fill("15000");
+  ok("custo em branco não vira zero: a conta fica pela metade", /Conta pela metade/.test(await painel.innerText()));
+  await painel.getByLabel("Quanto ainda vai gastar para vender?").fill("2500"); await page.waitForTimeout(200);
+  let t = num(await painel.innerText());
+  ok("cenário de lucro: 15.000 − 2.500 = 12.500, margem 83%, equilíbrio 2.500", /Entra no seu bolso agora[^$]*US\$ 12\.500/.test(t) && /Margem de lucro\s*83\s?%/.test(t) && /prejuízo\s*US\$ 2\.500/.test(t) && /fechou no verde/.test(t), t.slice(0, 400));
+  ok("valor digitado aparece como informado pelo jogador e como simulação", /Valor informado por você/.test(t) && /Não é promessa de lucro/.test(t));
+  ok("sem tempo, não existe lucro por hora", /Lucro por hora\s*Diga o tempo do corre/.test(t));
+  // Cenário de prejuízo
+  await painel.getByLabel("Quanto ainda vai gastar para vender?").fill("20000"); await page.waitForTimeout(200);
+  t = num(await painel.innerText());
+  ok("cenário de prejuízo aparece como prejuízo, com valor negativo", /resultado, nem tanto/.test(t) && /-\s?US\$ 5\.000|US\$ -5\.000|−\s?US\$ 5\.000/.test(t), t.slice(0, 300));
+  // Custo já pago x custo futuro (modo avançado)
+  await painel.getByRole("button", { name: /Modo avançado/ }).click();
+  await painel.getByLabel("Outras despesas").fill("");
+  await painel.getByLabel("Quanto você já gastou nela?").fill("4000");
+  ok("o que já foi gasto no carro entra como custo já pago", await painel.getByLabel("Já paguei isso").first().isChecked());
+  await painel.getByLabel("Vai dar um talento na máquina? Quanto custa?").fill("1000");
+  await painel.getByLabel("Quanto tempo levou esse corre?").fill("30"); await page.waitForTimeout(200);
+  t = num(await painel.innerText());
+  ok("custo já pago fica separado do que ainda vai sair: 14.000 agora, 10.000 na operação, 20.000 por hora (lucro da operação inteira)", /Entra no seu bolso agora[^$]*US\$ 14\.000/.test(t) && /Custos que você já pagou\s*-\s?US\$ 4\.000/.test(t) && /Resultado da operação inteira[^$]*US\$ 10\.000/.test(t) && /Lucro por hora\s*US\$ 20\.000/.test(t), t.slice(0, 600));
+  await painel.getByRole("button", { name: "Guardar como negócio planejado" }).click();
+  ok("simular e guardar não mexe no saldo nem no controle", !(await page.evaluate(() => localStorage.getItem("gs:dinheiro") ?? "")).includes("neg:"));
+
+  // Carro vindo do radar ou da ficha
+  await page.goto(BASE + C + "?carro=vapid-cultivator-sandking", { waitUntil: "load" }); await page.waitForTimeout(900);
+  t = num(await painel.innerText());
+  ok("?carro= preenche o valor da ficha, diz de onde veio e limpa o endereço", (await painel.getByLabel("Quanto vale essa nave?").inputValue()).replace(/\D/g, "") === "16170" && /Preenchido pela ficha/.test(t) && /uma fonte só/.test(t) && !page.url().includes("carro="), page.url());
+  ok("compatibilidade com estado explícito e sem tratar desconhecido como proibido", /Venda relatada, sem confirmação/i.test(t) && /Ver onde encontrar/.test(t));
+  await painel.getByRole("combobox").selectOption("progen-emerus").catch(() => {});
+
+  // Consertar ou vender direto (valores sintéticos)
+  await page.getByRole("tab", { name: "Consertar ou vender?" }).click();
+  ok("conserto sem números não dá veredito", /Ainda faltam números/.test(await painel.innerText()));
+  await painel.getByLabel("Quanto pagam por ela do jeito que está?").fill("10000");
+  await painel.getByLabel("Quanto pagariam por ela consertada?").fill("15000");
+  await painel.getByLabel("Quanto custa colocar ela em condições de venda?").fill("2000"); await page.waitForTimeout(200);
+  t = num(await painel.innerText());
+  ok("conserto compensa: 13.000 x 10.000, diferença 3.000, teto do conserto 5.000", /compensa, pelos valores da sua simulação/.test(t) && /US\$ 13\.000/.test(t) && /Diferença a favor do conserto\s*US\$ 3\.000/.test(t) && /US\$ 5\.000/.test(t), t.slice(0, 500));
+  await painel.getByLabel("Quanto custa colocar ela em condições de venda?").fill("6000"); await page.waitForTimeout(200);
+  ok("conserto caro demais: vender direto rende melhor", /Vender do jeito que está rende melhor/.test(await painel.innerText()));
+
+  // Ranking e comparação
+  await page.getByRole("tab", { name: "Qual rende mais?" }).click(); await page.waitForTimeout(300);
+  const linhas = painel.locator("[data-ranking]");
+  const nRank = await linhas.count();
+  const valores = (await linhas.allInnerTexts()).map((x) => Number((x.match(/US\$\s?([\d.]+)/) ?? [])[1]?.replace(/\./g, "")));
+  ok("ranking só com veículos que têm valor de venda, do maior para o menor, e sem lucro por hora inventado", nRank >= 5 && valores.every((v, i) => i === 0 || v <= valores[i - 1]) && /não todos os do jogo/.test(await painel.innerText()) && /Lucro por hora não entra/.test(await painel.innerText()), valores.join(","));
+  await linhas.nth(0).getByLabel("Comparar").check(); await linhas.nth(1).getByLabel("Comparar").check(); await page.waitForTimeout(200);
+  ok("comparação lado a lado sem nota única", /Não existe nota única/.test(await painel.innerText()));
+  await linhas.nth(2).getByRole("button", { name: "Simular a venda" }).click(); await page.waitForTimeout(300);
+  ok("simular a venda pelo ranking abre a conta com o carro", (await painel.getAttribute("data-modo")) === "lucro" && (await painel.getByLabel("Quanto vale essa nave?").inputValue()) !== "");
+
+  // Vender ou guardar e onde vender
+  await page.getByRole("tab", { name: "Vender ou guardar?" }).click(); await page.waitForTimeout(200);
+  ok("vender ou guardar mostra os dois lados e deixa a decisão com o jogador", /A decisão é sua/.test(await painel.innerText()) && /\nVENDER\n/i.test(await painel.innerText()) && /\nGUARDAR\n/i.test(await painel.innerText()));
+  await page.getByRole("tab", { name: "Onde vender?" }).click(); await page.waitForTimeout(200);
+  t = await painel.innerText();
+  ok("onde vender: compradores das fichas, com o que não sabemos e sem coordenada", (await painel.locator("[data-comprador]").count()) >= 2 && /Ainda não sabemos/.test(t) && /Fontes no arquivo/.test(t) && !/\d+[.,]\d{3,}\s*,\s*-?\d+[.,]\d{3,}/.test(t));
+
+  // Negócios: concluir lança uma vez só no controle da calculadora de dinheiro
+  await page.evaluate(() => localStorage.setItem("gs:dinheiro", JSON.stringify({ ...(JSON.parse(localStorage.getItem("gs:dinheiro") || "{}")), saldo: "1000", meta: "50000" })));
+  await page.goto(BASE + C + "?modo=negocios", { waitUntil: "load" }); await page.waitForTimeout(900);
+  ok("negócio guardado aparece como planejado, com projeção da meta que não mexe no saldo", (await painel.locator('[data-negocio="planejada"]').count()) === 1 && /É projeção/.test(await painel.innerText()));
+  await painel.getByRole("button", { name: "Vendi" }).click();
+  await painel.getByLabel("Quanto você recebeu de verdade?").fill("14500");
+  await painel.getByRole("button", { name: "Confirmar a venda" }).click(); await page.waitForTimeout(300);
+  const din = async () => JSON.parse(await page.evaluate(() => localStorage.getItem("gs:dinheiro") || "{}"));
+  let d1 = await din();
+  const doNeg = (d) => (d.movs || []).filter((m) => String(m.id).startsWith("neg:"));
+  ok("concluir a venda lança receita e despesa futura no controle e soma no saldo (1.000 + 14.500 − 1.000)", doNeg(d1).length === 2 && Number(d1.saldo) === 14500, JSON.stringify({ saldo: d1.saldo, movs: doNeg(d1).length }));
+  await page.reload({ waitUntil: "load" }); await page.waitForTimeout(700);
+  d1 = await din();
+  ok("recarregar não duplica o lançamento", doNeg(d1).length === 2 && Number(d1.saldo) === 14500 && (await painel.locator('[data-negocio="concluida"]').count()) === 1);
+  await painel.getByRole("button", { name: /Corrigir o valor/ }).click(); await page.waitForTimeout(200);
+  d1 = await din();
+  ok("corrigir desfaz a venda e devolve o saldo", doNeg(d1).length === 0 && Number(d1.saldo) === 1000);
+  await painel.getByRole("button", { name: "Excluir" }).click(); await page.waitForTimeout(200);
+  ok("excluir tira o negócio da lista", (await painel.locator("[data-negocio]").count()) === 0);
+
+  const evs = await page.evaluate(() => (window.dataLayer || []).filter((e) => /^vehicle_(sale|repair|sell|transaction)/.test(String(e.event))));
+  ok("medição da venda: eventos sem nenhum valor digitado", evs.length > 0 && evs.every((e) => Object.entries(e).every(([k, x]) => k === "event" || typeof x === "boolean" || (String(x).length <= 60 && !/^\d{3,}$/.test(String(x))))), [...new Set(evs.map((e) => e.event))].join(","));
+  await page.goto(BASE + C, { waitUntil: "load" }); await page.waitForTimeout(800);
+  ok("sem rolagem lateral na calculadora de venda (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade da calculadora de venda (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  await ctx.close();
+}
+
 await browser.close();
 // Falha de rede para recursos de fora (miniaturas do YouTube) depende do ambiente de teste, não do site.
 const relevant = [...new Set(errors)].filter((e) => !/favicon/.test(e) && !/net::ERR_(TUNNEL_CONNECTION_FAILED|NAME_NOT_RESOLVED|PROXY_CONNECTION_FAILED)/.test(e));

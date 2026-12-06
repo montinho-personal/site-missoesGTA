@@ -103,7 +103,7 @@ export default async function CarrosRaros({ params }: Props) {
       {p.maisValem.length > 0 && (
         <section className="mt-14" aria-labelledby="h-valem">
           <h2 id="h-valem" className="text-2xl sm:text-3xl font-extrabold mb-2">Os carros raros que mais valem na venda</h2>
-          <p className="text-fg-muted mb-5 max-w-3xl">Só entram os veículos em que alguma fonte dá o valor de venda: {plural(r.comVenda, "veículo", "veículos")} de {r.total}. O número é o relatado e muda com o estado do carro. Venda é simulação, não promessa. <Link className="link" href={`/${g.slug}/calculadora-de-dinheiro/`}>Veja quanto isso aproxima você da sua meta</Link>.</p>
+          <p className="text-fg-muted mb-5 max-w-3xl">Só entram os veículos em que alguma fonte dá o valor de venda: {plural(r.comVenda, "veículo", "veículos")} de {r.total}. O número é o relatado e muda com o estado do carro. Venda é simulação, não promessa. <Link className="link" href={`/${g.slug}/calculadora-de-venda-de-carros/`}>Calcule quanto sobra no bolso depois dos gastos</Link>.</p>
           <div className="card overflow-x-auto">
             <table className="w-full text-[0.95rem] min-w-[32rem]">
               <thead><tr className="text-left text-fg-subtle"><th className="font-medium p-3">Veículo</th><th className="font-medium p-3">Região</th><th className="font-medium p-3">Venda relatada</th><th className="font-medium p-3">Fontes</th></tr></thead>

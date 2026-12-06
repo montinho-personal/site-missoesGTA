@@ -15,7 +15,7 @@ const sub = (...nomes: string[]) => (cb: () => void) => {
 };
 const lerLocal = (k: string, vazio: string) => () => { try { return localStorage.getItem(k) ?? vazio; } catch { return vazio; } };
 
-function useEstado(): EstadoDinheiro {
+export function useEstado(): EstadoDinheiro {
   const raw = useSyncExternalStore(sub("gs:dinheiro"), lerLocal("gs:dinheiro", ""), () => "");
   return useMemo(() => dinheiro.ler(raw), [raw]);
 }
@@ -38,7 +38,8 @@ let comparouCenario = false;
 const marcarCenario = () => { if (!comparouCenario) { comparouCenario = true; track("money_scenario_compared", { tool: TOOL }); } };
 const novoId = () => Math.random().toString(36).slice(2, 10);
 
-function Campo({ label, dica, valor, onChange, placeholder, tipo = "dinheiro", placement }: { label: string; dica?: string; valor: string; onChange: (v: string) => void; placeholder?: string; tipo?: "dinheiro" | "tempo" | "texto"; placement: string }) {
+/** Campo de dinheiro ou de tempo, usado por todas as calculadoras. `aoComecar` troca o aviso de "começou a usar" pelo da ferramenta que o chama. */
+export function Campo({ label, dica, valor, onChange, placeholder, tipo = "dinheiro", placement, aoComecar }: { label: string; dica?: string; valor: string; onChange: (v: string) => void; placeholder?: string; tipo?: "dinheiro" | "tempo" | "texto"; placement: string; aoComecar?: () => void }) {
   const id = useId();
   const lido = tipo === "dinheiro" ? lerDinheiro(valor) : tipo === "tempo" ? lerMinutos(valor) : 0;
   const invalido = valor.trim() !== "" && lido === null;
@@ -46,7 +47,7 @@ function Campo({ label, dica, valor, onChange, placeholder, tipo = "dinheiro", p
     <div>
       <label className="field-label" htmlFor={id}>{label}</label>
       <input id={id} className="field w-full" type="text" inputMode={tipo === "texto" ? "text" : "decimal"} autoComplete="off" maxLength={tipo === "texto" ? 40 : 18} placeholder={placeholder} value={valor}
-        aria-invalid={invalido || undefined} aria-describedby={`${id}-d`} onChange={(e) => { marcarInicio(placement); onChange(e.target.value); }} />
+        aria-invalid={invalido || undefined} aria-describedby={`${id}-d`} onChange={(e) => { if (aoComecar) aoComecar(); else marcarInicio(placement); onChange(e.target.value); }} />
       <span id={`${id}-d`} className="field-hint">
         {invalido ? <span className="text-red">{tipo === "tempo" ? "Escreva em minutos, como 45, ou em horas, como 1h30." : "Escreva só o número, como 15.000 ou 1,5 mi."}</span>
           : tipo === "dinheiro" && lido !== null && valor.trim() !== "" ? <>Entendi {fmtDinheiro(lido)}.{dica ? ` ${dica}` : ""}</>

@@ -36,6 +36,7 @@ export async function PaginaDeRecorte({ game, gameNome, path, titulo, nome, text
         {r.atualizado && <p className="mt-2 text-sm text-fg-subtle">Atualizado em <time dateTime={r.atualizado}>{formatDate(r.atualizado)}</time>. Guia não oficial, sem ligação com a Rockstar Games.</p>}
       </header>
       <RadarDeVeiculos veiculos={veiculos} game={game} exemplos={EXEMPLOS_DE_VEICULO.slice(0, 3)} appBase={(await appUrl()).replace(/\/$/, "")} somaveis={somaveis} fixo={{ regiao: regiaoFixa }} />
+      {veiculos.some((v) => v.venda) && <p className="mt-6 max-w-3xl text-fg-muted">Vai vender alguma dessas? <Link className="link" href={`/${game}/calculadora-de-venda-de-carros/`}>Veja na calculadora de venda quanto sobra no bolso</Link>, já descontando conserto e registro.</p>}
       {extras}
       {atalhos.length > 0 && (
         <section className="mt-14" aria-labelledby="h-outros">

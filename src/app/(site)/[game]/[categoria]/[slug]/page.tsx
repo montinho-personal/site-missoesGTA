@@ -23,6 +23,7 @@ import { appConfig } from "@/lib/app-config";
 import { CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { montarVeiculos } from "@/lib/veiculos";
 import { MiniCalculadora } from "@/components/ferramentas/dinheiro-client";
+import { MiniVenda } from "@/components/ferramentas/venda-client";
 import { falaDeCofre, montarLocais, regioesComPagina, semSecaoDeCodigos } from "@/lib/cofres";
 import { ferramenta } from "@/lib/ferramentas";
 
@@ -75,6 +76,8 @@ export default async function EntryPage({ params }: Props) {
   // Radar de carros raros: a ficha com veículo catalogado mostra o quadro dele; guia ou ficha de veículo sem registro leva o convite.
   const veiculos = montarVeiculos(all).filter((v) => v.ficha === entry.id);
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
+  // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
+  const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
@@ -202,6 +205,7 @@ export default async function EntryPage({ params }: Props) {
             {/* Um convite de ferramenta por ficha. Guia de dinheiro e ficha com valor levam a calculadora compacta; quem fala de cofre sem código leva o buscador. */}
             {entry.verification_status === "desmentido" ? null
               : guiaDeDinheiro ? <MiniCalculadora game={game} placement="guia_dinheiro" context={entry.id} />
+              : vendavel ? <MiniVenda v={vendavel} game={game} placement="ficha_venda" />
               : convidaCofres ? <ConviteFerramenta f={ferramenta("cofres")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : convidaVeiculos ? <ConviteFerramenta f={ferramenta("veiculos")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : !isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0 ? <MiniCalculadora game={game} placement="ficha_recompensa" fichaId={entry.id} valor={Math.round(entry.reward_value)} />

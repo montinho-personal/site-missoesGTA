@@ -134,6 +134,7 @@ export default async function CalculadoraDeDinheiroPage({ params }: Props) {
           <li><strong className="text-fg">Atividades:</strong> o valor é o maior relatado na ficha. Atividade de uma vez só entra uma vez, e a que você já fez sai da conta.</li>
         </ul>
         <p className="mt-3 text-fg-muted">O site não sabe quanto tempo cada atividade leva, porque nenhuma fonte confiável publica isso. Por isso o valor por hora é sempre o seu: o que você informa ou o que você anota no Controle.</p>
+        <p className="mt-3 text-fg-muted">Vai vender um carro para fechar a meta? <Link className="link" href={`/${g.slug}/calculadora-de-venda-de-carros/`}>A calculadora de venda de carros</Link> desconta conserto e registro e mostra quanto sobra de verdade.</p>
         {guias.length > 0 && <p className="mt-3">Quer o passo a passo de cada método? {guias.map((e, i) => <span key={e.id}>{i > 0 && " · "}<Link className="link" href={`/${g.slug}/${e.category_slug}/${e.slug}/`}>{e.title}</Link></span>)} · <Link className="link" href={`/${g.slug}/dinheiro/`}>todos os segredos de dinheiro</Link>.</p>}
       </section>
 

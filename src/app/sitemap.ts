@@ -32,6 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (veiculos.length > 0) {
       const dataDe = (vs: typeof veiculos) => latest(vs.map((v) => v.atualizado));
       out.push({ url: abs(`/${g.slug}/carros-raros/`), lastModified: dataDe(veiculos) });
+      if (veiculos.some((v) => v.venda)) out.push({ url: abs(`/${g.slug}/calculadora-de-venda-de-carros/`), lastModified: dataDe(veiculos.filter((v) => v.venda)) });
       for (const x of gruposComPagina(veiculos)) out.push({ url: abs(`/${g.slug}/carros-raros/${x.slug}/`), lastModified: dataDe(filtrar(veiculos, x.filtro)) });
       for (const r of regioesComPaginaDeVeiculos(veiculos)) out.push({ url: abs(`/${g.slug}/carros-raros/regiao/${r.slug}/`), lastModified: dataDe(veiculos.filter((v) => v.regiao === r.slug)) });
     }
