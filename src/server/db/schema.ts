@@ -785,4 +785,9 @@ update entries set app_ref = v.app from (values
 ) as v(site, app) where entries.id = v.site and entries.app_ref is null;
 `,
   },
+  {
+    // Duas fichas novas do radar de 06/12 (radar-entries.json): Hidden Charges e a coleção Blinged Up. Só faz o seed rodar de novo.
+    id: "046_fichas_hidden_charges_e_blinged_up",
+    sql: `select 1;`,
+  },
 ];

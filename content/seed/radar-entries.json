@@ -2284,5 +2284,193 @@
   ],
   "seo_title": "Weed Grow da M7 no GTA 6: Type 9 dourada e Verdant Buccaneer",
   "seo_description": "Onde fica a Weed Grow da M7 no Lake Tallaloko, como pegar a Marabunta Grande Type 9 dourada, o lowrider Verdant Buccaneer e os dois cofres."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-city",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "Capítulo 3, depois de Company Property e Cooties",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: missões da história não se refazem",
+  "missable": "Não: é missão da história",
+  "common_mistakes": [
+   "Perder caixas em Company Property: cada caixa perdida é uma carga a menos.",
+   "Morrer ou ser preso com a carga: ela se perde, e o tempo dela também.",
+   "Atacar os operários da obra: eles chamam a polícia."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-06",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-06T00:00:00Z",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 06/12/2026 a partir do radar diário, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-hidden-charges",
+  "category_id": "gta6-guia",
+  "slug": "hidden-charges-torres-de-celular",
+  "title": "Hidden Charges: as três torres de celular antes do assalto ao banco",
+  "direct_answer": "Hidden Charges é a missão do Karim no Capítulo 3, a última preparação antes de The Cartel Heist. Você planta explosivos em até três torres de celular no centro de Vice City. Com as três, o assalto ao Sinfrontera National Bank ganha quase 11 minutos antes de a polícia reagir. Quantas cargas você tem depende das caixas que salvou em Company Property. A missão não paga dinheiro.",
+  "location_text": "Telhados do centro de Vice City, a partir da garagem onde fica a van",
+  "steps": [
+   "Termine Company Property e Cooties. O Karim chama para a sala de planejamento, em Stockyard.",
+   "Leve a van até a garagem do centro. Peça ajuda ao parceiro: é mais rápido e melhora a relação entre Jason e Lucia.",
+   "Torre Leste, a mais fácil: no telhado logo acima da garagem. Entre no prédio do heliponto, pegue o elevador até o telhado, suba a escada e atravesse a passarela.",
+   "Torre Sul: no telhado de um hotel com piscina (uma fonte diz Banner Hotel & Spa). Passe a piscina, pegue o elevador e suba a escada de mão.",
+   "Torre Oeste, a mais difícil: num prédio em obras, ao norte da garagem. Os operários denunciam você na hora: não ataque, suba pelo elevador da obra e contorne a torre cinza.",
+   "Se ganhar estrela de procurado, use o paraquedas do caixote verde no telhado da obra e saia do centro. A missão acaba quando a polícia para de procurar."
+  ],
+  "reward": "Sem dinheiro: até quase 11 minutos a mais no assalto ao banco",
+  "reward_type": "nenhuma",
+  "body_md": "## Quantas cargas você tem\n\nDepende da missão anterior, Company Property:\n\n| Caixas salvas | Cargas |\n|---|---|\n| Todas | 3 |\n| Perdeu uma | 2 |\n| Perdeu duas | 1 |\n\nCom as três, o assalto ganha quase 11 minutos antes de a polícia reagir, segundo uma fonte. Nenhuma fonte diz quanto vale cada carga sozinha.\n\n## Por que vale caprichar\n\nUma fonte diz que as três cargas fazem parte do \"assalto perfeito\" de The Cartel Heist, o que muda o destino de uma personagem. Mais tempo também ajuda a não estourar o relógio no banco.\n\n## Bom saber\n\n- Missões da história não se refazem: se errar, só voltando a um save manual antigo.\n- Uma fonte põe a torre Oeste no prédio da CircoLoco Records. As fontes que lemos falam só de um prédio em obras ao norte da garagem.\n- Uma fonte diz que só a Lucia joga a missão. As outras dizem que os dois jogam, com troca entre eles.\n\n## Risco\n\nMédio: a torre Oeste fica numa obra, e os operários chamam a polícia.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "VGC: guia de Hidden Charges",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: Hidden Charges e as 3 torres",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: guia de Hidden Charges",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-charges-mission-walkthrough/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: missões do Capítulo 3 em ordem",
+    "url": "https://insider-gaming.com/gta-6-chapter-3-mission-list-in-order/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "hidden charges",
+   "karim",
+   "the cartel heist",
+   "capitulo 3",
+   "torres de celular",
+   "missao da historia"
+  ],
+  "seo_title": "Hidden Charges no GTA 6: as 3 torres de celular",
+  "seo_description": "Onde ficam as três torres de celular da missão Hidden Charges, quantas cargas você tem e quanto tempo elas dão no assalto ao banco do Capítulo 3."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-city",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": "O clonador de chaves vem no Capítulo 3, na missão Clonin' Keys, Makin' GS",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Para a coleção, basta escanear ou entrar em cada um",
+  "missable": "Nenhuma fonte diz que algum se perde",
+  "common_mistakes": [
+   "Contar o Bourbon Windsor do Sound4Sound: ele é de outra coleção, a dos Donks.",
+   "Achar que precisa guardar o carro: para a coleção, basta escanear ou entrar."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.000",
+  "last_verified_on": "2026-12-06",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-06T00:00:00Z",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 06/12/2026 a partir do radar diário, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "id": "gta6-blinged-up",
+  "category_id": "gta6-veiculos",
+  "slug": "carros-dourados-colecao-blinged-up",
+  "title": "Carros dourados: a coleção Blinged Up completa",
+  "direct_answer": "Blinged Up é a coleção dos veículos dourados e chamativos, entre os veículos de destaque. São 15 na lista mais completa. Para marcar cada um, basta escanear com o WAiNK ou entrar nele. Seis pedem o clonador de chaves, que vem no Capítulo 3. O carrinho de golfe e a scooter não podem ser registrados.",
+  "location_text": "Espalhados por Vice City, Leonida Keys e arredores; veja a tabela",
+  "steps": [
+   "Avance até a missão Clonin' Keys, Makin' GS, no Capítulo 3: ela dá o clonador de chaves.",
+   "Vá a cada lugar da tabela e escaneie o veículo com o WAiNK, ou entre nele. Isso já marca em Progresso > Veículos > Destaque.",
+   "Para ficar com os Pegassi dourados e o Gold Scarab Windsor, registre com o rastreador avançado. Ele libera depois de entregar o Declasse Mamba GT '64 ao Randy."
+  ],
+  "reward": "Os 15 veículos dourados da coleção, entre eles o Gold Rush Tempesta e o Lustrous Toros",
+  "reward_type": "veiculo",
+  "body_md": "## Os 15 veículos\n\n| Veículo | Onde fica | Precisa de clonador? |\n|---|---|---|\n| Pegassi Gold Rush Tempesta | Crimson Palms, em Washington Beach, ou em frente ao Cirque de Cuisine, em Ocean Beach. Veja a [ficha do Crimson Palms](/gta-6/veiculos/crimsonpalms/) | Sim |\n| Pegassi Lustrous Toros | Garagem da mansão amarela de Casanova Island. Veja a [ficha de Casanova Island](/gta-6/veiculos/casanova/) | Sim |\n| Pegassi Gold Rope Infernus | Casa à beira da estrada em Ambrosia, perto do Ambrosia Speedway | Sim |\n| Benefactor Gilded Dubsta | Mansão no oeste de Starfish Island, com seguranças armados | Sim |\n| Benefactor Red Queen Dubsta | Garagem de uma mansão creme em Leaf Links | Sim |\n| Buckingham Gold Scarab Windsor | Grande propriedade na praia de Waning Sands | Sim |\n| Maibatsu Glamor Caddy (golfe) | Duas fontes: posto de carros elétricos ao norte de Waning Sands. Outras duas: Mount Hailes Country Club | Não; não se registra |\n| Maibatsu Nugget Boomazoom (scooter) | Em frente a uma mansão em Catalan Island, só de dia | Não; não se registra |\n| Calder Ambergris Torlan (barco) | Docas de Leonard County ou garagem de barcos em Waning Sands: as fontes divergem | Não; basta escanear |\n| Buttermilk Comet Retro | Mansão na costa de Capri | Não informado |\n| Queen Bee Paragon | Do lado de fora de uma propriedade enorme em Waning Sands | Não informado |\n| Pink Sunset Baller | Garagem de subúrbio em Belville | Não informado |\n| Booty FCR 1000 | Depósito trancado no VCIA | Não informado |\n| Big Shot Baller-STD | Perto de um prédio de apartamentos de luxo em Washington Beach | Não informado |\n| Freddie's Dubsta | No bunker do Freddie. Veja a [ficha do bunker](/gta-6/lugares-secretos/freddie/) | Não informado |\n\n## Grau de certeza\n\n- Os seis primeiros e as duas motos pequenas (golfe e scooter) aparecem em vários guias.\n- Do Comet Retro ao Freddie's Dubsta, o lugar vem de um guia só. Uma segunda lista confirma os nomes.\n- Os guias não concordam no total: um fala em 7, outro em 13, o mais completo em 15.\n\n## Troféu\n\nNenhum troféu é só desta coleção. Uma fonte diz que ela conta para a Platina, mas nenhuma outra confirma.\n\n## Risco\n\nVaria: algumas mansões têm seguranças armados.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "allthings.how: veículos de destaque raros",
+    "url": "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: coleção Blinged Up",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/blinged-up/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: todos os carros dourados",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: veículos dourados",
+    "url": "https://insider-gaming.com/gold-vehicles-gta-6-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "blinged up",
+   "carros dourados",
+   "veiculo de destaque",
+   "colecao",
+   "gold rush tempesta",
+   "lustrous toros"
+  ],
+  "seo_title": "Carros dourados no GTA 6: os 15 da coleção Blinged Up",
+  "seo_description": "Onde achar os 15 veículos dourados da coleção Blinged Up: Gold Rush Tempesta, Lustrous Toros, Gold Rope Infernus, Gilded Dubsta e o resto, e quais pedem o clonador."
  }
 ]
