@@ -1,0 +1,89 @@
+// Catálogo central de ferramentas do site. Uma ferramenta nova entra AQUI e aparece sozinha
+// na central (/gta-6/ferramentas/), no sitemap e nos convites dentro das fichas e categorias.
+// Nada daqui promete o que não existe: "noApp" só vira "disponivel" quando o app tiver a tela.
+
+export type FinalidadeId = "dinheiro" | "veiculos" | "armas" | "segredos" | "missoes" | "utilidades";
+
+/** As prateleiras da central, na ordem em que aparecem. Prateleira vazia não é mostrada. */
+export const finalidades: { id: FinalidadeId; nome: string; texto: string }[] = [
+  { id: "segredos", nome: "Segredos e exploração", texto: "Para achar o que o mapa do jogo não marca." },
+  { id: "dinheiro", nome: "Dinheiro e economia", texto: "Para saber o que rende antes de gastar gasolina." },
+  { id: "veiculos", nome: "Carros e veículos", texto: "Para achar, guardar e não perder." },
+  { id: "armas", nome: "Armas e equipamentos", texto: "Para chegar armado no lugar certo." },
+  { id: "missoes", nome: "Missões e progresso", texto: "Para não fechar uma porta que não abre de novo." },
+  { id: "utilidades", nome: "Utilidades", texto: "O que ajuda em qualquer sessão de jogo." },
+];
+
+export interface Ferramenta {
+  id: string;
+  nome: string;
+  finalidade: FinalidadeId;
+  descricao: string;
+  /** Caminho dentro do jogo, sem a barra do jogo: "/gta-6" + rota. */
+  rota: string;
+  icone: string;
+  status: "disponivel" | "em_breve";
+  /** "ferramenta" = construída como ferramenta; "pagina" = página do arquivo que já funciona como uma. */
+  tipo: "ferramenta" | "pagina";
+  palavrasChave: string[];
+  /** Etiquetas e categorias que ligam a ferramenta aos artigos (recomendação automática). */
+  entidades: { tags: string[]; categorias: string[] };
+  noSite: true;
+  noApp: "disponivel" | "pendente" | "nao_se_aplica";
+  acesso: "gratis" | "premium";
+  /** Convite curto usado nos artigos e cards. */
+  convite: { titulo: string; texto: string; botao: string };
+}
+
+export const ferramentas: Ferramenta[] = [
+  {
+    id: "cofres", nome: "Códigos e senhas de cofres", finalidade: "segredos",
+    descricao: "Achou um cofre, uma porta com teclado ou uma garagem trancada? Procure pelo lugar, pela região ou do jeito que você descreveria e pegue o código.",
+    rota: "/codigos-de-cofres/", icone: "lock", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["código do cofre gta 6", "senhas de cofres gta 6", "como abrir cofre no gta 6", "gta 6 safe codes", "gta 6 safe combinations"],
+    entidades: { tags: ["safe", "code", "cofre", "codigo", "senha"], categorias: ["dinheiro", "lugares-secretos", "armas-e-itens", "veiculos"] },
+    noSite: true, noApp: "disponivel", acesso: "gratis", // o app tem a tela /app/codigos; copiar, buscar e marcar "aberto" lá é proposta à espera do ok (docs/19)
+    convite: { titulo: "Travou num cofre?", texto: "Procure o código pelo lugar, pela região ou pela descrição. Sem ler textão.", botao: "Abrir o buscador de códigos" },
+  },
+  {
+    id: "mapa", nome: "Segredos por região", finalidade: "segredos",
+    descricao: "Escolha a região onde você está e veja tudo o que já foi achado ali.",
+    rota: "/mapa/", icone: "compass", status: "disponivel", tipo: "pagina",
+    palavrasChave: ["mapa gta 6 segredos", "regiões de leonida"], entidades: { tags: [], categorias: [] },
+    noSite: true, noApp: "disponivel", acesso: "gratis",
+    convite: { titulo: "O que tem por perto?", texto: "Veja os segredos da região onde você está.", botao: "Ver por região" },
+  },
+  {
+    id: "perdiveis", nome: "O que dá para perder", finalidade: "missoes",
+    descricao: "A lista do que some se você avançar na história sem pegar. Confira antes de fechar o capítulo.",
+    rota: "/perdiveis/", icone: "flag", status: "disponivel", tipo: "pagina",
+    palavrasChave: ["perdíveis gta 6", "o que dá para perder gta 6"], entidades: { tags: ["perdivel"], categorias: [] },
+    noSite: true, noApp: "nao_se_aplica", acesso: "gratis",
+    convite: { titulo: "Dá para perder?", texto: "Veja o que some se você avançar na história.", botao: "Ver os perdíveis" },
+  },
+  {
+    id: "segredos", nome: "Todos os segredos, com filtros", finalidade: "utilidades",
+    descricao: "O arquivo inteiro num lugar só, filtrado por tipo, região, recompensa e selo.",
+    rota: "/segredos/", icone: "grid", status: "disponivel", tipo: "pagina",
+    palavrasChave: ["segredos gta 6"], entidades: { tags: [], categorias: [] },
+    noSite: true, noApp: "disponivel", acesso: "gratis",
+    convite: { titulo: "Quer ver tudo?", texto: "O arquivo inteiro, com filtros.", botao: "Ver todos os segredos" },
+  },
+];
+
+export const ferramenta = (id: string) => ferramentas.find((f) => f.id === id)!;
+export const rotaDa = (f: Ferramenta, game = "gta-6") => `/${game}${f.rota}`;
+
+/** Central: só as prateleiras que têm ferramenta. */
+export function prateleiras() {
+  return finalidades.map((fin) => ({ ...fin, itens: ferramentas.filter((f) => f.finalidade === fin.id && f.status === "disponivel") })).filter((p) => p.itens.length > 0);
+}
+
+/** Ferramentas (de verdade) que combinam com uma categoria. Usado nas páginas de categoria. */
+export const ferramentasDaCategoria = (categoriaSlug: string) =>
+  ferramentas.filter((f) => f.tipo === "ferramenta" && f.status === "disponivel" && f.entidades.categorias.includes(categoriaSlug));
+
+/** O que o site diz do aplicativo dentro das ferramentas. Só o que o app já entrega (docs/13 e docs/19). */
+export const convitesDoApp = {
+  cofres: { key: "ferramenta_cofres", eyebrow: "Aplicativo", headline: "Seu próximo corre começa aqui. Leve os segredos de Leonida no bolso.", body: "No aplicativo, todos os códigos ficam numa tela só, cada lugar tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você joga.", button_label: "Conhecer o aplicativo", active: true },
+};

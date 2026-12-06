@@ -4,7 +4,11 @@ export type TrackEvent =
   | "view_discovery" | "category_click" | "filter_use"
   | "cta_click" | "view_app_landing" | "app_interest_click" | "begin_checkout" | "purchase"
   | "waitlist_signup" | "share" | "favorite_add" | "favorite_remove"
-  | "spoiler_toggle" | "spoiler_reveal" | "submission_sent" | "video_play";
+  | "spoiler_toggle" | "spoiler_reveal" | "submission_sent" | "video_play"
+  // Ferramentas (docs/19): "tool_*" vale para qualquer ferramenta; "safe_*" é do buscador de códigos de cofres.
+  | "tool_view" | "article_tool_cta_clicked"
+  | "safe_search" | "safe_search_no_results" | "safe_filter_used" | "safe_result_opened" | "safe_code_copied"
+  | "safe_marked_completed" | "safe_related_clicked" | "safe_report_clicked";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

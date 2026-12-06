@@ -36,3 +36,20 @@ export const spoilers = {
     emit("gs:spoilers");
   },
 };
+
+/** Cofres e portas que o jogador já abriu (buscador de códigos). Fica só neste aparelho. */
+export const abertos = {
+  all: () => read<string[]>("gs:cofres", []),
+  toggle(id: string) {
+    const cur = abertos.all();
+    const next = cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id];
+    write("gs:cofres", next); emit("gs:cofres");
+    return next.includes(id);
+  },
+};
+
+/** Capítulo em que o jogador está (0 = não informou). Esconde o que ainda não abriu para ele. */
+export const capitulo = {
+  get: () => read<number>("gs:capitulo", 0),
+  set(n: number) { write("gs:capitulo", n); emit("gs:capitulo"); },
+};

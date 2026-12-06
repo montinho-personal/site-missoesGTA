@@ -10,6 +10,7 @@ import { useSpoilersOn } from "./client";
 
 const QUICK = [
   { href: "/gta-6/missoes-secretas/", label: "Missões secretas" },
+  { href: "/gta-6/codigos-de-cofres/", label: "Códigos de cofres" },
   { href: "/gta-6/dinheiro/", label: "Dinheiro escondido" },
   { href: "/gta-6/veiculos/", label: "Carros raros" },
   { href: "/gta-6/lugares-secretos/", label: "Bunkers" },
@@ -83,6 +84,16 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
               <span>Guardar minhas buscas neste aparelho. Fica só no seu navegador e você pode apagar quando quiser.</span>
             </label>
           </div>
+        )}
+
+        {/* Quem busca cofre, senha ou código quer o buscador de códigos: o atalho leva a busca junto. */}
+        {query.trim().length >= 2 && /\b(cofres?|senhas?|c[oó]digos?|safe|combina[cç][aã]o)\b/i.test(query) && (
+          <Link href={`/gta-6/codigos-de-cofres/?q=${encodeURIComponent(query.trim())}`} onClick={() => { track("article_tool_cta_clicked", { tool: "cofres", placement: "busca_global" }); onNavigate?.(); }}
+            className="card border-gold/50 flex gap-3.5 p-3.5 sm:p-4 items-center mb-2">
+            <span className="text-gold shrink-0"><Icon name="lock" size={22} /></span>
+            <span className="grow"><span className="block font-display font-bold text-lg leading-snug">Buscador de códigos de cofres</span><span className="block text-sm text-fg-muted">Procure pelo lugar ou pela descrição e pegue o código.</span></span>
+            <Icon name="arrow" size={18} className="text-fg-subtle shrink-0" />
+          </Link>
         )}
 
         {hits && hits.length > 0 && (

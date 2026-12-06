@@ -26,5 +26,6 @@ export const mainNav = [
   { href: "/gta-6/dinheiro/", label: "Dinheiro" },
   { href: "/gta-6/veiculos/", label: "Carros" },
   { href: "/gta-6/dicas/", label: "Dicas" },
+  { href: "/gta-6/ferramentas/", label: "Ferramentas" },
   { href: "/radar/", label: "Radar" },
 ];

@@ -99,3 +99,84 @@ describe("barra fixa do aplicativo", () => {
     }
   });
 });
+
+// ---------- Buscador de códigos de cofres ----------
+import radar from "../content/seed/radar-entries.json";
+import regioesSeed from "../content/seed/regions.json";
+import { buscarCofres, cofresSemCodigo, contarCodigos, extrairCodigos, falaDeCofre, indiceDeCofres, limparTermo, montarLocais, regioesComPagina, semSecaoDeCodigos, tipoDaTrava, type FichaBase } from "../src/lib/cofres";
+import { EXEMPLOS_DE_BUSCA, faqDosCofres } from "../src/lib/cofres-texto";
+import { ferramentas, prateleiras, ferramentasDaCategoria } from "../src/lib/ferramentas";
+
+describe("buscador de códigos de cofres", () => {
+  type Seed = Record<string, unknown> & { id: string; region_id: string | null; category_id: string; slug: string };
+  const fichas = ([...entries, ...radar] as unknown as Seed[]).map((e) => {
+    const r = (regioesSeed as { id: string; slug: string; name: string }[]).find((x) => x.id === e.region_id);
+    return { ...e, region_slug: r?.slug ?? null, region_name: r?.name ?? null, game_slug: "gta-6", category_slug: e.category_id.replace("gta6-", "") } as unknown as FichaBase;
+  });
+  const locais = montarLocais(fichas);
+  const ms = indiceDeCofres(locais);
+  const achar = (q: string) => (buscarCofres(ms, q) ?? []).map((id) => locais.find((l) => l.id === id)!.id);
+
+  it("lê os códigos da seção da ficha, sem inventar nenhum", () => {
+    expect(extrairCodigos("## Códigos\n\n- **0072**: Cofre do laboratório\n- **CLEAVES**: Computador do quarto\n\nOs códigos valem o que vale o selo desta ficha: confira.\n\n## Bom saber\n\n- x")).toEqual([{ codigo: "0072", abre: "Cofre do laboratório" }, { codigo: "CLEAVES", abre: "Computador do quarto" }]);
+    expect(extrairCodigos("## Bom saber\n\n- o código 1234 aparece no texto")).toEqual([]);
+    expect(semSecaoDeCodigos("## Códigos\n\n- **0072**: Cofre\n\nOs códigos valem o que vale o selo desta ficha: confira.\n\n## Bom saber\n\n- x")).toBe("## Bom saber\n\n- x");
+    // Todo código mostrado existe, letra por letra, no texto da ficha de origem.
+    for (const l of locais) for (const i of l.itens) if (i.codigo) expect(String((fichas.find((f) => f.id === l.id) as FichaBase).body_md)).toContain(`**${i.codigo}**`);
+    expect(contarCodigos(locais)).toBeGreaterThanOrEqual(40);
+  });
+  it("classifica o que o código abre", () => {
+    expect(tipoDaTrava("Cofre do escritório")).toBe("cofre");
+    expect(tipoDaTrava("Teclado da garagem do esconderijo")).toBe("garagem");
+    expect(tipoDaTrava("Teclado da porta verde atrás do balcão (não é do cofre)")).toBe("porta");
+    expect(tipoDaTrava("Computador do quarto")).toBe("computador");
+  });
+  it("cofre sem código só entra quando a ficha diz como ele abre", () => {
+    expect(cofresSemCodigo(["Arrombe o cofre pequeno: não tem código.", "Entre pela porta de cofre da boate.", "O lança-foguetes fica ao lado dos cofres."])).toEqual(["Arrombe o cofre pequeno: não tem código."]);
+    const sem = locais.filter((l) => l.itens.every((i) => !i.codigo));
+    expect(sem.length).toBeGreaterThan(5);
+    expect(locais.some((l) => l.id === "gta6-vault")).toBe(false);
+  });
+  it("acha por descrição, sem acento, com erro de digitação, em inglês e pelo próprio código", () => {
+    expect(achar("cabana do lago")).toContain("gta6-quatro-cavaleiros");
+    expect(achar("boliche")[0]).toBe("gta6-kingpin");
+    expect(achar("ferro velho")).toContain("gta6-m7-junkyard");
+    expect(achar("garagem rosa")[0]).toBe("gta6-growler-vanessa");
+    expect(achar("caranguejo")[0]).toBe("gta6-caranguejo");
+    expect(achar("carangejo")[0]).toBe("gta6-caranguejo"); // erro de digitação
+    expect(achar("estaleiro port gellhorn")).toContain("gta6-brooks");
+    expect(achar("safe code motel")).toContain("gta6-cascara");
+    expect(achar("senha do bunker")).toContain("gta6-russo");
+    expect(achar("6769")).toEqual(["gta6-sunrise"]);
+    expect(achar("joalheria")).toContain("gta6-richardson");
+  });
+  it("busca sem resultado devolve lista vazia, e busca vazia devolve tudo", () => {
+    expect(buscarCofres(ms, "xyzqwk")).toEqual([]);
+    expect(buscarCofres(ms, "  ")).toBeNull();
+    expect(buscarCofres(ms, "do gta 6")).toBeNull();
+  });
+  it("os exemplos mostrados na tela sempre acham alguma coisa", () => {
+    for (const ex of EXEMPLOS_DE_BUSCA) expect(achar(ex).length, ex).toBeGreaterThan(0);
+  });
+  it("página de região só para região com conteúdo, e nunca vazia", () => {
+    const rs = regioesComPagina(locais);
+    expect(rs.length).toBeGreaterThan(0);
+    for (const r of rs) expect(r.locais).toBeGreaterThanOrEqual(3);
+  });
+  it("o termo medido não leva e-mail nem número longo", () => {
+    expect(limparTermo("Cofre do João joao@x.com 11999998888")).toBe("cofre do joao");
+  });
+  it("convida para a ferramenta só a ficha que fala de cofre", () => {
+    expect(falaDeCofre({ title: "x", direct_answer: "", body_md: "Arrombe o cofre.", steps: [], tags: [] })).toBe(true);
+    expect(falaDeCofre({ title: "Skunk Ape", direct_answer: "No pântano.", body_md: "", steps: ["Vá à noite."], tags: [] })).toBe(false);
+  });
+  it("o FAQ usa os números do arquivo", () => {
+    expect(faqDosCofres(locais)[0].a).toContain(`${contarCodigos(locais)} códigos`);
+  });
+  it("catálogo: sem prateleira vazia, ids únicos e convite por categoria", () => {
+    expect(new Set(ferramentas.map((f) => f.id)).size).toBe(ferramentas.length);
+    for (const p of prateleiras()) expect(p.itens.length).toBeGreaterThan(0);
+    expect(ferramentasDaCategoria("dinheiro").map((f) => f.id)).toEqual(["cofres"]);
+    expect(ferramentasDaCategoria("easter-eggs")).toEqual([]);
+  });
+});

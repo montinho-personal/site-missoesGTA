@@ -17,6 +17,8 @@ export async function GET() {
     "## Páginas principais",
     `- [Guia de GTA 6](${abs("/gta-6/")}): ponto de partida, fatos básicos e categorias`,
     `- [Todos os segredos](${abs("/gta-6/segredos/")}): lista completa`,
+    `- [Códigos e senhas de cofres](${abs("/gta-6/codigos-de-cofres/")}): buscador dos códigos de cofres, portas e garagens, cada um com o selo da ficha de origem`,
+    `- [Ferramentas](${abs("/gta-6/ferramentas/")}): central de ferramentas`,
     `- [Como verificamos](${abs("/metodologia/")}): critérios de cada status`,
     `- [Radar](${abs("/radar/")}): histórico de atualizações`, "",
     "## Categorias",

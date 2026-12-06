@@ -20,6 +20,9 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
+import { CodigosDaFicha, ConviteFerramenta } from "@/components/ferramentas/ui";
+import { falaDeCofre, montarLocais, regioesComPagina, semSecaoDeCodigos } from "@/lib/cofres";
+import { ferramenta } from "@/lib/ferramentas";
 
 export const revalidate = 600;
 export async function generateStaticParams() {
@@ -61,6 +64,12 @@ export default async function EntryPage({ params }: Props) {
   const sameRegion = entry.region_id ? all.filter((x) => x.id !== entry.id && x.region_id === entry.region_id).length : 0;
   const hasPitch = !isGuideKind(entry) && (Boolean(entry.coords) || nearby.length > 0 || sameRegion > 0 || entry.sources.some((s) => s.tipo === "video"));
   const related = relatedEntries(entry, all);
+  // Buscador de códigos: a ficha com código mostra o quadro no topo; a que só fala de cofre ganha o convite para a ferramenta.
+  const cofres = montarLocais(all);
+  const codigos = (cofres.find((l) => l.id === entry.id)?.itens ?? []).filter((i) => i.codigo);
+  const regiaoDosCofres = entry.region_slug && entry.region_name ? { slug: entry.region_slug, nome: entry.region_name, temPagina: regioesComPagina(cofres).some((r) => r.slug === entry.region_slug) } : null;
+  const convidaCofres = codigos.length === 0 && falaDeCofre(entry);
+  const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
   const crumbs = [{ name: "Início", href: "/" }, { name: "GTA 6", href: `/${game}/` }, { name: entry.category_name, href: `/${game}/${categoria}/` }, { name: entry.title }];
@@ -69,9 +78,10 @@ export default async function EntryPage({ params }: Props) {
 
   const faq = entryFaq(entry);
   const toc = [
+    codigos.length > 0 && { id: "codigos", label: codigos.length === 1 ? "Código" : "Códigos" },
     !isGuide && { id: "ficha", label: "Ficha da descoberta" },
     entry.steps.length > 0 && { id: "passo-a-passo", label: "Passo a passo" },
-    entry.body_md && { id: "detalhes", label: "Detalhes" },
+    corpo && { id: "detalhes", label: "Detalhes" },
     entry.common_mistakes.length > 0 && { id: "erros-comuns", label: "Erros comuns" },
     entry.troubleshooting.length > 0 && { id: "problemas", label: "Se não funcionar" },
     { id: "verificacao", label: "Como sabemos" },
@@ -136,6 +146,9 @@ export default async function EntryPage({ params }: Props) {
               </div>
             </section>
 
+            {/* O código é o que a pessoa veio buscar: fica logo abaixo da resposta, antes de qualquer convite. */}
+            <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
+
             {entry.summary && entry.direct_answer && <p className="max-w-3xl text-fg-muted text-lg">{entry.summary}</p>}
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
@@ -178,6 +191,8 @@ export default async function EntryPage({ params }: Props) {
               </section>
             )}
 
+            {convidaCofres && <ConviteFerramenta f={ferramenta("cofres")} game={game} placement="ficha_apos_passos" context={entry.id} />}
+
             {/* Só nas dicas do Treino de Leonida: o link para o site do Montinho. */}
             {ehTreino(entry.tags) && <MontinhoTreino context={entry.id} />}
 
@@ -205,10 +220,10 @@ export default async function EntryPage({ params }: Props) {
               </section>
             )}
 
-            {entry.body_md && (
+            {corpo && (
               <section aria-labelledby="detalhes">
                 <h2 id="detalhes" className="text-2xl font-extrabold mb-4">Detalhes</h2>
-                <div className="prose"><Markdown remarkPlugins={[remarkGfm]} components={{ h1: "h3", a: ({ href, children }) => <a href={href} rel={href?.startsWith("http") ? "noopener nofollow" : undefined}>{children}</a> }}>{entry.body_md}</Markdown></div>
+                <div className="prose"><Markdown remarkPlugins={[remarkGfm]} components={{ h1: "h3", a: ({ href, children }) => <a href={href} rel={href?.startsWith("http") ? "noopener nofollow" : undefined}>{children}</a> }}>{corpo}</Markdown></div>
               </section>
             )}
 

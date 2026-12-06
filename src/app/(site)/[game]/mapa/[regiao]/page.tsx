@@ -5,6 +5,10 @@ import { getGames, getPublishedEntries, getRegions, toCard } from "@/server/cont
 import { notFoundOrRedirect, requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { abs } from "@/lib/site";
+import { getCofres } from "@/server/cofres";
+import { regioesComPagina } from "@/lib/cofres";
+import { TrackLink } from "@/components/client";
+import { Icon } from "@/components/Icon";
 
 export const revalidate = 600;
 export async function generateStaticParams() {
@@ -31,6 +35,7 @@ export default async function RegionPage({ params }: Props) {
   const region = r!;
   const inRegion = (await getPublishedEntries(g.slug)).filter((e) => e.region_id === region.id);
   const cards = inRegion.map(toCard);
+  const cofresDaRegiao = regioesComPagina(await getCofres(g.slug)).find((x) => x.slug === region.slug);
   // Perguntas da região, com contagens do próprio arquivo.
   const byCat = Object.entries(inRegion.reduce<Record<string, number>>((m, e) => ((m[e.category_name] = (m[e.category_name] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
   const solid = inRegion.filter((e) => e.verification_status === "testado" || e.verification_status === "confirmado").length;
@@ -52,6 +57,13 @@ export default async function RegionPage({ params }: Props) {
         <h1 className="text-4xl sm:text-5xl font-black">{region.name}: segredos e descobertas</h1>
         <p className="mt-4 text-lg text-fg-muted">{region.description}</p>
       </header>
+      {cofresDaRegiao && (
+        <p className="mb-6">
+          <TrackLink href={`/${g.slug}/codigos-de-cofres/regiao/${region.slug}/`} className="chip" event="article_tool_cta_clicked" params={{ tool: "cofres", placement: "regiao_do_mapa", context: region.slug }}>
+            <Icon name="lock" size={16} />Códigos de cofres em {region.name}<span className="opacity-60 text-xs">{cofresDaRegiao.locais}</span>
+          </TrackLink>
+        </p>
+      )}
       <Explorer entries={cards} show={["cat", "rewardType", "status"]} />
       {faq.length > 0 && (
         <section className="mt-14 max-w-3xl" aria-labelledby="h-faq">

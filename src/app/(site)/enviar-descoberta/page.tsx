@@ -18,7 +18,7 @@ export default async function Enviar({ searchParams }: PageProps<"/enviar-descob
         <Link href="/enviar-descoberta/?tipo=correcao" className="chip" aria-current={isFix ? "page" : undefined}>Correção</Link>
       </div>
       {ref && <p className="mb-5 text-fg-muted">Sobre o registro <strong className="text-fg">{ref.toUpperCase()}</strong>.</p>}
-      <SubmissionForm key={isFix ? "c" : "d"} kind={isFix ? "correcao" : "descoberta"} refId={ref} />
+      <SubmissionForm key={isFix ? "c" : "d"} kind={isFix ? "correcao" : "descoberta"} refId={ref} titulo={isFix && sp.assunto === "codigo" ? "O código não funcionou" : undefined} />
       <div className="mt-10"><Callout icon="shield" title="O que acontece depois">
         <p>Um editor lê cada envio. Se for possível reproduzir ou houver evidência suficiente, publicamos com o status adequado e damos o crédito a quem enviou, se a pessoa quiser. Não publicamos mods como se fossem conteúdo do jogo, nem material de vazamentos.</p>
       </Callout></div>

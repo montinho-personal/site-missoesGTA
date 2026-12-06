@@ -329,6 +329,70 @@ if (PW) {
   await ctx.close();
 }
 
+// Ferramentas: central e buscador de códigos de cofres (docs/19)
+{
+  const T = "/gta-6/codigos-de-cofres/";
+  for (const p of ["/gta-6/ferramentas/", T, T + "regiao/vice-city/"]) ok(`200 ${p}`, (await status(p)) === 200);
+  ok("região sem conteúdo suficiente não ganha página de códigos (404)", (await status(T + "regiao/capri/")) === 404);
+  const th = await (await fetch(BASE + T)).text();
+  ok("buscador: um único H1 e canonical próprio", (th.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/codigos-de-cofres\/"/.test(th));
+  ok("buscador: os códigos saem no HTML do servidor, sem depender de JavaScript", th.includes("6769") && th.includes("Sunrise RV Park"));
+  const tl = [...th.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap((m) => { const j = JSON.parse(m[1]); return (j["@graph"] ?? [j]).map((n) => n["@type"]); });
+  ok("buscador: dados estruturados (lista, perguntas e trilha)", ["CollectionPage", "FAQPage", "BreadcrumbList"].every((t) => tl.includes(t)), tl.join(","));
+  const sm2 = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap lista a central, o buscador e as regiões com conteúdo", sm2.includes("/gta-6/ferramentas/") && sm2.includes(T + "</loc>") && sm2.includes(T + "regiao/vice-city/") && !sm2.includes(T + "regiao/capri/"));
+  const fh = await (await fetch(BASE + "/gta-6/dinheiro/sunrise/")).text();
+  ok("ficha com código mostra o quadro de códigos e não repete a lista nos detalhes", fh.includes('id="codigos"') && fh.includes("6769") && !fh.includes("<h2>Códigos</h2>"));
+  ok("ficha que só fala de cofre convida para o buscador", (await (await fetch(BASE + "/gta-6/dinheiro/papagaio/")).text()).includes("Travou num cofre?"));
+  ok("ficha sem cofre não recebe o convite", !(await (await fetch(BASE + ENTRY)).text()).includes("Travou num cofre?"));
+  ok("categoria de dinheiro leva ao buscador; easter eggs não", (await (await fetch(BASE + "/gta-6/dinheiro/")).text()).includes("Travou num cofre?") && !(await (await fetch(BASE + "/gta-6/easter-eggs/")).text()).includes("Travou num cofre?"));
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, permissions: ["clipboard-read", "clipboard-write"] });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = []; } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(BASE + T, { waitUntil: "networkidle" });
+  const visiveis = () => page.locator("[data-local]:visible").count();
+  const total = await visiveis();
+  const campo = page.getByRole("searchbox", { name: /Buscar código/ });
+  await campo.fill("carangejo do pantano"); await page.waitForTimeout(400);
+  ok("busca com erro de digitação e sem acento acha o lugar", (await page.locator("[data-local]:visible").first().getAttribute("data-local")) === "gta6-caranguejo");
+  ok("o endereço acompanha a busca", page.url().includes("q=carangejo"));
+  await campo.fill("safe code motel"); await page.waitForTimeout(400);
+  ok("busca em inglês acha o motel", (await page.locator('[data-local="gta6-cascara"]:visible').count()) === 1);
+  await campo.fill("xyzqwk"); await page.waitForTimeout(400);
+  ok("busca sem resultado mostra a saída, sem inventar", (await visiveis()) === 0 && (await page.getByText("Esse segredo ainda não apareceu por aqui.").count()) === 1);
+  await page.waitForTimeout(1000);
+  await campo.fill(""); await page.waitForTimeout(300);
+  ok("limpar a busca devolve a lista inteira", (await visiveis()) === total && total > 30, `${total} lugares`);
+  await page.getByRole("button", { name: /^Filtros/ }).click();
+  await page.getByRole("button", { name: /^Vice City/ }).click();
+  await page.getByRole("button", { name: /^Garagem/ }).click(); await page.waitForTimeout(200);
+  const combinados = await visiveis();
+  ok("filtros combinados (região + tipo) reduzem a lista", combinados > 0 && combinados < total, `${combinados}`);
+  await page.getByRole("button", { name: "Limpar filtros" }).click();
+  await page.getByRole("button", { name: "Só com código" }).click(); await page.waitForTimeout(200);
+  ok("filtro 'Só com código' esconde os cofres sem código", (await visiveis()) < total && (await page.locator('[data-local="gta6-hog-stars"]:visible').count()) === 0);
+  await page.getByRole("button", { name: "Só com código" }).click();
+  const cartao = page.locator('[data-local="gta6-sunrise"]');
+  await cartao.getByRole("button", { name: /Copiar o código 6769/ }).click(); await page.waitForTimeout(150);
+  ok("copiar leva o código para a área de transferência", (await page.evaluate(() => navigator.clipboard.readText())) === "6769");
+  await cartao.getByRole("button", { name: "Marcar como aberto" }).click(); await page.waitForTimeout(150);
+  ok("marcar como aberto mostra o progresso e a próxima parada", (await page.getByText(/Você abriu 1 de \d+/).count()) === 1 && (await cartao.getByText("Mais um segredo descoberto.").count()) === 1);
+  await page.reload({ waitUntil: "networkidle" });
+  ok("o progresso fica guardado no aparelho", (await page.locator('[data-local="gta6-sunrise"]').getByRole("button", { name: "Já abri" }).count()) === 1);
+  const ev = await page.evaluate(() => (window.dataLayer || []).map((e) => e.event));
+  ok("eventos de medição da ferramenta", ["tool_view"].every((e) => ev.includes(e)), ev.join(","));
+  await page.goto(BASE + T + "?q=boliche", { waitUntil: "networkidle" }); await page.waitForTimeout(400);
+  ok("link direto com a busca pronta (?q=)", (await page.locator("[data-local]:visible").first().getAttribute("data-local")) === "gta6-kingpin");
+  ok("sem rolagem lateral no buscador (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade do buscador (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  await page.keyboard.press("Tab");
+  await ctx.close();
+}
+
 await browser.close();
 // Falha de rede para recursos de fora (miniaturas do YouTube) depende do ambiente de teste, não do site.
 const relevant = [...new Set(errors)].filter((e) => !/favicon/.test(e) && !/net::ERR_(TUNNEL_CONNECTION_FAILED|NAME_NOT_RESOLVED|PROXY_CONNECTION_FAILED)/.test(e));

@@ -219,3 +219,15 @@ dialog { color: inherit; }
   header, footer, .no-print, dialog { display: none !important; }
   html, body { background: #fff; color: #000; }
 }
+
+/* ---------- Ferramentas: placa de código ----------
+   O código é a resposta: número grande, de largura fixa, com zero cortado para não confundir com a letra O. */
+.code-plate {
+  font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-size: clamp(1.6rem, 7vw, 2.1rem); font-weight: 700; line-height: 1.15; letter-spacing: 0.14em;
+  color: var(--color-gold); overflow-wrap: anywhere;
+  padding: 0.3rem 0.8rem; border-radius: 10px;
+  border: 1px dashed rgb(255 203 102 / 0.55); background: rgb(255 203 102 / 0.06);
+}
+.abri-btn[aria-pressed="true"] { background: transparent; color: var(--color-ok); border-color: var(--color-ok); font-weight: 600; }

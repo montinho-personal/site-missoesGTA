@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } from "@/server/content";
 import { abs } from "@/lib/site";
+import { getCofres } from "@/server/cofres";
+import { regioesComPagina } from "@/lib/cofres";
 
 export const revalidate = 600;
 
@@ -16,6 +18,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     out.push({ url: abs(`/${g.slug}/segredos/`), lastModified: latest([...dates]) });
     out.push({ url: abs(`/${g.slug}/perdiveis/`), lastModified: latest([...dates]) });
     out.push({ url: abs(`/${g.slug}/mapa/`) });
+    // Ferramentas: a central, o buscador de códigos e só as regiões com conteúdo suficiente para página própria.
+    const cofres = await getCofres(g.slug);
+    out.push({ url: abs(`/${g.slug}/ferramentas/`) });
+    if (cofres.length > 0) {
+      out.push({ url: abs(`/${g.slug}/codigos-de-cofres/`), lastModified: latest(cofres.map((l) => l.atualizado)) });
+      for (const r of regioesComPagina(cofres)) out.push({ url: abs(`/${g.slug}/codigos-de-cofres/regiao/${r.slug}/`), lastModified: latest(cofres.filter((l) => l.regiao === r.slug).map((l) => l.atualizado)) });
+    }
     for (const c of cats) out.push({ url: abs(`/${g.slug}/${c.slug}/`), lastModified: latest(entries.filter((e) => e.category_id === c.id).map((e) => e.updated_at)) });
     // região vazia fica fora do sitemap (e com noindex) até ter conteúdo
     for (const r of regions) if ((r.entry_count ?? 0) > 0) out.push({ url: abs(`/${g.slug}/mapa/${r.slug}/`), lastModified: latest(entries.filter((e) => e.region_id === r.id).map((e) => e.updated_at)) });
