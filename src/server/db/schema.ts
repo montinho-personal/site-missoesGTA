@@ -773,4 +773,16 @@ Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argo
     id: "044_ficha_weed_grow_m7",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 05/12 (168 fichas): as três fichas que o site já tinha (Starlet, Meerwunder e Spiderweb Coquette)
+    // ganham o app_ref, sem página nova; o resto entra ou se atualiza pelo seed.
+    id: "045_retrato_do_app_0512",
+    sql: `
+update entries set app_ref = v.app from (values
+  ('gta6-starlet-motel-capitulo-2', 'starlet-motel'),
+  ('gta6-navio-meerwunder', 'meerwunder'),
+  ('gta6-spiderweb-coquette', 'spiderweb-coquette')
+) as v(site, app) where entries.id = v.site and entries.app_ref is null;
+`,
+  },
 ];

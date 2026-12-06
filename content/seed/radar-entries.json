@@ -1575,7 +1575,7 @@
   "seo_description": "Onde pegar o B&G Ark Royal Ashore Chrono, o Audemars Piguet Royal Oak de GTA 6: casa na ponta sudeste de Vespucci Island, mesa do andar de cima."
  },
  {
-  "app_ref": null,
+  "app_ref": "starlet-motel",
   "game_id": "gta6",
   "region_id": "gta6-port-gellhorn-e-kelly",
   "author_id": "redacao",
@@ -1609,7 +1609,7 @@
   "created_at": "2026-12-04T00:00:00Z",
   "updated_at": "2026-12-04T00:00:00Z",
   "summary": "",
-  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em quatro fontes escritas. Ainda não está no guia do aplicativo.",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em quatro fontes escritas.",
   "id": "gta6-starlet-motel-capitulo-2",
   "category_id": "gta6-missoes-secretas",
   "slug": "starlet-motel-o-que-fazer-antes-de-sair-capitulo-2",
@@ -1775,7 +1775,7 @@
   "seo_description": "Quantos finais tem GTA 6, o que decide cada um (relacionamento, perfil criminal e US$ 2 milhões) e o passo a passo do melhor final, Two Years Later."
  },
  {
-  "app_ref": null,
+  "app_ref": "meerwunder",
   "game_id": "gta6",
   "region_id": "gta6-mount-kalaga-e-lummox",
   "author_id": "redacao",
@@ -1809,7 +1809,7 @@
   "created_at": "2026-12-04T00:00:00Z",
   "updated_at": "2026-12-04T00:00:00Z",
   "summary": "",
-  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas.",
   "id": "gta6-navio-meerwunder",
   "category_id": "gta6-lugares-secretos",
   "slug": "navio-encalhado-meerwunder-featherstone-islands",
@@ -1891,7 +1891,7 @@
   "seo_description": "O navio encalhado das Featherstone Islands: onde fica, a revista da tatuagem Beached Cargo, a carta do Jack of Hearts no topo e o que o vídeo viral erra."
  },
  {
-  "app_ref": null,
+  "app_ref": "spiderweb-coquette",
   "game_id": "gta6",
   "region_id": "gta6-leonida-keys",
   "author_id": "redacao",
@@ -1925,7 +1925,7 @@
   "created_at": "2026-12-04T00:00:00Z",
   "updated_at": "2026-12-04T00:00:00Z",
   "summary": "",
-  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas. Ainda não está no guia do aplicativo.",
+  "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em fontes escritas.",
   "id": "gta6-spiderweb-coquette",
   "category_id": "gta6-veiculos",
   "slug": "spiderweb-coquette-casa-da-festa-key-lento-codigo-garagem",
