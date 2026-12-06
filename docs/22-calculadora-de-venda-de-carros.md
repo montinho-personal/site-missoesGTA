@@ -48,7 +48,7 @@ Endereço: `/gta-6/calculadora-de-venda-de-carros/`. Título para o Google: "Cal
 | Guias de dinheiro | Continuam com a calculadora de dinheiro | Um convite por artigo |
 
 ## Aplicativo
-O app não tem calculadora de venda (`noApp: "pendente"`). O convite do site só fala do que o app tem: lista e mapa filtrados por veículo e a soma da Carreira. Proposta para o app: dentro da área "Carros e veículos" (já aprovada pelo Montinho em 06/12/2026), um item "Vender" que abre esta conta com o veículo escolhido. Fica à espera da sessão do app.
+Desde 06/12/2026 o app tem "Venda de carros" no menu Mais e na garagem (`/app/carros`), abrindo esta página em aba nova, sem parâmetro (o app não usa os ids do catálogo do site). `noApp: "disponivel"`. A conta continua morando só no site.
 
 ## Medição
 Eventos `vehicle_sale_*`, `vehicle_repair_simulation_completed`, `vehicle_sell_or_keep_compared`, `vehicle_transaction_registered`, `vehicle_locator_clicked`, `money_calculator_clicked`. Só com consentimento. Nenhum valor digitado é enviado: só modo, lugar, id do veículo e sim/não. O teste de ponta a ponta confere.
@@ -63,6 +63,6 @@ Eventos `vehicle_sale_*`, `vehicle_repair_simulation_completed`, `vehicle_sell_o
 ## Pendências
 1. Pesquisa de intenção com o SerpApi (a chave não chega ao ambiente). O que foi lido está em `docs/pesquisa/2026-12-06-venda-de-carros.md`, com fatos candidatos à rotina de conteúdo.
 2. Quando as fichas ganharem custo de conserto, limite ou espera confirmados, ligar esses campos na conta.
-3. Aplicativo: item "Vender" na área de veículos.
+3. Aplicativo: o atalho já existe; abrir com o carro escolhido dependeria de o app casar os seus veículos com os ids do site.
 
 Capturas: `docs/screenshots/ferramentas/venda-*.png`.

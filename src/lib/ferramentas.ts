@@ -69,7 +69,7 @@ export const ferramentas: Ferramenta[] = [
     rota: "/calculadora-de-venda-de-carros/", icone: "cash", status: "disponivel", tipo: "ferramenta",
     palavrasChave: ["calculadora de venda de carros gta 6", "como vender carros gta 6", "quanto vale meu carro gta 6", "carros mais caros para vender gta 6", "gta 6 car sell value", "gta 6 best cars to sell"],
     entidades: { tags: [], categorias: [] }, // o convite nas fichas é por veículo (catálogo com valor de venda), não por tag; e a categoria Veículos já mostra o localizador
-    noSite: true, noApp: "pendente", acesso: "gratis", // o app não tem calculadora de venda; proposta em docs/22, à espera do ok
+    noSite: true, noApp: "disponivel", acesso: "gratis", // no app desde 06/12/2026: menu Mais e garagem (/app/carros) abrem esta página em aba nova (confirmado pela sessão do app)
     convite: { titulo: "Vai vender a nave?", texto: "Veja quanto sobra no bolso depois dos gastos, antes de entregar o carro.", botao: "Abrir a calculadora de venda" },
   },
   {
@@ -116,7 +116,7 @@ export const convitesDoApp = {
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): "no bolso" na Carreira e a lista ordenada por valor.
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): filtro "veículo" na lista e no mapa, pino e marcar como feito.
   veiculos: { key: "ferramenta_veiculos", eyebrow: "Aplicativo", headline: "Achou a nave? Leve o mapa dela no bolso.", body: "No aplicativo, a lista e o mapa filtram só os veículos, cada um com pino no lugar, e você marca o que já pegou. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
-  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): lista e mapa filtrados por veículo, "no bolso" na Carreira. Calculadora de venda o app não tem.
-  venda: { key: "ferramenta_venda", eyebrow: "Aplicativo", headline: "Fechou a conta? Leve a nave no mapa.", body: "No aplicativo, a lista e o mapa filtram só os veículos, cada um com pino no lugar. Você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): garagem com os veículos, atalho para esta calculadora, "no bolso" na Carreira.
+  venda: { key: "ferramenta_venda", eyebrow: "Aplicativo", headline: "Fechou a conta? Leve a nave no mapa.", body: "No aplicativo, a garagem junta os veículos, cada um com pino no mapa, e tem atalho para esta calculadora. A tela Carreira soma quanto os seus corres já puseram no bolso.", button_label: "Conhecer o aplicativo", active: true },
   dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Planejou o corre? Leve o mapa do dinheiro no bolso.", body: "No aplicativo, você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso. A lista ordena os segredos do que paga mais para o que paga menos, cada um com pino no mapa.", button_label: "Conhecer o aplicativo", active: true },
 };
