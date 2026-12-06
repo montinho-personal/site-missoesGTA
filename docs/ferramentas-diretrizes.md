@@ -1,6 +1,6 @@
 # Diretrizes permanentes das ferramentas
 
-Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros) e docs/22 (calculadora de venda de carros).
+Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros), docs/22 (calculadora de venda de carros) e docs/23 (localizador de dinheiro escondido).
 
 **TODAS AS FERRAMENTAS FUTURAS DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAS ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE DENTRO DO APLICATIVO.**
 
@@ -35,3 +35,10 @@ Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos 
 14. Simulação nunca altera saldo nem progresso. Só uma ação explícita do jogador lança no controle, com id fixo para não duplicar, e dá para desfazer.
 15. Custo já pago e custo futuro aparecem separados. Decisão de agora usa só o futuro.
 16. Mecânica de GTA V ou GTA Online nunca é importada para o GTA 6. Fato visto fora que não está em ficha vai para `docs/pesquisa/` como candidato, não para a tela.
+17. Achar não é coletar, e coletar não é receber. Cada um é um estado separado, marcado à mão, e nenhum deles muda o saldo sozinho.
+18. Ranking por valor nunca mistura quem não tem valor: esses ficam num bloco à parte, com título próprio. Soma mostra quantos ficaram de fora.
+19. Recompensa que a ficha diz que volta continua fora do "pendente" depois de coletada. O site não presume reaparecimento nem inventa prazo.
+20. Região é a do jogo, escolhida pelo jogador. Nenhuma ferramenta pede a localização de verdade.
+21. Marcar algo numa lista filtrada não faz o cartão sumir na hora: a pessoa ainda precisa terminar o que estava fazendo nele.
+
+**TODAS AS FERRAMENTAS FUTURAS DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAS ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE DENTRO DO APLICATIVO.**

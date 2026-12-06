@@ -3,6 +3,9 @@ import { Icon } from "../Icon";
 import { TrackLink } from "../client";
 import { BotaoAbri, CodigoPlaca } from "./cofres-client";
 import { BotoesDaColecao, DadosDoVeiculo } from "./veiculos-client";
+import { BotoesDoAchado, ImpactoNaMeta } from "./grana-client";
+import type { Achado } from "@/lib/grana";
+import { fmtDinheiro } from "@/lib/dinheiro";
 import { estiloNome, linkDaMeta, raridadeInfo, tipoNome, corNome, type Veiculo } from "@/lib/veiculos";
 import { rotaDa, type Ferramenta } from "@/lib/ferramentas";
 import { tipoLabel, type ItemDeCofre } from "@/lib/cofres";
@@ -100,6 +103,24 @@ export function VeiculosDaFicha({ veiculos, game, somavel }: { veiculos: Veiculo
         <TrackLink href={`/${game}/carros-raros/`} className="link inline-flex items-center gap-1.5 py-1.5" event="article_tool_cta_clicked" params={{ tool: "veiculos", placement: "ficha_veiculo", context: veiculos[0].ficha }}>Ver todos os carros raros<Icon name="arrow" size={15} /></TrackLink>
         {veiculos[0].regiao && <TrackLink href={`/${game}/carros-raros/?regiao=${veiculos[0].regiao}`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" event="vehicle_related_clicked" params={{ tool: "veiculos", placement: "ficha_veiculo", region: veiculos[0].regiao }}>Mais máquinas em {veiculos[0].regiaoNome}</TrackLink>}
       </p>
+    </section>
+  );
+}
+
+/**
+ * O quadro do Faro de Grana dentro da ficha: a ficha já diz onde fica e o que tem; aqui o jogador só marca o que fez
+ * e segue para o resto da região. É o mesmo registro da ferramenta (mesmo id), então nada é contado duas vezes.
+ */
+export function AchadoDaFicha({ a, game, regiaoTemPagina }: { a: Achado | null; game: string; regiaoTemPagina: boolean }) {
+  if (!a) return null;
+  const href = regiaoTemPagina && a.regiao ? `/${game}/dinheiro-escondido/regiao/${a.regiao}/` : `/${game}/dinheiro-escondido/`;
+  return (
+    <section id="achado" aria-labelledby="h-achado" className="card border-gold/50 p-5 sm:p-6 max-w-3xl scroll-mt-24 no-print">
+      <h2 id="h-achado" className="label text-gold inline-flex items-center gap-2"><Icon name="cash" size={16} />Já passou por aqui?</h2>
+      <p className="mt-2 text-fg-muted">{a.valor !== null ? <>As fontes falam em <strong className="text-gold">até {fmtDinheiro(a.valor)}</strong>{a.dependeDeVenda ? ", e parte disso só vira dinheiro depois de vender" : ""}.</> : "Nenhuma fonte informa quanto vale esta recompensa."} Marque o que você já fez: fica só no seu aparelho.</p>
+      <div className="mt-3"><BotoesDoAchado a={a} origem="ficha" /></div>
+      <div className="mt-3"><ImpactoNaMeta valor={a.valor} dependeDeVenda={a.dependeDeVenda} /></div>
+      <p className="mt-3"><TrackLink href={href} className="link inline-flex items-center gap-1.5 py-1" event="article_tool_cta_clicked" params={{ tool: "grana", placement: "ficha_achado", context: a.id }}>{regiaoTemPagina && a.regiaoNome ? `O que mais tem escondido em ${a.regiaoNome}` : "Ver todo o dinheiro escondido"}<Icon name="arrow" size={15} /></TrackLink></p>
     </section>
   );
 }

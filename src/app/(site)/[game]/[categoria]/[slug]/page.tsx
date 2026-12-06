@@ -20,7 +20,8 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
-import { CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
+import { AchadoDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
+import { achadoDaFicha, montarAchados, regioesComPaginaDeAchados } from "@/lib/grana";
 import { montarVeiculos } from "@/lib/veiculos";
 import { MiniCalculadora } from "@/components/ferramentas/dinheiro-client";
 import { MiniVenda } from "@/components/ferramentas/venda-client";
@@ -78,6 +79,9 @@ export default async function EntryPage({ params }: Props) {
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
   const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
+  // Faro de Grana: ficha com dinheiro, cofre, mercadoria ou item valioso ganha o quadro de marcar (mesmo id da ferramenta). Ficha de veículo já tem o quadro da coleção.
+  const achados = montarAchados(all);
+  const achado = entry.verification_status !== "desmentido" && veiculos.length === 0 ? achadoDaFicha(entry.id, achados) : null;
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
@@ -187,6 +191,8 @@ export default async function EntryPage({ params }: Props) {
                 {entry.reward_type && rewardTypeLabel[entry.reward_type] && <p className="mt-2 text-sm text-fg-subtle">Tipo de recompensa: {rewardTypeLabel[entry.reward_type]}.</p>}
               </section>
             )}
+
+            <AchadoDaFicha a={achado} game={game} regiaoTemPagina={Boolean(achado?.regiao) && regioesComPaginaDeAchados(achados).some((r) => r.slug === achado!.regiao)} />
 
             {entry.steps.length > 0 && (
               <section aria-labelledby="passo-a-passo" className="max-w-3xl">

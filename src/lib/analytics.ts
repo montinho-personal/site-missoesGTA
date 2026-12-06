@@ -21,7 +21,11 @@ export type TrackEvent =
   | "vehicle_sale_calculator_started" | "vehicle_sale_calculation_completed" | "vehicle_sale_vehicle_selected" | "vehicle_sale_manual_values_used"
   | "vehicle_repair_simulation_completed" | "vehicle_sale_comparison_completed" | "vehicle_sale_ranking_viewed" | "vehicle_sale_location_viewed"
   | "vehicle_sale_compatibility_checked" | "vehicle_sell_or_keep_compared" | "vehicle_sale_goal_linked" | "vehicle_sale_simulation_saved"
-  | "vehicle_transaction_registered" | "vehicle_sale_report_submitted" | "vehicle_locator_clicked" | "money_calculator_clicked";
+  | "vehicle_transaction_registered" | "vehicle_sale_report_submitted" | "vehicle_locator_clicked" | "money_calculator_clicked"
+  // Faro de Grana, o localizador de dinheiro escondido (docs/23). Nenhum valor digitado sai do aparelho: só modo, filtro, lugar e id de ficha.
+  | "hidden_money_search" | "hidden_money_search_no_results" | "hidden_money_filter_used" | "hidden_money_region_selected" | "hidden_money_checklist_viewed"
+  | "hidden_reward_viewed" | "hidden_reward_favorited" | "hidden_reward_marked_found" | "hidden_reward_collected" | "hidden_reward_collection_undone"
+  | "hidden_reward_income_registered" | "hidden_reward_goal_linked" | "hidden_reward_report_clicked" | "treasure_hunt_started" | "safe_tool_clicked";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

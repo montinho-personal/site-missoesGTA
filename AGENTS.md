@@ -20,4 +20,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Ferramentas do site
 
-Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md`, `docs/20-calculadora-de-dinheiro.md`, `docs/21-localizador-de-carros-raros.md` e `docs/22-calculadora-de-venda-de-carros.md`.
+Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro, localizador de dinheiro escondido e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md`, `docs/20-calculadora-de-dinheiro.md`, `docs/21-localizador-de-carros-raros.md`, `docs/22-calculadora-de-venda-de-carros.md` e `docs/23-localizador-de-dinheiro-escondido.md`.

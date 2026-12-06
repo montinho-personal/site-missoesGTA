@@ -639,6 +639,108 @@ if (PW) {
   await ctx.close();
 }
 
+// Faro de Grana, o localizador de dinheiro escondido (Missão 05): busca, filtros, caça, garimpo e integrações
+{
+  const G = "/gta-6/dinheiro-escondido/";
+  ok(`200 ${G}`, (await status(G)) === 200);
+  const gh = await (await fetch(BASE + G)).text();
+  ok("dinheiro escondido: um único H1 e canonical próprio", (gh.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/dinheiro-escondido\/"/.test(gh));
+  ok("dinheiro escondido: todos os achados já vêm no HTML, com lista e perguntas nos dados estruturados", (gh.match(/data-achado=/g) || []).length >= 80 && gh.includes('"ItemList"') && gh.includes('"FAQPage"'));
+  ok("dinheiro escondido: diz que é não oficial, que a soma não é o jogo todo e que desconhecido não é zero", gh.includes("sem ligação com a Rockstar Games") && gh.includes("não todo o dinheiro do jogo") && gh.includes("não valem zero"));
+  ok("dinheiro escondido: sem imagem nem mapa do jogo", !/<img[^>]+(mapa|map|tesouro|dinheiro)/i.test(gh));
+  for (const pth of ["/gta-6/dinheiro-escondido/regiao/vice-city/", "/gta-6/dinheiro-escondido/regiao/grassrivers/", "/gta-6/dinheiro-escondido/capitulo-1/"]) ok(`200 ${pth}`, (await status(pth)) === 200);
+  ok("região sem achados suficientes não vira página", [404, 307, 308].includes(await status("/gta-6/dinheiro-escondido/regiao/nao-existe/")));
+  ok("capítulo sem achados não vira página", [404, 307, 308].includes(await status("/gta-6/dinheiro-escondido/capitulo-9/")));
+  const rh = await (await fetch(BASE + "/gta-6/dinheiro-escondido/regiao/vice-city/")).text();
+  ok("página de região: canonical próprio, só os achados da região e ligação com os cofres", /<link rel="canonical" href="[^"]+\/dinheiro-escondido\/regiao\/vice-city\/"/.test(rh) && (rh.match(/data-achado=/g) || []).length < (gh.match(/data-achado=/g) || []).length && rh.includes("/gta-6/codigos-de-cofres/regiao/vice-city/"));
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap tem o localizador, as regiões e os capítulos", sm.includes("/gta-6/dinheiro-escondido/</loc>") && sm.includes("/dinheiro-escondido/regiao/vice-city/") && sm.includes("/dinheiro-escondido/capitulo-1/"));
+  ok("central de ferramentas e llms.txt apontam para o localizador", (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/dinheiro-escondido/") && (await (await fetch(BASE + "/llms.txt")).text()).includes("/gta-6/dinheiro-escondido/"));
+  ok("região do mapa, cofres e calculadora ligam para o localizador", (await (await fetch(BASE + "/gta-6/mapa/vice-city/")).text()).includes("/gta-6/dinheiro-escondido/regiao/vice-city/") && (await (await fetch(BASE + "/gta-6/codigos-de-cofres/")).text()).includes("/gta-6/dinheiro-escondido/") && (await (await fetch(BASE + "/gta-6/calculadora-de-dinheiro/")).text()).includes("/gta-6/dinheiro-escondido/"));
+  const fq = await (await fetch(BASE + "/gta-6/dinheiro/quatro-cavaleiros/")).text();
+  ok("ficha com recompensa mostra o quadro do achado, sem segunda página para o mesmo lugar", fq.includes('id="achado"') && fq.includes("/gta-6/dinheiro-escondido/regiao/mount-kalaga-e-lummox/") && (fq.match(/<h1[\s>]/g) || []).length === 1);
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = window.dataLayer || []; } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(BASE + G, { waitUntil: "networkidle" });
+  const vis = page.locator("[data-achado]:visible");
+  const total = await vis.count();
+  const primeiro = async () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) > [data-achado]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order))[0]?.getAttribute("data-achado"));
+  const ls = (k) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) || "null"), k);
+  const Q = "gta6-quatro-cavaleiros", cartao = page.locator(`[data-achado="${Q}"]`);
+  ok("ranking: o de maior valor relatado vem primeiro e quem não tem valor fica num bloco à parte", (await primeiro()) === Q && (await page.getByRole("heading", { name: "Recompensa registrada, valor que ninguém informou" }).count()) === 1 && (await page.locator("[data-achado]").filter({ hasText: "valor não informado" }).count()) > 20);
+  const busca = page.getByRole("searchbox");
+  await busca.fill("papagaio"); await page.waitForTimeout(400);
+  ok("busca acha pelo nome e explica", (await primeiro()) === "gta6-papagaio" && /Casou com: papagaio/.test(await page.locator('[data-achado="gta6-papagaio"]').innerText()));
+  await busca.fill("papagayo"); await page.waitForTimeout(400);
+  ok("busca tolera erro de digitação", (await primeiro()) === "gta6-papagaio", String(await primeiro()));
+  await busca.fill("dinheiro escondido"); await page.waitForTimeout(400);
+  ok("busca só com o nome genérico mostra o catálogo inteiro", (await vis.count()) === total);
+  await busca.fill("zzzqqq xyzw"); await page.waitForTimeout(1200);
+  ok("busca sem resultado não inventa e convida a enviar o achado", (await vis.count()) === 0 && (await page.getByText("Esse segredo ainda não cruzou nosso radar.").count()) === 1);
+  await busca.fill(""); await page.waitForTimeout(300);
+  await page.getByRole("button", { name: /^Filtros/ }).click();
+  await page.getByRole("button", { name: /^Vice City/ }).click(); await page.waitForTimeout(300);
+  const emVice = await vis.count();
+  ok("filtro por região (do jogo, escolhida à mão) fecha a lista", emVice > 0 && emVice < total && (await page.getByText("não pede nem usa a sua localização de verdade").count()) === 1);
+  await page.getByRole("button", { name: /Só com valor informado/ }).click(); await page.waitForTimeout(300);
+  ok("filtros combinam e o endereço não muda (nada de página de filtro para indexar)", (await vis.count()) < emVice && !page.url().includes("?"));
+  await page.getByRole("button", { name: "Limpar filtros" }).click(); await page.waitForTimeout(300);
+  ok("limpar filtros devolve tudo", (await vis.count()) === total);
+
+  // Caça ao tesouro: sem tempo nem rota inventados
+  await page.getByRole("tab", { name: "Caça ao tesouro" }).click(); await page.waitForTimeout(300);
+  ok("caça ao tesouro: sugere com o porquê, e não promete tempo nem rota", (await vis.count()) > 0 && (await cartao.locator("p.text-cyan").first().innerText()).length > 10 && (await page.getByText("Não medimos distância nem tempo").count()) === 1 && !/\d+\s*(min|minutos|km)\b/.test(await page.locator("[role=tabpanel]").innerText()));
+  await page.getByRole("button", { name: "Capítulo 1", exact: true }).click(); await page.waitForTimeout(300);
+  ok("caça: informar o capítulo tira o que só abre depois e diz por quê", (await page.getByRole("button", { name: /que ficaram de fora/ }).count()) === 1 && /fora da conta/.test(await page.locator("[role=tabpanel]").innerText()));
+  await page.getByRole("button", { name: /que ficaram de fora/ }).click();
+  ok("caça: a lista de quem ficou de fora explica cada um", (await page.getByText(/Só abre a partir do capítulo/).count()) > 0);
+  await page.getByRole("button", { name: "Capítulo 1", exact: true }).click(); await page.waitForTimeout(200);
+
+  // Garimpo: achar não é coletar; coletar não mexe no saldo; lançar é uma vez só; desfazer devolve
+  await page.evaluate(() => localStorage.setItem("gs:dinheiro", JSON.stringify({ saldo: "1000", meta: "100000", movs: [] }))); 
+  await page.reload({ waitUntil: "networkidle" });
+  ok("meta da calculadora aparece como projeção no cartão, sem mexer no saldo", /do que falta para a sua meta/.test(await cartao.innerText()) && Number((await ls("gs:dinheiro")).saldo) === 1000);
+  await cartao.getByRole("button", { name: /^Achei o lugar/ }).click(); await page.waitForTimeout(200);
+  ok("achar o lugar não é coletar: não conta como feito nas outras ferramentas", (await ls("gs:garimpo"))[Q].estado === "achei" && !((await ls("gs:feitos")) || []).includes(Q) && (await cartao.getByText("Quanto veio de verdade").count()) === 0);
+  await cartao.getByRole("button", { name: /^Peguei a recompensa/ }).click(); await page.waitForTimeout(200);
+  ok("coletar marca o estado, comemora sem exagero e não mexe no saldo", (await ls("gs:garimpo"))[Q].estado === "coletei" && Number((await ls("gs:dinheiro")).saldo) === 1000 && (await ls("gs:dinheiro")).movs.length === 0 && (await cartao.locator("[role=status]").innerText()).length > 5);
+  await cartao.getByLabel(/Quanto veio de verdade/).fill("5.000");
+  await cartao.getByRole("button", { name: "Lançar no meu controle" }).click(); await page.waitForTimeout(200);
+  let d = await ls("gs:dinheiro");
+  ok("lançar o valor recebido cria uma receita no controle e soma no saldo (1.000 + 5.000)", d.movs.length === 1 && d.movs[0].id === `achado:${Q}` && d.movs[0].valor === 5000 && Number(d.saldo) === 6000);
+  ok("na caça, o que foi coletado agora continua na tela (não some antes de dizer quanto veio)", (await cartao.isVisible()) && /Coletado agora/.test(await cartao.innerText()));
+  await page.reload({ waitUntil: "networkidle" }); await page.getByRole("tab", { name: "Procurar" }).click(); await page.waitForTimeout(300);
+  d = await ls("gs:dinheiro");
+  ok("recarregar não duplica o lançamento, e não dá para lançar de novo", d.movs.length === 1 && Number(d.saldo) === 6000 && (await cartao.getByRole("button", { name: "Lançar no meu controle" }).count()) === 0 && /Você lançou/.test(await cartao.innerText()));
+  await page.getByRole("tab", { name: /Meu garimpo/ }).click(); await page.waitForTimeout(300);
+  ok("meu garimpo: mostra o progresso, o que rendeu e só o que foi marcado", /Você coletou 1 de \d+/.test(await page.locator("[role=tabpanel]").innerText()) && /já renderam/.test(await page.locator("[role=tabpanel]").innerText()) && (await vis.count()) === 1);
+  const cal = await ctx.newPage();
+  await cal.goto(BASE + "/gta-6/codigos-de-cofres/", { waitUntil: "load" });
+  await cal.evaluate(() => localStorage.setItem("gs:cofres", JSON.stringify(["gta6-carter-boathouse:0"]))); await cal.close();
+  await page.reload({ waitUntil: "load" }); await page.waitForTimeout(800); await page.getByRole("tab", { name: /Meu garimpo/ }).click(); await page.waitForTimeout(300);
+  ok("cofre marcado como aberto no buscador já conta aqui (mesmo id, sem contar duas vezes)", /Você coletou 2 de \d+/.test(await page.locator("[role=tabpanel]").innerText()) && (await page.locator('[data-achado="gta6-carter-boathouse"]:visible').count()) === 1 && !(await ls("gs:garimpo"))["gta6-carter-boathouse"]);
+  await cartao.getByRole("button", { name: /^Desfazer a coleta/ }).click(); await page.waitForTimeout(200);
+  d = await ls("gs:dinheiro");
+  ok("desfazer a coleta tira o lançamento, devolve o saldo e volta para 'achei o lugar'", d.movs.length === 0 && Number(d.saldo) === 1000 && (await ls("gs:garimpo"))[Q].estado === "achei" && /Você coletou 1 de \d+/.test(await page.locator("[role=tabpanel]").innerText()));
+
+  const evs = await page.evaluate(() => (window.dataLayer || []).filter((e) => /^(hidden_|treasure_)/.test(String(e.event))));
+  ok("medição do localizador: eventos sem nenhum valor digitado", evs.length > 0 && evs.every((e) => Object.entries(e).every(([k, x]) => k === "event" || typeof x === "boolean" || typeof x === "number" && x < 500 || (String(x).length <= 60 && !/^\d{3,}$/.test(String(x))))) && !JSON.stringify(evs).includes("5000"), JSON.stringify(evs).slice(0, 200));
+  // Ficha: o quadro usa o mesmo registro
+  await page.goto(BASE + "/gta-6/dinheiro/quatro-cavaleiros/", { waitUntil: "networkidle" });
+  ok("ficha: o quadro do achado já sabe o que foi marcado na ferramenta", (await page.locator("#achado").getByRole("button", { name: /^Achei o lugar/ }).getAttribute("aria-pressed")) === "true");
+  await page.goto(BASE + "/gta-6/dinheiro-escondido/regiao/vice-city/?modo=garimpo", { waitUntil: "networkidle" }); await page.waitForTimeout(300);
+  ok("página de região: 'quanto ainda posso achar' com soma em dólar e aviso do que não tem valor", /Ainda dá para achar até US\$/.test(await page.locator("[role=tabpanel]").innerText()) && /nesta região/.test(await page.locator("[role=tabpanel]").innerText()));
+  await page.goto(BASE + G, { waitUntil: "load" }); await page.waitForTimeout(800);
+  ok("sem rolagem lateral no localizador (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade do localizador (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  await ctx.close();
+}
+
 await browser.close();
 // Falha de rede para recursos de fora (miniaturas do YouTube) depende do ambiente de teste, não do site.
 const relevant = [...new Set(errors)].filter((e) => !/favicon/.test(e) && !/net::ERR_(TUNNEL_CONNECTION_FAILED|NAME_NOT_RESOLVED|PROXY_CONNECTION_FAILED)/.test(e));

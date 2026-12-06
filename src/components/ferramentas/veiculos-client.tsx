@@ -138,7 +138,7 @@ const OBJETIVOS: { id: ObjetivoDaCacada; nome: string }[] = [
 ];
 type Linha = { id: string; nota: string | null; aviso: string | null };
 
-function Chips<K extends string>({ legenda, itens, valor, aoEscolher, dica }: { legenda: string; itens: { value: K; label: string; n?: number }[]; valor: K | undefined; aoEscolher: (k: K | undefined) => void; dica?: string }) {
+export function Chips<K extends string>({ legenda, itens, valor, aoEscolher, dica }: { legenda: string; itens: { value: K; label: string; n?: number }[]; valor: K | undefined; aoEscolher: (k: K | undefined) => void; dica?: string }) {
   if (itens.length < 2) return null;
   return (
     <fieldset><legend className="label text-fg-subtle mb-2">{legenda}</legend>

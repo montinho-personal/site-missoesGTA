@@ -21,6 +21,7 @@ export async function GET() {
     `- [Calculadora de dinheiro](${abs("/gta-6/calculadora-de-dinheiro/")}): quanto falta para uma meta, tempo de jogo e sessões, com os valores das fichas verificadas (maior valor relatado, não garantido)`,
     `- [Localizador de carros raros](${abs("/gta-6/carros-raros/")}): veículos raros catalogados pela equipe, com lugar, requisito, valores relatados de registro e venda e selo da ficha de origem. A raridade é classificação editorial do site, não do jogo`,
     `- [Calculadora de venda de carros](${abs("/gta-6/calculadora-de-venda-de-carros/")}): simula o lucro da venda de um veículo com os valores relatados nas fichas ou digitados pelo jogador, compara consertar com vender direto e lista os compradores citados nas fichas. Os valores são estimativas relatadas, não preços garantidos; o que nenhuma fonte confirma aparece como desconhecido`,
+    `- [Localizador de dinheiro escondido](${abs("/gta-6/dinheiro-escondido/")}): lugares e encontros com dinheiro, cofre, mercadoria ou item valioso catalogados pela equipe, por região e por capítulo, com o maior valor relatado (não garantido) e o selo da ficha de origem. Valor não informado aparece como desconhecido, nunca como zero. Não cobre todo o dinheiro do jogo`,
     `- [Ferramentas](${abs("/gta-6/ferramentas/")}): central de ferramentas`,
     `- [Como verificamos](${abs("/metodologia/")}): critérios de cada status`,
     `- [Radar](${abs("/radar/")}): histórico de atualizações`, "",

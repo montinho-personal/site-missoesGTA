@@ -3,6 +3,8 @@ import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } fr
 import { abs } from "@/lib/site";
 import { getCofres } from "@/server/cofres";
 import { getVeiculos } from "@/server/veiculos";
+import { getAchados } from "@/server/grana";
+import { capitulosComPagina, regioesComPaginaDeAchados } from "@/lib/grana";
 import { filtrar, gruposComPagina, regioesComPaginaDeVeiculos } from "@/lib/veiculos";
 import { regioesComPagina } from "@/lib/cofres";
 
@@ -28,6 +30,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       for (const r of regioesComPagina(cofres)) out.push({ url: abs(`/${g.slug}/codigos-de-cofres/regiao/${r.slug}/`), lastModified: latest(cofres.filter((l) => l.regiao === r.slug).map((l) => l.atualizado)) });
     }
     if (entries.some((e) => e.kind !== "guia" && (e.reward_value ?? 0) > 0)) out.push({ url: abs(`/${g.slug}/calculadora-de-dinheiro/`), lastModified: latest([...dates]) });
+    const achados = await getAchados(g.slug);
+    if (achados.length > 0) {
+      const dataDos = (as: typeof achados) => latest(as.map((a) => a.atualizado));
+      out.push({ url: abs(`/${g.slug}/dinheiro-escondido/`), lastModified: dataDos(achados) });
+      for (const r of regioesComPaginaDeAchados(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/regiao/${r.slug}/`), lastModified: dataDos(achados.filter((a) => a.regiao === r.slug)) });
+      for (const c of capitulosComPagina(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/capitulo-${c.capitulo}/`), lastModified: dataDos(achados.filter((a) => a.capitulo === c.capitulo)) });
+    }
     const veiculos = await getVeiculos(g.slug);
     if (veiculos.length > 0) {
       const dataDe = (vs: typeof veiculos) => latest(vs.map((v) => v.atualizado));

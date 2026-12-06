@@ -8,6 +8,8 @@ import { abs } from "@/lib/site";
 import { getCofres } from "@/server/cofres";
 import { getVeiculos } from "@/server/veiculos";
 import { regioesComPaginaDeVeiculos } from "@/lib/veiculos";
+import { getAchados } from "@/server/grana";
+import { regioesComPaginaDeAchados } from "@/lib/grana";
 import { regioesComPagina } from "@/lib/cofres";
 import { TrackLink } from "@/components/client";
 import { Icon } from "@/components/Icon";
@@ -38,6 +40,7 @@ export default async function RegionPage({ params }: Props) {
   const inRegion = (await getPublishedEntries(g.slug)).filter((e) => e.region_id === region.id);
   const cards = inRegion.map(toCard);
   const cofresDaRegiao = regioesComPagina(await getCofres(g.slug)).find((x) => x.slug === region.slug);
+  const achadosDaRegiao = regioesComPaginaDeAchados(await getAchados(g.slug)).find((x) => x.slug === region.slug);
   const veiculosDaRegiao = regioesComPaginaDeVeiculos(await getVeiculos(g.slug)).find((x) => x.slug === region.slug);
   // Perguntas da região, com contagens do próprio arquivo.
   const byCat = Object.entries(inRegion.reduce<Record<string, number>>((m, e) => ((m[e.category_name] = (m[e.category_name] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
@@ -60,8 +63,11 @@ export default async function RegionPage({ params }: Props) {
         <h1 className="text-4xl sm:text-5xl font-black">{region.name}: segredos e descobertas</h1>
         <p className="mt-4 text-lg text-fg-muted">{region.description}</p>
       </header>
-      {(cofresDaRegiao || veiculosDaRegiao) && (
+      {(cofresDaRegiao || veiculosDaRegiao || achadosDaRegiao) && (
         <p className="mb-6 flex flex-wrap gap-2.5">
+          {achadosDaRegiao && <TrackLink href={`/${g.slug}/dinheiro-escondido/regiao/${region.slug}/`} className="chip" event="article_tool_cta_clicked" params={{ tool: "grana", placement: "regiao_do_mapa", context: region.slug }}>
+            <Icon name="cash" size={16} />Dinheiro escondido em {region.name}<span className="opacity-60 text-xs">{achadosDaRegiao.total}</span>
+          </TrackLink>}
           {veiculosDaRegiao && <TrackLink href={`/${g.slug}/carros-raros/regiao/${region.slug}/`} className="chip" event="article_tool_cta_clicked" params={{ tool: "veiculos", placement: "regiao_do_mapa", context: region.slug }}>
             <Icon name="car" size={16} />Carros raros em {region.name}<span className="opacity-60 text-xs">{veiculosDaRegiao.total}</span>
           </TrackLink>}

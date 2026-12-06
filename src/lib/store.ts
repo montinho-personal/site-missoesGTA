@@ -56,7 +56,10 @@ export const capitulo = {
 
 /** Fichas que o jogador marcou como feitas (calculadora de dinheiro). Cofre marcado como aberto no buscador também conta: os ids são os mesmos. */
 export const feitos = {
-  all: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0])])],
+  all: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0]), ...Object.entries(garimpo.all()).filter(([, r]) => r.estado === "coletei").map(([id]) => id)])],
+  /** Só o que veio da calculadora e dos cofres, sem o garimpo: é o que o Faro de Grana usa para não contar duas vezes. */
+  fora: () => [...new Set([...read<string[]>("gs:feitos", []), ...abertos.all().map((x) => x.split(":")[0])])],
+  tirar(id: string) { const cur = read<string[]>("gs:feitos", []); if (cur.includes(id)) { write("gs:feitos", cur.filter((x) => x !== id)); emit("gs:feitos"); } },
   toggle(id: string) {
     const cur = read<string[]>("gs:feitos", []);
     const next = cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id];
@@ -117,4 +120,19 @@ export const negocios = {
   ler: (raw: string | null): NegocioSalvo[] => { try { const p = raw ? JSON.parse(raw) : []; return Array.isArray(p) ? (p as NegocioSalvo[]) : []; } catch { return []; } },
   all: (): NegocioSalvo[] => { try { return negocios.ler(localStorage.getItem("gs:negocios")); } catch { return []; } },
   salvar(lista: NegocioSalvo[]) { write("gs:negocios", lista.slice(0, 100)); emit("gs:negocios"); },
+};
+
+/** Faro de Grana (dinheiro escondido): o que o jogador marcou em cada achado. Registro manual, só neste aparelho; nada é lido do jogo. */
+export type EstadoDoAchado = "quero" | "achei" | "coletei" | "travado" | "revisar";
+export interface RegistroDoAchado { estado: EstadoDoAchado; recebido?: number | null }
+export const garimpo = {
+  ler: (raw: string | null): Record<string, RegistroDoAchado> => { try { const p = raw ? JSON.parse(raw) : {}; return p && typeof p === "object" && !Array.isArray(p) ? (p as Record<string, RegistroDoAchado>) : {}; } catch { return {}; } },
+  all: (): Record<string, RegistroDoAchado> => { try { return garimpo.ler(localStorage.getItem("gs:garimpo")); } catch { return {}; } },
+  /** Marca o estado; null apaga o registro. `recebido` só faz sentido em "coletei". */
+  set(id: string, estado: EstadoDoAchado | null, recebido?: number | null) {
+    const cur = { ...garimpo.all() };
+    if (estado === null) delete cur[id]; else cur[id] = { estado, ...(estado === "coletei" && typeof recebido === "number" ? { recebido } : {}) };
+    write("gs:garimpo", cur); emit("gs:garimpo"); emit("gs:feitos");
+    return cur[id] ?? null;
+  },
 };

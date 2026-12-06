@@ -5,6 +5,8 @@ import { Icon } from "@/components/Icon";
 import { CofreFinder } from "@/components/ferramentas/cofres-client";
 import { getGames } from "@/server/content";
 import { getCofres } from "@/server/cofres";
+import { getAchados } from "@/server/grana";
+import { regioesComPaginaDeAchados } from "@/lib/grana";
 import { appUrl } from "@/server/access";
 import { notFoundOrRedirect, requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, pageMeta } from "@/lib/seo";
@@ -45,6 +47,7 @@ export default async function CodigosPorRegiao({ params }: Props) {
   const info = regioesComPagina(todos).find((x) => x.slug === regiao);
   if (!info) await notFoundOrRedirect(path);
   const r = info!;
+  const achadosDaRegiao = regioesComPaginaDeAchados(await getAchados(g.slug)).find((x) => x.slug === r.slug);
   const locais = todos.filter((l) => l.regiao === r.slug);
   const resumo = resumoDosCofres(locais);
   const outras = regioesComPagina(todos).filter((x) => x.slug !== r.slug);
@@ -69,7 +72,8 @@ export default async function CodigosPorRegiao({ params }: Props) {
 
       <CofreFinder locais={locais} game={g.slug} regiaoFixa={r.slug} exemplos={[]} appBase={(await appUrl()).replace(/\/$/, "")} />
 
-      <p className="mt-10 text-fg-muted">
+      {achadosDaRegiao && <p className="mt-10 text-fg-muted">Nem todo dinheiro de {r.nome} está num cofre: <Link className="link" href={`/${g.slug}/dinheiro-escondido/regiao/${r.slug}/`}>veja os {achadosDaRegiao.total} achados de dinheiro escondido em {r.nome}</Link>.</p>}
+      <p className="mt-4 text-fg-muted">
         Veja também <Link className="link" href={`/${g.slug}/mapa/${r.slug}/`}>todos os segredos de {r.nome}</Link> e <Link className="link" href={`/${g.slug}/codigos-de-cofres/`}>os códigos de todas as regiões</Link>.
       </p>
       {outras.length > 0 && (

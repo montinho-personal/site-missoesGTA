@@ -46,6 +46,15 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Travou num cofre?", texto: "Procure o código pelo lugar, pela região ou pela descrição. Sem ler textão.", botao: "Abrir o buscador de códigos" },
   },
   {
+    id: "grana", nome: "Localizador de dinheiro escondido", finalidade: "segredos",
+    descricao: "O Faro de Grana junta os lugares com dinheiro, cofre, mercadoria e item valioso que o arquivo já apurou. Procure pela região ou pelo esconderijo, monte a caça da sessão e marque o que já pegou.",
+    rota: "/dinheiro-escondido/", icone: "cash", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["dinheiro escondido gta 6", "onde encontrar dinheiro escondido gta 6", "tesouros escondidos gta 6", "recompensas secretas gta 6", "gta 6 hidden money locations", "gta 6 hidden cash", "dinheiro no começo gta 6"],
+    entidades: { tags: [], categorias: ["lugares-secretos", "missoes-secretas"] }, // o convite nas fichas é por achado (ficha com recompensa), não por tag; a categoria Dinheiro já mostra a calculadora e o buscador de cofres
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app marca "feito", soma "no bolso" e ordena por valor; caça ao tesouro e os estados do garimpo lá são proposta à espera do ok (docs/23)
+    convite: { titulo: "Tem dinheiro perdido por aí?", texto: "Veja o que tem escondido na região onde você está e o que ainda falta pegar.", botao: "Abrir o localizador de dinheiro escondido" },
+  },
+  {
     id: "dinheiro", nome: "Calculadora de dinheiro", finalidade: "dinheiro",
     descricao: "Diga quanto tem no bolso e quanto quer juntar. A calculadora mostra quanto falta, quantas sessões de jogo e o que rende mais entre as atividades verificadas.",
     rota: "/calculadora-de-dinheiro/", icone: "cash", status: "disponivel", tipo: "ferramenta",
@@ -118,5 +127,7 @@ export const convitesDoApp = {
   veiculos: { key: "ferramenta_veiculos", eyebrow: "Aplicativo", headline: "Achou a nave? Leve o mapa dela no bolso.", body: "No aplicativo, a lista e o mapa filtram só os veículos, cada um com pino no lugar, e você marca o que já pegou. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): garagem com os veículos, atalho para esta calculadora, "no bolso" na Carreira.
   venda: { key: "ferramenta_venda", eyebrow: "Aplicativo", headline: "Fechou a conta? Leve a nave no mapa.", body: "No aplicativo, a garagem junta os veículos, cada um com pino no mapa, e tem atalho para esta calculadora. A tela Carreira soma quanto os seus corres já puseram no bolso.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): marcar como feito, "no bolso" na Carreira, lista por valor e pino no mapa.
+  grana: { key: "ferramenta_grana", eyebrow: "Aplicativo", headline: "Achou a grana? Leve o mapa do tesouro no bolso.", body: "No aplicativo, cada lugar tem pino no mapa, a lista ordena do que paga mais para o que paga menos e você marca o que já pegou. A tela Carreira soma quanto isso já pôs no seu bolso.", button_label: "Conhecer o aplicativo", active: true },
   dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Planejou o corre? Leve o mapa do dinheiro no bolso.", body: "No aplicativo, você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso. A lista ordena os segredos do que paga mais para o que paga menos, cada um com pino no mapa.", button_label: "Conhecer o aplicativo", active: true },
 };
