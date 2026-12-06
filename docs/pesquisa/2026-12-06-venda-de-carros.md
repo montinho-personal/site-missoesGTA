@@ -1,6 +1,6 @@
 # Pesquisa: venda de carros no GTA 6 (06/12/2026)
 
-**Como foi feita:** o SerpApi não pôde ser usado (a chave não chega ao ambiente, erro 401). A pesquisa foi com busca comum e leitura de páginas. Não vimos "As pessoas também perguntam" nem Reddit. Refazer com o SerpApi quando a chave estiver ligada.
+**Como foi feita:** o SerpApi não pôde ser usado (a chave não chega ao ambiente, erro 401). A pesquisa foi com busca comum e leitura de páginas. Não vimos "As pessoas também perguntam" nem Reddit. Refeita com o SerpApi no mesmo dia: veja `docs/pesquisa/2026-12-06-serpapi-ferramentas.md`.
 
 **Lidas por inteiro:** games.gg, Overdrive, Critical Hits, KeenGamer. O resto, só pelo resumo da busca.
 

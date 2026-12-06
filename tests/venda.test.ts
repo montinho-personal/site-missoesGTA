@@ -166,3 +166,19 @@ describe("compradores: só o que as fichas dizem", () => {
     }
   });
 });
+
+describe("perguntas da página: só o que as fichas dizem", () => {
+  it("registro e rastreador batem com o guia gta6-0017", () => {
+    const g = fichas.find((f) => f.id === "gta6-0017")!;
+    const t = norm([g.summary, g.body_md, ...(g.steps ?? [])].join(" "));
+    for (const p of ["capitulo 2", "moses", "port gellhorn", "veiculos sem rastreador", "capitulo 3", "pay 'n' spray", "carros sem rastreador avancado", "randy", "carros de luxo com rastreador", "waink", "alarme e rastreador", "depende do valor do carro"]) expect(t, p).toContain(p);
+  });
+  it("o melhor carro para o Moses sai do catálogo, só entre os que citam o Moses", async () => {
+    const { comVendaPara, faqDaVenda } = await import("../src/lib/venda-texto");
+    const m = comVendaPara(vs, "Moses");
+    expect(m.length).toBeGreaterThan(0);
+    expect(m.every((v) => v.venda!.para === "Moses")).toBe(true);
+    expect(m.every((v, i) => i === 0 || v.venda!.max <= m[i - 1].venda!.max)).toBe(true);
+    expect(faqDaVenda(vs).find((x) => x.q.includes("Moses"))!.a).toContain(m[0].nome);
+  });
+});

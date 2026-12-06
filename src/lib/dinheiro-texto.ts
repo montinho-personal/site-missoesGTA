@@ -13,6 +13,8 @@ export function faqDoDinheiro(ats: Atividade[]) {
     { q: "De onde vêm os valores das atividades?", a: `Das fichas do arquivo. Hoje ${r.total} fichas têm valor em dinheiro registrado, cada uma com fonte e selo de verificação. O número é o maior valor relatado, não um valor garantido.` },
     { q: "A calculadora mostra dinheiro por hora de cada atividade?", a: "Não. Nenhuma fonte confiável publica o tempo de cada atividade, e o site não inventa. Você diz quanto tempo leva, ou anota seus corres na aba Controle, e a conta usa o seu ritmo de verdade." },
     ...(r.maior ? [{ q: "O que dá mais dinheiro entre as atividades verificadas?", a: `Pelo maior valor registrado, é "${r.maior.titulo}", com até ${fmtDinheiro(r.maior.valor)}. A aba "O que rende mais" filtra pelo seu capítulo e tira o que você já fez.` }] : []),
+    // Pesquisa SerpApi de 06/12/2026: "dinheiro infinito" e "glitch" estão entre as buscas mais feitas. Resposta tirada do guia gta6-0019.
+    { q: "Existe código ou glitch de dinheiro infinito no GTA 6?", a: "Circulam falhas relatadas por jogadores, mas os valores não foram verificados e elas podem ser corrigidas por atualização. Por isso a calculadora não conta com elas: só entram as atividades das fichas, com fonte e selo." },
     { q: "Preciso criar conta?", a: "Não. O que você digita fica guardado só no seu aparelho e não é enviado para o site." },
     { q: "Serve para o modo online?", a: "Não. O jogo saiu só com o modo história, e é para ele que a calculadora foi feita." },
   ];

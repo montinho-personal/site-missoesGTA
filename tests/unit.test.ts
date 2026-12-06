@@ -142,6 +142,11 @@ describe("buscador de códigos de cofres", () => {
     expect(achar("boliche")[0]).toBe("gta6-kingpin");
     expect(achar("ferro velho")).toContain("gta6-m7-junkyard");
     expect(achar("garagem rosa")[0]).toBe("gta6-growler-vanessa");
+    // Termos da pesquisa SerpApi de 06/12/2026: como o jogador busca no Google.
+    expect(achar("boliche kingpin")[0]).toBe("gta6-kingpin");
+    expect(achar("estaleiro")).toContain("gta6-brooks");
+    expect(achar("boatyard")).toContain("gta6-brooks");
+    expect(achar("casa guardia")[0]).toBe("gta6-casa-guardia");
     expect(achar("caranguejo")[0]).toBe("gta6-caranguejo");
     expect(achar("carangejo")[0]).toBe("gta6-caranguejo"); // erro de digitação
     expect(achar("estaleiro port gellhorn")).toContain("gta6-brooks");

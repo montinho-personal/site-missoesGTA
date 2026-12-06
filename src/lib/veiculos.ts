@@ -94,7 +94,7 @@ const SINONIMOS = [
   ["iate", "iates", "barco", "yacht", "lancha"],
   ["dourado", "ouro", "gold", "golden", "blinged"],
   ["rosa", "pink"], ["roxo", "roxa", "purple", "lilas"], ["preto", "preta", "black"], ["verde", "green"], ["vermelho", "vermelha", "red"], ["azul", "blue"], ["amarelo", "amarela", "yellow"],
-  ["unico", "unica", "exclusivo", "exclusiva", "unique", "raro", "rara", "raros", "rare", "secreto", "secretos", "secret"],
+  ["unico", "unica", "exclusivo", "exclusiva", "unique", "raro", "rara", "raros", "rare", "secreto", "secretos", "secret", "iconico", "iconicos", "escondido", "escondidos", "hidden"],
   ["nitro", "nos", "turbo"],
   ["destaque", "standout", "especial", "especiais", "special"],
   ["garagem", "garage"], ["mansao", "mansion", "vila"],
