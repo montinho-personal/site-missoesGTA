@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Icon } from "../Icon";
 import { TrackLink } from "../client";
 import { BotaoAbri, CodigoPlaca } from "./cofres-client";
+import { BotoesDaColecao, DadosDoVeiculo } from "./veiculos-client";
+import { estiloNome, linkDaMeta, raridadeInfo, tipoNome, corNome, type Veiculo } from "@/lib/veiculos";
 import { rotaDa, type Ferramenta } from "@/lib/ferramentas";
 import { tipoLabel, type ItemDeCofre } from "@/lib/cofres";
 
@@ -33,7 +35,7 @@ export function ConviteFerramenta({ f, game = "gta-6", placement, context, busca
       {busca && (
         <form action={href} role="search" className="mt-4 flex gap-2">
           <label className="sr-only" htmlFor={`conv-${f.id}-${placement}`}>Buscar em {f.nome}</label>
-          <input id={`conv-${f.id}-${placement}`} name="q" type="search" className="field grow" placeholder="Ex.: motel, bunker, garagem…" autoComplete="off" enterKeyHint="search" />
+          <input id={`conv-${f.id}-${placement}`} name="q" type="search" className="field grow" placeholder={f.id === "veiculos" ? "Ex.: infernus, supercarro roxo…" : "Ex.: motel, bunker, garagem…"} autoComplete="off" enterKeyHint="search" />
           <button type="submit" className="btn btn-primary shrink-0">Buscar</button>
         </form>
       )}
@@ -64,6 +66,38 @@ export function CodigosDaFicha({ entryId, itens, game, regiao }: { entryId: stri
           {regiao?.temPagina ? `Mais códigos em ${regiao.nome}` : "Ver todos os códigos de cofres"}<Icon name="arrow" size={15} />
         </TrackLink>
         <Link href={`/enviar-descoberta/?tipo=correcao&assunto=codigo&ref=${entryId}`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg">Não funcionou? Avise a gente</Link>
+      </p>
+    </section>
+  );
+}
+
+/** Na ficha: o quadro de cada veículo que ela registra, com os dados do catálogo, a coleção do jogador e os atalhos. */
+export function VeiculosDaFicha({ veiculos, game, somavel }: { veiculos: Veiculo[]; game: string; somavel: boolean }) {
+  if (veiculos.length === 0) return null;
+  return (
+    <section id="veiculo" aria-labelledby="h-veiculo" className="card border-gold/50 p-5 sm:p-6 max-w-3xl scroll-mt-24">
+      <h2 id="h-veiculo" className="label text-gold inline-flex items-center gap-2"><Icon name="car" size={16} />{veiculos.length === 1 ? "Veículo desta ficha" : "Veículos desta ficha"}</h2>
+      <ul className="mt-3 flex flex-col gap-3">
+        {veiculos.map((v) => { const r = raridadeInfo[v.raridade]; const meta = linkDaMeta(game, v); return (
+          <li key={v.id} className="rounded-xl border border-ink-600 bg-ink-900/60 p-3.5 sm:p-4">
+            <p className="font-display text-xl font-extrabold leading-snug">{v.nome}</p>
+            <p className="mt-1 text-sm text-fg-subtle">{[v.fabricante, v.estilo ? estiloNome[v.estilo] : tipoNome[v.tipo], v.cores.map((c) => corNome[c]).join(" e ") || null].filter(Boolean).join(" · ")}</p>
+            <p className="mt-2"><span className={`badge tone-${r.tom}`}>{r.nome}</span> <span className="text-sm text-fg-subtle">{r.porque} Classificação do site, não do jogo.</span></p>
+            <div className="mt-3"><DadosDoVeiculo v={v} /></div>
+            <div className="mt-3.5 no-print"><BotoesDaColecao id={v.id} nome={v.nome} origem="ficha" /></div>
+            {(meta || (somavel && v.venda)) && (
+              <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[0.95rem] no-print">
+                {meta && <TrackLink href={meta} className="link inline-flex items-center gap-1.5 py-1" event="vehicle_goal_created" params={{ tool: "veiculos", vehicle_id: v.id, placement: "ficha", kind: "registro" }}><Icon name="cash" size={15} />Quanto falta para registrar?</TrackLink>}
+                {somavel && v.venda && <TrackLink href={`/${game}/calculadora-de-dinheiro/?somar=${encodeURIComponent(v.ficha)}`} className="link inline-flex items-center gap-1.5 py-1" event="vehicle_goal_created" params={{ tool: "veiculos", vehicle_id: v.id, placement: "ficha", kind: "venda" }}><Icon name="cash" size={15} />Simular a venda na minha meta</TrackLink>}
+              </p>
+            )}
+          </li>
+        ); })}
+      </ul>
+      <p className="mt-3 text-sm text-fg-subtle">A coleção fica só neste aparelho. Os valores são os relatados nas fontes desta ficha.</p>
+      <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-[0.95rem] no-print">
+        <TrackLink href={`/${game}/carros-raros/`} className="link inline-flex items-center gap-1.5 py-1.5" event="article_tool_cta_clicked" params={{ tool: "veiculos", placement: "ficha_veiculo", context: veiculos[0].ficha }}>Ver todos os carros raros<Icon name="arrow" size={15} /></TrackLink>
+        {veiculos[0].regiao && <TrackLink href={`/${game}/carros-raros/?regiao=${veiculos[0].regiao}`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" event="vehicle_related_clicked" params={{ tool: "veiculos", placement: "ficha_veiculo", region: veiculos[0].regiao }}>Mais máquinas em {veiculos[0].regiaoNome}</TrackLink>}
       </p>
     </section>
   );

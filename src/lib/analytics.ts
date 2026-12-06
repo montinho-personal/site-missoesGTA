@@ -12,7 +12,11 @@ export type TrackEvent =
   // Calculadora de dinheiro (docs/20). NUNCA mande valor digitado, nome de meta nem texto livre: só o modo, o lugar e faixas.
   | "money_calculator_started" | "money_calculation_completed" | "money_goal_created" | "money_goal_updated" | "money_goal_completed"
   | "money_session_planned" | "money_session_registered" | "money_activity_compared" | "money_scenario_compared"
-  | "money_recommendation_clicked" | "money_safe_integration_clicked" | "money_history_viewed";
+  | "money_recommendation_clicked" | "money_safe_integration_clicked" | "money_history_viewed"
+  // Radar de carros raros (docs/21). O texto da busca passa por limparTermo; nada de texto livre além disso.
+  | "vehicle_search" | "vehicle_search_no_results" | "vehicle_filter_used" | "vehicle_card_clicked" | "vehicle_added_to_wishlist" | "vehicle_marked_found"
+  | "vehicle_collection_viewed" | "vehicle_identification_started" | "vehicle_identification_completed" | "vehicle_hunt_started" | "vehicle_goal_created"
+  | "vehicle_report_clicked" | "vehicle_related_clicked";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

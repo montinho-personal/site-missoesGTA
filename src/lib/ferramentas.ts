@@ -55,6 +55,15 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Quanto falta para a sua meta?", texto: "Diga o que tem no bolso e o que quer juntar. A conta sai na hora.", botao: "Abrir a calculadora de dinheiro" },
   },
   {
+    id: "veiculos", nome: "Localizador de carros raros", finalidade: "veiculos",
+    descricao: "Procure a nave pelo nome, pela cor ou pela aparência, veja onde ela fica e o que precisa, monte a sua coleção e planeje a caçada da sessão.",
+    rota: "/carros-raros/", icone: "car", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["carros raros gta 6", "onde encontrar carros raros gta 6", "carros raros gta 6 localização", "gta 6 rare cars locations", "veículos de destaque gta 6", "carros mais caros para vender gta 6"],
+    entidades: { tags: ["veiculo", "carro", "car", "vehicle", "standout"], categorias: ["veiculos"] },
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app filtra a lista e o mapa por "veiculo", mas não tem coleção nem busca por aparência; proposta à espera do ok (docs/21)
+    convite: { titulo: "Atrás de uma máquina rara?", texto: "Procure pelo nome, pela cor ou pela aparência e veja onde ela fica.", botao: "Abrir o localizador de carros raros" },
+  },
+  {
     id: "mapa", nome: "Segredos por região", finalidade: "segredos",
     descricao: "Escolha a região onde você está e veja tudo o que já foi achado ali.",
     rota: "/mapa/", icone: "compass", status: "disponivel", tipo: "pagina",
@@ -96,5 +105,7 @@ export const ferramentasDaCategoria = (categoriaSlug: string) =>
 export const convitesDoApp = {
   cofres: { key: "ferramenta_cofres", eyebrow: "Aplicativo", headline: "Seu próximo corre começa aqui. Leve os segredos de Leonida no bolso.", body: "No aplicativo, todos os códigos ficam numa tela só, cada lugar tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você joga.", button_label: "Conhecer o aplicativo", active: true },
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): "no bolso" na Carreira e a lista ordenada por valor.
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): filtro "veículo" na lista e no mapa, pino e marcar como feito.
+  veiculos: { key: "ferramenta_veiculos", eyebrow: "Aplicativo", headline: "Achou a nave? Leve o mapa dela no bolso.", body: "No aplicativo, a lista e o mapa filtram só os veículos, cada um com pino no lugar, e você marca o que já pegou. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
   dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Planejou o corre? Leve o mapa do dinheiro no bolso.", body: "No aplicativo, você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso. A lista ordena os segredos do que paga mais para o que paga menos, cada um com pino no mapa.", button_label: "Conhecer o aplicativo", active: true },
 };

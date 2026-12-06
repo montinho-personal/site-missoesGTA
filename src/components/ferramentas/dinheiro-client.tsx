@@ -28,7 +28,7 @@ function useCapitulo(): number {
 }
 function useParametros() {
   const raw = useSyncExternalStore(sub("popstate"), () => window.location.search, () => "");
-  return useMemo(() => { const p = new URLSearchParams(raw); return { somar: p.get("somar") ?? "", aba: p.get("aba") ?? "" }; }, [raw]);
+  return useMemo(() => { const p = new URLSearchParams(raw); return { somar: p.get("somar") ?? "", aba: p.get("aba") ?? "", meta: /^\d{1,9}$/.test(p.get("meta") ?? "") ? Number(p.get("meta")) : 0, nome: (p.get("nome") ?? "").slice(0, 40) }; }, [raw]);
 }
 
 // Um aviso de "começou a usar" por visita, sem nenhum valor digitado.
@@ -134,6 +134,13 @@ export function CalculadoraDeDinheiro({ atividades, game, regioes }: { atividade
     if (!atual.plano.some((p) => p.id === par.somar)) { dinheiro.set({ plano: [...atual.plano, { id: par.somar, minutos: null }] }); track("money_session_planned", { tool: TOOL, placement: "link", entry_id: par.somar }); }
     window.history.replaceState(null, "", `${window.location.pathname}?aba=sessao`); // tira o ?somar= para não somar de novo ao recarregar
   }, [par.somar, atividades]);
+
+  // ?meta=<valor>&nome=<para quê>: é assim que o radar de carros raros manda o custo do registro para cá. Só preenche; salvar é com o jogador.
+  useEffect(() => {
+    if (!par.meta) return;
+    dinheiro.set({ meta: String(par.meta), nomeDaMeta: par.nome, metaId: null });
+    window.history.replaceState(null, "", window.location.pathname);
+  }, [par.meta, par.nome]);
 
   const saldo = lerDinheiro(e.saldo), meta = lerDinheiro(e.meta), minutos = lerMinutos(e.minutos), ganho = lerDinheiro(e.ganho);
   const r = calcularMeta({ saldo, meta, ganhoPorHora: ganho, minutosPorSessao: minutos });

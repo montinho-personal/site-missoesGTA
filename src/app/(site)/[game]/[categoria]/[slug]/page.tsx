@@ -20,7 +20,8 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
-import { CodigosDaFicha, ConviteFerramenta } from "@/components/ferramentas/ui";
+import { CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
+import { montarVeiculos } from "@/lib/veiculos";
 import { MiniCalculadora } from "@/components/ferramentas/dinheiro-client";
 import { falaDeCofre, montarLocais, regioesComPagina, semSecaoDeCodigos } from "@/lib/cofres";
 import { ferramenta } from "@/lib/ferramentas";
@@ -71,6 +72,9 @@ export default async function EntryPage({ params }: Props) {
   const regiaoDosCofres = entry.region_slug && entry.region_name ? { slug: entry.region_slug, nome: entry.region_name, temPagina: regioesComPagina(cofres).some((r) => r.slug === entry.region_slug) } : null;
   const convidaCofres = codigos.length === 0 && falaDeCofre(entry);
   const guiaDeDinheiro = isGuideKind(entry) && (entry.category_slug === "dinheiro" || entry.tags.some((t) => t === "dinheiro" || t === "tema:dinheiro"));
+  // Radar de carros raros: a ficha com veículo catalogado mostra o quadro dele; guia ou ficha de veículo sem registro leva o convite.
+  const veiculos = montarVeiculos(all).filter((v) => v.ficha === entry.id);
+  const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
@@ -159,6 +163,8 @@ export default async function EntryPage({ params }: Props) {
             {/* O app aparece cedo, ensinando a fazer ESTA descoberta nele, com o preço à vista. */}
             {!isGuideKind(entry) && <AppQuickPitch entry={entry} nearby={nearby.length} sameRegion={sameRegion} total={all.filter((x) => x.app_ref).length} sale={sale} />}
 
+            {entry.verification_status !== "desmentido" && <VeiculosDaFicha veiculos={veiculos} game={game} somavel={!isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0} />}
+
             {!isGuide && (
               <section aria-labelledby="ficha" className="max-w-3xl">
                 <h2 id="ficha" className="text-2xl font-extrabold mb-4">Ficha da descoberta</h2>
@@ -197,6 +203,7 @@ export default async function EntryPage({ params }: Props) {
             {entry.verification_status === "desmentido" ? null
               : guiaDeDinheiro ? <MiniCalculadora game={game} placement="guia_dinheiro" context={entry.id} />
               : convidaCofres ? <ConviteFerramenta f={ferramenta("cofres")} game={game} placement="ficha_apos_passos" context={entry.id} />
+              : convidaVeiculos ? <ConviteFerramenta f={ferramenta("veiculos")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : !isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0 ? <MiniCalculadora game={game} placement="ficha_recompensa" fichaId={entry.id} valor={Math.round(entry.reward_value)} />
               : null}
 

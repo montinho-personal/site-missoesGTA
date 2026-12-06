@@ -3,6 +3,7 @@ import { TrackView } from "@/components/client";
 import { CartaoFerramenta } from "@/components/ferramentas/ui";
 import { getCtas, getGames } from "@/server/content";
 import { getCofres } from "@/server/cofres";
+import { getVeiculos } from "@/server/veiculos";
 import { requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, pageMeta } from "@/lib/seo";
 import { abs } from "@/lib/site";
@@ -19,8 +20,8 @@ export async function generateMetadata({ params }: Props) {
   const g = (await getGames()).find((x) => x.slug === game);
   if (!g) return {};
   return pageMeta({
-    title: `Ferramentas de ${g.short_name}: códigos de cofres, calculadora de dinheiro e mais`,
-    description: `As ferramentas do arquivo para usar com o controle na mão: buscador de códigos de cofres do ${g.short_name}, calculadora de dinheiro, segredos por região e a lista do que dá para perder.`,
+    title: `Ferramentas de ${g.short_name}: cofres, dinheiro, carros raros e mais`,
+    description: `As ferramentas do arquivo para usar com o controle na mão: buscador de códigos de cofres do ${g.short_name}, calculadora de dinheiro, localizador de carros raros, segredos por região e a lista do que dá para perder.`,
     path: `/${g.slug}/ferramentas/`,
   });
 }
@@ -34,6 +35,8 @@ export default async function Ferramentas({ params }: Props) {
   const grupos = prateleiras();
   // Número de verdade no card, quando a ferramenta tem um para mostrar.
   const destaque: Record<string, string> = r.codigos > 0 ? { cofres: `${plural(r.codigos, "código", "códigos")} em ${plural(r.comCodigo, "lugar", "lugares")}` } : {};
+  const nVeiculos = (await getVeiculos(g.slug)).length;
+  if (nVeiculos > 0) destaque.veiculos = `${plural(nVeiculos, "veículo catalogado", "veículos catalogados")}`;
   const crumbs = [{ name: "Início", href: "/" }, { name: g.short_name, href: `/${g.slug}/` }, { name: "Ferramentas" }];
   const todas = grupos.flatMap((p) => p.itens);
   return (

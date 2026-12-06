@@ -27,3 +27,5 @@ Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos 
 8. A medição nunca leva o que o jogador digitou: só modo, lugar e id de ficha.
 9. Toda ferramenta nova liga para as que já existem quando o assunto cruza, pelos mesmos ids.
 10. Nada vai ao ar sem lint, tipos, testes, teste de ponta a ponta, capturas e o ok do Montinho. Lembre: qualquer push gera a prévia, que roda as migrações no banco de produção.
+11. Entidade com ficha própria não ganha segunda página. A ferramenta põe um quadro na ficha (como o "Veículo desta ficha") em vez de criar outra URL para o mesmo assunto.
+12. Classificação criada pelo site (raridade, por exemplo) aparece sempre como "do site, não do jogo", com a regra escrita na página.

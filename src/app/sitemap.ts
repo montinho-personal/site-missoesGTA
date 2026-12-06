@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } from "@/server/content";
 import { abs } from "@/lib/site";
 import { getCofres } from "@/server/cofres";
+import { getVeiculos } from "@/server/veiculos";
+import { filtrar, gruposComPagina, regioesComPaginaDeVeiculos } from "@/lib/veiculos";
 import { regioesComPagina } from "@/lib/cofres";
 
 export const revalidate = 600;
@@ -26,6 +28,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       for (const r of regioesComPagina(cofres)) out.push({ url: abs(`/${g.slug}/codigos-de-cofres/regiao/${r.slug}/`), lastModified: latest(cofres.filter((l) => l.regiao === r.slug).map((l) => l.atualizado)) });
     }
     if (entries.some((e) => e.kind !== "guia" && (e.reward_value ?? 0) > 0)) out.push({ url: abs(`/${g.slug}/calculadora-de-dinheiro/`), lastModified: latest([...dates]) });
+    const veiculos = await getVeiculos(g.slug);
+    if (veiculos.length > 0) {
+      const dataDe = (vs: typeof veiculos) => latest(vs.map((v) => v.atualizado));
+      out.push({ url: abs(`/${g.slug}/carros-raros/`), lastModified: dataDe(veiculos) });
+      for (const x of gruposComPagina(veiculos)) out.push({ url: abs(`/${g.slug}/carros-raros/${x.slug}/`), lastModified: dataDe(filtrar(veiculos, x.filtro)) });
+      for (const r of regioesComPaginaDeVeiculos(veiculos)) out.push({ url: abs(`/${g.slug}/carros-raros/regiao/${r.slug}/`), lastModified: dataDe(veiculos.filter((v) => v.regiao === r.slug)) });
+    }
     for (const c of cats) out.push({ url: abs(`/${g.slug}/${c.slug}/`), lastModified: latest(entries.filter((e) => e.category_id === c.id).map((e) => e.updated_at)) });
     // região vazia fica fora do sitemap (e com noindex) até ter conteúdo
     for (const r of regions) if ((r.entry_count ?? 0) > 0) out.push({ url: abs(`/${g.slug}/mapa/${r.slug}/`), lastModified: latest(entries.filter((e) => e.region_id === r.id).map((e) => e.updated_at)) });

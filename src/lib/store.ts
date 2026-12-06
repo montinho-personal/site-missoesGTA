@@ -79,3 +79,17 @@ export const dinheiro = {
   set(patch: Partial<EstadoDinheiro>) { write("gs:dinheiro", { ...dinheiro.get(), ...patch }); emit("gs:dinheiro"); },
   limpar() { try { localStorage.removeItem("gs:dinheiro"); } catch {} emit("gs:dinheiro"); },
 };
+
+/** Coleção de veículos do radar de carros raros: registro manual do jogador, só neste aparelho. Nada é lido do jogo. */
+export type SituacaoDoVeiculo = "quero" | "encontrado" | "guardado" | "vendido" | "perdido";
+export const garagem = {
+  ler: (raw: string | null): Record<string, SituacaoDoVeiculo> => { try { return raw ? (JSON.parse(raw) as Record<string, SituacaoDoVeiculo>) : {}; } catch { return {}; } },
+  all: () => read<Record<string, SituacaoDoVeiculo>>("gs:garagem", {}),
+  /** Marca a situação; passar a mesma de novo (ou null) apaga o registro. */
+  set(id: string, s: SituacaoDoVeiculo | null) {
+    const cur = { ...garagem.all() };
+    if (s === null || cur[id] === s) delete cur[id]; else cur[id] = s;
+    write("gs:garagem", cur); emit("gs:garagem");
+    return cur[id] ?? null;
+  },
+};

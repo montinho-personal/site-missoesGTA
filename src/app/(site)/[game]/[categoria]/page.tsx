@@ -98,7 +98,7 @@ export default async function CategoryPage({ params }: PageProps<"/[game]/[categ
       <Explorer entries={cards} show={["region", "rewardType", "status", "character"]} />
 
       {/* Ferramentas que combinam com esta categoria (catálogo em src/lib/ferramentas.ts). */}
-      {ferramentasDaCategoria(cat.slug).map((f) => <div key={f.id} className="mt-12">{f.id === "dinheiro" ? <MiniCalculadora game={g.slug} placement="categoria" context={cat.slug} /> : <ConviteFerramenta f={f} game={g.slug} placement="categoria" context={cat.slug} />}</div>)}
+      {ferramentasDaCategoria(cat.slug).sort((a, b) => Number(b.finalidade === cat.slug) - Number(a.finalidade === cat.slug)).map((f) => <div key={f.id} className="mt-12">{f.id === "dinheiro" ? <MiniCalculadora game={g.slug} placement="categoria" context={cat.slug} /> : <ConviteFerramenta f={f} game={g.slug} placement="categoria" context={cat.slug} />}</div>)}
 
       <div className="mt-12"><AppCta cta={ctas[cat.cta_key ?? "padrao"] ?? ctas.padrao} placement="category" context={cat.slug} /></div>
 

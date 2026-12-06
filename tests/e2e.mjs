@@ -459,6 +459,69 @@ if (PW) {
   await ctx.close();
 }
 
+// Localizador de carros raros (Missão 03): busca, identificador, caçada, coleção e integrações
+{
+  const V = "/gta-6/carros-raros/";
+  ok(`200 ${V}`, (await status(V)) === 200);
+  const vh = await (await fetch(BASE + V)).text();
+  ok("carros raros: um único H1 e canonical próprio", (vh.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/carros-raros\/"/.test(vh));
+  ok("carros raros: todos os veículos já vêm no HTML, com lista e perguntas nos dados estruturados", (vh.match(/data-veiculo=/g) || []).length >= 40 && vh.includes('"ItemList"') && vh.includes('"FAQPage"'));
+  ok("carros raros: diz que é não oficial e que a raridade é do site", vh.includes("sem ligação com a Rockstar Games") && vh.includes("não do jogo"));
+  ok("carros raros: sem imagem de carro (nada da Rockstar)", !/<img[^>]+(veiculo|carro|car-)/i.test(vh));
+  for (const pth of ["/gta-6/carros-raros/unicos/", "/gta-6/carros-raros/supercarros/", "/gta-6/carros-raros/regiao/vice-city/"]) ok(`200 ${pth}`, (await status(pth)) === 200);
+  ok("grupo que não existe não vira página vazia", [404, 307, 308].includes(await status("/gta-6/carros-raros/tratores/")));
+  ok("região sem veículos suficientes não vira página", [404, 307, 308].includes(await status("/gta-6/carros-raros/regiao/nao-existe/")));
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap tem o radar, os grupos e as regiões", sm.includes("/gta-6/carros-raros/</loc>") && sm.includes("/carros-raros/unicos/") && sm.includes("/carros-raros/regiao/vice-city/"));
+  ok("central de ferramentas e llms.txt apontam para o radar", (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/carros-raros/") && (await (await fetch(BASE + "/llms.txt")).text()).includes("/gta-6/carros-raros/"));
+  ok("categoria Veículos convida para o radar", (await (await fetch(BASE + "/gta-6/veiculos/")).text()).includes("/gta-6/carros-raros/"));
+  ok("região do mapa liga para os carros raros da região", (await (await fetch(BASE + "/gta-6/mapa/vice-city/")).text()).includes("/gta-6/carros-raros/regiao/vice-city/"));
+  const fr = await (await fetch(BASE + "/gta-6/veiculos/ruiner/")).text();
+  ok("ficha de veículo mostra o quadro do veículo e o atalho do registro", fr.includes('id="veiculo"') && fr.includes("calculadora-de-dinheiro/?meta=6000"), "ruiner");
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = window.dataLayer || []; } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(BASE + V, { waitUntil: "networkidle" });
+  const vis = page.locator("[data-veiculo]:visible");
+  const total = await vis.count();
+  const primeiro = async () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) > [data-veiculo]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order))[0]?.getAttribute("data-veiculo"));
+  const busca = page.getByRole("searchbox");
+  await busca.fill("infernuz"); await page.waitForTimeout(400);
+  ok("busca tolera erro de digitação", (await primeiro()) === "pegassi-infernus-1996", String(await primeiro()));
+  await busca.fill("parecido com porsche"); await page.waitForTimeout(1300);
+  ok("busca por aparência acha pelo que a fonte compara, e explica", (await primeiro()) === "pfister-growler-rosa" && /Casou com: porsche/.test(await page.locator('[data-veiculo="pfister-growler-rosa"]').innerText()));
+  await busca.fill("zzzqqq xyzw"); await page.waitForTimeout(1200);
+  ok("busca sem resultado não inventa e convida a enviar o achado", (await vis.count()) === 0 && (await page.getByText("Essa nave ainda não apareceu no nosso radar.").count()) === 1);
+  await busca.fill(""); await page.waitForTimeout(300);
+  await page.getByRole("tab", { name: /Que carro/ }).click();
+  await page.getByRole("button", { name: "Rosa", exact: true }).click(); await page.waitForTimeout(300);
+  ok("identificador: fecha a lista, põe quem bate primeiro e mantém o que a ficha não diz", (await vis.count()) < total && (await primeiro()) === "pfister-growler-rosa" && (await page.getByText("pode ser ele, confira na ficha").count()) > 0);
+  await page.getByRole("tab", { name: /Caçada/ }).click();
+  await page.getByRole("button", { name: "Para vender" }).click(); await page.waitForTimeout(300);
+  ok("caçada para vender: só quem tem venda relatada, com o motivo", (await vis.count()) > 0 && (await vis.count()) < total && /Entrou porque tem valor de venda relatado/.test(await page.locator("li:not([hidden]) > [data-veiculo]").first().innerText()));
+  await page.getByRole("tab", { name: "Procurar" }).click();
+  const cartao = page.locator('[data-veiculo="turbo-ruiner"]');
+  await cartao.getByRole("button", { name: /Quero encontrar/ }).click();
+  await cartao.getByRole("button", { name: /Marcar como encontrado/ }).click();
+  await cartao.getByRole("combobox").selectOption("guardado");
+  ok("coleção fica só no aparelho", (await page.evaluate(() => localStorage.getItem("gs:garagem"))) === '{"turbo-ruiner":"guardado"}');
+  await page.getByRole("tab", { name: /Minha coleção/ }).click(); await page.waitForTimeout(300);
+  ok("minha coleção mostra o progresso e só o que foi marcado", (await vis.count()) === 1 && /encontrou 1 de/.test(await page.locator("[role=tabpanel]").innerText()));
+  const evs = await page.evaluate(() => (window.dataLayer || []).filter((e) => String(e.event).startsWith("vehicle_")));
+  ok("medição do radar: eventos vehicle_*, sem texto livre além do termo limpo", ["vehicle_search", "vehicle_search_no_results", "vehicle_identification_completed", "vehicle_hunt_started", "vehicle_added_to_wishlist", "vehicle_marked_found", "vehicle_collection_viewed"].every((n) => evs.some((e) => e.event === n)) && evs.every((e) => Object.values(e).every((x) => String(x).length <= 60)), [...new Set(evs.map((e) => e.event))].join(","));
+  ok("sem rolagem lateral no radar (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade do radar (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  await page.goto(BASE + "/gta-6/calculadora-de-dinheiro/?meta=6000&nome=Registrar%20Turbo%20Ruiner", { waitUntil: "networkidle" }); await page.waitForTimeout(400);
+  ok("radar manda o custo do registro para a calculadora como meta, e o endereço fica limpo", (await page.locator("#painel-meta").getByLabel("Qual é a meta do corre?").inputValue()).replace(/\D/g, "") === "6000" && !page.url().includes("meta="));
+  await page.goto(BASE + "/gta-6/veiculos/ruiner/", { waitUntil: "networkidle" });
+  ok("ficha do veículo já mostra a situação marcada no radar", /Já encontrei/.test(await page.locator("#veiculo").innerText()));
+  await ctx.close();
+}
+
 await browser.close();
 // Falha de rede para recursos de fora (miniaturas do YouTube) depende do ambiente de teste, não do site.
 const relevant = [...new Set(errors)].filter((e) => !/favicon/.test(e) && !/net::ERR_(TUNNEL_CONNECTION_FAILED|NAME_NOT_RESOLVED|PROXY_CONNECTION_FAILED)/.test(e));
