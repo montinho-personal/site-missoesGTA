@@ -879,4 +879,10 @@ Nenhum: a casa está vazia.$c$ where id = 'gta6-spiderweb-coquette' and body_md 
     id: "048_ficha_avery_pawn",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 07/12 (commit 2649f37 do app): 12 carros dourados novos e 9 fichas corrigidas.
+    // Só faz o seed rodar: as novas entram e as que vêm do app se atualizam; nada do site é sobrescrito.
+    id: "049_retrato_do_app_0712",
+    sql: `select 1;`,
+  },
 ];
