@@ -34,6 +34,8 @@ export const appConfig = {
     { key: "filtros", title: "Filtros por tipo e recompensa", text: "Só dinheiro, só carros, só mistérios: você escolhe o problema de hoje.", status: "planejado" },
     { key: "spoilers", title: "Controle de spoilers", text: "Esconde o que depende de partes da história que você ainda não jogou.", status: "planejado" },
     { key: "requisitos", title: "Requisitos à vista", text: "Personagem, horário e progresso necessários aparecem antes de você atravessar o mapa à toa e voltar xingando.", status: "planejado" },
+    // Missão 07 do app ("Meu próximo corre", /app/corre): pronta no app e ainda não publicada em 07/12/2026. Vira "disponivel" quando o app publicar.
+    { key: "consultor", title: "Meu próximo corre", text: "Diga o que quer hoje (dinheiro, carros, armas, segredos, explorar sem avançar, completar tudo, não perder nada) e o app sugere por onde começar, com o porquê. Ficha sem capítulo conhecido nunca aparece como aberta, e nada de tempo de jogo inventado.", status: "em_desenvolvimento" },
     { key: "atualizacoes", title: "Descobertas novas", text: "O que a comunidade encontra entra no aplicativo com o mesmo status de verificação do portal.", status: "planejado" },
   ] as { key: string; title: string; text: string; status: FeatureStatus }[],
 };

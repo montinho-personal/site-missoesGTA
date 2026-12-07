@@ -23,7 +23,7 @@ export const metadata = pageMeta({
 });
 
 const tone: Record<FeatureStatus, string> = { disponivel: "tone-ok", em_desenvolvimento: "tone-gold", planejado: "tone-violet" };
-const icons: Record<string, string> = { fichas: "file", mapa: "pin", checklist: "check", filtros: "grid", spoilers: "shield", requisitos: "file", atualizacoes: "radar" };
+const icons: Record<string, string> = { fichas: "file", mapa: "pin", checklist: "check", filtros: "grid", spoilers: "shield", requisitos: "file", atualizacoes: "radar", consultor: "target" };
 
 const compare = [
   ["Achar o que fazer por perto", "Abrir vários vídeos e torcer para o ponto estar certo", "Descobertas da região onde você está, numa tela só"],
