@@ -49,7 +49,7 @@ Tudo sai das fichas publicadas (`getPublishedEntries`), por `montarAchados` em `
 | Guia "Como ganhar dinheiro no começo" | Dinheiro no começo | Citado na página da ferramenta; o guia mantém a calculadora compacta | — | Um convite por artigo: o guia já tem o dele |
 
 ## Aplicativo
-Situação: **pendente**. O app já marca "feito", soma "no bolso" na Carreira, ordena por valor e tem pino no mapa: é só isso que o site diz dele. A caça ao tesouro e os estados do garimpo no app são proposta à espera do ok do Montinho; nada foi simulado.
+Situação: **disponível** desde 07/12/2026: o app (versão 2649f37) tem atalho para esta página no menu Mais e na área de dinheiro. O app já marca "feito", soma "no bolso" na Carreira, ordena por valor e tem pino no mapa: é só isso que o site diz dele. A caça ao tesouro e os estados do garimpo no app são proposta à espera do ok do Montinho; nada foi simulado.
 
 ## Medição
 Eventos `hidden_money_*`, `hidden_reward_*` e `treasure_hunt_started`. Vão só modo, filtro, lugar e id de ficha. O termo da busca passa por `limparTermo`. Nenhum valor digitado sai do aparelho.

@@ -51,7 +51,7 @@ export const ferramentas: Ferramenta[] = [
     rota: "/dinheiro-escondido/", icone: "cash", status: "disponivel", tipo: "ferramenta",
     palavrasChave: ["dinheiro escondido gta 6", "onde encontrar dinheiro escondido gta 6", "tesouros escondidos gta 6", "recompensas secretas gta 6", "gta 6 hidden money locations", "gta 6 hidden cash", "dinheiro no começo gta 6"],
     entidades: { tags: [], categorias: ["lugares-secretos", "missoes-secretas"] }, // o convite nas fichas é por achado (ficha com recompensa), não por tag; a categoria Dinheiro já mostra a calculadora e o buscador de cofres
-    noSite: true, noApp: "pendente", acesso: "gratis", // o app marca "feito", soma "no bolso" e ordena por valor; caça ao tesouro e os estados do garimpo lá são proposta à espera do ok (docs/23)
+    noSite: true, noApp: "disponivel", acesso: "gratis", // desde 07/12/2026 o app tem atalho para esta página (Mais e área de dinheiro), além de marcar "feito", "no bolso" e lista por valor; caça ao tesouro e os estados do garimpo dentro do app seguem como proposta (docs/23)
     convite: { titulo: "Tem dinheiro perdido por aí?", texto: "Veja o que tem escondido na região onde você está e o que ainda falta pegar.", botao: "Abrir o localizador de dinheiro escondido" },
   },
   {
@@ -60,7 +60,7 @@ export const ferramentas: Ferramenta[] = [
     rota: "/missoes-e-eventos/", icone: "radar", status: "disponivel", tipo: "ferramenta",
     palavrasChave: ["o que fazer no gta 6 fora da história", "missões secundárias gta 6", "eventos aleatórios gta 6", "eventos secretos gta 6", "missões perdíveis gta 6", "missão não aparece gta 6", "gta 6 side missions", "gta 6 random events"],
     entidades: { tags: [], categorias: ["missoes-secretas"] }, // nas fichas o convite é o quadro do próprio corre (por id de ficha), não por tag
-    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem pino, lista e marcar como feito; motor de disponibilidade, dicas em degraus e "Falhei. E agora?" lá são proposta à espera do ok (docs/24)
+    noSite: true, noApp: "disponivel", acesso: "gratis", // desde 07/12/2026 o app tem atalho para esta página (Mais e lista de Encontros), além de pino e marcar como feito; motor de disponibilidade, dicas em degraus e "Falhei. E agora?" dentro do app seguem como proposta (docs/24)
     convite: { titulo: "Sem saber o que fazer agora?", texto: "Diga onde você está na história e veja as missões e os eventos que batem com o seu progresso.", botao: "Abrir o localizador de missões e eventos" },
   },
   {
