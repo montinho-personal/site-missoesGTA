@@ -25,7 +25,7 @@ function Status({ state }: { state: FormState }) {
 
 const Err = ({ id, msg }: { id: string; msg?: string }) => (msg ? <span id={id} className="field-hint !text-red">{msg}</span> : null);
 
-export function SubmissionForm({ kind, refId }: { kind: "descoberta" | "correcao" | "contato"; refId?: string }) {
+export function SubmissionForm({ kind, refId, titulo }: { kind: "descoberta" | "correcao" | "contato"; refId?: string; titulo?: string }) {
   const [state, action, pending] = useActionState(submitToTeam, null);
   useEffect(() => { if (state?.ok) track("submission_sent", { kind }); }, [state, kind]);
   if (state?.ok) return <Status state={state} />;
@@ -40,7 +40,7 @@ export function SubmissionForm({ kind, refId }: { kind: "descoberta" | "correcao
       {!isContact && (
         <div>
           <label className="field-label" htmlFor="f-title">{kind === "correcao" ? "O que precisa ser corrigido?" : "O que você encontrou?"}</label>
-          <input className="field" id="f-title" name="title" defaultValue={v.title} maxLength={140} placeholder={kind === "correcao" ? "Ex.: a localização está errada" : "Ex.: carro raro perto do píer"} />
+          <input className="field" id="f-title" name="title" defaultValue={v.title ?? titulo} maxLength={140} placeholder={kind === "correcao" ? "Ex.: a localização está errada" : "Ex.: carro raro perto do píer"} />
         </div>
       )}
       <div>

@@ -4,7 +4,33 @@ export type TrackEvent =
   | "view_discovery" | "category_click" | "filter_use"
   | "cta_click" | "view_app_landing" | "app_interest_click" | "begin_checkout" | "purchase"
   | "waitlist_signup" | "share" | "favorite_add" | "favorite_remove"
-  | "spoiler_toggle" | "spoiler_reveal" | "submission_sent" | "video_play";
+  | "spoiler_toggle" | "spoiler_reveal" | "submission_sent" | "video_play"
+  // Ferramentas (docs/19): "tool_*" vale para qualquer ferramenta; "safe_*" é do buscador de códigos de cofres.
+  | "tool_view" | "article_tool_cta_clicked"
+  | "safe_search" | "safe_search_no_results" | "safe_filter_used" | "safe_result_opened" | "safe_code_copied"
+  | "safe_marked_completed" | "safe_related_clicked" | "safe_report_clicked"
+  // Calculadora de dinheiro (docs/20). NUNCA mande valor digitado, nome de meta nem texto livre: só o modo, o lugar e faixas.
+  | "money_calculator_started" | "money_calculation_completed" | "money_goal_created" | "money_goal_updated" | "money_goal_completed"
+  | "money_session_planned" | "money_session_registered" | "money_activity_compared" | "money_scenario_compared"
+  | "money_recommendation_clicked" | "money_safe_integration_clicked" | "money_history_viewed"
+  // Radar de carros raros (docs/21). O texto da busca passa por limparTermo; nada de texto livre além disso.
+  | "vehicle_search" | "vehicle_search_no_results" | "vehicle_filter_used" | "vehicle_card_clicked" | "vehicle_added_to_wishlist" | "vehicle_marked_found"
+  | "vehicle_collection_viewed" | "vehicle_identification_started" | "vehicle_identification_completed" | "vehicle_hunt_started" | "vehicle_goal_created"
+  | "vehicle_report_clicked" | "vehicle_related_clicked"
+  // Calculadora de venda de carros (docs/22). Nenhum valor digitado sai do aparelho: só modo, lugar e id de veículo.
+  | "vehicle_sale_calculator_started" | "vehicle_sale_calculation_completed" | "vehicle_sale_vehicle_selected" | "vehicle_sale_manual_values_used"
+  | "vehicle_repair_simulation_completed" | "vehicle_sale_comparison_completed" | "vehicle_sale_ranking_viewed" | "vehicle_sale_location_viewed"
+  | "vehicle_sale_compatibility_checked" | "vehicle_sell_or_keep_compared" | "vehicle_sale_goal_linked" | "vehicle_sale_simulation_saved"
+  | "vehicle_transaction_registered" | "vehicle_sale_report_submitted" | "vehicle_locator_clicked" | "money_calculator_clicked"
+  // Faro de Grana, o localizador de dinheiro escondido (docs/23). Nenhum valor digitado sai do aparelho: só modo, filtro, lugar e id de ficha.
+  | "hidden_money_search" | "hidden_money_search_no_results" | "hidden_money_filter_used" | "hidden_money_region_selected" | "hidden_money_checklist_viewed"
+  | "hidden_reward_viewed" | "hidden_reward_favorited" | "hidden_reward_marked_found" | "hidden_reward_collected" | "hidden_reward_collection_undone"
+  | "hidden_reward_income_registered" | "hidden_reward_goal_linked" | "hidden_reward_report_clicked" | "treasure_hunt_started" | "safe_tool_clicked"
+  // Corre Fora do Radar, o localizador de missões e eventos (docs/24). Só modo, filtro, degrau da dica, passo e id de ficha: nada do que identifica a pessoa.
+  | "secret_mission_search" | "secret_mission_search_no_results" | "mission_filter_used" | "mission_availability_checked" | "mission_details_viewed"
+  | "mission_favorited" | "mission_guide_started" | "mission_guide_resumed" | "mission_step_completed" | "mission_marked_completed" | "mission_hint_revealed"
+  | "mission_failure_help_viewed" | "mission_missable_warning_viewed" | "mission_recommendation_clicked" | "mission_identification_started"
+  | "mission_reward_goal_linked" | "mission_report_submitted";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

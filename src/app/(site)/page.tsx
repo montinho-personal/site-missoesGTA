@@ -16,6 +16,10 @@ import { appSecretCount } from "@/server/app-count";
 import { site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { narrators, radioSpots } from "@/lib/voice";
+import { CartaoFerramenta } from "@/components/ferramentas/ui";
+import { ferramentas } from "@/lib/ferramentas";
+import { getCofres } from "@/server/cofres";
+import { plural, resumoDosCofres } from "@/lib/cofres-texto";
 
 export const metadata = pageMeta({
   title: `${site.name}: segredos, easter eggs e dinheiro`,
@@ -27,6 +31,7 @@ export const metadata = pageMeta({
 export default async function Home() {
   const [entries, categories, changes, ctas, secrets] = await Promise.all([getPublishedEntries(), getCategories(), getPublicChanges(6), getCtas(), appSecretCount()]);
   const featured = entries.filter((e) => e.featured && e.spoiler_level !== "historia").slice(0, 6);
+  const cofres = resumoDosCofres(await getCofres());
   const investigating = entries.filter((e) => e.verification_status === "nao_verificado").slice(0, 3);
 
   return (
@@ -105,6 +110,14 @@ export default async function Home() {
         <SectionHead id="h-cat" eyebrow="Escolha o seu problema de hoje" title="O que você quer descobrir?" />
         <ul className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
           {categories.map((c) => <li key={c.id}><CategoryCard c={c} /></li>)}
+        </ul>
+      </section>
+
+      {/* 2b. Ferramentas: para quem está com o controle na mão e quer resolver uma coisa só */}
+      <section className="wrap pt-14 sm:pt-20" aria-labelledby="h-ferr">
+        <SectionHead id="h-ferr" eyebrow="Com o controle na mão" title="Travou num cofre? Resolve em segundos." text="Ferramentas para usar no meio do jogo: você chega, pega o que precisa e volta para Leonida." href="/gta-6/ferramentas/" linkLabel="Todas as ferramentas" />
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {ferramentas.filter((f) => f.status === "disponivel").slice(0, 3).map((f) => <li key={f.id}><CartaoFerramenta f={f} placement="home" destaque={f.id === "cofres" && cofres.codigos > 0 ? `${plural(cofres.codigos, "código", "códigos")} em ${plural(cofres.comCodigo, "lugar", "lugares")}` : undefined} /></li>)}
         </ul>
       </section>
 

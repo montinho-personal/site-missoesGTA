@@ -12,5 +12,12 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 - A conta do SerpApi é uma só para todos os sites do Renato (plano de 1.000 buscas por mês).
 - Este site usa no máximo **3 chamadas por dia** no Radar diário (~90 por mês) e até **24 na rotina mensal do dia 16** (visão de IA e ideias de artigo).
-- A busca comum (WebSearch) vem primeiro.
+- **Regra do Renato (06/12/2026): antes de escrever ou reformar qualquer artigo, página ou ferramenta, pesquise no SerpApi as intenções de busca do assunto** (resultados, "as pessoas também perguntam", buscas relacionadas) e escreva o melhor conteúdo possível para responder a elas. Guarde o resumo da pesquisa em `docs/pesquisa/`.
+- Gaste pouco: de 3 a 8 consultas por assunto, sem repetir consulta já guardada em `docs/pesquisa/`. Lote grande (mais de 20 consultas de uma vez) pede o ok do Renato antes.
+- **Como chamar neste ambiente:** pelo servidor MCP `https://mcp.serpapi.com/mcp` (ferramenta `search`). A chave é segredo de rede do ambiente para `mcp.serpapi.com`; chamar `serpapi.com` direto dá chave inválida.
+- A busca comum (WebSearch) complementa: serve para abrir e ler as páginas que o SerpApi apontar.
 - Se o SerpApi disser que a cota acabou ou der limite de requisições, pare de usá-lo e avise o Renato. Nada de pesquisar às cegas.
+
+## Ferramentas do site
+
+Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro, localizador de dinheiro escondido, localizador de missões e eventos e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md`, `docs/20-calculadora-de-dinheiro.md`, `docs/21-localizador-de-carros-raros.md`, `docs/22-calculadora-de-venda-de-carros.md`, `docs/23-localizador-de-dinheiro-escondido.md` e `docs/24-localizador-de-missoes-e-eventos.md`. Regra de requisito, bloqueio ou liberação usa o motor de `src/lib/disponibilidade.ts`.

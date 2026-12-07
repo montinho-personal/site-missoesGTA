@@ -1,0 +1,144 @@
+// Catálogo central de ferramentas do site. Uma ferramenta nova entra AQUI e aparece sozinha
+// na central (/gta-6/ferramentas/), no sitemap e nos convites dentro das fichas e categorias.
+// Nada daqui promete o que não existe: "noApp" só vira "disponivel" quando o app tiver a tela.
+
+export type FinalidadeId = "dinheiro" | "veiculos" | "armas" | "segredos" | "missoes" | "utilidades";
+
+/** As prateleiras da central, na ordem em que aparecem. Prateleira vazia não é mostrada. */
+export const finalidades: { id: FinalidadeId; nome: string; texto: string }[] = [
+  { id: "segredos", nome: "Segredos e exploração", texto: "Para achar o que o mapa do jogo não marca." },
+  { id: "dinheiro", nome: "Dinheiro e economia", texto: "Para saber o que rende antes de gastar gasolina." },
+  { id: "veiculos", nome: "Carros e veículos", texto: "Para achar, guardar e não perder." },
+  { id: "armas", nome: "Armas e equipamentos", texto: "Para chegar armado no lugar certo." },
+  { id: "missoes", nome: "Missões e progresso", texto: "Para não fechar uma porta que não abre de novo." },
+  { id: "utilidades", nome: "Utilidades", texto: "O que ajuda em qualquer sessão de jogo." },
+];
+
+export interface Ferramenta {
+  id: string;
+  nome: string;
+  finalidade: FinalidadeId;
+  descricao: string;
+  /** Caminho dentro do jogo, sem a barra do jogo: "/gta-6" + rota. */
+  rota: string;
+  icone: string;
+  status: "disponivel" | "em_breve";
+  /** "ferramenta" = construída como ferramenta; "pagina" = página do arquivo que já funciona como uma. */
+  tipo: "ferramenta" | "pagina";
+  palavrasChave: string[];
+  /** Etiquetas e categorias que ligam a ferramenta aos artigos (recomendação automática). */
+  entidades: { tags: string[]; categorias: string[] };
+  noSite: true;
+  noApp: "disponivel" | "pendente" | "nao_se_aplica";
+  acesso: "gratis" | "premium";
+  /** Convite curto usado nos artigos e cards. */
+  convite: { titulo: string; texto: string; botao: string };
+}
+
+export const ferramentas: Ferramenta[] = [
+  {
+    id: "cofres", nome: "Códigos e senhas de cofres", finalidade: "segredos",
+    descricao: "Achou um cofre, uma porta com teclado ou uma garagem trancada? Procure pelo lugar, pela região ou do jeito que você descreveria e pegue o código.",
+    rota: "/codigos-de-cofres/", icone: "lock", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["código do cofre gta 6", "senhas de cofres gta 6", "como abrir cofre no gta 6", "gta 6 safe codes", "gta 6 safe combinations"],
+    entidades: { tags: ["safe", "code", "cofre", "codigo", "senha"], categorias: ["dinheiro", "lugares-secretos", "armas-e-itens", "veiculos"] },
+    noSite: true, noApp: "disponivel", acesso: "gratis", // o app tem a tela /app/codigos; copiar, buscar e marcar "aberto" lá é proposta à espera do ok (docs/19)
+    convite: { titulo: "Travou num cofre?", texto: "Procure o código pelo lugar, pela região ou pela descrição. Sem ler textão.", botao: "Abrir o buscador de códigos" },
+  },
+  {
+    id: "grana", nome: "Localizador de dinheiro escondido", finalidade: "segredos",
+    descricao: "O Faro de Grana junta os lugares com dinheiro, cofre, mercadoria e item valioso que o arquivo já apurou. Procure pela região ou pelo esconderijo, monte a caça da sessão e marque o que já pegou.",
+    rota: "/dinheiro-escondido/", icone: "cash", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["dinheiro escondido gta 6", "onde encontrar dinheiro escondido gta 6", "tesouros escondidos gta 6", "recompensas secretas gta 6", "gta 6 hidden money locations", "gta 6 hidden cash", "dinheiro no começo gta 6"],
+    entidades: { tags: [], categorias: ["lugares-secretos", "missoes-secretas"] }, // o convite nas fichas é por achado (ficha com recompensa), não por tag; a categoria Dinheiro já mostra a calculadora e o buscador de cofres
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app marca "feito", soma "no bolso" e ordena por valor; caça ao tesouro e os estados do garimpo lá são proposta à espera do ok (docs/23)
+    convite: { titulo: "Tem dinheiro perdido por aí?", texto: "Veja o que tem escondido na região onde você está e o que ainda falta pegar.", botao: "Abrir o localizador de dinheiro escondido" },
+  },
+  {
+    id: "corres", nome: "Localizador de missões secretas e eventos", finalidade: "missoes",
+    descricao: "O Corre Fora do Radar junta as missões secundárias, roubos, encontros e eventos aleatórios que o arquivo já apurou. Descreva o que viu, diga onde está na história e veja o que dá para fazer agora, com dicas em três degraus.",
+    rota: "/missoes-e-eventos/", icone: "radar", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["o que fazer no gta 6 fora da história", "missões secundárias gta 6", "eventos aleatórios gta 6", "eventos secretos gta 6", "missões perdíveis gta 6", "missão não aparece gta 6", "gta 6 side missions", "gta 6 random events"],
+    entidades: { tags: [], categorias: ["missoes-secretas"] }, // nas fichas o convite é o quadro do próprio corre (por id de ficha), não por tag
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem pino, lista e marcar como feito; motor de disponibilidade, dicas em degraus e "Falhei. E agora?" lá são proposta à espera do ok (docs/24)
+    convite: { titulo: "Sem saber o que fazer agora?", texto: "Diga onde você está na história e veja as missões e os eventos que batem com o seu progresso.", botao: "Abrir o localizador de missões e eventos" },
+  },
+  {
+    id: "dinheiro", nome: "Calculadora de dinheiro", finalidade: "dinheiro",
+    descricao: "Diga quanto tem no bolso e quanto quer juntar. A calculadora mostra quanto falta, quantas sessões de jogo e o que rende mais entre as atividades verificadas.",
+    rota: "/calculadora-de-dinheiro/", icone: "cash", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["calculadora de dinheiro gta 6", "gta 6 money calculator", "gta 6 money planner", "quanto falta para comprar gta 6"],
+    entidades: { tags: ["dinheiro", "money", "cofre", "safe"], categorias: ["dinheiro"] },
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem "no bolso" na Carreira e a lista por valor; calculadora lá é proposta à espera do ok (docs/20)
+    convite: { titulo: "Quanto falta para a sua meta?", texto: "Diga o que tem no bolso e o que quer juntar. A conta sai na hora.", botao: "Abrir a calculadora de dinheiro" },
+  },
+  {
+    id: "veiculos", nome: "Localizador de carros raros", finalidade: "veiculos",
+    descricao: "Procure a nave pelo nome, pela cor ou pela aparência, veja onde ela fica e o que precisa, monte a sua coleção e planeje a caçada da sessão.",
+    rota: "/carros-raros/", icone: "car", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["carros raros gta 6", "onde encontrar carros raros gta 6", "carros raros gta 6 localização", "gta 6 rare cars locations", "veículos de destaque gta 6", "carros mais caros para vender gta 6"],
+    entidades: { tags: ["veiculo", "carro", "car", "vehicle", "standout"], categorias: ["veiculos"] },
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app filtra a lista e o mapa por "veiculo", mas não tem coleção nem busca por aparência; proposta à espera do ok (docs/21)
+    convite: { titulo: "Atrás de uma máquina rara?", texto: "Procure pelo nome, pela cor ou pela aparência e veja onde ela fica.", botao: "Abrir o localizador de carros raros" },
+  },
+  {
+    id: "venda", nome: "Calculadora de venda de carros", finalidade: "veiculos",
+    descricao: "Escolha a nave, ponha os gastos e veja quanto sobra no bolso. Compara consertar com vender direto, mostra quem compra e quanto a venda adianta a sua meta.",
+    rota: "/calculadora-de-venda-de-carros/", icone: "cash", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["calculadora de venda de carros gta 6", "como vender carros gta 6", "quanto vale meu carro gta 6", "carros mais caros para vender gta 6", "gta 6 car sell value", "gta 6 best cars to sell"],
+    entidades: { tags: [], categorias: [] }, // o convite nas fichas é por veículo (catálogo com valor de venda), não por tag; e a categoria Veículos já mostra o localizador
+    noSite: true, noApp: "disponivel", acesso: "gratis", // no app desde 06/12/2026: menu Mais e garagem (/app/carros) abrem esta página em aba nova (confirmado pela sessão do app)
+    convite: { titulo: "Vai vender a nave?", texto: "Veja quanto sobra no bolso depois dos gastos, antes de entregar o carro.", botao: "Abrir a calculadora de venda" },
+  },
+  {
+    id: "mapa", nome: "Segredos por região", finalidade: "segredos",
+    descricao: "Escolha a região onde você está e veja tudo o que já foi achado ali.",
+    rota: "/mapa/", icone: "compass", status: "disponivel", tipo: "pagina",
+    palavrasChave: ["mapa gta 6 segredos", "regiões de leonida"], entidades: { tags: [], categorias: [] },
+    noSite: true, noApp: "disponivel", acesso: "gratis",
+    convite: { titulo: "O que tem por perto?", texto: "Veja os segredos da região onde você está.", botao: "Ver por região" },
+  },
+  {
+    id: "perdiveis", nome: "O que dá para perder", finalidade: "missoes",
+    descricao: "A lista do que some se você avançar na história sem pegar. Confira antes de fechar o capítulo.",
+    rota: "/perdiveis/", icone: "flag", status: "disponivel", tipo: "pagina",
+    palavrasChave: ["perdíveis gta 6", "o que dá para perder gta 6"], entidades: { tags: ["perdivel"], categorias: [] },
+    noSite: true, noApp: "nao_se_aplica", acesso: "gratis",
+    convite: { titulo: "Dá para perder?", texto: "Veja o que some se você avançar na história.", botao: "Ver os perdíveis" },
+  },
+  {
+    id: "segredos", nome: "Todos os segredos, com filtros", finalidade: "utilidades",
+    descricao: "O arquivo inteiro num lugar só, filtrado por tipo, região, recompensa e selo.",
+    rota: "/segredos/", icone: "grid", status: "disponivel", tipo: "pagina",
+    palavrasChave: ["segredos gta 6"], entidades: { tags: [], categorias: [] },
+    noSite: true, noApp: "disponivel", acesso: "gratis",
+    convite: { titulo: "Quer ver tudo?", texto: "O arquivo inteiro, com filtros.", botao: "Ver todos os segredos" },
+  },
+];
+
+export const ferramenta = (id: string) => ferramentas.find((f) => f.id === id)!;
+export const rotaDa = (f: Ferramenta, game = "gta-6") => `/${game}${f.rota}`;
+
+/** Central: só as prateleiras que têm ferramenta. */
+export function prateleiras() {
+  return finalidades.map((fin) => ({ ...fin, itens: ferramentas.filter((f) => f.finalidade === fin.id && f.status === "disponivel") })).filter((p) => p.itens.length > 0);
+}
+
+/** Ferramentas (de verdade) que combinam com uma categoria. Usado nas páginas de categoria. */
+export const ferramentasDaCategoria = (categoriaSlug: string) =>
+  ferramentas.filter((f) => f.tipo === "ferramenta" && f.status === "disponivel" && f.entidades.categorias.includes(categoriaSlug));
+
+/** O que o site diz do aplicativo dentro das ferramentas. Só o que o app já entrega (docs/13 e docs/19). */
+export const convitesDoApp = {
+  cofres: { key: "ferramenta_cofres", eyebrow: "Aplicativo", headline: "Seu próximo corre começa aqui. Leve os segredos de Leonida no bolso.", body: "No aplicativo, todos os códigos ficam numa tela só, cada lugar tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você joga.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): "no bolso" na Carreira e a lista ordenada por valor.
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): filtro "veículo" na lista e no mapa, pino e marcar como feito.
+  veiculos: { key: "ferramenta_veiculos", eyebrow: "Aplicativo", headline: "Achou a nave? Leve o mapa dela no bolso.", body: "No aplicativo, a lista e o mapa filtram só os veículos, cada um com pino no lugar, e você marca o que já pegou. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): garagem com os veículos, atalho para esta calculadora, "no bolso" na Carreira.
+  venda: { key: "ferramenta_venda", eyebrow: "Aplicativo", headline: "Fechou a conta? Leve a nave no mapa.", body: "No aplicativo, a garagem junta os veículos, cada um com pino no mapa, e tem atalho para esta calculadora. A tela Carreira soma quanto os seus corres já puseram no bolso.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): marcar como feito, "no bolso" na Carreira, lista por valor e pino no mapa.
+  grana: { key: "ferramenta_grana", eyebrow: "Aplicativo", headline: "Achou a grana? Leve o mapa do tesouro no bolso.", body: "No aplicativo, cada lugar tem pino no mapa, a lista ordena do que paga mais para o que paga menos e você marca o que já pegou. A tela Carreira soma quanto isso já pôs no seu bolso.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): pino no mapa, marcar como feito e lista por valor.
+  corres: { key: "ferramenta_corres", eyebrow: "Aplicativo", headline: "Achou o corre? Leve o mapa dele no bolso.", body: "No aplicativo, cada segredo tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
+  dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Planejou o corre? Leve o mapa do dinheiro no bolso.", body: "No aplicativo, você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso. A lista ordena os segredos do que paga mais para o que paga menos, cada um com pino no mapa.", button_label: "Conhecer o aplicativo", active: true },
+};

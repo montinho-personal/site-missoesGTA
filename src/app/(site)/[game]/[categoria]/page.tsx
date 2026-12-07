@@ -3,6 +3,9 @@ import Markdown from "react-markdown";
 import { Explorer } from "@/components/Explorer";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { Icon } from "@/components/Icon";
+import { ConviteFerramenta } from "@/components/ferramentas/ui";
+import { MiniCalculadora } from "@/components/ferramentas/dinheiro-client";
+import { ferramentasDaCategoria } from "@/lib/ferramentas";
 import { getCategories, getCtas, getGames, getPublishedEntries, toCard } from "@/server/content";
 import { notFoundOrRedirect, requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
@@ -93,6 +96,9 @@ export default async function CategoryPage({ params }: PageProps<"/[game]/[categ
       )}
 
       <Explorer entries={cards} show={["region", "rewardType", "status", "character"]} />
+
+      {/* Ferramentas que combinam com esta categoria (catálogo em src/lib/ferramentas.ts). */}
+      {ferramentasDaCategoria(cat.slug).sort((a, b) => Number(b.finalidade === cat.slug) - Number(a.finalidade === cat.slug) || Number(b.id === "corres") - Number(a.id === "corres")).map((f) => <div key={f.id} className="mt-12">{f.id === "dinheiro" ? <MiniCalculadora game={g.slug} placement="categoria" context={cat.slug} /> : <ConviteFerramenta f={f} game={g.slug} placement="categoria" context={cat.slug} />}</div>)}
 
       <div className="mt-12"><AppCta cta={ctas[cat.cta_key ?? "padrao"] ?? ctas.padrao} placement="category" context={cat.slug} /></div>
 

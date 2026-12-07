@@ -27,6 +27,9 @@ const paths: Record<string, React.ReactNode> = {
   eyeoff: <><path d="M3 3l18 18M10 6c.6-.3 1.3-.5 2-.5 6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3 3.7M6.3 7.7A16 16 0 0 0 2.5 12S6 18.5 12 18.5c1.5 0 2.9-.4 4.1-1" /><path d="M9.9 10a2.75 2.75 0 0 0 3.9 3.9" /></>,
   radar: <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.5" /><path d="M12 12 18.5 5.5" /><circle cx="16" cy="14.5" r="1" fill="currentColor" /></>,
   users: <><circle cx="9" cy="8.5" r="3.25" /><path d="M2.5 19.5c.5-3.5 3-5.5 6.5-5.5s6 2 6.5 5.5M16 5.5a3.25 3.25 0 0 1 0 6.3M18 14.3c2 .7 3.2 2.4 3.5 5.2" /></>,
+  lock: <><rect x="3.5" y="4" width="17" height="16" rx="2.5" /><circle cx="12" cy="12" r="3.5" /><path d="M12 8.5v1.2M12 14.3v1.2M8.5 12h1.2M14.3 12h1.2M6.5 20v1.5M17.5 20v1.5" /></>,
+  copy: <><rect x="8.5" y="8.5" width="12" height="12" rx="2" /><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3" /></>,
+  tool: <><path d="M14.5 6.5a4 4 0 0 0 5 5L11 20a2.1 2.1 0 0 1-3-3l8.5-8.5Z" /><path d="m14.5 6.5 2.3-2.3M6 6l3 3M4.5 4.5 6 6" /></>,
   info: <><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5" /><circle cx="12" cy="7.8" r=".9" fill="currentColor" /></>,
 };
 

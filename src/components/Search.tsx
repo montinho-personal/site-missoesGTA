@@ -10,6 +10,7 @@ import { useSpoilersOn } from "./client";
 
 const QUICK = [
   { href: "/gta-6/missoes-secretas/", label: "Missões secretas" },
+  { href: "/gta-6/codigos-de-cofres/", label: "Códigos de cofres" },
   { href: "/gta-6/dinheiro/", label: "Dinheiro escondido" },
   { href: "/gta-6/veiculos/", label: "Carros raros" },
   { href: "/gta-6/lugares-secretos/", label: "Bunkers" },
@@ -83,6 +84,46 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
               <span>Guardar minhas buscas neste aparelho. Fica só no seu navegador e você pode apagar quando quiser.</span>
             </label>
           </div>
+        )}
+
+        {/* Quem busca cofre, senha ou código quer o buscador de códigos: o atalho leva a busca junto. */}
+        {query.trim().length >= 2 && /\b(cofres?|senhas?|c[oó]digos?|safe|combina[cç][aã]o)\b/i.test(query) && (
+          <Link href={`/gta-6/codigos-de-cofres/?q=${encodeURIComponent(query.trim())}`} onClick={() => { track("article_tool_cta_clicked", { tool: "cofres", placement: "busca_global" }); onNavigate?.(); }}
+            className="card border-gold/50 flex gap-3.5 p-3.5 sm:p-4 items-center mb-2">
+            <span className="text-gold shrink-0"><Icon name="lock" size={22} /></span>
+            <span className="grow"><span className="block font-display font-bold text-lg leading-snug">Buscador de códigos de cofres</span><span className="block text-sm text-fg-muted">Procure pelo lugar ou pela descrição e pegue o código.</span></span>
+            <Icon name="arrow" size={18} className="text-fg-subtle shrink-0" />
+          </Link>
+        )}
+
+        {/* Quem busca por venda ou lucro de carro ganha o atalho da calculadora de venda. */}
+        {query.trim().length >= 2 && /\b(vend\w*|revenda|lucro|sell|selling)\b/i.test(query) && (
+          <Link href="/gta-6/calculadora-de-venda-de-carros/" onClick={() => { track("article_tool_cta_clicked", { tool: "venda", placement: "busca_global" }); onNavigate?.(); }}
+            className="card border-gold/50 flex gap-3.5 p-3.5 sm:p-4 items-center mb-2">
+            <span className="text-gold shrink-0"><Icon name="cash" size={22} /></span>
+            <span className="grow"><span className="block font-display font-bold text-lg leading-snug">Calculadora de venda de carros</span><span className="block text-sm text-fg-muted">Veja quanto sobra no bolso antes de entregar a nave.</span></span>
+            <Icon name="arrow" size={18} className="text-fg-subtle shrink-0" />
+          </Link>
+        )}
+
+        {/* Quem busca carro, moto ou veículo ganha o atalho do localizador de carros raros, já com a busca. */}
+        {query.trim().length >= 2 && /\b(carros?|motos?|ve[ií]culos?|naves?|supercarros?|raros?|cars?|garagem)\b/i.test(query) && (
+          <Link href={`/gta-6/carros-raros/?q=${encodeURIComponent(query.trim().slice(0, 80))}`} onClick={() => { track("article_tool_cta_clicked", { tool: "veiculos", placement: "busca_global" }); onNavigate?.(); }}
+            className="card border-gold/50 flex gap-3.5 p-3.5 sm:p-4 items-center mb-2">
+            <span className="text-gold shrink-0"><Icon name="car" size={22} /></span>
+            <span className="grow"><span className="block font-display font-bold text-lg leading-snug">Localizador de carros raros</span><span className="block text-sm text-fg-muted">Procure pelo nome, pela cor ou pela aparência e veja onde fica.</span></span>
+            <Icon name="arrow" size={18} className="text-fg-subtle shrink-0" />
+          </Link>
+        )}
+
+        {/* Quem busca dinheiro, meta ou calculadora ganha o atalho da calculadora de dinheiro. */}
+        {query.trim().length >= 2 && /\b(dinheiro|grana|calculadora|meta|money|ricos?|milh[aã]o|milh[oõ]es)\b/i.test(query) && (
+          <Link href="/gta-6/calculadora-de-dinheiro/" onClick={() => { track("article_tool_cta_clicked", { tool: "dinheiro", placement: "busca_global" }); onNavigate?.(); }}
+            className="card border-gold/50 flex gap-3.5 p-3.5 sm:p-4 items-center mb-2">
+            <span className="text-gold shrink-0"><Icon name="cash" size={22} /></span>
+            <span className="grow"><span className="block font-display font-bold text-lg leading-snug">Calculadora de dinheiro</span><span className="block text-sm text-fg-muted">Veja quanto falta para a sua meta e o que rende mais.</span></span>
+            <Icon name="arrow" size={18} className="text-fg-subtle shrink-0" />
+          </Link>
         )}
 
         {hits && hits.length > 0 && (

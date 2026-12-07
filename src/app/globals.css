@@ -128,7 +128,7 @@
     background: transparent; color: var(--color-fg-muted); cursor: pointer; text-decoration: none;
   }
   .chip:hover { border-color: var(--color-cyan); color: var(--color-fg); }
-  .chip[aria-pressed="true"], .chip[aria-current="page"] { background: var(--color-fg); color: var(--color-ink-950); border-color: var(--color-fg); font-weight: 600; }
+  .chip[aria-pressed="true"], .chip[aria-selected="true"], .chip[aria-current="page"] { background: var(--color-fg); color: var(--color-ink-950); border-color: var(--color-fg); font-weight: 600; }
 
   .badge {
     display: inline-flex; align-items: center; gap: 0.35rem;
@@ -219,3 +219,15 @@ dialog { color: inherit; }
   header, footer, .no-print, dialog { display: none !important; }
   html, body { background: #fff; color: #000; }
 }
+
+/* ---------- Ferramentas: placa de código ----------
+   O código é a resposta: número grande, de largura fixa, com zero cortado para não confundir com a letra O. */
+.code-plate {
+  font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-size: clamp(1.6rem, 7vw, 2.1rem); font-weight: 700; line-height: 1.15; letter-spacing: 0.14em;
+  color: var(--color-gold); overflow-wrap: anywhere;
+  padding: 0.3rem 0.8rem; border-radius: 10px;
+  border: 1px dashed rgb(255 203 102 / 0.55); background: rgb(255 203 102 / 0.06);
+}
+.abri-btn[aria-pressed="true"] { background: transparent; color: var(--color-ok); border-color: var(--color-ok); font-weight: 600; }

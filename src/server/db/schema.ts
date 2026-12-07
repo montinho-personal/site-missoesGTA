@@ -763,4 +763,120 @@ Médio: tem guarda na casa.$c$, updated_at = now() where id = 'gta6-relogio-argo
     id: "042_ficha_spiderweb_coquette",
     sql: `select 1;`,
   },
+  {
+    // Duas fichas novas do radar de 05/12 (radar-entries.json): Bad Driver e a cobertura do Giorgio. Só faz o seed rodar de novo.
+    id: "043_fichas_bad_driver_e_cobertura",
+    sql: `select 1;`,
+  },
+  {
+    // Ficha nova da Weed Grow da M7 (radar-entries.json) e o reel do ganbit.games: só faz o seed rodar de novo.
+    id: "044_ficha_weed_grow_m7",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app de 05/12 (168 fichas): as três fichas que o site já tinha (Starlet, Meerwunder e Spiderweb Coquette)
+    // ganham o app_ref, sem página nova; o resto entra ou se atualiza pelo seed.
+    id: "045_retrato_do_app_0512",
+    sql: `
+update entries set app_ref = v.app from (values
+  ('gta6-starlet-motel-capitulo-2', 'starlet-motel'),
+  ('gta6-navio-meerwunder', 'meerwunder'),
+  ('gta6-spiderweb-coquette', 'spiderweb-coquette')
+) as v(site, app) where entries.id = v.site and entries.app_ref is null;
+`,
+  },
+  {
+    // Duas fichas novas do radar de 06/12 (radar-entries.json): Hidden Charges e a coleção Blinged Up. Só faz o seed rodar de novo.
+    id: "046_fichas_hidden_charges_e_blinged_up",
+    sql: `select 1;`,
+  },
+  {
+    // Buscador de códigos de cofres: cinco fichas do radar ganham a seção "## Códigos", no mesmo formato das fichas do app.
+    // O código já estava no texto de cada uma; aqui ele só passa a ficar onde a ferramenta lê.
+    id: "047_codigos_nas_fichas_do_radar",
+    sql: `update entries set body_md = $c$## Códigos
+
+- **92665**: Teclado da porta da garagem com laço rosa, em La Perle (o código está no laptop antigo da Vanessa)
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## Bom saber
+
+- O Pfister é a marca do jogo inspirada na Porsche; por isso a galera chama de "Porsche rosa".
+- Pode ser perdido: uma fonte diz que some depois do Capítulo 3; outra, que o código para de funcionar no começo do Capítulo 4. Não deixe para depois.
+- A senha do laptop aparece em uma fonte só.$c$ where id = 'gta6-growler-vanessa' and body_md not like '## Códigos%';
+update entries set body_md = $c$## Códigos
+
+- **0104**: Cofre do colar de ametista, na missão do Yasmani (fora dela a combinação pode mudar)
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## Bom saber
+
+- O código do cofre citado para a missão do Yasmani é 0104, mas fora da missão a combinação pode mudar: ameace o atendente ou procure a pista no escritório.
+- O valor do saque não está confirmado: há uma volta furtiva registrada em vídeo com cerca de US$ 11,5 mil. O número de US$ 14 a 25 mil que circula aparece numa base de dados para outra joalheria, a Covgari.
+
+## Risco
+
+Médio: alarme, câmeras e polícia se der errado.$c$ where id = 'gta6-donovan-banks' and body_md not like '## Códigos%';
+update entries set body_md = $c$## Códigos
+
+- **6815**: Cofre do canto nordeste, só na missão do Yasmani (no roubo livre o código muda)
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## Bom saber
+
+- O código 6815 vale só para a missão dos [trabalhos de joalheria do Yasmani](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/). No roubo livre, o código do cofre muda.
+- Roubar sem ser visto pode contar para a conquista "Invisible", segundo uma fonte.
+- A rua exata da loja ainda não apareceu em nenhuma fonte.
+
+## Risco
+
+Médio: alarme, câmeras e polícia se você for visto.$c$ where id = 'gta6-richardson' and body_md not like '## Códigos%';
+update entries set body_md = $c$## Códigos
+
+- **1680**: Cofre do escritório dos fundos, na missão do Yasmani
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## Bom saber
+
+- É a loja ideal para começar os [trabalhos de joalheria do Yasmani](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/): a primeira entrega já te dá a Snap Gun, que abre as portas dos fundos das outras lojas.
+- No roubo livre, a regra é quebrar as vitrines e depois esvaziar o cofre; o valor ainda não está confirmado (uma fonte só fala em US$ 4.500 a 12.000).
+- O lugar exato ainda precisa ser conferido no mapa do jogo: por isso a ficha está como Não verificado.
+
+## Risco
+
+Médio: só tem a porta da frente.$c$ where id = 'gta6-casa-de-empeno' and body_md not like '## Códigos%';
+update entries set body_md = $c$## Códigos
+
+- **092319**: Teclado da garagem da casa da festa (é a data da foto da sala)
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## O carro
+
+O Spiderweb Coquette é um Invetero Coquette com pintura de teia de aranha. É um veículo de destaque, da série Retro, e conta para a coleção de destaques. Uma fonte dá a venda em US$ 11.200 e o registro em US$ 8.750.
+
+## O código
+
+Uma fonte escrita e o vídeo mostram o mesmo código: **092319**. Nenhuma fonte diz que ele muda de jogo para jogo. Se a porta não abrir, confira a data na foto da sala.
+
+## Bom saber
+
+- O vídeo diz que a casa é amarela e tem um lagarto pintado na parede. As fontes escritas a reconhecem pela caixa de correio em forma de foca e, segundo outra, por uma estátua verde de morsa na frente.
+- Também há mercadoria para vender pela casa. O vídeo mostra cerca de US$ 1.377, mas nenhuma fonte escrita confirma o valor.
+- Uma fonte chama o bairro de Marbles. É a mesma casa.
+
+## Risco
+
+Nenhum: a casa está vazia.$c$ where id = 'gta6-spiderweb-coquette' and body_md not like '## Códigos%';`,
+  },
+  {
+    // Ficha nova do radar: a loja de penhores Avery Pawn (Port Gellhorn), cujo cofre tem código diferente em cada jogo.
+    // Só faz o seed rodar; o seed nunca sobrescreve o que já está no banco.
+    id: "048_ficha_avery_pawn",
+    sql: `select 1;`,
+  },
 ];

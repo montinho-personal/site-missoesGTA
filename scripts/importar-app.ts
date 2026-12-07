@@ -28,6 +28,9 @@ const JA_NO_SITE: Record<string, string> = {
   "covgari": "gta6-covgari",
   "yasmani-joias": "gta6-yasmani-joias",
   "conteineres-millport": "gta6-conteineres-millport",
+  "starlet-motel": "gta6-starlet-motel-capitulo-2",
+  "meerwunder": "gta6-navio-meerwunder",
+  "spiderweb-coquette": "gta6-spiderweb-coquette",
 };
 const todas: Ficha[] = ler("segredos.json");
 const fichas = todas.filter((f) => !(f.id in JA_NO_SITE));

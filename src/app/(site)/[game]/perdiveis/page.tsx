@@ -71,6 +71,7 @@ export default async function Missables({ params }: { params: Promise<{ game: st
         </div>
       )}
 
+      <p className="mt-10 max-w-3xl text-fg-muted">Quer ver o que dá para fazer antes de avançar? <Link className="link" href={`/${g.slug}/missoes-e-eventos/?modo=proximo`}>O localizador de missões e eventos</Link> compara o seu capítulo e o seu personagem com o que cada ficha pede, e separa o que a ficha diz que dá para perder.</p>
       <div className="mt-12"><AppCta cta={ctas.padrao} placement="perdiveis" /></div>
       <section className="mt-14 max-w-3xl" aria-labelledby="h-faq">
         <h2 id="h-faq" className="text-2xl sm:text-3xl font-extrabold mb-5">Perguntas frequentes sobre perdíveis</h2>

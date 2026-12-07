@@ -1,6 +1,14 @@
 import type { MetadataRoute } from "next";
 import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } from "@/server/content";
 import { abs } from "@/lib/site";
+import { getCofres } from "@/server/cofres";
+import { getVeiculos } from "@/server/veiculos";
+import { getAchados } from "@/server/grana";
+import { getCorres } from "@/server/corres";
+import { regioesComPaginaDeCorres, tiposComPagina } from "@/lib/corres";
+import { capitulosComPagina, regioesComPaginaDeAchados } from "@/lib/grana";
+import { filtrar, gruposComPagina, regioesComPaginaDeVeiculos } from "@/lib/veiculos";
+import { regioesComPagina } from "@/lib/cofres";
 
 export const revalidate = 600;
 
@@ -16,6 +24,36 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     out.push({ url: abs(`/${g.slug}/segredos/`), lastModified: latest([...dates]) });
     out.push({ url: abs(`/${g.slug}/perdiveis/`), lastModified: latest([...dates]) });
     out.push({ url: abs(`/${g.slug}/mapa/`) });
+    // Ferramentas: a central, o buscador de códigos e só as regiões com conteúdo suficiente para página própria.
+    const cofres = await getCofres(g.slug);
+    out.push({ url: abs(`/${g.slug}/ferramentas/`) });
+    if (cofres.length > 0) {
+      out.push({ url: abs(`/${g.slug}/codigos-de-cofres/`), lastModified: latest(cofres.map((l) => l.atualizado)) });
+      for (const r of regioesComPagina(cofres)) out.push({ url: abs(`/${g.slug}/codigos-de-cofres/regiao/${r.slug}/`), lastModified: latest(cofres.filter((l) => l.regiao === r.slug).map((l) => l.atualizado)) });
+    }
+    if (entries.some((e) => e.kind !== "guia" && (e.reward_value ?? 0) > 0)) out.push({ url: abs(`/${g.slug}/calculadora-de-dinheiro/`), lastModified: latest([...dates]) });
+    const achados = await getAchados(g.slug);
+    if (achados.length > 0) {
+      const dataDos = (as: typeof achados) => latest(as.map((a) => a.atualizado));
+      out.push({ url: abs(`/${g.slug}/dinheiro-escondido/`), lastModified: dataDos(achados) });
+      for (const r of regioesComPaginaDeAchados(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/regiao/${r.slug}/`), lastModified: dataDos(achados.filter((a) => a.regiao === r.slug)) });
+      for (const c of capitulosComPagina(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/capitulo-${c.capitulo}/`), lastModified: dataDos(achados.filter((a) => a.capitulo === c.capitulo)) });
+    }
+    const corres = await getCorres(g.slug);
+    if (corres.length > 0) {
+      const dataDos = (cs: typeof corres) => latest(cs.map((c) => c.atualizado));
+      out.push({ url: abs(`/${g.slug}/missoes-e-eventos/`), lastModified: dataDos(corres) });
+      for (const r of regioesComPaginaDeCorres(corres)) out.push({ url: abs(`/${g.slug}/missoes-e-eventos/regiao/${r.slug}/`), lastModified: dataDos(corres.filter((c) => c.regiao === r.slug)) });
+      for (const t of tiposComPagina(corres)) out.push({ url: abs(`/${g.slug}/missoes-e-eventos/${t.slug}/`), lastModified: dataDos(corres.filter((c) => c.tipo === t.tipo)) });
+    }
+    const veiculos = await getVeiculos(g.slug);
+    if (veiculos.length > 0) {
+      const dataDe = (vs: typeof veiculos) => latest(vs.map((v) => v.atualizado));
+      out.push({ url: abs(`/${g.slug}/carros-raros/`), lastModified: dataDe(veiculos) });
+      if (veiculos.some((v) => v.venda)) out.push({ url: abs(`/${g.slug}/calculadora-de-venda-de-carros/`), lastModified: dataDe(veiculos.filter((v) => v.venda)) });
+      for (const x of gruposComPagina(veiculos)) out.push({ url: abs(`/${g.slug}/carros-raros/${x.slug}/`), lastModified: dataDe(filtrar(veiculos, x.filtro)) });
+      for (const r of regioesComPaginaDeVeiculos(veiculos)) out.push({ url: abs(`/${g.slug}/carros-raros/regiao/${r.slug}/`), lastModified: dataDe(veiculos.filter((v) => v.regiao === r.slug)) });
+    }
     for (const c of cats) out.push({ url: abs(`/${g.slug}/${c.slug}/`), lastModified: latest(entries.filter((e) => e.category_id === c.id).map((e) => e.updated_at)) });
     // região vazia fica fora do sitemap (e com noindex) até ter conteúdo
     for (const r of regions) if ((r.entry_count ?? 0) > 0) out.push({ url: abs(`/${g.slug}/mapa/${r.slug}/`), lastModified: latest(entries.filter((e) => e.region_id === r.id).map((e) => e.updated_at)) });
