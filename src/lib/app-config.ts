@@ -25,17 +25,17 @@ export const appConfig = {
    * Funcionalidades. O status de cada uma precisa ser confirmado pelo
    * fundador; "planejado" é o padrão conservador e a página diz isso.
    */
-  // Conferido no repositório do aplicativo em 26/11/2026: conteúdo e identidade prontos, mapa em desenho, telas ainda não construídas.
+  // Conferido com a sessão do app em 07/12/2026 (produção no commit f8cef94 do app): mapa, checklist, filtros, sem spoiler, requisitos e "Meu próximo corre" no ar.
   featuresConfirmed: true,
   features: [
     { key: "fichas", title: "As mesmas fichas, o mesmo selo", text: "O arquivo inteiro que você lê aqui, com a mesma régua de confiança. O que muda é a forma de usar.", status: "disponivel" },
-    { key: "mapa", title: "Mapa de descobertas", text: "Cada segredo com um pino no mapa, e a forma do pino dizendo se o ponto é exato, perto ou só a região. Para planejar a rota antes de sair cantando pneu.", status: "em_desenvolvimento" },
-    { key: "checklist", title: "Checklist do que você já achou", text: "Marque o que encontrou e veja o que ainda falta, por categoria e por região. Adeus, caderninho.", status: "planejado" },
-    { key: "filtros", title: "Filtros por tipo e recompensa", text: "Só dinheiro, só carros, só mistérios: você escolhe o problema de hoje.", status: "planejado" },
-    { key: "spoilers", title: "Controle de spoilers", text: "Esconde o que depende de partes da história que você ainda não jogou.", status: "planejado" },
-    { key: "requisitos", title: "Requisitos à vista", text: "Personagem, horário e progresso necessários aparecem antes de você atravessar o mapa à toa e voltar xingando.", status: "planejado" },
+    { key: "mapa", title: "Mapa de descobertas", text: "Cada segredo com um pino no mapa, e a forma do pino dizendo se o ponto é exato, perto ou só a região. Para planejar a rota antes de sair cantando pneu.", status: "disponivel" },
+    { key: "checklist", title: "Checklist do que você já achou", text: "Marque como feito em cada ficha e acompanhe o progresso na tela de início. Adeus, caderninho.", status: "disponivel" },
+    { key: "filtros", title: "Filtros por tipo e recompensa", text: "Por categoria, por risco, só as confiáveis, só as do seu capítulo, escondendo as feitas: você escolhe o problema de hoje.", status: "disponivel" },
+    { key: "spoilers", title: "Controle de spoilers", text: "Com a opção sem spoiler ligada, a lista e a busca escondem o que entrega partes da história que você ainda não jogou.", status: "disponivel" },
+    { key: "requisitos", title: "Requisitos à vista", text: "Cada ficha completa tem a seção Requisitos, para você ver o que precisa antes de atravessar o mapa à toa e voltar xingando.", status: "disponivel" },
     // Missão 07 do app ("Meu próximo corre", /app/corre): pronta no app e ainda não publicada em 07/12/2026. Vira "disponivel" quando o app publicar.
-    { key: "consultor", title: "Meu próximo corre", text: "Diga o que quer hoje (dinheiro, carros, armas, segredos, explorar sem avançar, completar tudo, não perder nada) e o app sugere por onde começar, com o porquê. Ficha sem capítulo conhecido nunca aparece como aberta, e nada de tempo de jogo inventado.", status: "em_desenvolvimento" },
+    { key: "consultor", title: "Meu próximo corre", text: "Diga o que quer hoje (dinheiro, carros, armas, segredos, explorar sem avançar, completar tudo, não perder nada) e o app sugere por onde começar, com o porquê. Ficha sem capítulo conhecido nunca aparece como aberta, e nada de tempo de jogo inventado.", status: "disponivel" },
     { key: "atualizacoes", title: "Descobertas novas", text: "O que a comunidade encontra entra no aplicativo com o mesmo status de verificação do portal.", status: "planejado" },
   ] as { key: string; title: string; text: string; status: FeatureStatus }[],
 };
