@@ -19,7 +19,7 @@ const tom = { ativa: "tone-ok", agendada: "tone-gold", encerrada: "tone-violet" 
 export default async function Campanhas({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const sp = await searchParams;
   // Uso: código de várias pessoas conta cada aparelho; código individual conta 1 quando já foi aberto.
-  // Compras: as que chegaram com o utm_campaign da campanha (último ou primeiro toque).
+  // Compras: as que chegaram com o utm_campaign da campanha (último ou primeiro toque) ou com um cupom dela.
   // "Viraram compra": cortesia ou teste com e-mail cujo dono comprou depois.
   const linhas = await q<Linha>(`
     select c.id, c.name, c.channel, c.starts_on::text, c.ends_on::text, c.note, c.created_at::text,
@@ -29,8 +29,8 @@ export default async function Campanhas({ searchParams }: { searchParams: Promis
          from licenses l where l.campaign_id = c.id)::int as usaram,
       (select count(distinct lower(l.email)) from licenses l join orders o on lower(o.email) = lower(l.email) and o.status = 'pago' and o.paid_at > l.created_at
          where l.campaign_id = c.id and l.email is not null)::int as viraram,
-      (select count(*) from orders o where o.status = 'pago' and coalesce(o.attribution->'ultimo'->>'utm_campaign', o.attribution->'primeiro'->>'utm_campaign') = c.id)::int as compras,
-      (select coalesce(sum(o.amount_cents), 0) from orders o where o.status = 'pago' and coalesce(o.attribution->'ultimo'->>'utm_campaign', o.attribution->'primeiro'->>'utm_campaign') = c.id)::int as receita
+      (select count(*) from orders o where o.status = 'pago' and (coalesce(o.attribution->'ultimo'->>'utm_campaign', o.attribution->'primeiro'->>'utm_campaign') = c.id or o.coupon_code in (select k.code from coupons k where k.campaign_id = c.id)))::int as compras,
+      (select coalesce(sum(o.amount_cents), 0) from orders o where o.status = 'pago' and (coalesce(o.attribution->'ultimo'->>'utm_campaign', o.attribution->'primeiro'->>'utm_campaign') = c.id or o.coupon_code in (select k.code from coupons k where k.campaign_id = c.id)))::int as receita
     from campaigns c order by c.created_at desc`);
   const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
   return (
@@ -71,7 +71,7 @@ export default async function Campanhas({ searchParams }: { searchParams: Promis
                 </div>
                 {c.note && <p className="mt-1 text-fg-muted">{c.note}</p>}
                 <dl className="mt-4 grid gap-3 grid-cols-2 sm:grid-cols-5">
-                  {([["Códigos", `${c.codigos}${c.codigos !== c.ativos ? ` (${c.ativos} ${c.ativos === 1 ? "ativo" : "ativos"})` : ""}`], ["Pessoas que usaram", c.usaram], ["Ganharam e depois compraram", c.viraram], ["Compras pelo link", c.compras], ["Receita pelo link", brl(c.receita)]] as const).map(([l, v]) => (
+                  {([["Códigos", `${c.codigos}${c.codigos !== c.ativos ? ` (${c.ativos} ${c.ativos === 1 ? "ativo" : "ativos"})` : ""}`], ["Pessoas que usaram", c.usaram], ["Ganharam e depois compraram", c.viraram], ["Compras (link ou cupom)", c.compras], ["Receita (link ou cupom)", brl(c.receita)]] as const).map(([l, v]) => (
                     <div key={l} className="rounded-lg border border-ink-600 p-3"><dt className="label text-fg-subtle">{l}</dt><dd className="font-display text-2xl font-black mt-1">{v}</dd></div>
                   ))}
                 </dl>
@@ -81,9 +81,10 @@ export default async function Campanhas({ searchParams }: { searchParams: Promis
                   <div className="mt-2 flex flex-wrap gap-3">
                     <CopyText text={link} label="Copiar o link" />
                     <a className="btn btn-ghost" href={`/admin/acessos/?campanha=${encodeURIComponent(c.id)}#cortesia`}>Gerar códigos desta campanha</a>
+                    <a className="btn btn-ghost" href={`/admin/cupons/?campanha=${encodeURIComponent(c.id)}#novo`}>Criar cupom desta campanha</a>
                   </div>
                 </div>
-                <p className="mt-3 text-sm text-fg-subtle">Criada em {formatDate(c.created_at, true)} · A compra só conta pelo link quando a pessoa aceita a medição do site; quem compra sem aceitar aparece como origem desconhecida.</p>
+                <p className="mt-3 text-sm text-fg-subtle">Criada em {formatDate(c.created_at, true)} · Compra com cupom da campanha sempre conta. Pelo link, só conta quando a pessoa aceita a medição do site.</p>
               </li>
             );
           })}

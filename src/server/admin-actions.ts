@@ -314,3 +314,27 @@ export async function liberarPessoaAction(fd: FormData) {
   const { batch } = await createCourtesy({ email: p.email, note, trialHours: horas > 0 ? horas : null, campaignId, personName: nul(p.nome), whatsapp: nul(p.tel) });
   redirect(`/admin/pessoas/?${new URLSearchParams({ lote: batch, ...(p.nome && { nome: p.nome }), ...(p.tel && { tel: p.tel }) })}#liberar`);
 }
+
+/** Cria um cupom de desconto. O código é único; a campanha é opcional. */
+export async function createCouponAction(fd: FormData) {
+  await requireAdmin();
+  const { cupomSchema } = await import("@/lib/cupons");
+  const volta = (erro: string) => redirect(`/admin/cupons/?${new URLSearchParams({ erro, codigo: s(fd, "codigo"), valor: s(fd, "valor") })}#novo`);
+  const parsed = cupomSchema.safeParse({ codigo: s(fd, "codigo"), tipo: s(fd, "tipo"), valor: s(fd, "valor"), campanha: s(fd, "campanha"), inicio: s(fd, "inicio"), fim: s(fd, "fim"), limite: s(fd, "limite"), anotacao: s(fd, "anotacao") });
+  if (!parsed.success) volta(parsed.error.issues[0].message);
+  const c = parsed.data!;
+  if ((await q(`select 1 from coupons where code = $1`, [c.codigo])).length) volta(`O cupom ${c.codigo} já existe. Escolha outro código.`);
+  // Um código de cupom igual a um código de acesso confundiria quem recebe.
+  if ((await q(`select 1 from licenses where regexp_replace(code, '[^A-Z0-9]', '', 'g') = $1`, [c.codigo.replace(/-/g, "")])).length) volta(`${c.codigo} já é um código de acesso. Escolha outro código para o cupom.`);
+  const campaignId = c.campanha && (await q(`select 1 from campaigns where id = $1`, [c.campanha])).length ? c.campanha : null;
+  await q(`insert into coupons (code, campaign_id, kind, value, starts_on, ends_on, max_uses, note) values ($1, $2, $3, $4, $5, $6, $7, $8)`,
+    [c.codigo, campaignId, c.tipo, c.value, c.inicio, c.fim, c.limite, nul(c.anotacao)]);
+  redirect(`/admin/cupons/?novo=${encodeURIComponent(c.codigo)}#k-${c.codigo}`);
+}
+
+/** Pausa ou volta a ligar um cupom. Pedido já aberto com ele continua valendo. */
+export async function toggleCouponAction(fd: FormData) {
+  await requireAdmin();
+  await q(`update coupons set active = not active where code = $1`, [s(fd, "code")]);
+  revalidatePath("/admin/cupons");
+}

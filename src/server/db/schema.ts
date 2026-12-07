@@ -905,4 +905,25 @@ create index if not exists licenses_campaign on licenses (campaign_id);
 create index if not exists licenses_email on licenses (lower(email));
 `,
   },
+  {
+    // Cupons de desconto do dono (etapa 2). O pedido guarda o cupom e o preço de tabela; amount_cents já é o valor com desconto.
+    id: "051_cupons_de_desconto",
+    sql: `
+create table if not exists coupons (
+  code text primary key,
+  campaign_id text references campaigns(id) on delete set null,
+  kind text not null check (kind in ('percentual','valor')),
+  value int not null check (value > 0),
+  starts_on date,
+  ends_on date,
+  max_uses int check (max_uses is null or max_uses > 0),
+  active boolean not null default true,
+  note text,
+  created_at timestamptz not null default now()
+);
+alter table orders add column if not exists coupon_code text references coupons(code);
+alter table orders add column if not exists list_cents int;
+create index if not exists orders_coupon on orders (coupon_code);
+`,
+  },
 ];
