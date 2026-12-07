@@ -25,7 +25,7 @@ export const appConfig = {
    * Funcionalidades. O status de cada uma precisa ser confirmado pelo
    * fundador; "planejado" é o padrão conservador e a página diz isso.
    */
-  // Conferido com a sessão do app em 07/12/2026 (produção no commit f8cef94 do app): mapa, checklist, filtros, sem spoiler, requisitos e "Meu próximo corre" no ar.
+  // Conferido com a sessão do app em 07/12/2026 (produção no commit f8cef94 do app): mapa, checklist, filtros, sem spoiler, requisitos e "Meu próximo corre" no ar; GPS do Corre no ar desde o commit 652265c do app.
   featuresConfirmed: true,
   features: [
     { key: "fichas", title: "As mesmas fichas, o mesmo selo", text: "O arquivo inteiro que você lê aqui, com a mesma régua de confiança. O que muda é a forma de usar.", status: "disponivel" },
@@ -36,6 +36,7 @@ export const appConfig = {
     { key: "requisitos", title: "Requisitos à vista", text: "Cada ficha completa tem a seção Requisitos, para você ver o que precisa antes de atravessar o mapa à toa e voltar xingando.", status: "disponivel" },
     // Missão 07 do app ("Meu próximo corre", /app/corre): pronta no app e ainda não publicada em 07/12/2026. Vira "disponivel" quando o app publicar.
     { key: "consultor", title: "Meu próximo corre", text: "Diga o que quer hoje (dinheiro, carros, armas, segredos, explorar sem avançar, completar tudo, não perder nada) e o app sugere por onde começar, com o porquê. Ficha sem capítulo conhecido nunca aparece como aberta, e nada de tempo de jogo inventado.", status: "disponivel" },
+    { key: "gps", title: "GPS do Corre", text: "Escolha o objetivo, a região de partida e 3, 5 ou 7 paradas: o app monta a sequência só com o que já está aberto no seu capítulo e desenha no mapa. A distância é em linha reta, não o caminho pela estrada, e o app não promete tempo nem lucro por hora.", status: "disponivel" },
     { key: "atualizacoes", title: "Descobertas novas", text: "O que a comunidade encontra entra no aplicativo com o mesmo status de verificação do portal.", status: "planejado" },
   ] as { key: string; title: string; text: string; status: FeatureStatus }[],
 };
