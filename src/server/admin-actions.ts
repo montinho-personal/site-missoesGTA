@@ -198,7 +198,9 @@ export async function createCourtesyAction(fd: FormData) {
   if (vagas > 10000 || quantidade > 200) redirect(volta({ erro: "Limite: até 200 códigos por vez e até 10.000 pessoas por código." }));
   const note = nul([nome && `Para: ${nome}`, s(fd, "note")].filter(Boolean).join(" · ").slice(0, 200));
   let batch: string;
-  try { batch = (await createCourtesy({ email: /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? email : null, note, custom, vagas, quantidade, trialHours })).batch; }
+  const campanha = s(fd, "campanha");
+  const campaignId = campanha && (await q(`select 1 from campaigns where id = $1`, [campanha])).length ? campanha : null;
+  try { batch = (await createCourtesy({ email: /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? email : null, note, custom, vagas, quantidade, trialHours, campaignId, personName: nul(nome), whatsapp: nul(tel) })).batch; }
   catch (e) { redirect(volta({ erro: `O código ${String((e as Error).message).split(":")[1] ?? custom} já existe. Escolha outro nome.` })); }
   redirect(volta({ lote: batch! }));
 }
@@ -207,6 +209,8 @@ export async function revokeLicense(fd: FormData) {
   await requireAdmin();
   await q(`update licenses set status = 'revogada', revoked_at = now() where code = $1`, [s(fd, "code")]);
   revalidatePath("/admin/acessos");
+  revalidatePath("/admin/pessoas");
+  revalidatePath("/admin/campanhas");
 }
 
 /** Endereço público do aplicativo, usado nas mensagens de cortesia. Vazio = manda para o passo a passo do site. */
@@ -280,4 +284,33 @@ export async function updateTipVideo(fd: FormData) {
            status = coalesce($7, status), approved_at = case when $7 = 'aprovado' and status <> 'aprovado' then now() else approved_at end where id = $1`,
     [id, entry, theme, sort, s(fd, "title").slice(0, 200), s(fd, "creator_name").slice(0, 120), status ?? null]);
   refresh();
+}
+
+/** Cria uma campanha. O id é o texto do utm_campaign; nome repetido ganha um número no fim. */
+export async function createCampaignAction(fd: FormData) {
+  await requireAdmin();
+  const { campanhaSchema, idDaCampanha } = await import("@/lib/campanhas");
+  const parsed = campanhaSchema.safeParse({ nome: s(fd, "nome"), canal: s(fd, "canal"), inicio: s(fd, "inicio"), fim: s(fd, "fim"), anotacao: s(fd, "anotacao") });
+  if (!parsed.success) redirect(`/admin/campanhas/?${new URLSearchParams({ erro: parsed.error.issues[0].message })}`);
+  const c = parsed.data;
+  const base = idDaCampanha(c.nome);
+  let id = base;
+  for (let i = 2; (await q(`select 1 from campaigns where id = $1`, [id])).length; i++) id = `${base}-${i}`;
+  await q(`insert into campaigns (id, name, channel, starts_on, ends_on, note) values ($1, $2, $3, $4, $5, $6)`, [id, c.nome, c.canal, c.inicio, c.fim, nul(c.anotacao)]);
+  redirect(`/admin/campanhas/?nova=${encodeURIComponent(id)}#c-${id}`);
+}
+
+/** Libera o app para uma pessoa pelo e-mail, sem compra. Ela entra pelo link do código ou cria a senha em "Esqueci a senha". */
+export async function liberarPessoaAction(fd: FormData) {
+  await requireAdmin();
+  const { pessoaSchema } = await import("@/lib/campanhas");
+  const { createCourtesy } = await import("./licenses");
+  const parsed = pessoaSchema.safeParse({ nome: s(fd, "nome"), email: s(fd, "email"), tel: s(fd, "tel"), campanha: s(fd, "campanha"), duracao: s(fd, "duracao") || "0", anotacao: s(fd, "anotacao") });
+  if (!parsed.success) redirect(`/admin/pessoas/?${new URLSearchParams({ erro: parsed.error.issues[0].message, nome: s(fd, "nome"), email: s(fd, "email") })}#liberar`);
+  const p = parsed.data;
+  const campaignId = p.campanha && (await q(`select 1 from campaigns where id = $1`, [p.campanha])).length ? p.campanha : null;
+  const horas = Number(p.duracao);
+  const note = nul([p.nome && `Para: ${p.nome}`, p.anotacao].filter(Boolean).join(" · ").slice(0, 200));
+  const { batch } = await createCourtesy({ email: p.email, note, trialHours: horas > 0 ? horas : null, campaignId, personName: nul(p.nome), whatsapp: nul(p.tel) });
+  redirect(`/admin/pessoas/?${new URLSearchParams({ lote: batch, ...(p.nome && { nome: p.nome }), ...(p.tel && { tel: p.tel }) })}#liberar`);
 }

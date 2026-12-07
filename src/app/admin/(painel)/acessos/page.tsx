@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { q } from "@/server/db";
 import { createCourtesyAction, revokeLicense, saveAppUrl, savePrice, setSaleOpen } from "@/server/admin-actions";
 import { saleConfig } from "@/server/mercadopago";
@@ -18,6 +19,7 @@ export default async function Acessos({ searchParams }: { searchParams: Promise<
   const lote = sp.lote && /^[a-f0-9]{16}$/.test(sp.lote) ? await q<{ code: string; max_uses: number | null; trial_hours: number | null }>(`select code, max_uses, trial_hours from licenses where batch = $1 order by code`, [sp.lote]) : [];
   const novo = lote.length === 1 ? lote[0].code : null;
   const sale = await saleConfig();
+  const campanhas = await q<{ id: string; name: string }>(`select id, name from campaigns order by created_at desc`).catch(() => []);
   const trialOf = (h: number | null) => ({ trialHours: h, preco: sale.priceLabel ?? undefined });
   const msg = novo ? courtesyMessage(novo, nome, site.url, lote[0].max_uses, appUrl, trialOf(lote[0].trial_hours)) : "";
   const msgIg = novo ? courtesyMessage(novo, nome, site.url, lote[0].max_uses, appUrl, { ...trialOf(lote[0].trial_hours), canal: "instagram" }) : "";
@@ -85,6 +87,9 @@ export default async function Acessos({ searchParams }: { searchParams: Promise<
           <div><label className="field-label" htmlFor="c-duracao">Duração do acesso</label>
             <select id="c-duracao" name="duracao" className="field" defaultValue="0"><option value="0">Vitalício (cortesia)</option><option value="24">Teste grátis de 24 horas</option><option value="48">Teste grátis de 48 horas</option><option value="168">Teste grátis de 7 dias</option></select>
             <span className="field-hint">No teste, o relógio começa quando a pessoa abre o link. Depois, o app mostra a compra.</span></div>
+          <div className="sm:col-span-2"><label className="field-label" htmlFor="c-campanha">Campanha (opcional)</label>
+            <select id="c-campanha" name="campanha" className="field" defaultValue={sp.campanha ?? ""}><option value="">Sem campanha</option>{campanhas.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
+            <span className="field-hint">Junta este código aos números da campanha. <Link className="link" href="/admin/campanhas/">Criar ou ver campanhas</Link>.</span></div>
           <div className="sm:col-span-2"><label className="field-label" htmlFor="c-note">Anotação (por quê)</label><input id="c-note" name="note" maxLength={140} placeholder="Parceria Instagram, sorteio, amigo" className="field" /></div>
           <div className="sm:col-span-2"><button className="btn btn-primary">Gerar código</button></div>
         </form>

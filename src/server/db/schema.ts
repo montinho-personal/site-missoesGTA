@@ -885,4 +885,24 @@ Nenhum: a casa está vazia.$c$ where id = 'gta6-spiderweb-coquette' and body_md 
     id: "049_retrato_do_app_0712",
     sql: `select 1;`,
   },
+  {
+    // Campanhas do dono (cortesias agora, cupons de desconto na etapa 2) e os dados de quem foi liberado à mão.
+    id: "050_campanhas_e_pessoas",
+    sql: `
+create table if not exists campaigns (
+  id text primary key,
+  name text not null,
+  channel text,
+  starts_on date,
+  ends_on date,
+  note text,
+  created_at timestamptz not null default now()
+);
+alter table licenses add column if not exists campaign_id text references campaigns(id) on delete set null;
+alter table licenses add column if not exists person_name text;
+alter table licenses add column if not exists whatsapp text;
+create index if not exists licenses_campaign on licenses (campaign_id);
+create index if not exists licenses_email on licenses (lower(email));
+`,
+  },
 ];
