@@ -932,4 +932,9 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "052_retrato_do_app_0812",
     sql: `select 1;`,
   },
+  {
+    // Retrato extra do app de 08/12 (commit 134ad54 do app): gun-nut e comshot com pino "perto", paramotor com prova nova.
+    id: "053_retrato_extra_do_app_0812",
+    sql: `select 1;`,
+  },
 ];
