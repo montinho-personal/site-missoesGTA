@@ -879,4 +879,51 @@ Nenhum: a casa está vazia.$c$ where id = 'gta6-spiderweb-coquette' and body_md 
     id: "048_ficha_avery_pawn",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 07/12 (commit 2649f37 do app): 12 carros dourados novos e 9 fichas corrigidas.
+    // Só faz o seed rodar: as novas entram e as que vêm do app se atualizam; nada do site é sobrescrito.
+    id: "049_retrato_do_app_0712",
+    sql: `select 1;`,
+  },
+  {
+    // Campanhas do dono (cortesias agora, cupons de desconto na etapa 2) e os dados de quem foi liberado à mão.
+    id: "050_campanhas_e_pessoas",
+    sql: `
+create table if not exists campaigns (
+  id text primary key,
+  name text not null,
+  channel text,
+  starts_on date,
+  ends_on date,
+  note text,
+  created_at timestamptz not null default now()
+);
+alter table licenses add column if not exists campaign_id text references campaigns(id) on delete set null;
+alter table licenses add column if not exists person_name text;
+alter table licenses add column if not exists whatsapp text;
+create index if not exists licenses_campaign on licenses (campaign_id);
+create index if not exists licenses_email on licenses (lower(email));
+`,
+  },
+  {
+    // Cupons de desconto do dono (etapa 2). O pedido guarda o cupom e o preço de tabela; amount_cents já é o valor com desconto.
+    id: "051_cupons_de_desconto",
+    sql: `
+create table if not exists coupons (
+  code text primary key,
+  campaign_id text references campaigns(id) on delete set null,
+  kind text not null check (kind in ('percentual','valor')),
+  value int not null check (value > 0),
+  starts_on date,
+  ends_on date,
+  max_uses int check (max_uses is null or max_uses > 0),
+  active boolean not null default true,
+  note text,
+  created_at timestamptz not null default now()
+);
+alter table orders add column if not exists coupon_code text references coupons(code);
+alter table orders add column if not exists list_cents int;
+create index if not exists orders_coupon on orders (coupon_code);
+`,
+  },
 ];

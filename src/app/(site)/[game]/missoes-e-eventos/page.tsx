@@ -137,6 +137,7 @@ export default async function MissoesEEventos({ params }: Props) {
           <li><Link className="link" href={`/${g.slug}/perdiveis/`}>O que dá para perder</Link>: <span className="text-fg-muted">confira antes de fechar o capítulo.</span></li>
           <li><Link className="link" href={`/${g.slug}/codigos-de-cofres/`}>Códigos e senhas de cofres</Link>: <span className="text-fg-muted">a missão acabou num cofre? A combinação está aqui.</span></li>
           <li><Link className="link" href={`/${g.slug}/carros-raros/`}>Localizador de carros raros</Link>: <span className="text-fg-muted">quando a recompensa tem quatro rodas.</span></li>
+          <li><Link className="link" href={`/${g.slug}/armas-secretas/`}>Localizador de armas secretas</Link>: <span className="text-fg-muted">quando a recompensa é uma arma, e as que dá para perder.</span></li>
         </ul>
       </section>
 

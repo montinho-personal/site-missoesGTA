@@ -29,7 +29,7 @@ export function customCode(raw: string): string | null {
 
 export interface License { code: string; email: string | null; origin: "compra" | "cortesia"; status: "ativa" | "revogada"; order_id: string | null; note: string | null; created_at: string; last_used_at: string | null }
 
-export interface CourtesyOptions { email: string | null; note: string | null; custom?: string | null; vagas?: number; quantidade?: number; /** Teste grátis: horas de acesso contadas a partir do primeiro uso. Vazio = vitalício. */ trialHours?: number | null }
+export interface CourtesyOptions { email: string | null; note: string | null; custom?: string | null; vagas?: number; quantidade?: number; /** Teste grátis: horas de acesso contadas a partir do primeiro uso. Vazio = vitalício. */ trialHours?: number | null; /** Campanha do painel (id), nome e WhatsApp de quem recebe. */ campaignId?: string | null; personName?: string | null; whatsapp?: string | null }
 
 /**
  * Gera cortesias. Com nome escolhido e mais de um código, os códigos saem numerados (NINA-01, NINA-02...).
@@ -46,7 +46,7 @@ export async function createCourtesy(o: CourtesyOptions): Promise<{ batch: strin
   }
   const batch = randomBytes(8).toString("hex");
   const trial = o.trialHours && o.trialHours > 0 ? Math.min(Math.trunc(o.trialHours), 24 * 30) : null;
-  for (const code of wanted) await q(`insert into licenses (code, email, origin, note, max_uses, batch, trial_hours) values ($1, $2, 'cortesia', $3, $4, $5, $6)`, [code, o.email, o.note, vagas > 1 ? vagas : null, batch, trial]);
+  for (const code of wanted) await q(`insert into licenses (code, email, origin, note, max_uses, batch, trial_hours, campaign_id, person_name, whatsapp) values ($1, $2, 'cortesia', $3, $4, $5, $6, $7, $8, $9)`, [code, o.email, o.note, vagas > 1 ? vagas : null, batch, trial, o.campaignId || null, o.personName || null, o.whatsapp || null]);
   return { batch, codes: wanted };
 }
 

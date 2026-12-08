@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { catalogoDeVeiculos } from "../src/lib/veiculos-catalogo";
-import { identificar, buscarVeiculos, corNome, estiloNome, filtrar, gruposComPagina, indiceDeVeiculos, montarVeiculos, opcoes, planejarCacada, progressoDaColecao, raridadeDe, regioesComPaginaDeVeiculos, type FichaDeVeiculo } from "../src/lib/veiculos";
+import { linkDoComparador, objetivoDoVeiculo, identificar, buscarVeiculos, corNome, estiloNome, filtrar, gruposComPagina, indiceDeVeiculos, montarVeiculos, opcoes, planejarCacada, progressoDaColecao, raridadeDe, regioesComPaginaDeVeiculos, type FichaDeVeiculo } from "../src/lib/veiculos";
 import entries from "../content/seed/entries.json";
 import radar from "../content/seed/radar-entries.json";
 import regions from "../content/seed/regions.json";
@@ -123,5 +123,27 @@ describe("filtros, grupos, coleção e caçada", () => {
     expect(c.some((x) => x.naoSabe.includes("a cor"))).toBe(true);
     expect(c.findIndex((x) => x.naoSabe.length > 0)).toBeGreaterThan(c.findIndex((x) => x.bateu.length === 2));
     expect(identificar(vs, {}).length).toBe(vs.length);
+  });
+});
+
+describe("comparador do app", () => {
+  it("monta o link com até quatro ids do app, sem repetir e sem id inválido", () => {
+    const u = new URL(linkDoComparador("https://app.x/", ["banshee", "ruiner", null, "banshee", "m7-junkyard", "infernus", "toros", "Mal Formado"], "vender", "carros_raros"));
+    expect(u.pathname).toBe("/app/carros/comparar");
+    expect(u.searchParams.get("v")).toBe("banshee,ruiner,m7-junkyard,infernus");
+    expect(u.searchParams.get("o")).toBe("vender");
+    expect(u.searchParams.get("utm_campaign")).toBe("carros_raros");
+    expect(new URL(linkDoComparador("https://app.x", [], "colecionar", "c")).searchParams.has("v")).toBe(false);
+  });
+  it("só promete vender quando a ficha tem valor de venda", () => {
+    expect(objetivoDoVeiculo({ venda: { min: 1, max: 2 } })).toBe("vender");
+    expect(objetivoDoVeiculo({ venda: null })).toBe("colecionar");
+  });
+  it("só manda ao comparador fichas da categoria Veículos (o app ignora as outras)", () => {
+    const comRef = vs.filter((v) => v.refComparador);
+    expect(comRef.length).toBeGreaterThan(20);
+    for (const v of vs) expect(v.refComparador, v.id).toBe(v.url.includes("/veiculos/") ? v.appRef : null);
+    expect(vs.find((v) => v.appRef === "portal-vice-city")?.refComparador ?? null).toBeNull();
+    expect(vs.find((v) => v.appRef === "growler-vanessa")?.refComparador).toBe("growler-vanessa");
   });
 });

@@ -44,7 +44,7 @@ Regra fixa em `raridadeDe`: **Exclusivo** (a ficha diz que é único), **Versão
 | Radar → cofres | Links de cofres por região | Aproveitar a viagem |
 
 ## Aplicativo
-Conferido com a sessão do app em 06/12/2026: o app filtra lista e mapa por "veículo" e marca como feito. Não tem coleção, busca por aparência nem campos de veículo. Link direto já filtrado só existe na lista. O convite do site só promete o que existe. A proposta "Carros e veículos" no app teve o **ok do Montinho em 06/12/2026**; a ordem do trabalho é combinada com a sessão do app.
+Conferido com a sessão do app em 06/12/2026: o app filtra lista e mapa por "veículo" e marca como feito. Não tem coleção, busca por aparência nem campos de veículo. Link direto já filtrado só existe na lista. O convite do site só promete o que existe. Desde 08/12/2026 o app tem o comparador (`/app/carros/comparar?v=<ids>&o=<objetivo>`). O site liga a ele em cada cartão, no painel da coleção (até quatro carros) e na ficha do veículo, com o objetivo `vender` ou `colecionar`. Os objetivos de desempenho aparecem como indisponíveis no app, então o site não promete "o mais rápido" (`docs/pesquisa/2026-12-08-comparar-carros.md`). A proposta "Carros e veículos" no app teve o **ok do Montinho em 06/12/2026**; a ordem do trabalho é combinada com a sessão do app.
 
 ## Medição
 Eventos `vehicle_*` (busca, sem resultado, filtro, cartão, lista de desejos, encontrado, coleção, identificador, caçada, meta, aviso, relacionado). Só com consentimento. O termo buscado passa por limpeza; nenhuma descrição livre, foto ou dado pessoal é enviado.

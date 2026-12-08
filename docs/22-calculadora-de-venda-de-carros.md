@@ -48,7 +48,7 @@ Endereço: `/gta-6/calculadora-de-venda-de-carros/`. Título para o Google: "Cal
 | Guias de dinheiro | Continuam com a calculadora de dinheiro | Um convite por artigo |
 
 ## Aplicativo
-Desde 06/12/2026 o app tem "Venda de carros" no menu Mais e na garagem (`/app/carros`), abrindo esta página em aba nova, sem parâmetro (o app não usa os ids do catálogo do site). `noApp: "disponivel"`. A conta continua morando só no site.
+Desde 06/12/2026 o app tem "Venda de carros" no menu Mais e na garagem (`/app/carros`), abrindo esta página em aba nova, sem parâmetro (o app não usa os ids do catálogo do site). `noApp: "disponivel"`. O convite também cita o comparador do app (08/12/2026), que põe até quatro carros lado a lado com o objetivo "vender". A conta continua morando só no site.
 
 ## Medição
 Eventos `vehicle_sale_*`, `vehicle_repair_simulation_completed`, `vehicle_sell_or_keep_compared`, `vehicle_transaction_registered`, `vehicle_locator_clicked`, `money_calculator_clicked`. Só com consentimento. Nenhum valor digitado é enviado: só modo, lugar, id do veículo e sim/não. O teste de ponta a ponta confere.

@@ -77,7 +77,7 @@ function parseOrigin(raw: FormDataEntryValue | null): string | null {
   try { const r = originSchema.safeParse(JSON.parse(raw)); return r.success && (r.data.ultimo || r.data.primeiro) ? JSON.stringify(r.data) : null; } catch { return null; }
 }
 
-const buySchema = z.object({ email: z.email("Digite um e-mail válido.").max(160), consent: z.literal("on", { error: "É preciso aceitar os termos para comprar." }), metodo: z.enum(["pix", "cartao"]).default("pix"), senha: z.string().min(8, "A senha precisa ter pelo menos 8 caracteres.").max(100, "A senha pode ter no máximo 100 caracteres.") });
+const buySchema = z.object({ email: z.email("Digite um e-mail válido.").max(160), consent: z.literal("on", { error: "É preciso aceitar os termos para comprar." }), metodo: z.enum(["pix", "cartao"]).default("pix"), senha: z.string().min(8, "A senha precisa ter pelo menos 8 caracteres.").max(100, "A senha pode ter no máximo 100 caracteres."), cupom: z.string().max(40).default("") });
 
 /**
  * Abre um pedido. Pix (padrão): cria a cobrança pela API e leva o comprador para a página de acesso,
@@ -93,6 +93,14 @@ export async function startCheckout(_prev: FormState, fd: FormData): Promise<For
   const parsed = buySchema.safeParse(Object.fromEntries(fd));
   if (!parsed.success) return { ok: false, message: parsed.error.issues[0].message, values };
   if (!(await rateLimit("checkout", await clientKey(), 8, 3600))) return { ok: false, message: "Muitas tentativas. Tente de novo mais tarde.", values };
+  // Cupom: o preço sai sempre daqui, conferido no banco, nunca do que a tela mandou.
+  let cents = sale.cents, couponCode: string | null = null;
+  if (parsed.data.cupom.trim()) {
+    const { avaliarCupom } = await import("./cupons");
+    const c = await avaliarCupom(parsed.data.cupom, sale.cents);
+    if (!c.ok) return { ok: false, message: c.message, values };
+    cents = c.cents; couponCode = c.code;
+  }
   const id = newOrderId();
   const email = parsed.data.email.toLowerCase();
   // Conta: e-mail novo cria a conta com a senha; e-mail que já tem conta precisa da mesma senha.
@@ -100,17 +108,17 @@ export async function startCheckout(_prev: FormState, fd: FormData): Promise<For
   if (await accountExists(email)) {
     if (!(await verifyLogin(email, parsed.data.senha))) return { ok: false, message: "Este e-mail já tem conta. Use a mesma senha de antes, ou recupere em “Esqueci a senha”, no app.", values };
   } else await setPassword(email, parsed.data.senha);
-  await q(`insert into orders (id, email, amount_cents, attribution) values ($1, $2, $3, $4)`, [id, email, sale.cents, parseOrigin(fd.get("origem"))]);
+  await q(`insert into orders (id, email, amount_cents, attribution, coupon_code, list_cents) values ($1, $2, $3, $4, $5, $6)`, [id, email, cents, parseOrigin(fd.get("origem")), couponCode, couponCode ? sale.cents : null]);
   const fail = { ok: false as const, message: "Não foi possível abrir o pagamento agora. Nada foi cobrado. Tente de novo em instantes.", values };
   // Pagamento só por Pix (decisão do Montinho em 27/11/2026). O caminho do cartão fica no código, desligado.
   if (parsed.data.metodo === "cartao" && process.env.CARTAO_LIGADO === "1") {
     if (cardPublicKey()) redirect(`/app/cartao/?pedido=${id}`);
     let url: string;
-    try { url = await createPreference({ id, email, cents: sale.cents }); } catch { return fail; }
+    try { url = await createPreference({ id, email, cents }); } catch { return fail; }
     redirect(url);
   }
   try {
-    const pix = await createPixPayment({ id, email, cents: sale.cents });
+    const pix = await createPixPayment({ id, email, cents });
     await q(`update orders set payment_id = $2, pix_qr = $3, pix_qr_b64 = $4, pix_expires_at = $5 where id = $1`, [id, pix.paymentId, pix.qr, pix.qrB64, pix.expiresAt]);
   } catch { return fail; }
   redirect(`/app/acesso/?pedido=${id}`);
@@ -147,4 +155,20 @@ export async function resetPassword(_prev: FormState, fd: FormData): Promise<For
   const email = await redeemResetToken(parsed.data.t, parsed.data.senha);
   if (!email) return { ok: false, message: "Este link venceu ou já foi usado. Peça um novo em “Esqueci a senha”." };
   return { ok: true, message: email };
+}
+
+export type CupomPreview = { ok: true; code: string; cents: number; priceLabel: string; descontoLabel: string } | { ok: false; message: string } | null;
+
+/** Mostra o preço com o cupom antes de gerar o Pix. Só mostra: quem cobra confere de novo em startCheckout. */
+export async function conferirCupom(_prev: CupomPreview, fd: FormData): Promise<CupomPreview> {
+  const raw = String(fd.get("cupom") ?? "").slice(0, 40);
+  if (!raw.trim()) return null;
+  if (!(await rateLimit("cupom", await clientKey(), 30, 3600))) return { ok: false, message: "Muitas tentativas. Tente de novo mais tarde." };
+  const { saleConfig } = await import("./mercadopago");
+  const sale = await saleConfig();
+  if (!sale.enabled) return { ok: false, message: "A venda ainda não está aberta." };
+  const { avaliarCupom } = await import("./cupons");
+  const { brl } = await import("@/lib/cupons");
+  const c = await avaliarCupom(raw, sale.cents);
+  return c.ok ? { ok: true, code: c.code, cents: c.cents, priceLabel: brl(c.cents), descontoLabel: brl(c.descontoCents) } : c;
 }

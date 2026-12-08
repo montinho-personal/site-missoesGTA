@@ -1,18 +1,19 @@
 "use client";
-import { useActionState, useEffect, useRef } from "react";
+import { startTransition, useActionState, useEffect, useState } from "react";
 import Link from "next/link";
-import { forgotPassword, joinWaitlist, resetPassword, startCheckout, submitToTeam, type FormState } from "@/server/public-actions";
+import { conferirCupom, forgotPassword, joinWaitlist, resetPassword, startCheckout, submitToTeam, type FormState } from "@/server/public-actions";
 import { ecommerce, track } from "@/lib/analytics";
 import { readOrigin } from "@/lib/attribution";
 import { Icon } from "./Icon";
 
 function Trap({ attempt }: { attempt?: unknown }) {
-  // carimbo de tempo escrito direto no campo, depois da hidratação e a cada tentativa
-  const ref = useRef<HTMLInputElement>(null);
-  useEffect(() => { if (ref.current) ref.current.value = String(Date.now()); }, [attempt]);
+  // Carimbo de tempo depois da hidratação e a cada tentativa. Guardado no estado (campo controlado),
+  // para não ser apagado quando o React limpa o formulário depois de uma ação.
+  const [start, setStart] = useState(0);
+  useEffect(() => { startTransition(() => setStart(Date.now())); }, [attempt]);
   return (
     <>
-      <input ref={ref} type="hidden" name="t" defaultValue="" />
+      <input type="hidden" name="t" value={start ? String(start) : ""} readOnly />
       <div aria-hidden="true" className="absolute -left-[9999px]"><label>Não preencha este campo<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label></div>
     </>
   );
@@ -103,10 +104,27 @@ export function WaitlistForm({ source }: { source: string }) {
 
 export function BuyForm({ priceLabel, priceCents }: { priceLabel: string; priceCents: number }) {
   const [state, action, pending] = useActionState(startCheckout, null);
+  const [cupom, conferir, conferindo] = useActionState(conferirCupom, null);
+  // O campo é guardado aqui (e não no formulário), para nunca ser apagado depois de uma tentativa:
+  // o que a tela mostra como desconto é sempre o que vai junto com o pedido.
+  const [codigo, setCodigo] = useState("");
+  // Link com ?cupom=NINA10 já chega com o cupom preenchido e conferido.
+  useEffect(() => {
+    const c = new URLSearchParams(window.location.search).get("cupom")?.slice(0, 40);
+    if (!c) return;
+    const fd = new FormData(); fd.set("cupom", c);
+    startTransition(() => { setCodigo(c); conferir(fd); });
+  }, [conferir]);
+  // O desconto só vale na tela enquanto o campo tiver o mesmo cupom que foi conferido.
+  const normal = (v: string) => v.toUpperCase().replace(/[^A-Z0-9-]/g, "");
+  const valendo = cupom?.ok && normal(codigo) === cupom.code ? cupom : null;
+  const aviso = !codigo.trim() ? null : valendo ?? (cupom && !cupom.ok ? cupom : null);
+  // Confere só o cupom, sem enviar o formulário: e-mail, senha e aceite continuam preenchidos.
+  const aplicar = () => { if (!codigo.trim()) return; const fd = new FormData(); fd.set("cupom", codigo); startTransition(() => conferir(fd)); };
   // De onde a pessoa veio vai junto com o pedido (só existe se ela aceitou a medição).
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     const f = e.currentTarget.elements.namedItem("origem"); if (f instanceof HTMLInputElement) f.value = readOrigin();
-    track("begin_checkout", ecommerce(priceCents, { payment_type: "pix", placement: "app_landing" }));
+    track("begin_checkout", ecommerce(valendo?.cents ?? priceCents, { payment_type: "pix", placement: "app_landing", ...(valendo && { coupon: valendo.code }) }));
   };
   return (
     <form action={action} className="relative flex flex-col gap-3.5" noValidate onSubmit={onSubmit}>
@@ -122,10 +140,20 @@ export function BuyForm({ priceLabel, priceCents }: { priceLabel: string; priceC
         <input className="field" id="b-senha" name="senha" type="password" required minLength={8} maxLength={100} autoComplete="new-password" aria-describedby="b-senha-hint" />
         <span id="b-senha-hint" className="field-hint">Mínimo de 8 caracteres. No app, você entra com o e-mail e esta senha, em qualquer celular. Já comprou antes? Use a mesma senha.</span>
       </div>
+      <div>
+        <label className="field-label" htmlFor="b-cupom">Tem um cupom? <span className="text-fg-subtle font-normal">(opcional)</span></label>
+        <div className="flex gap-2">
+          <input className="field uppercase" id="b-cupom" name="cupom" maxLength={40} autoComplete="off" autoCapitalize="characters" spellCheck={false} placeholder="Ex.: NINA10" value={codigo} onChange={(e) => setCodigo(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); aplicar(); } }} aria-describedby="b-cupom-hint" />
+          <button type="button" onClick={aplicar} className="btn btn-ghost shrink-0" disabled={conferindo || !codigo.trim()}>{conferindo ? "Conferindo…" : "Aplicar"}</button>
+        </div>
+        <span id="b-cupom-hint" aria-live="polite" className={`field-hint ${aviso && !aviso.ok ? "!text-red" : aviso?.ok ? "!text-ok" : ""}`}>
+          {aviso ? (aviso.ok ? `Cupom ${aviso.code} aplicado: ${aviso.descontoLabel} de desconto. Você paga ${aviso.priceLabel}.` : aviso.message) : codigo.trim() ? "Toque em Aplicar para ver o desconto." : "Recebeu um código de desconto? Digite aqui e toque em Aplicar."}
+        </span>
+      </div>
       <label className="flex items-start gap-3 cursor-pointer"><input type="checkbox" name="consent" required defaultChecked={state?.values?.consent === "on"} className="mt-1 size-5 accent-[#a98bff]" />
         <span className="text-sm text-fg-muted">Li e aceito os <Link href="/termos/" className="link">termos de uso</Link> e a <Link href="/privacidade/" className="link">política de privacidade</Link>. Sei que posso desistir da compra em até 7 dias.</span></label>
       {state && !state.ok && <Status state={state} />}
-      <button className="btn btn-app" name="metodo" value="pix" disabled={pending}>{pending ? "Gerando o Pix…" : `Comprar por ${priceLabel} no Pix`}</button>
+      <button className="btn btn-app" name="metodo" value="pix" disabled={pending}>{pending ? "Gerando o Pix…" : `Comprar por ${valendo?.priceLabel ?? priceLabel} no Pix`}</button>
       <p className="text-sm text-fg-subtle">Pagamento só por Pix: o QR Code e o “copia e cola” aparecem aqui mesmo, e você paga pelo app do seu banco. Confirma em segundos.</p>
     </form>
   );

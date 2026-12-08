@@ -51,7 +51,7 @@ export const ferramentas: Ferramenta[] = [
     rota: "/dinheiro-escondido/", icone: "cash", status: "disponivel", tipo: "ferramenta",
     palavrasChave: ["dinheiro escondido gta 6", "onde encontrar dinheiro escondido gta 6", "tesouros escondidos gta 6", "recompensas secretas gta 6", "gta 6 hidden money locations", "gta 6 hidden cash", "dinheiro no começo gta 6"],
     entidades: { tags: [], categorias: ["lugares-secretos", "missoes-secretas"] }, // o convite nas fichas é por achado (ficha com recompensa), não por tag; a categoria Dinheiro já mostra a calculadora e o buscador de cofres
-    noSite: true, noApp: "pendente", acesso: "gratis", // o app marca "feito", soma "no bolso" e ordena por valor; caça ao tesouro e os estados do garimpo lá são proposta à espera do ok (docs/23)
+    noSite: true, noApp: "disponivel", acesso: "gratis", // desde 07/12/2026 o app tem atalho para esta página (Mais e área de dinheiro), além de marcar "feito", "no bolso" e lista por valor; caça ao tesouro e os estados do garimpo dentro do app seguem como proposta (docs/23)
     convite: { titulo: "Tem dinheiro perdido por aí?", texto: "Veja o que tem escondido na região onde você está e o que ainda falta pegar.", botao: "Abrir o localizador de dinheiro escondido" },
   },
   {
@@ -60,8 +60,17 @@ export const ferramentas: Ferramenta[] = [
     rota: "/missoes-e-eventos/", icone: "radar", status: "disponivel", tipo: "ferramenta",
     palavrasChave: ["o que fazer no gta 6 fora da história", "missões secundárias gta 6", "eventos aleatórios gta 6", "eventos secretos gta 6", "missões perdíveis gta 6", "missão não aparece gta 6", "gta 6 side missions", "gta 6 random events"],
     entidades: { tags: [], categorias: ["missoes-secretas"] }, // nas fichas o convite é o quadro do próprio corre (por id de ficha), não por tag
-    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem pino, lista e marcar como feito; motor de disponibilidade, dicas em degraus e "Falhei. E agora?" lá são proposta à espera do ok (docs/24)
+    noSite: true, noApp: "disponivel", acesso: "gratis", // desde 07/12/2026 o app tem atalho para esta página (Mais e lista de Encontros), além de pino e marcar como feito; motor de disponibilidade, dicas em degraus e "Falhei. E agora?" dentro do app seguem como proposta (docs/24)
     convite: { titulo: "Sem saber o que fazer agora?", texto: "Diga onde você está na história e veja as missões e os eventos que batem com o seu progresso.", botao: "Abrir o localizador de missões e eventos" },
+  },
+  {
+    id: "armas", nome: "Localizador de armas secretas", finalidade: "armas",
+    descricao: "O Arsenal Escondido junta os lugares com arma que o arquivo já apurou: únicas, com silenciador e as que dá para perder. Procure pelo tipo, pelo lugar ou pela região e marque o que já pegou.",
+    rota: "/armas-secretas/", icone: "target", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["armas secretas gta 6", "onde encontrar armas gta 6", "armas lendárias gta 6 localização", "armas únicas gta 6", "pistola com silenciador gta 6", "gta 6 unique weapons locations", "gta 6 secret weapons"],
+    entidades: { tags: [], categorias: ["armas-e-itens"] }, // nas fichas o convite é o quadro da própria arma (por id de ficha), não por tag
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem pino no mapa e "feito" em cada ficha; arsenal, filtro por tipo de arma e "dá para perder" dentro do app seguem como proposta (docs/25)
+    convite: { titulo: "Quer chegar armado?", texto: "Veja onde ficam as armas únicas, as com silenciador e as que dá para perder.", botao: "Abrir o localizador de armas" },
   },
   {
     id: "dinheiro", nome: "Calculadora de dinheiro", finalidade: "dinheiro",
@@ -130,15 +139,19 @@ export const ferramentasDaCategoria = (categoriaSlug: string) =>
 
 /** O que o site diz do aplicativo dentro das ferramentas. Só o que o app já entrega (docs/13 e docs/19). */
 export const convitesDoApp = {
-  cofres: { key: "ferramenta_cofres", eyebrow: "Aplicativo", headline: "Seu próximo corre começa aqui. Leve os segredos de Leonida no bolso.", body: "No aplicativo, todos os códigos ficam numa tela só, cada lugar tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você joga.", button_label: "Conhecer o aplicativo", active: true },
+  cofres: { key: "ferramenta_cofres", eyebrow: "Aplicativo", headline: "Seu próximo corre começa aqui. Leve os segredos de Leonida no bolso.", body: "No aplicativo, todos os códigos ficam numa tela só, cada lugar tem pino no mapa e você marca o que já fez. Com o GPS do Corre, você junta vários lugares numa sequência de paradas a partir da sua região.", button_label: "Conhecer o aplicativo", active: true },
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): "no bolso" na Carreira e a lista ordenada por valor.
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): filtro "veículo" na lista e no mapa, pino e marcar como feito.
-  veiculos: { key: "ferramenta_veiculos", eyebrow: "Aplicativo", headline: "Achou a nave? Leve o mapa dela no bolso.", body: "No aplicativo, a lista e o mapa filtram só os veículos, cada um com pino no lugar, e você marca o que já pegou. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
+  veiculos: { key: "ferramenta_veiculos", eyebrow: "Aplicativo", headline: "Achou a nave? Leve o mapa dela no bolso.", body: "No aplicativo, diga no Meu próximo corre que hoje é dia de carros e veja por onde começar, ou monte no GPS do Corre uma sequência de paradas a partir da sua região. Em dúvida entre dois ou mais? O comparador põe até quatro lado a lado pelo que você quer: fácil de pegar, antes que suma, colecionar ou guardar. Cada veículo tem pino no mapa e você marca o que já pegou.", button_label: "Conhecer o aplicativo", active: true },
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): garagem com os veículos, atalho para esta calculadora, "no bolso" na Carreira.
-  venda: { key: "ferramenta_venda", eyebrow: "Aplicativo", headline: "Fechou a conta? Leve a nave no mapa.", body: "No aplicativo, a garagem junta os veículos, cada um com pino no mapa, e tem atalho para esta calculadora. A tela Carreira soma quanto os seus corres já puseram no bolso.", button_label: "Conhecer o aplicativo", active: true },
+  // dinheiro: plano da meta no ar desde o commit 07e45dd do app (conferido na Vercel em 08/12/2026); o tempo é o que o jogador marca.
+  // comparador: /app/carros/comparar no ar (deploy READY conferido na Vercel em 08/12/2026); objetivos de desempenho aparecem como indisponíveis, então não prometemos "o mais rápido".
+  venda: { key: "ferramenta_venda", eyebrow: "Aplicativo", headline: "Fechou a conta? Leve a nave no mapa.", body: "No aplicativo, a garagem junta os veículos, cada um com pino no mapa, e tem atalho para esta calculadora. O comparador põe até quatro lado a lado para ver qual vale mais vender. A tela Carreira soma quanto os seus corres já puseram no bolso.", button_label: "Conhecer o aplicativo", active: true },
   // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): marcar como feito, "no bolso" na Carreira, lista por valor e pino no mapa.
-  grana: { key: "ferramenta_grana", eyebrow: "Aplicativo", headline: "Achou a grana? Leve o mapa do tesouro no bolso.", body: "No aplicativo, cada lugar tem pino no mapa, a lista ordena do que paga mais para o que paga menos e você marca o que já pegou. A tela Carreira soma quanto isso já pôs no seu bolso.", button_label: "Conhecer o aplicativo", active: true },
-  // Só o que o app já tem (conferido com a sessão do app em 06/12/2026): pino no mapa, marcar como feito e lista por valor.
-  corres: { key: "ferramenta_corres", eyebrow: "Aplicativo", headline: "Achou o corre? Leve o mapa dele no bolso.", body: "No aplicativo, cada segredo tem pino no mapa e você marca o que já fez. Fica aberto no celular enquanto você roda Leonida.", button_label: "Conhecer o aplicativo", active: true },
-  dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Planejou o corre? Leve o mapa do dinheiro no bolso.", body: "No aplicativo, você marca o que já fez e a tela Carreira soma quanto isso já pôs no seu bolso. A lista ordena os segredos do que paga mais para o que paga menos, cada um com pino no mapa.", button_label: "Conhecer o aplicativo", active: true },
+  grana: { key: "ferramenta_grana", eyebrow: "Aplicativo", headline: "Achou a grana? Leve o mapa do tesouro no bolso.", body: "No aplicativo, o GPS do Corre junta vários esconderijos numa sequência de paradas, só com o que está aberto no seu capítulo, e o Meu próximo corre diz por onde começar. Você marca o que já pegou e a tela Carreira soma quanto isso já pôs no seu bolso.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem (conferido com a sessão do app em 07/12/2026; GPS do Corre no commit 652265c do app, sem minutos nem trajeto pela estrada): "Meu próximo corre" sugere por onde começar pelo objetivo do dia, com o porquê.
+  corres: { key: "ferramenta_corres", eyebrow: "Aplicativo", headline: "Achou o corre? Leve o mapa dele no bolso.", body: "Sem saber o que fazer? No aplicativo, o Meu próximo corre sugere por onde começar conforme o que você quer hoje, sem mostrar como aberto o que a ficha não confirma. Cada segredo tem pino no mapa e você marca o que já fez.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem: pino no mapa e marcar como feito em cada ficha (o resto é proposta, docs/25).
+  armas: { key: "ferramenta_armas", eyebrow: "Aplicativo", headline: "Achou a arma? Leve o mapa do arsenal no bolso.", body: "No aplicativo, cada lugar com arma tem pino no mapa e você marca o que já pegou. O mapa junta as armas com o resto dos segredos de Leonida.", button_label: "Conhecer o aplicativo", active: true },
+  dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Fez a conta? Monte o plano para a meta no app.", body: "No aplicativo, a tela Sua meta monta o plano: primeiro o que some no fim do capítulo, depois o que rende mais uma vez, e quantas vezes repetir o resto. Você marca o seu tempo em cada atividade e vê o ganho por hora no seu ritmo. Os valores são o teto relatado, e o caminho entre uma atividade e outra não entra na conta.", button_label: "Conhecer o aplicativo", active: true },
 };

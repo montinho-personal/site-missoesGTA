@@ -5,6 +5,8 @@ import { getCofres } from "@/server/cofres";
 import { getVeiculos } from "@/server/veiculos";
 import { getAchados } from "@/server/grana";
 import { getCorres } from "@/server/corres";
+import { getArsenal } from "@/server/armas";
+import { doCapitulo, MIN_POR_RECORTE, regioesComPaginaDeArmas, tiposComPagina as tiposDeArmaComPagina } from "@/lib/armas";
 import { regioesComPaginaDeCorres, tiposComPagina } from "@/lib/corres";
 import { capitulosComPagina, regioesComPaginaDeAchados } from "@/lib/grana";
 import { filtrar, gruposComPagina, regioesComPaginaDeVeiculos } from "@/lib/veiculos";
@@ -38,6 +40,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       out.push({ url: abs(`/${g.slug}/dinheiro-escondido/`), lastModified: dataDos(achados) });
       for (const r of regioesComPaginaDeAchados(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/regiao/${r.slug}/`), lastModified: dataDos(achados.filter((a) => a.regiao === r.slug)) });
       for (const c of capitulosComPagina(achados)) out.push({ url: abs(`/${g.slug}/dinheiro-escondido/capitulo-${c.capitulo}/`), lastModified: dataDos(achados.filter((a) => a.capitulo === c.capitulo)) });
+    }
+    const armas = await getArsenal(g.slug);
+    if (armas.length > 0) {
+      const dataDas = (as: typeof armas) => latest(as.map((a) => a.atualizado));
+      out.push({ url: abs(`/${g.slug}/armas-secretas/`), lastModified: dataDas(armas) });
+      if (doCapitulo(armas, 1).length >= MIN_POR_RECORTE) out.push({ url: abs(`/${g.slug}/armas-secretas/capitulo-1/`), lastModified: dataDas(doCapitulo(armas, 1)) });
+      for (const t of tiposDeArmaComPagina(armas)) out.push({ url: abs(`/${g.slug}/armas-secretas/${t.slug}/`), lastModified: dataDas(armas.filter((a) => a.tipos.includes(t.tipo))) });
+      for (const r of regioesComPaginaDeArmas(armas)) out.push({ url: abs(`/${g.slug}/armas-secretas/regiao/${r.slug}/`), lastModified: dataDas(armas.filter((a) => a.regiao === r.slug)) });
     }
     const corres = await getCorres(g.slug);
     if (corres.length > 0) {

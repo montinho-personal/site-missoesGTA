@@ -70,7 +70,7 @@ Atividade com spoiler de história fica coberta no cartão. O nome dela não apa
 - Recorte só com três ou mais atividades; o resto é 404.
 
 ## Aplicativo
-Pendente. O app tem pino no mapa, lista e marcar como feito. Motor de disponibilidade, dicas em degraus, "Falhei. E agora?" e dossiê com estados são proposta à espera do ok. O convite do site só fala do que o app já tem.
+Disponível desde 07/12/2026: o app (versão 2649f37) tem atalho para esta página no menu Mais e na lista filtrada em Encontros. Fora o atalho, o app tem pino no mapa, lista e marcar como feito. Motor de disponibilidade, dicas em degraus, "Falhei. E agora?" e dossiê com estados são proposta à espera do ok. O convite do site só fala do que o app já tem.
 
 ## Medição
 `secret_mission_search`, `secret_mission_search_no_results`, `mission_filter_used`, `mission_availability_checked`, `mission_details_viewed`, `mission_favorited`, `mission_guide_started`, `mission_guide_resumed`, `mission_step_completed`, `mission_marked_completed`, `mission_hint_revealed`, `mission_failure_help_viewed`, `mission_missable_warning_viewed`, `mission_recommendation_clicked`, `mission_identification_started`, `mission_reward_goal_linked`, `mission_report_submitted`. Só com consentimento. Vão modo, filtro, degrau, passo e id de ficha. Valor digitado não sai do aparelho.

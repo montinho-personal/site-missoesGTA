@@ -79,3 +79,22 @@ O fundador definiu **R$ 4,20** como preço de lançamento, com a piada "entended
 O aviso de aumento é verdadeiro e não é urgência falsa: não há prazo nem contador, e quem compra agora paga uma vez só (pagamento único), sem pagar a diferença depois.
 
 A página também passou a vender a **revisão diária** do arquivo, com números calculados do próprio conteúdo (fichas, fontes, vídeos e data da última revisão de ficha).
+
+## Campanhas, pessoas e cupons (07/12/2026)
+
+Pedido do Montinho: "cadastrar aluno, gerar campanha, gerar cupons", numa área só dele. Feito em duas etapas, as duas dentro do painel com senha.
+
+**Etapa 1: campanhas e pessoas** (sem mexer no pagamento)
+- `/admin/campanhas/`: nome, canal e período. O período só organiza: código não vence quando a campanha acaba. Cada campanha tem um link com `utm_campaign` e mostra códigos, pessoas que usaram, quem ganhou e depois comprou, e compras e receita pelo link ou pelos cupons dela.
+- `/admin/pessoas/`: libera o app para uma pessoa pelo e-mail, para sempre ou em teste de 24 h, 48 h ou 7 dias, e devolve a mensagem para o WhatsApp. A pessoa entra pelo link do código ou cria a senha em "Esqueci a senha", que aceita e-mail com acesso ativo, mesmo sem conta. A lista mostra quem comprou e quem foi liberado, com busca e "Tirar o acesso".
+- A cortesia de `/admin/acessos/` ganhou o campo de campanha. Migração `050_campanhas_e_pessoas`.
+
+**Etapa 2: cupom de desconto no Pix**
+- `/admin/cupons/`: código (3 a 24 letras ou números), porcentagem (1 a 90) ou valor em reais, campanha, início, fim (até o fim do dia, no horário de Brasília), limite de usos e anotação. Há "Pausar" e um link que abre a compra com o cupom (`/app/?cupom=CODIGO#comprar`).
+- **O preço sai sempre do servidor.** `startCheckout` confere o cupom no banco e grava o pedido com o valor com desconto (`amount_cents`), o preço de tabela (`list_cents`) e o cupom (`coupon_code`). O aviso do Mercado Pago já confere o valor pago contra `amount_cents`, então nada mudou ali.
+- Nenhum cupom deixa a compra abaixo de **R$ 1,00**. Para dar de graça, use a cortesia.
+- O limite conta as compras pagas e os Pix ainda no prazo de 30 minutos, para que um cupom "das primeiras 50" não passe de 50.
+- Na compra, o campo "Tem um cupom?" e o botão "Aplicar" mostram o desconto antes de gerar o Pix. O desconto só aparece enquanto o campo tiver o mesmo cupom conferido, e o campo não se apaga depois de uma tentativa recusada.
+- Migração `051_cupons_de_desconto`. Regras puras em `src/lib/cupons.ts`, com testes em `tests/cupons.test.ts`.
+
+**Como foi testado (07/12/2026).** Num Postgres local, com um Mercado Pago falso (`MP_API_BASE` apontando para um servidor de teste que aprova tudo e anota o valor recebido): o NINA10 (10%) cobrou R$ 3,78; o FIXO (R$ 1,50) cobrou R$ 2,70; a compra sem cupom cobrou R$ 4,20. Os quatro pedidos foram pagos e liberados. Cupom inexistente, vencido, pausado e esgotado (limite de 2) foi recusado na tela e no servidor. A campanha somou 2 compras e R$ 7,56. Não foi testado contra o Mercado Pago de verdade: a primeira compra real com cupom deve ser conferida no painel.

@@ -30,7 +30,10 @@ export type TrackEvent =
   | "secret_mission_search" | "secret_mission_search_no_results" | "mission_filter_used" | "mission_availability_checked" | "mission_details_viewed"
   | "mission_favorited" | "mission_guide_started" | "mission_guide_resumed" | "mission_step_completed" | "mission_marked_completed" | "mission_hint_revealed"
   | "mission_failure_help_viewed" | "mission_missable_warning_viewed" | "mission_recommendation_clicked" | "mission_identification_started"
-  | "mission_reward_goal_linked" | "mission_report_submitted";
+  | "mission_reward_goal_linked" | "mission_report_submitted"
+  // Arsenal Escondido, o localizador de armas (docs/25). Só modo, filtro, lugar e id de ficha.
+  | "weapon_search" | "weapon_search_no_results" | "weapon_filter_used" | "weapon_card_clicked" | "weapon_wishlisted" | "weapon_collected"
+  | "weapon_collection_undone" | "weapon_arsenal_viewed" | "weapon_report_clicked";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {
