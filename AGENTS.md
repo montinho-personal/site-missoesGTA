@@ -21,3 +21,26 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Ferramentas do site
 
 Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro, localizador de dinheiro escondido, localizador de missões e eventos e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md`, `docs/20-calculadora-de-dinheiro.md`, `docs/21-localizador-de-carros-raros.md`, `docs/22-calculadora-de-venda-de-carros.md`, `docs/23-localizador-de-dinheiro-escondido.md`, `docs/24-localizador-de-missoes-e-eventos.md` e `docs/25-localizador-de-armas.md`. Regra de requisito, bloqueio ou liberação usa o motor de `src/lib/disponibilidade.ts`.
+
+## Publicação automática (regra do Renato, 08/12/2026)
+
+O Renato autorizou publicar no ar **sem pedir o "pode"** estas tarefas de rotina:
+
+- Trazer do app as fichas novas ou atualizadas (`npm run importar:app` mais uma migração `select 1;`), que viram os artigos do site.
+- Links do vídeo enviado pelo Renato: pesquisa, resumo em `docs/pesquisa/` e o que vier do app depois.
+- Ligações do site com o app que já estejam no ar no app, como o comparador de carros e os convites.
+- Registros de pesquisa e documentação.
+
+Antes de publicar, sempre:
+
+- Rodar `npm run lint`, `npm run typecheck`, `npm test`, `npm run build` e o teste de ponta a ponta. Se algo falhar, não publicar: corrigir ou avisar.
+- Conferir no ar depois do deploy.
+- Avisar o Renato do que foi publicado.
+
+**Continua pedindo o "pode":**
+
+- Migração que muda o banco (tabela, coluna, dados) além do `select 1;`.
+- Apagar páginas ou conteúdo.
+- Ferramenta ou seção nova.
+- Qualquer coisa que custe dinheiro.
+- Qualquer coisa que não tenha volta.
