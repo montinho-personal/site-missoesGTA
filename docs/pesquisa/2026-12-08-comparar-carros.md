@@ -23,4 +23,4 @@ Cinco buscas na SerpApi (Google Brasil, em português, e duas em inglês). Saíd
 - A ficha de cada veículo (`ficha_veiculo`).
 - Os convites do aplicativo nas páginas de carros e da calculadora de venda.
 
-O objetivo vai no link: `vender` quando o carro tem valor de venda na ficha, `colecionar` nos outros casos. O id é o mesmo da ficha no app (`app_ref`). Carro sem `app_ref` não ganha o link.
+O objetivo vai no link: `vender` quando o carro tem valor de venda na ficha, `colecionar` nos outros casos. O id é o mesmo da ficha no app (`app_ref`). O comparador só aceita fichas da categoria Veículos (resposta da sessão do app em 08/12/2026): carro que mora em ficha de outra categoria, como o Impaler '80 do portal de Vice City, não ganha o link. Id desconhecido é ignorado sem quebrar a tela.

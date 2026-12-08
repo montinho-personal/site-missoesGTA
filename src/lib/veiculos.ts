@@ -47,6 +47,8 @@ export interface Veiculo extends VeiculoBase {
   /** true/false = a ficha diz; null = a ficha não diz. */
   perdivel: boolean | null; voltaAAparecer: boolean | null;
   precisao: PinPrecision | null; selo: VerificationStatus; spoiler: SpoilerLevel; conferidoEm: string | null; atualizado: string; appRef: string | null;
+  /** Id que o comparador do app aceita: só fichas da categoria Veículos (confirmado com a sessão do app em 08/12/2026). */
+  refComparador: string | null;
 }
 
 const simNao = (t: string | null | undefined): boolean | null => { const s = (t ?? "").trim().toLowerCase(); return s.startsWith("sim") ? true : s.startsWith("não") || s.startsWith("nao") ? false : null; };
@@ -65,6 +67,7 @@ export function montarVeiculos(fichas: FichaDeVeiculo[], catalogo: VeiculoBase[]
       requisitos: semNa(f.requirements), condicoes: semNa(f.conditions), personagem: semNa(f.character_req),
       perdivel: simNao(f.missable), voltaAAparecer: simNao(f.repeatable),
       precisao: f.pin_precision, selo: f.verification_status, spoiler: f.spoiler_level, conferidoEm: f.last_verified_on, atualizado: f.updated_at, appRef: f.app_ref ?? null,
+      refComparador: f.category_slug === "veiculos" ? f.app_ref ?? null : null,
     });
   }
   const pesoR: Record<Raridade, number> = { exclusivo: 0, especial: 1, fixo: 2, incerto: 3 };
@@ -273,4 +276,5 @@ export function linkDoComparador(appBase: string, appRefs: (string | null | unde
   return `${appBase.replace(/\/$/, "")}/app/carros/comparar?${p.toString().replace(/%2C/g, ",")}`;
 }
 /** O objetivo que faz sentido para um veículo: vender quando a ficha tem valor de venda; senão, colecionar. */
+/** Só pede o objetivo para quem pode entrar no comparador. */
 export const objetivoDoVeiculo = (v: Pick<Veiculo, "venda">): ObjetivoDoComparador => (v.venda ? "vender" : "colecionar");

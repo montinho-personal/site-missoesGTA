@@ -121,7 +121,7 @@ const Cartao = memo(function Cartao({ v, game, origem, nota, aviso, somavel, app
         {v.regiao && <Link href={`/${game}/mapa/${v.regiao}/`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" onClick={() => track("vehicle_related_clicked", { tool: TOOL, vehicle_id: v.id, region: v.regiao ?? "", placement: origem })}>O que mais tem em {v.regiaoNome}</Link>}
         <Link href={`/enviar-descoberta/?tipo=correcao&assunto=veiculo&ref=${v.ficha}`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" onClick={() => track("vehicle_report_clicked", { tool: TOOL, vehicle_id: v.id, placement: origem })}>Não estava lá? Avise a gente</Link>
         {v.appRef && <a href={`${appBase}/app/s/${encodeURIComponent(v.appRef)}?utm_source=site&utm_medium=ferramenta&utm_campaign=carros_raros`} rel="noopener" className="py-1.5 text-violet underline underline-offset-4 hover:text-fg" onClick={() => track("cta_click", { cta_key: "ferramenta_veiculos_link_direto", placement: origem, context: v.id })}>Abrir no aplicativo</a>}
-        {v.appRef && <a href={linkDoComparador(appBase, [v.appRef], objetivoDoVeiculo(v), "carros_raros")} rel="noopener" className="py-1.5 text-violet underline underline-offset-4 hover:text-fg" onClick={() => track("cta_click", { cta_key: "comparador_veiculo", placement: origem, context: v.id })}>Comparar com outros no aplicativo</a>}
+        {v.refComparador && <a href={linkDoComparador(appBase, [v.refComparador], objetivoDoVeiculo(v), "carros_raros")} rel="noopener" className="py-1.5 text-violet underline underline-offset-4 hover:text-fg" onClick={() => track("cta_click", { cta_key: "comparador_veiculo", placement: origem, context: v.id })}>Comparar com outros no aplicativo</a>}
       </p>
     </article>
   );
@@ -171,7 +171,7 @@ export function RadarDeVeiculos({ veiculos, game, exemplos, appBase, somaveis, f
   const [situacao, setSituacao] = useState<Situacao | undefined>(undefined);
   const g = useGaragem();
   // Comparador do app: os da lista de desejos primeiro, depois os encontrados e guardados (vendido e perdido ficam fora), até quatro, só os que o app tem.
-  const paraComparar = useMemo(() => [...veiculos.filter((v) => g[v.id] === "quero"), ...veiculos.filter((v) => g[v.id] === "encontrado" || g[v.id] === "guardado")].map((v) => v.appRef).filter((x): x is string => Boolean(x)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4), [veiculos, g]);
+  const paraComparar = useMemo(() => [...veiculos.filter((v) => g[v.id] === "quero"), ...veiculos.filter((v) => g[v.id] === "encontrado" || g[v.id] === "guardado")].map((v) => v.refComparador).filter((x): x is string => Boolean(x)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4), [veiculos, g]);
   const cap = useCapitulo();
   const id = useId();
   const medido = useRef("");

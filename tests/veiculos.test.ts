@@ -139,4 +139,11 @@ describe("comparador do app", () => {
     expect(objetivoDoVeiculo({ venda: { min: 1, max: 2 } })).toBe("vender");
     expect(objetivoDoVeiculo({ venda: null })).toBe("colecionar");
   });
+  it("só manda ao comparador fichas da categoria Veículos (o app ignora as outras)", () => {
+    const comRef = vs.filter((v) => v.refComparador);
+    expect(comRef.length).toBeGreaterThan(20);
+    for (const v of vs) expect(v.refComparador, v.id).toBe(v.url.includes("/veiculos/") ? v.appRef : null);
+    expect(vs.find((v) => v.appRef === "portal-vice-city")?.refComparador ?? null).toBeNull();
+    expect(vs.find((v) => v.appRef === "growler-vanessa")?.refComparador).toBe("growler-vanessa");
+  });
 });

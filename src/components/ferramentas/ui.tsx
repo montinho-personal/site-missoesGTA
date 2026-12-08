@@ -97,9 +97,9 @@ export function VeiculosDaFicha({ veiculos, game, somavel, appBase }: { veiculos
                 {somavel && v.venda && <TrackLink href={`/${game}/calculadora-de-dinheiro/?somar=${encodeURIComponent(v.ficha)}`} className="link inline-flex items-center gap-1.5 py-1" event="vehicle_goal_created" params={{ tool: "veiculos", vehicle_id: v.id, placement: "ficha", kind: "venda" }}><Icon name="cash" size={15} />Simular a venda na minha meta</TrackLink>}
               </p>
             )}
-            {v.appRef && (
+            {v.refComparador && (
               <p className="mt-2 text-[0.95rem] no-print">
-                <TrackLink href={linkDoComparador(appBase, [v.appRef], objetivoDoVeiculo(v), "ficha_veiculo")} className="link inline-flex items-center gap-1.5 py-1" event="cta_click" params={{ cta_key: "comparador_ficha", tool: "veiculos", vehicle_id: v.id, placement: "ficha" }}>Comparar com outros no aplicativo<Icon name="arrow" size={15} /></TrackLink>
+                <TrackLink href={linkDoComparador(appBase, [v.refComparador], objetivoDoVeiculo(v), "ficha_veiculo")} className="link inline-flex items-center gap-1.5 py-1" event="cta_click" params={{ cta_key: "comparador_ficha", tool: "veiculos", vehicle_id: v.id, placement: "ficha" }}>Comparar com outros no aplicativo<Icon name="arrow" size={15} /></TrackLink>
                 <span className="block text-sm text-fg-subtle">Lado a lado, pelo que você quer: fácil de pegar, antes que suma, colecionar ou guardar. O aplicativo é pago.</span>
               </p>
             )}

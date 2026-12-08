@@ -480,7 +480,7 @@ if (PW) {
   const fr = await (await fetch(BASE + "/gta-6/veiculos/ruiner/")).text();
   ok("ficha de veículo mostra o quadro do veículo e o atalho do registro", fr.includes('id="veiculo"') && fr.includes("calculadora-de-dinheiro/?meta=6000"), "ruiner");
   ok("ficha de veículo leva ao comparador do app, sem prometer desempenho", /\/app\/carros\/comparar\?v=ruiner&amp;o=(colecionar|vender)&amp;utm_source=site/.test(fr) && !/mais r[áa]pido/i.test(fr), "ruiner");
-  ok("radar de carros tem o comparador em cada cartão", (await (await fetch(BASE + V)).text()).includes("/app/carros/comparar?v="));
+  { const rh = await (await fetch(BASE + V)).text(); ok("radar de carros tem o comparador, e só com fichas de veículo", rh.includes("/app/carros/comparar?v=") && !rh.includes("comparar?v=portal-vice-city")); }
 
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
   await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = window.dataLayer || []; } catch {} });
