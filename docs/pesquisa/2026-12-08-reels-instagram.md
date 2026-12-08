@@ -19,3 +19,11 @@ Buscas SerpApi: 13 úteis (d1 a d8, e1, e2, f1 a f3) e 5 repetidas por erro de s
 - "gta 6 cofre 731997", "belpoint island gta 6 yacht code", "onde vender relógio gta 6".
 - "gta 6 1010 snapmatic not showing up", "gta 6 1010 murals how to start", "gta 6 grotti cheetah location".
 - "gta 6 ferrari sf90 location" → o jogador procura pelo nome do carro real; a ficha do Itali RSX pode citar "inspirado na SF90", se as fontes sustentarem.
+
+## Reel extra: Dgp6pRrKiT5 (Rota Gamer, Vitello "estilo Tron")
+
+Três buscas na SerpApi: g1 a g3. Com elas, o total do dia chegou a 32.
+
+- O Vitello já tem ficha (`vitello`), que dizia vir de um único artigo. Agora ele tem várias fontes: a villa da Flamingo Parkway, em Waning Sands, aparece em GTA BOOM, GamesRadar, Insider Gaming, IGN, AlcastHQ e timesaver.gg, ligada à lista de pedidos do Randy. Mandei para a sessão do app reforçar o selo.
+- A pintura "Cyberlines 10", na oficina Euroform Automotive, só aparece num post do Instagram. Fica como candidato.
+- Intenções de busca: "gta 6 cyber lines livery", "pintura gta 6 oficina", "onde pintar o carro gta 6": a pintura feita na oficina sai diferente da feita no Pay 'n' Spray.
