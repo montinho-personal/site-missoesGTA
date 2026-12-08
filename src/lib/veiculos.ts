@@ -252,3 +252,25 @@ export const temPista = (p: Pistas) => Boolean(p.tipo || p.estilo || p.cor || p.
 /** Endereço da calculadora de dinheiro já com o custo do registro como meta. Só existe quando a ficha traz o valor. */
 export const linkDaMeta = (game: string, v: { nome: string; registro: Valor | null }) =>
   v.registro ? `/${game}/calculadora-de-dinheiro/?meta=${v.registro.max}&nome=${encodeURIComponent(`Registrar ${v.nome}`.slice(0, 40))}` : null;
+
+// ---------- Comparador de veículos (no aplicativo) ----------
+/**
+ * Objetivos do comparador do app que já funcionam com o guia de hoje (conferido com a sessão do app em 08/12/2026, commit 5f65b71).
+ * Os de desempenho (mais rápido, fugir, fora de estrada) ficam de fora até o app ter as notas: o site não promete "o mais rápido".
+ */
+export type ObjetivoDoComparador = "facilDePegar" | "antesQueSuma" | "colecionar" | "guardar" | "vender";
+export const MAX_NO_COMPARADOR = 4;
+/**
+ * Link do comparador do app com os veículos já escolhidos. O id é o da ficha no app (`app_ref`), o mesmo de /app/s/<id>.
+ * Sem repetidos, até quatro, e ficha sem `app_ref` fica de fora. Sem nenhum, abre o comparador vazio.
+ */
+export function linkDoComparador(appBase: string, appRefs: (string | null | undefined)[], objetivo: ObjetivoDoComparador, campanha: string): string {
+  const ids = [...new Set(appRefs.filter((x): x is string => Boolean(x && /^[a-z0-9-]+$/.test(x))))].slice(0, MAX_NO_COMPARADOR);
+  const p = new URLSearchParams();
+  if (ids.length) p.set("v", ids.join(","));
+  p.set("o", objetivo);
+  p.set("utm_source", "site"); p.set("utm_medium", "comparador"); p.set("utm_campaign", campanha);
+  return `${appBase.replace(/\/$/, "")}/app/carros/comparar?${p.toString().replace(/%2C/g, ",")}`;
+}
+/** O objetivo que faz sentido para um veículo: vender quando a ficha tem valor de venda; senão, colecionar. */
+export const objetivoDoVeiculo = (v: Pick<Veiculo, "venda">): ObjetivoDoComparador => (v.venda ? "vender" : "colecionar");

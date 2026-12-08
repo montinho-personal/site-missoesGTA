@@ -182,7 +182,7 @@ export default async function EntryPage({ params }: Props) {
             {/* O app aparece cedo, ensinando a fazer ESTA descoberta nele, com o preço à vista. */}
             {!isGuideKind(entry) && <AppQuickPitch entry={entry} nearby={nearby.length} sameRegion={sameRegion} total={all.filter((x) => x.app_ref).length} sale={sale} />}
 
-            {entry.verification_status !== "desmentido" && <VeiculosDaFicha veiculos={veiculos} game={game} somavel={!isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0} />}
+            {entry.verification_status !== "desmentido" && <VeiculosDaFicha veiculos={veiculos} game={game} appBase={(await appUrl()).replace(/\/$/, "")} somavel={!isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0} />}
 
             {!isGuide && (
               <section aria-labelledby="ficha" className="max-w-3xl">

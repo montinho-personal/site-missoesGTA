@@ -8,6 +8,7 @@ import { track } from "@/lib/analytics";
 import { capitulo, garagem } from "@/lib/store";
 import { limparTermo } from "@/lib/cofres";
 import { fmtDinheiro } from "@/lib/dinheiro";
+import { linkDoComparador, objetivoDoVeiculo } from "@/lib/veiculos";
 import {
   aparicaoNome, buscarVeiculos, linkDaMeta, corNome, estiloNome, filtrar, fmtFaixa, identificar, indiceDeVeiculos, jaAchou, opcoes, planejarCacada, progressoDaColecao,
   raridadeInfo, situacaoNome, temPista, tipoNome,
@@ -120,6 +121,7 @@ const Cartao = memo(function Cartao({ v, game, origem, nota, aviso, somavel, app
         {v.regiao && <Link href={`/${game}/mapa/${v.regiao}/`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" onClick={() => track("vehicle_related_clicked", { tool: TOOL, vehicle_id: v.id, region: v.regiao ?? "", placement: origem })}>O que mais tem em {v.regiaoNome}</Link>}
         <Link href={`/enviar-descoberta/?tipo=correcao&assunto=veiculo&ref=${v.ficha}`} className="py-1.5 text-fg-subtle underline underline-offset-4 hover:text-fg" onClick={() => track("vehicle_report_clicked", { tool: TOOL, vehicle_id: v.id, placement: origem })}>Não estava lá? Avise a gente</Link>
         {v.appRef && <a href={`${appBase}/app/s/${encodeURIComponent(v.appRef)}?utm_source=site&utm_medium=ferramenta&utm_campaign=carros_raros`} rel="noopener" className="py-1.5 text-violet underline underline-offset-4 hover:text-fg" onClick={() => track("cta_click", { cta_key: "ferramenta_veiculos_link_direto", placement: origem, context: v.id })}>Abrir no aplicativo</a>}
+        {v.appRef && <a href={linkDoComparador(appBase, [v.appRef], objetivoDoVeiculo(v), "carros_raros")} rel="noopener" className="py-1.5 text-violet underline underline-offset-4 hover:text-fg" onClick={() => track("cta_click", { cta_key: "comparador_veiculo", placement: origem, context: v.id })}>Comparar com outros no aplicativo</a>}
       </p>
     </article>
   );
@@ -168,6 +170,8 @@ export function RadarDeVeiculos({ veiculos, game, exemplos, appBase, somaveis, f
   const [verFora, setVerFora] = useState(false);
   const [situacao, setSituacao] = useState<Situacao | undefined>(undefined);
   const g = useGaragem();
+  // Comparador do app: os da lista de desejos primeiro, depois os encontrados e guardados (vendido e perdido ficam fora), até quatro, só os que o app tem.
+  const paraComparar = useMemo(() => [...veiculos.filter((v) => g[v.id] === "quero"), ...veiculos.filter((v) => g[v.id] === "encontrado" || g[v.id] === "guardado")].map((v) => v.appRef).filter((x): x is string => Boolean(x)).filter((x, i, a) => a.indexOf(x) === i).slice(0, 4), [veiculos, g]);
   const cap = useCapitulo();
   const id = useId();
   const medido = useRef("");
@@ -304,6 +308,7 @@ export function RadarDeVeiculos({ veiculos, game, exemplos, appBase, somaveis, f
             </div>
             {prog.achados > 0 && <p className="text-sm text-fg-muted">Por tipo: {prog.porTipo.map((t) => `${t.nome} ${t.achados}/${t.total}`).join(" · ")}.</p>}
             <Chips legenda="Mostrar" itens={(Object.keys(situacaoNome) as Situacao[]).map((s) => ({ value: s, label: situacaoNome[s], n: Object.values(g).filter((x) => x === s).length }))} valor={situacao} aoEscolher={setSituacao} />
+            {paraComparar.length >= 2 && <p className="text-[0.95rem]"><a className="link" rel="noopener" href={linkDoComparador(appBase, paraComparar, "colecionar", "carros_raros_colecao")} onClick={() => track("cta_click", { cta_key: "comparador_colecao", placement: origem, context: String(paraComparar.length) })}>Em dúvida entre eles? Compare {paraComparar.length === 2 ? "os dois" : `${paraComparar.length} deles`} lado a lado no aplicativo</a><span className="block text-sm text-fg-subtle">Entram até quatro da sua lista e da coleção. O aplicativo é pago.</span></p>}
             <p className="text-sm text-fg-subtle">A coleção é marcada à mão e fica só neste aparelho. O site não lê o seu jogo, não pede a sua conta da Rockstar e não mexe no seu save.</p>
           </div>
         )}
