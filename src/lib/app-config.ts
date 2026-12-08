@@ -37,6 +37,7 @@ export const appConfig = {
     // Missão 07 do app ("Meu próximo corre", /app/corre): pronta no app e ainda não publicada em 07/12/2026. Vira "disponivel" quando o app publicar.
     { key: "consultor", title: "Meu próximo corre", text: "Diga o que quer hoje (dinheiro, carros, armas, segredos, explorar sem avançar, completar tudo, não perder nada) e o app sugere por onde começar, com o porquê. Ficha sem capítulo conhecido nunca aparece como aberta, e nada de tempo de jogo inventado.", status: "disponivel" },
     { key: "gps", title: "GPS do Corre", text: "Escolha o objetivo, a região de partida e 3, 5 ou 7 paradas: o app monta a sequência só com o que já está aberto no seu capítulo e desenha no mapa. A distância é em linha reta, não o caminho pela estrada, e o app não promete tempo nem lucro por hora.", status: "disponivel" },
+    { key: "meta", title: "Plano da meta de dinheiro", text: "Diga quanto quer juntar e o app monta o plano: o que some no fim do capítulo, o que rende mais uma vez e quantas vezes repetir o resto. Você marca quanto tempo leva em cada atividade e vê o ganho por hora no seu ritmo. Os valores são o teto relatado, sem lucro garantido.", status: "disponivel" },
     { key: "atualizacoes", title: "Descobertas novas", text: "O que a comunidade encontra entra no aplicativo com o mesmo status de verificação do portal.", status: "planejado" },
   ] as { key: string; title: string; text: string; status: FeatureStatus }[],
 };
