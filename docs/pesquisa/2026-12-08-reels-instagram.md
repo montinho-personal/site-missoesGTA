@@ -1,0 +1,21 @@
+# Pesquisa: 8 Reels do Instagram enviados pelo dono (08/12/2026)
+
+A chave da Apify estava inválida (401) e não foi trocada, então os vídeos não foram baixados. A apuração usou as legendas (`scripts/conferir-link.py`) e fontes escritas.
+
+Buscas SerpApi: 13 úteis (d1 a d8, e1, e2, f1 a f3) e 5 repetidas por erro de script, que não trouxeram nada novo.
+
+| Reel | Assunto | Situação |
+|---|---|---|
+| Dgpo2ysRi4t | Grotti Cheetah do 1010 (5 murais, garagem Southside Storage com código 1010) | Novo. Lidos Shacknews, KeenGamer, allthings.how e games.gg. Mandado à sessão do app |
+| DgkiuX-vzeK, DglJcjlpAdf | Iate encalhado de Belpoint, cofre 731997, relógio B&G Ark Royal Ashore | Novo. Lido o KeenGamer; GTABase, MetaForge e RareThief só pelo resumo da busca. Mandado à sessão do app |
+| DgkfMdzysMU | "Porsche 911 GT3 do autódromo" (Pfister Comet S2, Gellhorn) | Candidato: só vídeos e Reels. Não proposto |
+| DgU_viJB6vA | "Ferrari SF90" | Já temos: Grotti Itali RSX (ficha `rsx`) |
+| Dgi9q5ROW_Y | Sala secreta do Lake Tallaloko | Já temos: `quatro-cavaleiros` |
+| DgFlox4Eda9 | Emerus em Capri | Post de antes do lançamento, com "poderia"; já temos `vespucci-mansao` e `chatfield` |
+| DgoT_DcJsOB | — | Legenda ilegível; precisa do vídeo |
+
+## Intenções de busca observadas
+
+- "gta 6 cofre 731997", "belpoint island gta 6 yacht code", "onde vender relógio gta 6".
+- "gta 6 1010 snapmatic not showing up", "gta 6 1010 murals how to start", "gta 6 grotti cheetah location".
+- "gta 6 ferrari sf90 location" → o jogador procura pelo nome do carro real; a ficha do Itali RSX pode citar "inspirado na SF90", se as fontes sustentarem.
