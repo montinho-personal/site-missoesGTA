@@ -897,6 +897,77 @@ if (PW) {
   await ctx.close();
 }
 
+// Arsenal Escondido, o localizador de armas (docs/25): busca, filtros, arsenal, quadro na ficha e integrações
+{
+  const A = "/gta-6/armas-secretas/";
+  ok(`200 ${A}`, (await status(A)) === 200);
+  const ah = await (await fetch(BASE + A)).text();
+  const nArmas = (ah.match(/data-arma=/g) || []).length;
+  ok("armas: um único H1 e canonical próprio", (ah.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/armas-secretas\/"/.test(ah));
+  ok("armas: todas já vêm no HTML, com lista e perguntas nos dados estruturados", nArmas >= 40 && ah.includes('"ItemList"') && ah.includes('"FAQPage"'));
+  ok("armas: não oficial, não é a lista do jogo todo, sem ranking de dano", ah.includes("sem ligação com a Rockstar Games") && ah.includes("Não é a lista de todas as armas do jogo") && ah.includes("não tem dano nem estatística"));
+  ok("armas: sem imagem nem mapa do jogo", !/<img[^>]+(mapa|map|arma|weapon)/i.test(ah));
+  for (const pth of ["/gta-6/armas-secretas/pistolas/", "/gta-6/armas-secretas/escopetas/", "/gta-6/armas-secretas/capitulo-1/", "/gta-6/armas-secretas/regiao/vice-city/"]) ok(`200 ${pth}`, (await status(pth)) === 200);
+  ok("recorte sem armas suficientes não vira página", [404, 307, 308].includes(await status("/gta-6/armas-secretas/outras/")) && [404, 307, 308].includes(await status("/gta-6/armas-secretas/regiao/nao-existe/")) && [404, 307, 308].includes(await status("/gta-6/armas-secretas/capitulo-9/")));
+  const ph = await (await fetch(BASE + "/gta-6/armas-secretas/pistolas/")).text();
+  ok("página de tipo: canonical próprio, um H1 e só as do tipo", /<link rel="canonical" href="[^"]+\/armas-secretas\/pistolas\/"/.test(ph) && (ph.match(/<h1[\s>]/g) || []).length === 1 && (ph.match(/data-arma=/g) || []).length < nArmas);
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap tem o localizador de armas, os tipos, o capítulo 1 e as regiões", sm.includes("/gta-6/armas-secretas/</loc>") && sm.includes("/armas-secretas/pistolas/") && sm.includes("/armas-secretas/capitulo-1/") && sm.includes("/armas-secretas/regiao/vice-city/"));
+  const liga = async (pth) => (await (await fetch(BASE + pth)).text()).includes("/gta-6/armas-secretas/");
+  ok("central, llms.txt, categoria de armas, mapa, perdíveis, dinheiro escondido e missões ligam para o localizador de armas", (await Promise.all(["/gta-6/ferramentas/", "/llms.txt", "/gta-6/armas-e-itens/", "/gta-6/mapa/vice-city/", "/gta-6/perdiveis/", "/gta-6/dinheiro-escondido/", "/gta-6/missoes-e-eventos/"].map(liga))).every(Boolean));
+  const fa = await (await fetch(BASE + "/gta-6/armas-e-itens/dino-golf/")).text();
+  ok("ficha só de arma mostra o quadro da arma, sem segunda página", fa.includes('id="arma"') && !fa.includes('id="achado"') && (fa.match(/<h1[\s>]/g) || []).length === 1);
+  const fd = await (await fetch(BASE + "/gta-6/dinheiro/sunrise/")).text();
+  ok("ficha com arma e dinheiro mantém o quadro do achado (um quadro por ficha)", fd.includes('id="achado"') && !fd.includes('id="arma"'));
+
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: "pt-BR" });
+  await ctx.addInitScript(() => { try { localStorage.setItem("gs:consent", "granted"); window.dataLayer = window.dataLayer || []; } catch {} });
+  const page = await ctx.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(BASE + A, { waitUntil: "load" }); await page.waitForTimeout(1000);
+  const vis = page.locator("[data-arma]:visible");
+  const total = await vis.count();
+  const primeiros = async (n) => page.evaluate((k) => [...document.querySelectorAll("li:not([hidden]) > [data-arma]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order)).slice(0, k).map((e) => e.getAttribute("data-arma")), n);
+  const ls = (k) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) || "null"), k);
+  ok("a que dá para perder vem primeiro", (await primeiros(1))[0] === "gta6-donnie-revolver");
+  const busca = page.getByRole("searchbox");
+  await busca.fill("pistola com silenciador"); await page.waitForTimeout(500);
+  ok("busca: 'pistola com silenciador' acha a Nipper silenciada e explica", (await primeiros(5)).includes("gta6-permit-nipper") && (await vis.count()) < total && /Casou com/.test(await page.locator('[data-arma="gta6-permit-nipper"]').innerText()));
+  await busca.fill("shotgun"); await page.waitForTimeout(500);
+  ok("busca em inglês: 'shotgun' acha escopeta", (await primeiros(5)).includes("gta6-comshot"));
+  await busca.fill("lendaria"); await page.waitForTimeout(500);
+  ok("busca: 'lendária' vira 'única'", (await vis.count()) >= 10);
+  await busca.fill("xyzqwk tralala"); await page.waitForTimeout(500);
+  ok("busca sem resultado: convida a enviar, sem inventar arma", (await vis.count()) === 0 && (await page.locator('a[href*="assunto=armas"]:visible').count()) > 0);
+  await busca.fill(""); await page.waitForTimeout(400);
+  await page.getByRole("button", { name: /^Filtros/ }).click();
+  await page.getByRole("button", { name: /^Com silenciador/ }).click(); await page.waitForTimeout(300);
+  ok("filtro: com silenciador mostra só as que a ficha diz", (await vis.count()) > 0 && (await vis.evaluateAll((els) => els.every((e) => /Com silenciador/i.test(e.innerText)))));
+  await page.getByRole("button", { name: "Limpar filtros" }).click(); await page.waitForTimeout(200);
+  await page.getByRole("button", { name: "Capítulo 1", exact: true }).click(); await page.waitForTimeout(300);
+  ok("capítulo 1: esconde o que abre depois e avisa no cartão", (await vis.count()) < total && (await page.locator('[data-arma="gta6-brooks"]:visible').count()) === 0 && /no capítulo 1/.test(await page.locator('[data-arma="gta6-comshot"]').innerText()));
+  await page.getByRole("button", { name: "Limpar filtros" }).click(); await page.waitForTimeout(200);
+  const c = page.locator('[data-arma="gta6-dino-golf"]');
+  await c.getByRole("button", { name: /^Peguei esta/ }).click(); await page.waitForTimeout(200);
+  ok("marcar 'peguei' grava só no aparelho", (await ls("gs:arsenal"))["gta6-dino-golf"] === "peguei");
+  await page.getByRole("tab", { name: /Meu arsenal/ }).click(); await page.waitForTimeout(300);
+  ok("meu arsenal: conta e lista o que foi marcado", /Você pegou 1 de \d+/.test(await page.locator("[role=tabpanel]").innerText()) && (await vis.count()) === 1);
+  await c.getByRole("button", { name: /^Desfazer/ }).click(); await page.waitForTimeout(200);
+  ok("desmarcar no arsenal não some o cartão na hora", (await vis.count()) === 1 && !(await ls("gs:arsenal"))["gta6-dino-golf"]);
+  const evs = await page.evaluate(() => (window.dataLayer || []).filter((e) => /^weapon_/.test(String(e.event))));
+  ok("medição do localizador de armas: eventos sem dado pessoal", evs.length >= 4 && evs.every((e) => Object.entries(e).every(([k, x]) => k === "event" || typeof x === "boolean" || typeof x === "number" && x < 500 || (String(x).length <= 60 && !/^\d{3,}$/.test(String(x))))), JSON.stringify(evs.slice(0, 2)).slice(0, 200));
+  await page.locator('[data-arma="gta6-comshot"]').getByRole("button", { name: /^Quero pegar/ }).first().click().catch(() => {});
+  await page.goto(BASE + "/gta-6/armas-e-itens/dino-golf/", { waitUntil: "load" }); await page.waitForTimeout(800);
+  await page.locator("#arma").getByRole("button", { name: /^Peguei esta/ }).click(); await page.waitForTimeout(200);
+  ok("ficha: o quadro da arma usa o mesmo registro", (await ls("gs:arsenal"))["gta6-dino-golf"] === "peguei");
+  await page.goto(BASE + A, { waitUntil: "load" }); await page.waitForTimeout(800);
+  ok("sem rolagem lateral no localizador de armas (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+  await page.addScriptTag({ content: axeSrc });
+  const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
+  ok("acessibilidade do localizador de armas (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
+  await ctx.close();
+}
+
 await browser.close();
 // Falha de rede para recursos de fora (miniaturas do YouTube) depende do ambiente de teste, não do site.
 const relevant = [...new Set(errors)].filter((e) => !/favicon/.test(e) && !/net::ERR_(TUNNEL_CONNECTION_FAILED|NAME_NOT_RESOLVED|PROXY_CONNECTION_FAILED)/.test(e));

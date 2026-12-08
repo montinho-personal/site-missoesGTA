@@ -4,6 +4,8 @@ import { TrackLink } from "../client";
 import { BotaoAbri, CodigoPlaca } from "./cofres-client";
 import { BotoesDaColecao, DadosDoVeiculo } from "./veiculos-client";
 import { BotoesDoAchado, ImpactoNaMeta } from "./grana-client";
+import { BotoesDaArma } from "./armas-client";
+import { tipoDeArmaInfo, type Arma } from "@/lib/armas";
 import type { Achado } from "@/lib/grana";
 import { fmtDinheiro } from "@/lib/dinheiro";
 import { estiloNome, linkDaMeta, raridadeInfo, tipoNome, corNome, type Veiculo } from "@/lib/veiculos";
@@ -121,6 +123,28 @@ export function AchadoDaFicha({ a, game, regiaoTemPagina }: { a: Achado | null; 
       <div className="mt-3"><BotoesDoAchado a={a} origem="ficha" /></div>
       <div className="mt-3"><ImpactoNaMeta valor={a.valor} dependeDeVenda={a.dependeDeVenda} /></div>
       <p className="mt-3"><TrackLink href={href} className="link inline-flex items-center gap-1.5 py-1" event="article_tool_cta_clicked" params={{ tool: "grana", placement: "ficha_achado", context: a.id }}>{regiaoTemPagina && a.regiaoNome ? `O que mais tem escondido em ${a.regiaoNome}` : "Ver todo o dinheiro escondido"}<Icon name="arrow" size={15} /></TrackLink></p>
+    </section>
+  );
+}
+
+/**
+ * Quadro "Arma desta ficha": aparece na ficha que tem arma e ainda não tem outro quadro de ferramenta (veículo, corre ou achado).
+ * Usa o mesmo registro do Arsenal Escondido. Só diz o que a ficha registra.
+ */
+export function ArmaDaFicha({ a, game, regiaoTemPagina }: { a: Arma | null; game: string; regiaoTemPagina: boolean }) {
+  if (!a) return null;
+  const href = regiaoTemPagina && a.regiao ? `/${game}/armas-secretas/regiao/${a.regiao}/` : `/${game}/armas-secretas/`;
+  const marcas = [a.unica ? "única" : null, a.silenciada ? "com silenciador" : null, a.dourada ? "dourada" : null].filter(Boolean);
+  return (
+    <section id="arma" aria-labelledby="h-arma" className="card border-cyan/50 p-5 sm:p-6 max-w-3xl scroll-mt-24 no-print">
+      <h2 id="h-arma" className="label text-cyan inline-flex items-center gap-2"><Icon name="target" size={16} />Arma desta ficha</h2>
+      <p className="mt-2 text-fg-muted">
+        {a.tipos.map((t) => tipoDeArmaInfo[t].nome).join(", ")}{marcas.length ? `: a ficha diz que é ${marcas.join(", ")}` : ""}.
+        {a.perdivel === true ? <strong className="text-orange"> Dá para perder: pegue antes de avançar na história.</strong> : null}
+        {" "}Marque quando pegar: fica só no seu aparelho.
+      </p>
+      <div className="mt-3"><BotoesDaArma a={a} origem="ficha" /></div>
+      <p className="mt-3"><TrackLink href={href} className="link inline-flex items-center gap-1.5 py-1" event="article_tool_cta_clicked" params={{ tool: "armas", placement: "ficha_arma", context: a.id }}>{regiaoTemPagina && a.regiaoNome ? `Outras armas em ${a.regiaoNome}` : "Ver todas as armas secretas"}<Icon name="arrow" size={15} /></TrackLink></p>
     </section>
   );
 }

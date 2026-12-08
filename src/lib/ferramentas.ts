@@ -64,6 +64,15 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Sem saber o que fazer agora?", texto: "Diga onde você está na história e veja as missões e os eventos que batem com o seu progresso.", botao: "Abrir o localizador de missões e eventos" },
   },
   {
+    id: "armas", nome: "Localizador de armas secretas", finalidade: "armas",
+    descricao: "O Arsenal Escondido junta os lugares com arma que o arquivo já apurou: únicas, com silenciador e as que dá para perder. Procure pelo tipo, pelo lugar ou pela região e marque o que já pegou.",
+    rota: "/armas-secretas/", icone: "target", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["armas secretas gta 6", "onde encontrar armas gta 6", "armas lendárias gta 6 localização", "armas únicas gta 6", "pistola com silenciador gta 6", "gta 6 unique weapons locations", "gta 6 secret weapons"],
+    entidades: { tags: [], categorias: ["armas-e-itens"] }, // nas fichas o convite é o quadro da própria arma (por id de ficha), não por tag
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app tem pino no mapa e "feito" em cada ficha; arsenal, filtro por tipo de arma e "dá para perder" dentro do app seguem como proposta (docs/25)
+    convite: { titulo: "Quer chegar armado?", texto: "Veja onde ficam as armas únicas, as com silenciador e as que dá para perder.", botao: "Abrir o localizador de armas" },
+  },
+  {
     id: "dinheiro", nome: "Calculadora de dinheiro", finalidade: "dinheiro",
     descricao: "Diga quanto tem no bolso e quanto quer juntar. A calculadora mostra quanto falta, quantas sessões de jogo e o que rende mais entre as atividades verificadas.",
     rota: "/calculadora-de-dinheiro/", icone: "cash", status: "disponivel", tipo: "ferramenta",
@@ -141,5 +150,7 @@ export const convitesDoApp = {
   grana: { key: "ferramenta_grana", eyebrow: "Aplicativo", headline: "Achou a grana? Leve o mapa do tesouro no bolso.", body: "No aplicativo, o GPS do Corre junta vários esconderijos numa sequência de paradas, só com o que está aberto no seu capítulo, e o Meu próximo corre diz por onde começar. Você marca o que já pegou e a tela Carreira soma quanto isso já pôs no seu bolso.", button_label: "Conhecer o aplicativo", active: true },
   // Só o que o app já tem (conferido com a sessão do app em 07/12/2026; GPS do Corre no commit 652265c do app, sem minutos nem trajeto pela estrada): "Meu próximo corre" sugere por onde começar pelo objetivo do dia, com o porquê.
   corres: { key: "ferramenta_corres", eyebrow: "Aplicativo", headline: "Achou o corre? Leve o mapa dele no bolso.", body: "Sem saber o que fazer? No aplicativo, o Meu próximo corre sugere por onde começar conforme o que você quer hoje, sem mostrar como aberto o que a ficha não confirma. Cada segredo tem pino no mapa e você marca o que já fez.", button_label: "Conhecer o aplicativo", active: true },
+  // Só o que o app já tem: pino no mapa e marcar como feito em cada ficha (o resto é proposta, docs/25).
+  armas: { key: "ferramenta_armas", eyebrow: "Aplicativo", headline: "Achou a arma? Leve o mapa do arsenal no bolso.", body: "No aplicativo, cada lugar com arma tem pino no mapa e você marca o que já pegou. O mapa junta as armas com o resto dos segredos de Leonida.", button_label: "Conhecer o aplicativo", active: true },
   dinheiro: { key: "ferramenta_dinheiro", eyebrow: "Aplicativo", headline: "Fez a conta? Monte o plano para a meta no app.", body: "No aplicativo, a tela Sua meta monta o plano: primeiro o que some no fim do capítulo, depois o que rende mais uma vez, e quantas vezes repetir o resto. Você marca o seu tempo em cada atividade e vê o ganho por hora no seu ritmo. Os valores são o teto relatado, e o caminho entre uma atividade e outra não entra na conta.", button_label: "Conhecer o aplicativo", active: true },
 };

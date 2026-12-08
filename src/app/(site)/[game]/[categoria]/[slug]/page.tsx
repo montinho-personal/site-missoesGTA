@@ -20,7 +20,8 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
-import { AchadoDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
+import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
+import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
 import { achadoDaFicha, montarAchados, regioesComPaginaDeAchados } from "@/lib/grana";
 import { montarVeiculos } from "@/lib/veiculos";
 import { correDaFicha, montarCorres, regioesComPaginaDeCorres, vizinhanca } from "@/lib/corres";
@@ -89,6 +90,10 @@ export default async function EntryPage({ params }: Props) {
   const vizinhos = corre ? vizinhanca(corre, corres) : null;
   const achadoBruto = entry.verification_status !== "desmentido" ? achadoDaFicha(entry.id, achados) : null;
   const achado = veiculos.length === 0 && !corre ? achadoBruto : null;
+  // Arsenal Escondido: ficha com arma e sem outro quadro ganha o quadro da arma. Quem já tem quadro recebe o link no fim da ficha.
+  const arsenal = montarArsenal(all);
+  const armaBruta = entry.verification_status !== "desmentido" ? armaDaFicha(entry.id, arsenal) : null;
+  const arma = armaBruta && veiculos.length === 0 && !corre && !achado ? armaBruta : null;
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
@@ -202,6 +207,7 @@ export default async function EntryPage({ params }: Props) {
             {corre && vizinhos && <CorreDaFicha c={corre} game={game} dependeDeVenda={Boolean(achadoBruto?.dependeDeVenda)} regiaoTemPagina={Boolean(corre.regiao) && regioesComPaginaDeCorres(corres).some((r) => r.slug === corre.regiao)}
               exige={vizinhos.exige.map((x) => ({ id: x.id, nome: x.titulo, url: x.url }))} libera={vizinhos.libera.map((x) => ({ id: x.id, nome: x.titulo, url: x.url }))} />}
             <AchadoDaFicha a={achado} game={game} regiaoTemPagina={Boolean(achado?.regiao) && regioesComPaginaDeAchados(achados).some((r) => r.slug === achado!.regiao)} />
+            <ArmaDaFicha a={arma} game={game} regiaoTemPagina={Boolean(arma?.regiao) && regioesComPaginaDeArmas(arsenal).some((r) => r.slug === arma!.regiao)} />
 
             {entry.steps.length > 0 && (
               <section aria-labelledby="passo-a-passo" className="max-w-3xl">
@@ -224,6 +230,7 @@ export default async function EntryPage({ params }: Props) {
               : convidaCofres ? <ConviteFerramenta f={ferramenta("cofres")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : convidaVeiculos ? <ConviteFerramenta f={ferramenta("veiculos")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : !isGuideKind(entry) && typeof entry.reward_value === "number" && entry.reward_value > 0 ? <MiniCalculadora game={game} placement="ficha_recompensa" fichaId={entry.id} valor={Math.round(entry.reward_value)} />
+              : armaBruta && !arma ? <ConviteFerramenta f={ferramenta("armas")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : null}
 
             {/* Só nas dicas do Treino de Leonida: o link para o site do Montinho. */}

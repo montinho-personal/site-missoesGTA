@@ -1,4 +1,5 @@
 // Preferências guardadas só no aparelho do jogador (localStorage). Nada vai para servidor.
+import { lerArsenal, type Arsenal, type EstadoDaArma } from "./arsenal-registro";
 const read = <T,>(k: string, fallback: T): T => {
   try { const v = localStorage.getItem(k); return v ? (JSON.parse(v) as T) : fallback; } catch { return fallback; }
 };
@@ -159,4 +160,15 @@ export const dossie = {
 export const personagem = {
   get: () => read<string>("gs:personagem", ""),
   set(p: "jason" | "lucia" | "") { write("gs:personagem", p); emit("gs:personagem"); },
+};
+
+/** Arsenal Escondido (armas): o que o jogador marcou em cada ficha com arma. Registro manual, só neste aparelho; nada é lido do jogo. */
+export const arsenal = {
+  all: (): Arsenal => { try { return lerArsenal(localStorage.getItem("gs:arsenal")); } catch { return {}; } },
+  /** null apaga o registro. */
+  set(id: string, estado: EstadoDaArma | null) {
+    const cur = { ...arsenal.all() };
+    if (estado === null) delete cur[id]; else cur[id] = estado;
+    write("gs:arsenal", cur); emit("gs:arsenal");
+  },
 };
