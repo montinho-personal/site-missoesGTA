@@ -926,4 +926,10 @@ alter table orders add column if not exists list_cents int;
 create index if not exists orders_coupon on orders (coupon_code);
 `,
   },
+  {
+    // Retrato do app de 08/12 (commit 480cf14 do app): 8 fichas novas (murais do 1010, iate de Belpoint, três Emerus,
+    // Dirty Drifter, Scared Shit, casa pintada de Capri), 15 corrigidas e a versão 1.003.001. Só faz o seed rodar.
+    id: "052_retrato_do_app_0812",
+    sql: `select 1;`,
+  },
 ];

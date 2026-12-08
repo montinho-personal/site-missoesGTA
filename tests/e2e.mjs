@@ -453,7 +453,7 @@ if (PW) {
   const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
   ok("acessibilidade da calculadora (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
   // Ficha com valor: "quanto isso me aproxima da meta?" usa o mesmo estado
-  const fichaUrl = await page.evaluate(() => document.querySelector("#painel-rende [data-atividade] a")?.getAttribute("href"));
+  const fichaUrl = await page.evaluate(() => [...document.querySelectorAll("#painel-rende [data-atividade] a")].map((a) => a.getAttribute("href")).find((h) => h && !h.includes("/veiculos/"))); // ficha de veículo leva o convite do radar, não a calculadora (um convite por ficha)
   await page.goto(BASE + fichaUrl, { waitUntil: "networkidle" });
   const mini = page.locator("[data-mini-dinheiro]");
   ok("ficha com valor: calculadora compacta com a meta já preenchida", (await mini.count()) === 1 && (await mini.getByLabel("Qual é a meta do corre?").inputValue()) === "100.000" && /Faltam/.test(await mini.innerText()), fichaUrl ?? "");
