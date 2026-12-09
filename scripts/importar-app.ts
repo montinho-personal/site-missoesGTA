@@ -34,7 +34,6 @@ const JA_NO_SITE: Record<string, string> = {
 };
 // Fichas que o app ainda vai corrigir: ficam fora do site até o retrato seguinte (o motivo vai ao lado).
 const ESPERAR: Record<string, string> = {
-  "gentrifier-comet": "liga o carro ao Reel do lutador Gentrificador; o app tira a linha na rodada de 10/12 (F7ac)",
 };
 const todas: Ficha[] = ler("segredos.json");
 for (const [id, motivo] of Object.entries(ESPERAR)) if (todas.some((f) => f.id === id)) console.warn(`Esperando: ${id} (${motivo}).`);

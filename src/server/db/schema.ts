@@ -943,4 +943,10 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "054_retrato_do_app_0912",
     sql: `select 1;`,
   },
+  {
+    // Retrato extra do app de 09/12 (commit 61a5eff do app): gentrifier-comet (sem a linha do Reel), gentrifier-luta,
+    // gravekeeper-walton e comet-s2-gellhorn novas; 19 fichas alteradas. Só faz o seed rodar.
+    id: "055_retrato_extra_do_app_0912",
+    sql: `select 1;`,
+  },
 ];
