@@ -544,6 +544,16 @@ if (PW) {
   await campo.fill("thrax"); await page.getByRole("option").first().click();
   ok("comparador: escolhe três pelo nome e o link guarda a escolha", /\?c=dantes-vitello,black-widow-emerus,andrew-nodes-thrax$/.test(page.url()));
   ok("comparador: com três, o campo trava", await campo.isDisabled());
+  { const p2 = await newPage(390, 844);
+    for (const [rota, nome] of [["/gta-6/comparar-veiculos/", "veículo"], ["/gta-6/comparar-armas/", "arma"]]) {
+      await p2.goto(BASE + rota, { waitUntil: "networkidle" });
+      await p2.getByRole("button", { name: `Escolher o primeiro ${nome}` }).click();
+      const n = await p2.getByRole("listbox", { name: "Resultados" }).getByRole("option").count();
+      ok(`${rota}: tocar na vaga vazia abre a lista com sugestões`, n >= 5, `${n} opções`);
+      await p2.getByRole("listbox", { name: "Resultados" }).getByRole("option").first().click();
+      ok(`${rota}: escolher da sugestão preenche a primeira vaga`, /\?c=[a-z0-9-]+$/.test(p2.url()));
+    }
+    await p2.context().close(); }
   ok("comparador: resumo aponta o mais rápido com a nota", (await page.locator("body").innerText()).includes("Mais rápido: Andrew Node's Thrax (9,2)"));
   await page.goto(BASE + "/gta-6/comparar-armas/?c=fairview-ff-sr,xxx,clunker-556", { waitUntil: "networkidle" });
   const esc = await page.locator('ul[aria-label="Escolhidos"]').innerText();

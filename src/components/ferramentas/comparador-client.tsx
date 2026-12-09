@@ -23,6 +23,7 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
   const [escolhidos, setEscolhidos] = useState<string[]>([]);
   const [q, setQ] = useState("");
   const [ativo, setAtivo] = useState(0);
+  const [foco, setFoco] = useState(false);
   const [classe, setClasse] = useState("");
   const [ordem, setOrdem] = useState<string>("media");
   const lido = useRef(false);
@@ -43,7 +44,15 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
     window.history.replaceState(null, "", url.toString().replace(/%2C/gi, ",")); // vírgula legível no link compartilhado
   }, [escolhidos]);
 
-  const resultados = useMemo(() => buscarItens(itens, q, 8), [itens, q]);
+  const busca = useMemo(() => buscarItens(itens, q, 8), [itens, q]);
+  // Campo vazio e em foco: já mostra os mais bem avaliados (da classe escolhida no ranking), para o toque nunca dar em nada.
+  const vazio = q.trim() === "";
+  const resultados = useMemo(
+    () => (!vazio ? busca : foco ? ranking(itens, tipo, "media", 8 + escolhidos.length, classe || undefined).filter((i) => !escolhidos.includes(i.id)).slice(0, 8) : []),
+    [vazio, busca, foco, itens, tipo, escolhidos, classe],
+  );
+  // O campo vai para o topo: a lista abre embaixo dele, acima da barra fixa do celular.
+  const abrirBusca = () => { campo.current?.focus(); campo.current?.scrollIntoView({ block: "start", behavior: "smooth" }); };
   const cheio = escolhidos.length >= MAX_COMPARAR;
   const selecionados = escolhidos.map((x) => porId.get(x)!).filter(Boolean);
   const res = useMemo(() => comparar(selecionados, tipo), [selecionados, tipo]);
@@ -94,7 +103,11 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
                     <span className="min-w-0 flex-1"><strong className="block leading-tight">{it.nome}</strong><span className="text-sm text-fg-subtle">{it.classe}</span></span>
                     <button type="button" className="chip !min-h-9 !px-2.5" onClick={() => remover(it.id)} aria-label={`Tirar ${it.nome} da comparação`}><Icon name="close" size={15} /></button>
                   </>
-                ) : <span className="text-fg-subtle text-sm">{i === 0 ? `Primeiro ${palavra}` : i === 1 ? `Segundo ${palavra}` : `Terceiro (opcional)`}</span>}
+                ) : (
+                  <button type="button" className="w-full h-full text-left text-fg-subtle text-sm inline-flex items-center gap-2 hover:text-fg" onClick={abrirBusca} disabled={i > selecionados.length}>
+                    <Icon name="search" size={16} />{i === 0 ? `Escolher o primeiro ${palavra}` : i === 1 ? `Escolher o segundo ${palavra}` : "Escolher o terceiro (opcional)"}
+                  </button>
+                )}
               </li>
             );
           })}
@@ -102,10 +115,13 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
 
         <div className="relative mt-4">
           <label htmlFor={`${id}-q`} className="sr-only">Procurar {palavra} pelo nome</label>
-          <span className="absolute left-4 top-1/2 -translate-y-1/2 text-fg-subtle pointer-events-none"><Icon name="search" size={20} /></span>
+          <div className="relative">
+          <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-fg-subtle pointer-events-none"><Icon name="search" size={20} /></span>
           <input ref={campo} id={`${id}-q`} type="search" role="combobox" aria-expanded={resultados.length > 0} aria-controls={`${id}-lista`} aria-autocomplete="list"
-            aria-activedescendant={resultados.length ? opcaoId(ativo) : undefined} autoComplete="off" value={q} onChange={(e) => { setQ(e.target.value); setAtivo(0); }} onKeyDown={teclas}
-            disabled={cheio} placeholder={cheio ? `Já tem ${MAX_COMPARAR}. Tire um para trocar.` : exemplos.length ? `Ex.: ${exemplos.slice(0, 3).join(", ")}` : "Nome"} className="field !pl-12 !min-h-14 text-lg" />
+            aria-activedescendant={resultados.length ? opcaoId(ativo) : undefined} autoComplete="off" value={q} onChange={(e) => { setQ(e.target.value); setAtivo(0); }} onKeyDown={teclas} onFocus={() => setFoco(true)} onBlur={() => setTimeout(() => setFoco(false), 200)}
+            disabled={cheio} placeholder={cheio ? `Já tem ${MAX_COMPARAR}. Tire um para trocar.` : exemplos.length ? `Ex.: ${exemplos.slice(0, 3).join(", ")}` : "Nome"} className="field !pl-12 !min-h-14 text-lg scroll-mt-24" />
+          </div>
+          {resultados.length > 0 && vazio && <p className="mt-2 text-sm text-fg-subtle">{classe ? `Os mais bem avaliados em ${classe}.` : "Os mais bem avaliados."} Toque para escolher ou digite um nome.</p>}
           {resultados.length > 0 && (
             <ul id={`${id}-lista`} role="listbox" aria-label="Resultados" className="card mt-2 p-1.5 flex flex-col">
               {resultados.map((r, i) => {
@@ -113,7 +129,7 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
                 return (
                   <li key={r.id} id={opcaoId(i)} role="option" aria-selected={i === ativo} aria-disabled={ja}
                     className={`rounded-xl px-3 py-2.5 cursor-pointer ${i === ativo ? "bg-ink-600" : ""} ${ja ? "opacity-50" : ""}`}
-                    onMouseEnter={() => setAtivo(i)} onClick={() => adicionar(r, "busca")}>
+                    onMouseEnter={() => setAtivo(i)} onMouseDown={(e) => e.preventDefault()} onClick={() => adicionar(r, vazio ? "sugestao" : "busca")}>
                     <span className="flex flex-wrap items-baseline justify-between gap-x-3">
                       <strong>{r.nome}{ja && <span className="text-fg-subtle font-normal"> · já escolhido</span>}</strong>
                       <span className="text-sm text-fg-subtle">{r.classe}</span>
@@ -134,7 +150,7 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
             {sugestoesIniciais.map((s) => {
               const ids = s.split(","); const nomes = ids.map((x) => porId.get(x)?.nome).filter(Boolean);
               if (nomes.length !== ids.length) return null;
-              return <button key={s} type="button" className="chip" onClick={() => { setEscolhidos(ids); track("tool_compare_done", { tool: TOOL[tipo], total: ids.length, placement: "pronta" }); }}>{nomes.join(" x ")}</button>;
+              return <button key={s} type="button" className="chip !h-auto !whitespace-normal text-left py-2" onClick={() => { setEscolhidos(ids); track("tool_compare_done", { tool: TOOL[tipo], total: ids.length, placement: "pronta" }); }}>{nomes.join(" x ")}</button>;
             })}
           </div>
         )}
