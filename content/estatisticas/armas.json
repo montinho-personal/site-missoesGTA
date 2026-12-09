@@ -1,0 +1,7282 @@
+{
+ "coletado_em": "2026-12-09",
+ "itens": [
+  {
+   "id": "adb-fra",
+   "nome": "ADB FRA",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.8,
+    "precisao": 5.0,
+    "manejo": 5.3,
+    "alcance": 6.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "ADB"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,900"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/fra"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/adb-fra/"
+    }
+   ],
+   "apelidos": [
+    "ADB"
+   ]
+  },
+  {
+   "id": "adb-m350",
+   "nome": "ADB M350",
+   "classe": "Metralhadora",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 3.0,
+    "manejo": 3.2,
+    "alcance": 6.2
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Armurerie de Belgique"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "100"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$10,000"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/machine-guns/adb-m350/"
+    }
+   ],
+   "apelidos": [
+    "Armurerie de Belgique"
+   ]
+  },
+  {
+   "id": "adb-pd-90",
+   "nome": "ADB PD-90",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.8,
+    "manejo": 6.6,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "ADB"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.7×28mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,350"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/pd-90"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/adb-pd-90/"
+    }
+   ],
+   "apelidos": [
+    "ADB"
+   ]
+  },
+  {
+   "id": "assassin-nipper-38",
+   "nome": "Assassin Nipper .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.8,
+    "precisao": 3.5,
+    "manejo": 8.7,
+    "alcance": 2.7
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".380 Cal"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/assassin-nipper-38"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/assassin-nipper-38/"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "backdoor-hobo",
+   "nome": "Backdoor Hobo",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 3.6,
+    "manejo": 6.4,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,502"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/backdoor-hobo"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/backdoor-hobo/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "bae-luxes-w-10",
+   "nome": "Bae-Luxe's W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.2,
+    "manejo": 7.5,
+    "alcance": 3.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/bae-luxs-w-10"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "basher-gorse-425",
+   "nome": "Basher Gorse 425",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 4.1,
+    "manejo": 5.9,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/basher-gorse-425"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/basher-gorse-425/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "black-eagle-import-kalinga",
+   "nome": "Black Eagle Import Kalinga",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 4.2,
+    "manejo": 7.6,
+    "alcance": 5.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".50 Magnum"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/black-eagle-import-kalinga"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/black-eagle-import-kalinga/"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "black-eagle-import-m306-tmr",
+   "nome": "Black Eagle Import M306 TMR",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 6.2,
+    "precisao": 9.5,
+    "manejo": 4.1,
+    "alcance": 7.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/black-eagle-import-m306-tmr"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/tactical-rifles/black-eagle-import-m306-tmr/"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "brainwasher-1922",
+   "nome": "Brainwasher 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "brians-1922",
+   "nome": "Brian's 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 5.1,
+    "manejo": 8.1,
+    "alcance": 4.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/brians-1992"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "bruiser-super400",
+   "nome": "Bruiser Super400",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 4.2,
+    "manejo": 5.3,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$5,930"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/bruiser-super400"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/bruiser-super400/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "bzi-vatra",
+   "nome": "BZI Vatra",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.8,
+    "manejo": 6.5,
+    "alcance": 4.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "BZI"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,200"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/micro-smg"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/bzi-vatra/"
+    }
+   ],
+   "apelidos": [
+    "BZI"
+   ]
+  },
+  {
+   "id": "caminos-signature-k17",
+   "nome": "Caminos Signature K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.2,
+    "manejo": 8.5,
+    "alcance": 3.8
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/caminos-signature-k17"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/caminos-signature-k17/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "cargo-h-and-l-38",
+   "nome": "Cargo H&L .38",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.5,
+    "precisao": 5.0,
+    "manejo": 8.6,
+    "alcance": 4.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/cargo-h-l-38"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/cargo-hl-38/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "chromium-w-10",
+   "nome": "Chromium W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.1,
+    "manejo": 6.9,
+    "alcance": 3.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/chromium-w-10"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/chromium-w-10/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "chronic-vatra",
+   "nome": "Chronic Vatra",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.5,
+    "manejo": 4.6,
+    "alcance": 3.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "BZI"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/chronic-vatra"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/chronic-vatra/"
+    }
+   ],
+   "apelidos": [
+    "BZI"
+   ]
+  },
+  {
+   "id": "clunker-556",
+   "nome": "Clunker 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 5.8,
+    "manejo": 6.8,
+    "alcance": 5.8
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/clunker-556"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/clunker-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "cockroach-xtreme-556",
+   "nome": "Cockroach Xtreme 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.1,
+    "manejo": 6.1,
+    "alcance": 5.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/cockroach-xtreme-556"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/cockroach-xtreme-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "cold-war-556",
+   "nome": "Cold War 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 7.5,
+    "manejo": 4.0,
+    "alcance": 7.3
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/cold-war-556"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/cold-war-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "conspiracist-type-9",
+   "nome": "Conspiracist Type 9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.0,
+    "manejo": 5.8,
+    "alcance": 3.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Zhang Wu"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "21"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/conspiracist-type-9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/conspiracist-type-9/"
+    }
+   ],
+   "apelidos": [
+    "Zhang Wu"
+   ]
+  },
+  {
+   "id": "convict-kalinga-50",
+   "nome": "Convict Kalinga .50",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 4.2,
+    "manejo": 7.4,
+    "alcance": 5.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/convict-kalinga-50"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "copperheads-w-14",
+   "nome": "Copperheads W-14",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 5.8,
+    "precisao": 7.9,
+    "manejo": 5.2,
+    "alcance": 6.3
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/copperheads-w-14"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "couch-potato-mustang-357",
+   "nome": "Couch Potato Mustang .357",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 5.7,
+    "precisao": 4.5,
+    "manejo": 8.4,
+    "alcance": 5.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".357 Magnum"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/couch-potato-mustang-357"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/couch-potato-mustang-357/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "cpd-moreland-850",
+   "nome": "CPD Moreland 850",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 4.9,
+    "manejo": 4.9,
+    "alcance": 2.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "crabshack-vf5",
+   "nome": "Crabshack VF5",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.2,
+    "manejo": 7.1,
+    "alcance": 4.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/crabshack-vf5"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/crabshack-vf5/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "cruel-huntsmans-sm-69",
+   "nome": "Cruel Huntsman's SM-69",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 9.2,
+    "manejo": 2.3,
+    "alcance": 9.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/cruel-huntsmans-sm-69"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/cruel-huntsmans-sm-69/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "darknite-drifter",
+   "nome": "Darknite Drifter",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 4.7,
+    "manejo": 4.7,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,420"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/darknite-drifter"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/darknite-drifter/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "dazzler-dw-9",
+   "nome": "Dazzler DW-9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 6.3,
+    "manejo": 4.6,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Schlamm"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,680"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/dazzler-dw-9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/dazzler-dw-9/"
+    }
+   ],
+   "apelidos": [
+    "Schlamm"
+   ]
+  },
+  {
+   "id": "deadringer-1922",
+   "nome": "Deadringer 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".45 Cal"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/deadringer-1992"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/deadringer-1992/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms",
+    "Deadringer 1992"
+   ]
+  },
+  {
+   "id": "deever-tech-dsg",
+   "nome": "Deever Tech DSG",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.2,
+    "manejo": 6.9,
+    "alcance": 4.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Deever Tech"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Rajada de 3"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,350"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/deever-tech-dsg/"
+    }
+   ],
+   "apelidos": [
+    "Deever Tech"
+   ]
+  },
+  {
+   "id": "deever-tech-glr40",
+   "nome": "Deever Tech GLR40",
+   "classe": "Lançador",
+   "notas": {
+    "dano": 9.2,
+    "precisao": 6.0,
+    "manejo": 5.0,
+    "alcance": 4.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Deever Tech"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "40mm Grenade"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$15,500"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/launchers/deever-tech-glr40/"
+    }
+   ],
+   "apelidos": [
+    "Deever Tech"
+   ]
+  },
+  {
+   "id": "dirty-drifter",
+   "nome": "Dirty Drifter",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 4.3,
+    "manejo": 4.8,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/dirty-drifter"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/dirty-drifter/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "donnies-h-and-l-38",
+   "nome": "Donnie's H&L .38",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.5,
+    "precisao": 5.0,
+    "manejo": 9.0,
+    "alcance": 4.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/donnies-h-l-38"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/donnies-hl-38/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "double-cross-vatra",
+   "nome": "Double Cross Vatra",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.8,
+    "manejo": 6.5,
+    "alcance": 3.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "BZI"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "36"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/double-cross-vatra"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/double-cross-vatra/"
+    }
+   ],
+   "apelidos": [
+    "BZI"
+   ]
+  },
+  {
+   "id": "drug-mule-kz-59",
+   "nome": "Drug Mule KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 4.5,
+    "manejo": 5.9,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/drug-mule-kz-59"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/drug-mule-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "duke-1922",
+   "nome": "Duke 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".45 Cal"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,050"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/duke-1922/"
+    }
+   ],
+   "apelidos": [
+    "Duke"
+   ]
+  },
+  {
+   "id": "duke-556",
+   "nome": "Duke 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.0,
+    "manejo": 5.8,
+    "alcance": 6.2
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,450"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/duke-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke"
+   ]
+  },
+  {
+   "id": "duke-mustang-357",
+   "nome": "Duke Mustang .357",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 5.7,
+    "precisao": 4.5,
+    "manejo": 8.0,
+    "alcance": 5.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".357 Magnum"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,800"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/duke-mustang-357/"
+    }
+   ],
+   "apelidos": [
+    "Duke"
+   ]
+  },
+  {
+   "id": "dumpster-k17-mcd",
+   "nome": "Dumpster K17 MCD",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 3.7,
+    "manejo": 6.8,
+    "alcance": 4.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/dumpster-k17-mcd"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "duval-signature-es9",
+   "nome": "Duval Signature ES9",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.5,
+    "manejo": 8.2,
+    "alcance": 4.7
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/duval-signature-es9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/duval-signature-es9/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "dwnplys-k17",
+   "nome": "DWNPLY's K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.5,
+    "manejo": 8.2,
+    "alcance": 4.1
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/dwnplys-k17"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "ejs-k17",
+   "nome": "EJ's K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.5,
+    "manejo": 8.5,
+    "alcance": 3.8
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ejs-k17"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "eris-fresh-dsg",
+   "nome": "Eris Fresh DSG",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.8,
+    "manejo": 7.3,
+    "alcance": 4.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Deever Tech"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/eris-fresh-dsg"
+    }
+   ],
+   "apelidos": [
+    "Deever Tech"
+   ]
+  },
+  {
+   "id": "fairview-ff-50",
+   "nome": "Fairview FF-50",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 8.5,
+    "precisao": 7.0,
+    "manejo": 3.5,
+    "alcance": 7.5
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "precisao": [
+     7.0,
+     7.8
+    ],
+    "manejo": [
+     3.5,
+     2.5
+    ],
+    "alcance": [
+     7.5,
+     8.5
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".50 BFG"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,975"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ff-50"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fairview-ff-50/"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "fairview-ff-sr",
+   "nome": "Fairview FF-SR",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 7.5,
+    "manejo": 3.8,
+    "alcance": 7.5
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "precisao": [
+     7.5,
+     8.3
+    ],
+    "manejo": [
+     3.8,
+     2.9
+    ],
+    "alcance": [
+     7.5,
+     8.4
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".338 Magnum"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,950"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ff-sr"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fairview-ff-sr/"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "fairview-kalinga-50",
+   "nome": "Fairview Kalinga .50",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 4.0,
+    "manejo": 7.8,
+    "alcance": 5.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".50 Magnum"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,100"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kalinga-50"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/fairview-kalinga-50/"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "fib-sm-69",
+   "nome": "FIB SM-69",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 8.6,
+    "manejo": 2.2,
+    "alcance": 8.8
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/fib-sm-69"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fib-sm-69/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "final-chapter-kvga-12",
+   "nome": "Final Chapter KVGA-12",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.2,
+    "precisao": 5.5,
+    "manejo": 4.5,
+    "alcance": 2.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/final-chapter-kvga-12"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/final-chapter-kvga-12/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "final-chapter-shortstraw",
+   "nome": "Final Chapter Shortstraw",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 3.6,
+    "manejo": 6.0,
+    "alcance": 2.4
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Mason & Keen"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/final-chapter-shortstraw"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/final-chapter-shortstraw/"
+    }
+   ],
+   "apelidos": [
+    "Mason & Keen"
+   ]
+  },
+  {
+   "id": "fincredible-laird-350",
+   "nome": "Fincredible Laird 350",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 9.2,
+    "manejo": 3.1,
+    "alcance": 9.4
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "6.5mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,000"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/fincredible-laird-350"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fincredible-laird-350/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "firebreak-sm-69",
+   "nome": "Firebreak SM-69",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 9.2,
+    "manejo": 1.7,
+    "alcance": 9.8
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,890"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/firebreak-sm-69"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/firebreak-sm-69/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "fortune-and-son-gorse-425",
+   "nome": "Fortune & Son Gorse 425",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 3.8,
+    "manejo": 6.2,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$850"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/gorse-425"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/fortune-son-gorse-425/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "fortune-and-son-laird-350",
+   "nome": "Fortune & Son Laird 350",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 8.0,
+    "manejo": 4.5,
+    "alcance": 7.5
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "precisao": [
+     8.0,
+     8.8
+    ],
+    "manejo": [
+     4.5,
+     3.6
+    ],
+    "alcance": [
+     7.5,
+     8.4
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "6.5mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$950"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/bolt-action-sniper"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fortune-son-laird-350/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "fortune-and-son-moreland-850",
+   "nome": "Fortune & Son Moreland 850",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 4.2,
+    "manejo": 5.6,
+    "alcance": 2.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$700"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/fortune-son-moreland-850/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "franciscos-lmg-6",
+   "nome": "Francisco's LMG 6",
+   "classe": "Metralhadora",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 3.9,
+    "manejo": 2.0,
+    "alcance": 6.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Goodwin"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "100"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/franciscos-lmg-6"
+    }
+   ],
+   "apelidos": [
+    "Goodwin"
+   ]
+  },
+  {
+   "id": "furry-dw-9",
+   "nome": "Furry DW-9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.2,
+    "manejo": 7.1,
+    "alcance": 4.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Schlamm"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
+    }
+   ],
+   "apelidos": [
+    "Schlamm"
+   ]
+  },
+  {
+   "id": "gils-kalinga-50",
+   "nome": "Gil's Kalinga .50",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 4.3,
+    "manejo": 7.9,
+    "alcance": 5.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".50 Magnum"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/gils-kalinga-50"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/gils-kalinga-50/"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "girardi-az1200",
+   "nome": "Girardi AZ1200",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 4.5,
+    "manejo": 5.8,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,300"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/az1200"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/girardi-az1200/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "girardi-es18",
+   "nome": "Girardi ES18",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.4,
+    "manejo": 8.2,
+    "alcance": 4.8
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "precisao": [
+     4.4,
+     4.6
+    ],
+    "manejo": [
+     8.2,
+     7.7
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Rajada de 3"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,550"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/es18"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/girardi-es18/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "girardi-es9",
+   "nome": "Girardi ES9",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.2,
+    "manejo": 8.4,
+    "alcance": 4.4
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$700"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/girardi-es9/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "girardi-super400",
+   "nome": "Girardi Super400",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 4.2,
+    "manejo": 5.3,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,825"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/super400"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/girardi-super400/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "girardi-verro",
+   "nome": "Girardi Verro",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 3.9,
+    "manejo": 6.5,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,700"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/verro"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/girardi-verro/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "goodwin-comshot-12",
+   "nome": "Goodwin Comshot 12",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.7,
+    "precisao": 4.2,
+    "manejo": 4.0,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Goodwin"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,825"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/comshot-12"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/goodwin-comshot-12/"
+    }
+   ],
+   "apelidos": [
+    "Goodwin"
+   ]
+  },
+  {
+   "id": "goodwin-lmg-6",
+   "nome": "Goodwin LMG 6",
+   "classe": "Metralhadora",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 2.8,
+    "manejo": 2.8,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Goodwin"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "100"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$15,250"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/lmg-6"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/machine-guns/goodwin-lmg-6/"
+    }
+   ],
+   "apelidos": [
+    "Goodwin"
+   ]
+  },
+  {
+   "id": "grx-556",
+   "nome": "GRX 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.3,
+    "manejo": 5.9,
+    "alcance": 5.8
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/grx-556"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/grx-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "guardia-brothers-fra",
+   "nome": "Guardia Brothers FRA",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.8,
+    "precisao": 4.6,
+    "manejo": 6.0,
+    "alcance": 6.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "ADB"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/guardia-brothers-fra"
+    }
+   ],
+   "apelidos": [
+    "ADB"
+   ]
+  },
+  {
+   "id": "guardia-brothers-vf5",
+   "nome": "Guardia Brothers VF5",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 6.7,
+    "manejo": 4.5,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/guardia-brothers-vf5"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/guardia-brothers-vf5/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "gun-nut-sms-01",
+   "nome": "Gun Nut SMS-01",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 9.4,
+    "manejo": 1.9,
+    "alcance": 9.2
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "10"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/gun-nut-sms-01"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "gutterball-moreland-850",
+   "nome": "Gutterball Moreland 850",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 5.7,
+    "manejo": 3.6,
+    "alcance": 2.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/gutterball-moreland-850"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/gutterball-moreland-850/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "hauners-h-at",
+   "nome": "Hauners H-AT",
+   "classe": "Lançador",
+   "notas": {
+    "dano": 9.6,
+    "precisao": 4.5,
+    "manejo": 3.0,
+    "alcance": 8.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hauners"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Tiro único"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "1"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "66mm Rocket"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$16,000"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/rpg-rocket-launcher"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/launchers/hauners-h-at/"
+    }
+   ],
+   "apelidos": [
+    "Hauners"
+   ]
+  },
+  {
+   "id": "hawk-and-little-38",
+   "nome": "Hawk & Little .38",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.5,
+    "precisao": 5.0,
+    "manejo": 8.6,
+    "alcance": 4.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,075"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/38"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/hawk-little-38/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "hawk-and-little-mediator",
+   "nome": "Hawk & Little Mediator",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 4.8,
+    "precisao": 7.8,
+    "manejo": 5.6,
+    "alcance": 7.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$900"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mediator"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/tactical-rifles/hawk-little-mediator/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "hawk-and-little-morgan",
+   "nome": "Hawk & Little Morgan",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 5.7,
+    "precisao": 5.4,
+    "manejo": 7.8,
+    "alcance": 6.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".44 Magnum"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/hawk-little-morgan/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "hellspawn-comshot-12",
+   "nome": "Hellspawn Comshot 12",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.7,
+    "precisao": 4.2,
+    "manejo": 4.0,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Goodwin"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/hellspawn-comshot-12/"
+    }
+   ],
+   "apelidos": [
+    "Goodwin"
+   ]
+  },
+  {
+   "id": "hillinger-boomer",
+   "nome": "Hillinger Boomer",
+   "classe": "Lançador",
+   "notas": {
+    "dano": 9.2,
+    "precisao": 5.0,
+    "manejo": 6.0,
+    "alcance": 4.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Tiro único"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "1"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "40mm Grenade"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$12,000"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/boomer"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/launchers/hillinger-boomer/"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "hillinger-heathen",
+   "nome": "Hillinger Heathen",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.2,
+    "manejo": 5.8,
+    "alcance": 6.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Rajada de 3"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,450"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/heathen"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/hillinger-heathen/"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "hillinger-m306",
+   "nome": "Hillinger M306",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 6.2,
+    "precisao": 7.5,
+    "manejo": 4.8,
+    "alcance": 7.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,375"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/tactical-rifles/hillinger-m306/"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "hillinger-m306-tmr",
+   "nome": "Hillinger M306 TMR",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 6.2,
+    "precisao": 7.8,
+    "manejo": 5.5,
+    "alcance": 7.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,550"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/m306-tmr"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/tactical-rifles/hillinger-m306-tmr/"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "honky-tonk-mustang-357",
+   "nome": "Honky Tonk Mustang .357",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 5.7,
+    "precisao": 5.0,
+    "manejo": 7.2,
+    "alcance": 5.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".357 Magnum"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,780"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/honky-tonk-mustang-357"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/honky-tonk-mustang-357/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "hostile-super400",
+   "nome": "Hostile Super400",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 4.3,
+    "manejo": 5.3,
+    "alcance": 3.3
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/hostile-super400"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/hostile-super400/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "hunters-laird-350",
+   "nome": "Hunter's Laird 350",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 9.6,
+    "manejo": 3.1,
+    "alcance": 8.9
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/hunters-laird-350"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "iaa-sms-01",
+   "nome": "IAA SMS-01",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 8.8,
+    "manejo": 2.8,
+    "alcance": 8.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/iaa-sms-01"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/iaa-sms-01/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "internal-affairs-ff-sr",
+   "nome": "Internal Affairs FF-SR",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 9.3,
+    "manejo": 2.0,
+    "alcance": 8.7
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".338 Magnum"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/internal-affairs-ff-sr/"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "iron-and-oak-wcr-1",
+   "nome": "Iron & Oak WCR-1",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.2,
+    "precisao": 4.1,
+    "manejo": 8.8,
+    "alcance": 4.7
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,260"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/iron-oak-wcr-1"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/iron-oak-wcr-1/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "island-poacher-ff-50",
+   "nome": "Island Poacher FF-50",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 8.5,
+    "precisao": 9.0,
+    "manejo": 1.4,
+    "alcance": 8.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fairview"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/island-poacher-ff-50"
+    }
+   ],
+   "apelidos": [
+    "Fairview"
+   ]
+  },
+  {
+   "id": "jack-sheepe-h-and-l-38",
+   "nome": "Jack Sheepe H&L .38",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.5,
+    "precisao": 5.2,
+    "manejo": 8.0,
+    "alcance": 4.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,260"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/jack-sheepe-h-l-38"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/jack-sheepe-hl-38/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "killtelligence-sm-69",
+   "nome": "Killtelligence SM-69",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 9.2,
+    "manejo": 1.8,
+    "alcance": 9.3
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/killtelligence-sm-69"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/killtelligence-sm-69/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "kingfishers-akulus",
+   "nome": "Kingfishers Akulus",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 5.3,
+    "manejo": 7.2,
+    "alcance": 6.4
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kingfishers-akulus"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "kingfishers-laird-350",
+   "nome": "Kingfishers Laird 350",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 8.6,
+    "manejo": 3.9,
+    "alcance": 8.4
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "6.5mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kingfishers-laird-350"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/kingfishers-laird-350/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "kingfishers-w-22",
+   "nome": "Kingfishers W-22",
+   "classe": "Rifle de caça pequena",
+   "notas": {
+    "dano": 1.5,
+    "precisao": 8.4,
+    "manejo": 5.4,
+    "alcance": 6.7
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".22LR"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kingfishers-w-22"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/small-game-rifles/kingfishers-w-22/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "kingpin-heathen",
+   "nome": "Kingpin Heathen",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.9,
+    "manejo": 5.1,
+    "alcance": 6.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Rajada de 3"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kingpin-heathen"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/kingpin-heathen/"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "klose-k17",
+   "nome": "Klose K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.2,
+    "manejo": 8.5,
+    "alcance": 3.8
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$975"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/klose-k17/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "klose-k17-mcd",
+   "nome": "Klose K17 MCD",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 3.2,
+    "manejo": 8.0,
+    "alcance": 4.2
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "manejo": [
+     8.0,
+     7.7
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "24"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,700"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/k17-mcd"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/klose-k17-mcd/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "kolt-and-associates-556",
+   "nome": "Kolt & Associates 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 7.5,
+    "manejo": 5.2,
+    "alcance": 6.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kolt-associates-556"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/kolt-associates-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "kolt-and-associates-vatra",
+   "nome": "Kolt & Associates Vatra",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.8,
+    "manejo": 5.3,
+    "alcance": 3.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "BZI"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "50"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kolt-associates-vatra"
+    }
+   ],
+   "apelidos": [
+    "BZI"
+   ]
+  },
+  {
+   "id": "kozlov-hind",
+   "nome": "Kozlov Hind",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 3.5,
+    "manejo": 7.1,
+    "alcance": 4.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,700"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/kozlov-hind/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "kozlov-kvga-12",
+   "nome": "Kozlov KVGA-12",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.2,
+    "precisao": 4.5,
+    "manejo": 5.1,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,650"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kvga-12"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/kozlov-kvga-12/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "kozlov-kz-59",
+   "nome": "Kozlov KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 5.2,
+    "manejo": 5.2,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,250"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/assault-rifle"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/kozlov-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "la-polilla-negra-kz-59",
+   "nome": "La Polilla Negra KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 5.2,
+    "manejo": 5.2,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/la-polilla-negra-kz-59"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "la-polilla-negra-vf-g1",
+   "nome": "La Polilla Negra VF-G1",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.2,
+    "manejo": 6.2,
+    "alcance": 5.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/la-polilla-negra-vf-g1"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "little-cuba-hind",
+   "nome": "Little Cuba Hind",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 2.5,
+    "manejo": 7.8,
+    "alcance": 4.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,570"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/little-cuba-hind"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/little-cuba-hind/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "little-friend-w-10",
+   "nome": "Little Friend W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.4,
+    "manejo": 6.6,
+    "alcance": 3.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/little-friend-w-10"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/little-friend-w-10/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "low-point-nipper-38",
+   "nome": "Low Point Nipper .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.8,
+    "precisao": 3.0,
+    "manejo": 9.0,
+    "alcance": 3.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/low-point-nipper-38"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "lyles-h-and-l-38",
+   "nome": "Lyle's H&L .38",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.5,
+    "precisao": 5.0,
+    "manejo": 9.0,
+    "alcance": 4.1
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/lyles-hl-38/"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "mahi-nipper-38",
+   "nome": "Mahi Nipper .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.8,
+    "precisao": 3.0,
+    "manejo": 9.0,
+    "alcance": 3.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,160"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mahi-nipper-38"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "marabunta-grande-hobo",
+   "nome": "Marabunta Grande Hobo",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 3.6,
+    "manejo": 6.4,
+    "alcance": 2.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/marabunta-grande-hobo"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "marabunta-grande-kz-59",
+   "nome": "Marabunta Grande KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 4.5,
+    "manejo": 6.0,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/marabunta-grande-kz-59"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/marabunta-grande-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "marabunta-grande-type-9",
+   "nome": "Marabunta Grande Type 9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.5,
+    "manejo": 6.7,
+    "alcance": 3.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Zhang Wu"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/marabunta-grande-type-9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/marabunta-grande-type-9/"
+    }
+   ],
+   "apelidos": [
+    "Zhang Wu"
+   ]
+  },
+  {
+   "id": "marthas-1922",
+   "nome": "Martha's 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".45 Cal"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/marthas-1992"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/marthas-1992/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms",
+    "Martha's 1992"
+   ]
+  },
+  {
+   "id": "mason-and-keen-longshot",
+   "nome": "Mason & Keen Longshot",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 4.1,
+    "manejo": 5.0,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Mason & Keen"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,425"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/longshot"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/mason-keen-longshot/"
+    }
+   ],
+   "apelidos": [
+    "Mason & Keen"
+   ]
+  },
+  {
+   "id": "mason-and-keen-shortstraw",
+   "nome": "Mason & Keen Shortstraw",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 3.6,
+    "manejo": 6.4,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Mason & Keen"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,625"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/shortstraw"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/mason-keen-shortstraw/"
+    }
+   ],
+   "apelidos": [
+    "Mason & Keen"
+   ]
+  },
+  {
+   "id": "mercenary-lmg-6",
+   "nome": "Mercenary LMG 6",
+   "classe": "Metralhadora",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 3.6,
+    "manejo": 2.3,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Goodwin"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "100"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mercenary-lmg-6"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/machine-guns/mercenary-lmg-6/"
+    }
+   ],
+   "apelidos": [
+    "Goodwin"
+   ]
+  },
+  {
+   "id": "midlife-crisis-vf5",
+   "nome": "Midlife Crisis VF5",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.3,
+    "manejo": 6.0,
+    "alcance": 4.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/midlife-crisis-vf5"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "mister-mangrove-laird-350",
+   "nome": "Mister Mangrove Laird 350",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 9.2,
+    "manejo": 3.8,
+    "alcance": 8.7
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mister-mangrove-laird-350"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "money-bag-1922",
+   "nome": "Money Bag 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".45 Cal"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/money-bag-1992"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/money-bag-1992/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms",
+    "Money Bag 1992"
+   ]
+  },
+  {
+   "id": "moneymaker-w-10",
+   "nome": "Moneymaker W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.2,
+    "manejo": 6.5,
+    "alcance": 3.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,557"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/moneymaker-w-10"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/moneymaker-w-10/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "montys-1922",
+   "nome": "Monty's 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/montys-1992"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "mossy-mediator",
+   "nome": "Mossy Mediator",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 4.8,
+    "precisao": 8.1,
+    "manejo": 5.1,
+    "alcance": 7.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,890"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mossy-mediator"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/tactical-rifles/mossy-mediator/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "neon-sunset-type-9",
+   "nome": "Neon Sunset Type 9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.3,
+    "manejo": 6.6,
+    "alcance": 3.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Zhang Wu"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,310"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/neon-sunset-type-9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/neon-sunset-type-9/"
+    }
+   ],
+   "apelidos": [
+    "Zhang Wu"
+   ]
+  },
+  {
+   "id": "nightmare-kz-59",
+   "nome": "Nightmare KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 6.3,
+    "manejo": 4.8,
+    "alcance": 5.9
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,630"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/nightmare-kz-59"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/nightmare-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "nite-raptor-k17",
+   "nome": "Nite Raptor K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.9,
+    "manejo": 8.0,
+    "alcance": 4.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,050"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/nite-raptor-k17"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/nite-raptor-k17/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "nitepower-az1200",
+   "nome": "Nitepower AZ1200",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 5.1,
+    "manejo": 5.8,
+    "alcance": 2.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$4,830"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/nitepower-az1200"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/nitepower-az1200/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "petes-kz-59",
+   "nome": "Pete's KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 5.5,
+    "manejo": 5.7,
+    "alcance": 6.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/petes-kz-59"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/petes-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "pocketblast-dsg",
+   "nome": "Pocketblast DSG",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.2,
+    "manejo": 5.9,
+    "alcance": 4.4
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Deever Tech"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/pocketblast-dsg"
+    }
+   ],
+   "apelidos": [
+    "Deever Tech"
+   ]
+  },
+  {
+   "id": "ptt-youngin-k17",
+   "nome": "PTT Youngin$ K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.5,
+    "manejo": 7.9,
+    "alcance": 4.1
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ptt-youngin-k17"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/ptt-youngin-k17/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "quarter-mile-es9",
+   "nome": "Quarter Mile ES9",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.6,
+    "manejo": 8.3,
+    "alcance": 4.2
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "15"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/quarter-mile-es9"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "rauls-1922",
+   "nome": "Raul's 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 5.3,
+    "manejo": 7.6,
+    "alcance": 4.9
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/rauls-1992"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "rauls-cqb-556",
+   "nome": "Raul's CQB 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 5.7,
+    "manejo": 6.9,
+    "alcance": 5.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/rauls-cqb-556"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "rauls-heist-556",
+   "nome": "Raul's Heist 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.5,
+    "manejo": 6.5,
+    "alcance": 6.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/rauls-heist-556"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "redneck-w-22",
+   "nome": "Redneck W-22",
+   "classe": "Rifle de caça pequena",
+   "notas": {
+    "dano": 1.5,
+    "precisao": 8.3,
+    "manejo": 5.6,
+    "alcance": 7.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".22LR"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/redneck-w-22"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/small-game-rifles/redneck-w-22/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "ride-free-h-and-l-38",
+   "nome": "Ride Free H&L .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.5,
+    "precisao": 5.3,
+    "manejo": 8.2,
+    "alcance": 4.9
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hawk & Little"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ride-free-h-l-38"
+    }
+   ],
+   "apelidos": [
+    "Hawk & Little"
+   ]
+  },
+  {
+   "id": "rogue-alpha-drx",
+   "nome": "Rogue Alpha DRX",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.4,
+    "manejo": 8.0,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Schlamm"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$4,410"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/rogue-alpha-drx"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/rogue-alpha-drx/"
+    }
+   ],
+   "apelidos": [
+    "Schlamm"
+   ]
+  },
+  {
+   "id": "roxys-w-10",
+   "nome": "Roxy's W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.2,
+    "manejo": 7.5,
+    "alcance": 3.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/roxys-w-10"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "russos-1922",
+   "nome": "Russo's 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 4.8,
+    "manejo": 8.0,
+    "alcance": 4.6
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/russos-1992"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "san4san-gorse-425",
+   "nome": "San4San Gorse 425",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 3.6,
+    "manejo": 6.7,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/san4san-gorse-425"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/san4san-gorse-425/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "san4san-k17",
+   "nome": "San4San K17",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.6,
+    "manejo": 7.8,
+    "alcance": 3.8
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/san4san-k17"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/san4san-k17/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "san4san-kz-59",
+   "nome": "San4San KZ-59",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.4,
+    "precisao": 5.3,
+    "manejo": 5.5,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Kozlov"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×39mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/san4san-kz-59"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/san4san-kz-59/"
+    }
+   ],
+   "apelidos": [
+    "Kozlov"
+   ]
+  },
+  {
+   "id": "sand-storm-es9",
+   "nome": "Sand Storm ES9",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.2,
+    "manejo": 8.4,
+    "alcance": 4.4
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,470"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sand-storm-es9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/sand-storm-es9/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "schlamm-drx",
+   "nome": "Schlamm DRX",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.2,
+    "manejo": 8.2,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Schlamm"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,100"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/drx"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/schlamm-drx/"
+    }
+   ],
+   "apelidos": [
+    "Schlamm"
+   ]
+  },
+  {
+   "id": "schlamm-dw-9",
+   "nome": "Schlamm DW-9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.5,
+    "manejo": 6.8,
+    "alcance": 4.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Schlamm"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,750"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/schlamm-dw-9/"
+    }
+   ],
+   "apelidos": [
+    "Schlamm"
+   ]
+  },
+  {
+   "id": "scorpio-akulus",
+   "nome": "Scorpio Akulus",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 4.2,
+    "manejo": 7.6,
+    "alcance": 6.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".44 Magnum"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,000"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/akulus"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/scorpio-akulus/"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "scorpio-nipper-38",
+   "nome": "Scorpio Nipper .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.8,
+    "precisao": 3.0,
+    "manejo": 9.0,
+    "alcance": 3.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".380 Cal"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$550"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/scorpio-nipper-38/"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "scrapper-vf5c",
+   "nome": "Scrapper VF5C",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.5,
+    "manejo": 8.2,
+    "alcance": 3.7
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/scrapper-vf5c"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/scrapper-vf5c/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "shack-attack-w-14",
+   "nome": "Shack Attack W-14",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 5.8,
+    "precisao": 7.2,
+    "manejo": 5.5,
+    "alcance": 6.8
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/shack-attack-w-14"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "shrewsbury-drifter",
+   "nome": "Shrewsbury Drifter",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 4.1,
+    "manejo": 5.0,
+    "alcance": 2.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,150"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/shrewsbury-drifter/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "shrewsbury-hobo",
+   "nome": "Shrewsbury Hobo",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 3.6,
+    "manejo": 6.4,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,325"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/hobo"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/shrewsbury-hobo/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "shrewsbury-sm-69",
+   "nome": "Shrewsbury SM-69",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 7.6,
+    "manejo": 4.0,
+    "alcance": 7.5
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "precisao": [
+     7.6,
+     8.4
+    ],
+    "manejo": [
+     4.0,
+     3.1
+    ],
+    "alcance": [
+     7.5,
+     8.4
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,850"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sm-69"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/shrewsbury-sm-69/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "shrewsbury-sms-01",
+   "nome": "Shrewsbury SMS-01",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.8,
+    "precisao": 8.6,
+    "manejo": 3.3,
+    "alcance": 8.4
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Shrewsbury"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "7.62×51mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,150"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sms-01"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/shrewsbury-sms-01/"
+    }
+   ],
+   "apelidos": [
+    "Shrewsbury"
+   ]
+  },
+  {
+   "id": "smuggler-gorse-425",
+   "nome": "Smuggler Gorse 425",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 3.8,
+    "manejo": 6.2,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/smuggler-gorse-425"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/smuggler-gorse-425/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "spangled-vatra",
+   "nome": "Spangled Vatra",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.0,
+    "manejo": 6.3,
+    "alcance": 4.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "BZI"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,520"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/spangled-vatra"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/spangled-vatra/"
+    }
+   ],
+   "apelidos": [
+    "BZI"
+   ]
+  },
+  {
+   "id": "star-spangled-556",
+   "nome": "Star Spangled 556",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.6,
+    "manejo": 5.3,
+    "alcance": 6.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,050"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/star-spangled-556"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/star-spangled-556/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms"
+   ]
+  },
+  {
+   "id": "stoner-k17-mcd",
+   "nome": "Stoner K17 MCD",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 3.2,
+    "manejo": 7.3,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Klose"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/stoner-k17-mcd"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/stoner-k17-mcd/"
+    }
+   ],
+   "apelidos": [
+    "Klose"
+   ]
+  },
+  {
+   "id": "swamp-bait-akulus",
+   "nome": "Swamp Bait Akulus",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 7.0,
+    "precisao": 4.2,
+    "manejo": 7.2,
+    "alcance": 6.4
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".44 Magnum"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/swamp-bait-akulus"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/swamp-bait-akulus/"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "the-guardian-es18",
+   "nome": "The Guardian ES18",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.6,
+    "manejo": 7.7,
+    "alcance": 4.8
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/the-guardian-es18"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "the-patriarch-drx",
+   "nome": "The Patriarch DRX",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 4.0,
+    "precisao": 4.9,
+    "manejo": 7.2,
+    "alcance": 4.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Schlamm"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "21"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/the-patriarch-drx"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/the-patriarch-drx/"
+    }
+   ],
+   "apelidos": [
+    "Schlamm"
+   ]
+  },
+  {
+   "id": "the-silver-1922",
+   "nome": "The Silver 1922",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 5.5,
+    "precisao": 5.1,
+    "manejo": 8.1,
+    "alcance": 4.6
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Duke Arms"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".45 Cal"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,210"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/the-silver-1922"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/the-silver-1992/"
+    }
+   ],
+   "apelidos": [
+    "Duke Arms",
+    "The Silver 1992"
+   ]
+  },
+  {
+   "id": "throttler-verro",
+   "nome": "Throttler Verro",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.4,
+    "precisao": 4.2,
+    "manejo": 6.6,
+    "alcance": 2.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Girardi"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/throttler-verro"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/throttler-verro/"
+    }
+   ],
+   "apelidos": [
+    "Girardi"
+   ]
+  },
+  {
+   "id": "turnt-nipper-38",
+   "nome": "Turnt Nipper .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.8,
+    "precisao": 3.2,
+    "manejo": 8.8,
+    "alcance": 3.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".380 Cal"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/turnt-nipper-38"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/pistols/turnt-nipper-38/"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  },
+  {
+   "id": "twins-laird-350",
+   "nome": "Twin's Laird 350",
+   "classe": "Rifle de precisão",
+   "notas": {
+    "dano": 6.5,
+    "precisao": 9.1,
+    "manejo": 3.7,
+    "alcance": 8.0
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Ferrolho"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "6.5mm"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/twins-laird-350"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/twins-laird-350/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "tyrones-w-10",
+   "nome": "Tyrone's W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 4.7,
+    "manejo": 5.4,
+    "alcance": 3.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "50"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/tyrones-w-10"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "unpacked-comshot-12",
+   "nome": "Unpacked Comshot 12",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.7,
+    "precisao": 4.5,
+    "manejo": 3.7,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Goodwin"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/unpacked-comshot-12"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/unpacked-comshot-12/"
+    }
+   ],
+   "apelidos": [
+    "Goodwin"
+   ]
+  },
+  {
+   "id": "vice-city-heathen",
+   "nome": "Vice City Heathen",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 7.4,
+    "manejo": 5.1,
+    "alcance": 6.2
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Hillinger"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$5,150"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vice-city-heathen"
+    }
+   ],
+   "apelidos": [
+    "Hillinger"
+   ]
+  },
+  {
+   "id": "vom-feuer-vf-g1",
+   "nome": "Vom Feuer VF-G1",
+   "classe": "Fuzil de assalto",
+   "notas": {
+    "dano": 5.0,
+    "precisao": 6.2,
+    "manejo": 5.8,
+    "alcance": 6.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$3,700"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vf-g1"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/vom-feuer-vf-g1/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "vom-feuer-vf5",
+   "nome": "Vom Feuer VF5",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.0,
+    "manejo": 6.7,
+    "alcance": 4.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,325"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/vom-feuer-vf5/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "vom-feuer-vf5c",
+   "nome": "Vom Feuer VF5C",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 5.0,
+    "manejo": 6.9,
+    "alcance": 4.0
+   },
+   "conferencia": "divergem",
+   "divergencias": {
+    "precisao": [
+     5.0,
+     4.0
+    ],
+    "manejo": [
+     6.9,
+     7.9
+    ]
+   },
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Vom Feuer"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,600"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vf5c"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/vom-feuer-vf5c/"
+    }
+   ],
+   "apelidos": [
+    "Vom Feuer"
+   ]
+  },
+  {
+   "id": "watcher-pro-moreland-850",
+   "nome": "Watcher Pro Moreland 850",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 7.5,
+    "precisao": 4.4,
+    "manejo": 5.0,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Fortune & Son"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Pump"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,470"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/watcher-pro-moreland-850"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/watcher-pro-moreland-850/"
+    }
+   ],
+   "apelidos": [
+    "Fortune & Son"
+   ]
+  },
+  {
+   "id": "woodhatch-longshot",
+   "nome": "Woodhatch Longshot",
+   "classe": "Escopeta",
+   "notas": {
+    "dano": 8.0,
+    "precisao": 4.4,
+    "manejo": 5.0,
+    "alcance": 2.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Mason & Keen"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Basculante"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "12-Gauge"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$2,990"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/woodhatch-longshot"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/shotguns/woodhatch-longshot/"
+    }
+   ],
+   "apelidos": [
+    "Mason & Keen"
+   ]
+  },
+  {
+   "id": "wortham-w-10",
+   "nome": "Wortham W-10",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.2,
+    "manejo": 7.5,
+    "alcance": 3.5
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$825"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/wortham-w-10/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "wortham-w-14",
+   "nome": "Wortham W-14",
+   "classe": "Fuzil tático",
+   "notas": {
+    "dano": 5.8,
+    "precisao": 7.5,
+    "manejo": 5.2,
+    "alcance": 7.2
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "5.56×45mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,400"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/w-14"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/tactical-rifles/wortham-w-14/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "wortham-wcr1",
+   "nome": "Wortham WCR1",
+   "classe": "Revólver",
+   "notas": {
+    "dano": 2.2,
+    "precisao": 3.8,
+    "manejo": 9.0,
+    "alcance": 4.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Wortham"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Semiautomático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": ".38 Special"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$600"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/wcr1"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/wortham-wcr1/"
+    }
+   ],
+   "apelidos": [
+    "Wortham"
+   ]
+  },
+  {
+   "id": "zhang-wu-type-9",
+   "nome": "Zhang Wu Type 9",
+   "classe": "Submetralhadora",
+   "notas": {
+    "dano": 4.2,
+    "precisao": 3.8,
+    "manejo": 7.8,
+    "alcance": 3.5
+   },
+   "conferencia": "duas_fontes",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Zhang Wu"
+    },
+    {
+     "rotulo": "Modo de tiro",
+     "valor": "Automático"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Calibre",
+     "valor": "9mm"
+    },
+    {
+     "rotulo": "Preço",
+     "valor": "$1,100"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/type-9"
+    },
+    {
+     "nome": "Dexerto",
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/zhang-wu-type-9/"
+    }
+   ],
+   "apelidos": [
+    "Zhang Wu"
+   ]
+  },
+  {
+   "id": "zodiac-nipper-38",
+   "nome": "Zodiac Nipper .38",
+   "classe": "Pistola",
+   "notas": {
+    "dano": 2.8,
+    "precisao": 3.5,
+    "manejo": 8.8,
+    "alcance": 3.0
+   },
+   "conferencia": "uma_fonte",
+   "detalhes": [
+    {
+     "rotulo": "Fabricante",
+     "valor": "Scorpio"
+    },
+    {
+     "rotulo": "Munição no pente",
+     "valor": "8"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/zodiac-nipper-38"
+    }
+   ],
+   "apelidos": [
+    "Scorpio"
+   ]
+  }
+ ]
+}

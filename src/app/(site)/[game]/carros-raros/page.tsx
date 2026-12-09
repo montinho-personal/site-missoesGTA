@@ -144,6 +144,7 @@ export default async function CarrosRaros({ params }: Props) {
         <ul className="flex flex-col gap-2 list-disc pl-5">
           {guiaRegistro && <li><Link className="link" href={guiaRegistro.url}>{guiaRegistro.titulo}</Link>: <span className="text-fg-muted">quem registra em cada capítulo e por que a garagem sozinha não basta.</span></li>}
           {guiaDourados && <li><Link className="link" href={guiaDourados.url}>{guiaDourados.titulo}</Link>: <span className="text-fg-muted">a lista dos dourados, com o que as fontes concordam e onde divergem.</span></li>}
+          <li><Link className="link" href={`/${g.slug}/comparar-veiculos/`}>Comparador de veículos</Link>: <span className="text-fg-muted">ponha até três lado a lado e veja velocidade, aceleração, curva, terra e resistência.</span></li>
           <li><Link className="link" href={`/${g.slug}/veiculos/`}>Todas as fichas de veículos do arquivo</Link>: <span className="text-fg-muted">inclui o que ainda não entrou no radar.</span></li>
           <li><Link className="link" href={`/${g.slug}/codigos-de-cofres/`}>Códigos de cofres e garagens trancadas</Link>: <span className="text-fg-muted">algumas garagens com carro raro pedem código.</span></li>
           <li><Link className="link" href={`/${g.slug}/dinheiro-escondido/`}>Dinheiro escondido por região</Link>: <span className="text-fg-muted">já que vai rodar o mapa atrás da nave, veja o que tem de grana no caminho.</span></li>

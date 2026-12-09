@@ -100,6 +100,24 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Vai vender a nave?", texto: "Veja quanto sobra no bolso depois dos gastos, antes de entregar o carro.", botao: "Abrir a calculadora de venda" },
   },
   {
+    id: "comparar-veiculos", nome: "Comparador de veículos", finalidade: "veiculos",
+    descricao: "Digite o nome de até três carros ou motos e veja lado a lado as cinco notas do jogo: velocidade, aceleração, asfalto, fora de estrada e resistência, com a conferência de duas fontes.",
+    rota: "/comparar-veiculos/", icone: "car", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["comparar carros gta 6", "comparador de veículos gta 6", "carro mais rápido gta 6", "melhor carro gta 6", "gta 6 vehicle comparison", "gta 6 car stats"],
+    entidades: { tags: [], categorias: [] }, // as notas não vêm das fichas: o convite fica nas páginas de carros, não por tag
+    noSite: true, noApp: "pendente", acesso: "gratis", // o comparador do app compara por objetivo, mas ainda sem as notas de desempenho (docs/26)
+    convite: { titulo: "Qual é melhor?", texto: "Ponha até três veículos lado a lado e veja velocidade, aceleração e resistência.", botao: "Abrir o comparador de veículos" },
+  },
+  {
+    id: "comparar-armas", nome: "Comparador de armas", finalidade: "armas",
+    descricao: "Digite o nome de até três armas e veja lado a lado dano, precisão, manejo e alcance, com a conferência de duas fontes.",
+    rota: "/comparar-armas/", icone: "target", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["comparar armas gta 6", "comparador de armas gta 6", "melhor arma gta 6", "arma mais forte gta 6", "gta 6 weapon stats", "gta 6 best weapons"],
+    entidades: { tags: [], categorias: [] },
+    noSite: true, noApp: "pendente", acesso: "gratis",
+    convite: { titulo: "Qual arma levar?", texto: "Ponha até três armas lado a lado e veja dano, precisão, manejo e alcance.", botao: "Abrir o comparador de armas" },
+  },
+  {
     id: "mapa", nome: "Segredos por região", finalidade: "segredos",
     descricao: "Escolha a região onde você está e veja tudo o que já foi achado ali.",
     rota: "/mapa/", icone: "compass", status: "disponivel", tipo: "pagina",

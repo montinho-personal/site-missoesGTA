@@ -188,7 +188,10 @@ export function indiceDeCofres(locais: LocalDeCofre[]) {
 export function buscarCofres(ms: MiniSearch<Doc>, q: string): string[] | null {
   const { originais, todos } = expandirBusca(q);
   if (originais.length === 0) return null;
-  const res = ms.search(todos, { boostTerm: (t) => (originais.some((o) => t.startsWith(o) || o.startsWith(t)) ? 2 : 0.5) });
+  // Palavra que não aparece em ficha nenhuma (ex.: "tenente") só fala pelos sinônimos: eles valem como a palavra digitada.
+  const fortes = new Set<string>();
+  for (const o of originais) if (ms.search(o, { prefix: false, fuzzy: false }).length === 0) for (const s of SIN.get(o) ?? []) fortes.add(s);
+  const res = ms.search(todos, { boostTerm: (t) => (originais.some((o) => t.startsWith(o) || o.startsWith(t)) || fortes.has(t) ? 2 : 0.5) });
   if (res.length === 0) return [];
   // Corta a cauda fraca: quem casou só um sinônimo solto não aparece ao lado de quem casou a descrição inteira.
   const topo = res[0].score;

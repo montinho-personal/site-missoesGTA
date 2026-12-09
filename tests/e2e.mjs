@@ -453,7 +453,7 @@ if (PW) {
   const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));
   ok("acessibilidade da calculadora (axe, WCAG 2 A e AA)", ax.length === 0, ax.join(", "));
   // Ficha com valor: "quanto isso me aproxima da meta?" usa o mesmo estado
-  const fichaUrl = await page.evaluate(() => document.querySelector("#painel-rende [data-atividade] a")?.getAttribute("href"));
+  const fichaUrl = await page.evaluate(() => [...document.querySelectorAll("#painel-rende [data-atividade] a")].map((a) => a.getAttribute("href")).find((h) => h && !h.includes("/veiculos/"))); // ficha de veículo leva o convite do radar, não a calculadora (um convite por ficha)
   await page.goto(BASE + fichaUrl, { waitUntil: "networkidle" });
   const mini = page.locator("[data-mini-dinheiro]");
   ok("ficha com valor: calculadora compacta com a meta já preenchida", (await mini.count()) === 1 && (await mini.getByLabel("Qual é a meta do corre?").inputValue()) === "100.000" && /Faltam/.test(await mini.innerText()), fichaUrl ?? "");
@@ -523,6 +523,48 @@ if (PW) {
   await page.goto(BASE + "/gta-6/veiculos/ruiner/", { waitUntil: "networkidle" });
   ok("ficha do veículo já mostra a situação marcada no radar", /Já encontrei/.test(await page.locator("#veiculo").innerText()));
   await ctx.close();
+}
+
+// ---------- Comparadores de veículos e de armas (docs/26) ----------
+{
+  for (const rota of ["/gta-6/comparar-veiculos/", "/gta-6/comparar-armas/"]) {
+    ok(`200 ${rota}`, (await status(rota)) === 200);
+    const h = await (await fetch(BASE + rota)).text();
+    ok(`${rota}: um H1, canonical próprio, FAQ e fontes citadas`, (h.match(/<h1[\s>]/g) || []).length === 1 && h.includes(`<link rel="canonical" href="`) && h.includes(rota + '"') && h.includes('"FAQPage"') && h.includes("gtabase.com") && h.includes("dexerto.com"));
+    ok(`${rota}: não oficial e diz que a média é conta do site`, h.includes("sem ligação com a Rockstar Games") && h.includes("não uma nota do jogo"));
+  }
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap e central apontam para os comparadores", sm.includes("/gta-6/comparar-veiculos/</loc>") && sm.includes("/gta-6/comparar-armas/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/comparar-armas/"));
+  ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
+  const page = await newPage(390, 844);
+  await page.goto(BASE + "/gta-6/comparar-veiculos/", { waitUntil: "networkidle" });
+  const lista = () => page.getByRole("listbox", { name: "Resultados" }).getByRole("option");
+  for (const [n, termo] of [["primeiro", "dante's"], ["segundo", "black widow"]]) {
+    await page.getByRole("button", { name: `Escolher o ${n} veículo` }).click();
+    ok(`comparador: tocar na vaga do ${n} abre a lista ali mesmo`, (await lista().count()) >= 5);
+    await page.getByRole("combobox", { name: /^Procurar (o|a) / }).fill(termo); await page.keyboard.press("Enter");
+  }
+  await page.getByRole("button", { name: "Escolher o terceiro (opcional)" }).click();
+  await page.getByRole("combobox", { name: /^Procurar (o|a) / }).fill("thrax"); await lista().first().click();
+  ok("comparador: escolhe três, cada um na sua vaga, e o link guarda a escolha", /\?c=dantes-vitello,black-widow-emerus,andrew-nodes-thrax$/.test(page.url()));
+  ok("comparador: resumo aponta o mais rápido com a nota", (await page.locator("body").innerText()).includes("Mais rápido: Andrew Node's Thrax (9,2)"));
+  await page.getByRole("button", { name: "Trocar Black Widow Emerus" }).click();
+  await page.getByRole("combobox", { name: /^Procurar (o|a) / }).fill("seaspray"); await lista().first().click();
+  ok("comparador: tocar num escolhido troca só aquela vaga", /\?c=dantes-vitello,seaspray-emerus,andrew-nodes-thrax$/.test(page.url()));
+  await page.getByRole("button", { name: "Tirar Dante's Vitello da comparação" }).click();
+  await page.getByRole("button", { name: "Escolher o primeiro veículo" }).click();
+  ok("comparador: vaga esvaziada abre de novo", (await lista().count()) >= 5);
+  await page.keyboard.press("Escape");
+  ok("comparador: Esc fecha a busca", (await page.getByRole("combobox", { name: /^Procurar (o|a) / }).count()) === 0);
+  await page.goto(BASE + "/gta-6/comparar-armas/", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Escolher a segunda arma" }).click();
+  ok("comparador de armas: tocar na vaga abre a lista ali mesmo", (await lista().count()) >= 5);
+  await lista().first().click();
+  ok("comparador de armas: a escolha entra na vaga tocada", /\?c=[a-z0-9-]+$/.test(page.url()) && (await page.locator('ul[aria-label="Escolhidos"] > li').nth(1).innerText()).includes("toque para trocar"));
+  await page.goto(BASE + "/gta-6/comparar-armas/?c=fairview-ff-sr,xxx,clunker-556", { waitUntil: "networkidle" });
+  const esc = await page.locator('ul[aria-label="Escolhidos"]').innerText();
+  ok("comparador de armas: abre a escolha do link, ignora id desconhecido e mostra a divergência", esc.includes("Fairview FF-SR") && esc.includes("Clunker 556") && (await page.locator("body").innerText()).includes("Fontes divergem"));
+  await page.context().close();
 }
 
 // ---------- Calculadora de venda de carros (Missão 04) ----------
