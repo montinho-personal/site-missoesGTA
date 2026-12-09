@@ -114,6 +114,7 @@ export default async function ArmasSecretas({ params }: Props) {
       <section className="mt-14 max-w-3xl" aria-labelledby="h-leia">
         <h2 id="h-leia" className="text-2xl sm:text-3xl font-extrabold mb-3">Aproveite a viagem</h2>
         <ul className="flex flex-col gap-2 list-disc pl-5">
+          <li><Link className="link" href={`/${g.slug}/comparar-armas/`}>Comparador de armas</Link>: <span className="text-fg-muted">ponha até três lado a lado e veja dano, precisão, manejo e alcance.</span></li>
           {p.comDinheiro > 0 && <li><Link className="link" href={`/${g.slug}/dinheiro-escondido/`}>Dinheiro escondido</Link>: <span className="text-fg-muted">em {plural(p.comDinheiro, "lugar com arma", "lugares com arma")} tem dinheiro, cofre ou item valioso também.</span></li>}
           {p.comCodigo > 0 && <li><Link className="link" href={`/${g.slug}/codigos-de-cofres/`}>Códigos e senhas de cofres</Link>: <span className="text-fg-muted">{plural(p.comCodigo, "lugar tem", "lugares têm")} cofre com código conhecido.</span></li>}
           {p.comVeiculo > 0 && <li><Link className="link" href={`/${g.slug}/carros-raros/`}>Localizador de carros raros</Link>: <span className="text-fg-muted">em {plural(p.comVeiculo, "lugar", "lugares")} tem veículo para levar.</span></li>}

@@ -525,6 +525,32 @@ if (PW) {
   await ctx.close();
 }
 
+// ---------- Comparadores de veículos e de armas (docs/26) ----------
+{
+  for (const rota of ["/gta-6/comparar-veiculos/", "/gta-6/comparar-armas/"]) {
+    ok(`200 ${rota}`, (await status(rota)) === 200);
+    const h = await (await fetch(BASE + rota)).text();
+    ok(`${rota}: um H1, canonical próprio, FAQ e fontes citadas`, (h.match(/<h1[\s>]/g) || []).length === 1 && h.includes(`<link rel="canonical" href="`) && h.includes(rota + '"') && h.includes('"FAQPage"') && h.includes("gtabase.com") && h.includes("dexerto.com"));
+    ok(`${rota}: não oficial e diz que a média é conta do site`, h.includes("sem ligação com a Rockstar Games") && h.includes("não uma nota do jogo"));
+  }
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  ok("sitemap e central apontam para os comparadores", sm.includes("/gta-6/comparar-veiculos/</loc>") && sm.includes("/gta-6/comparar-armas/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/comparar-armas/"));
+  ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
+  const page = await newPage(390, 844);
+  await page.goto(BASE + "/gta-6/comparar-veiculos/", { waitUntil: "networkidle" });
+  const campo = page.getByRole("combobox", { name: "Procurar veículo pelo nome" });
+  await campo.fill("dante's"); await page.getByRole("option").first().click();
+  await campo.fill("black widow"); await page.keyboard.press("Enter");
+  await campo.fill("thrax"); await page.getByRole("option").first().click();
+  ok("comparador: escolhe três pelo nome e o link guarda a escolha", /\?c=dantes-vitello,black-widow-emerus,andrew-nodes-thrax$/.test(page.url()));
+  ok("comparador: com três, o campo trava", await campo.isDisabled());
+  ok("comparador: resumo aponta o mais rápido com a nota", (await page.locator("body").innerText()).includes("Mais rápido: Andrew Node's Thrax (9,2)"));
+  await page.goto(BASE + "/gta-6/comparar-armas/?c=fairview-ff-sr,xxx,clunker-556", { waitUntil: "networkidle" });
+  const esc = await page.locator('ul[aria-label="Escolhidos"]').innerText();
+  ok("comparador de armas: abre a escolha do link, ignora id desconhecido e mostra a divergência", esc.includes("Fairview FF-SR") && esc.includes("Clunker 556") && (await page.locator("body").innerText()).includes("Fontes divergem"));
+  await page.context().close();
+}
+
 // ---------- Calculadora de venda de carros (Missão 04) ----------
 {
   const C = "/gta-6/calculadora-de-venda-de-carros/";

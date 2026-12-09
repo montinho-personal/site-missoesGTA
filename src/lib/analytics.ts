@@ -7,6 +7,8 @@ export type TrackEvent =
   | "spoiler_toggle" | "spoiler_reveal" | "submission_sent" | "video_play"
   // Ferramentas (docs/19): "tool_*" vale para qualquer ferramenta; "safe_*" é do buscador de códigos de cofres.
   | "tool_view" | "article_tool_cta_clicked"
+  // Comparadores de veículos e de armas: só id do item, quantos escolhidos, filtro e o termo limpo por limparTermo.
+  | "tool_compare_added" | "tool_compare_done" | "tool_compare_search" | "tool_compare_search_no_results"
   | "safe_search" | "safe_search_no_results" | "safe_filter_used" | "safe_result_opened" | "safe_code_copied"
   | "safe_marked_completed" | "safe_related_clicked" | "safe_report_clicked"
   // Calculadora de dinheiro (docs/20). NUNCA mande valor digitado, nome de meta nem texto livre: só o modo, o lugar e faixas.

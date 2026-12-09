@@ -1,3 +1,4 @@
+import { getEstatisticas } from "@/server/estatisticas";
 import type { MetadataRoute } from "next";
 import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } from "@/server/content";
 import { abs } from "@/lib/site";
@@ -29,6 +30,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Ferramentas: a central, o buscador de códigos e só as regiões com conteúdo suficiente para página própria.
     const cofres = await getCofres(g.slug);
     out.push({ url: abs(`/${g.slug}/ferramentas/`) });
+    // Comparadores: as notas vêm de content/estatisticas/ (só GTA 6).
+    for (const t of ["veiculos", "armas"] as const) if (getEstatisticas(t, g.slug).itens.length > 0) out.push({ url: abs(`/${g.slug}/comparar-${t}/`), lastModified: getEstatisticas(t, g.slug).coletadoEm ?? undefined });
     if (cofres.length > 0) {
       out.push({ url: abs(`/${g.slug}/codigos-de-cofres/`), lastModified: latest(cofres.map((l) => l.atualizado)) });
       for (const r of regioesComPagina(cofres)) out.push({ url: abs(`/${g.slug}/codigos-de-cofres/regiao/${r.slug}/`), lastModified: latest(cofres.filter((l) => l.regiao === r.slug).map((l) => l.atualizado)) });
