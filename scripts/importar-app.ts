@@ -32,8 +32,13 @@ const JA_NO_SITE: Record<string, string> = {
   "meerwunder": "gta6-navio-meerwunder",
   "spiderweb-coquette": "gta6-spiderweb-coquette",
 };
+// Fichas que o app ainda vai corrigir: ficam fora do site até o retrato seguinte (o motivo vai ao lado).
+const ESPERAR: Record<string, string> = {
+  "gentrifier-comet": "liga o carro ao Reel do lutador Gentrificador; o app tira a linha na rodada de 10/12 (F7ac)",
+};
 const todas: Ficha[] = ler("segredos.json");
-const fichas = todas.filter((f) => !(f.id in JA_NO_SITE));
+for (const [id, motivo] of Object.entries(ESPERAR)) if (todas.some((f) => f.id === id)) console.warn(`Esperando: ${id} (${motivo}).`);
+const fichas = todas.filter((f) => !(f.id in JA_NO_SITE) && !(f.id in ESPERAR));
 const radar = JSON.parse(fs.readFileSync("content/seed/radar-entries.json", "utf8")) as { id: string; app_ref?: string | null }[];
 for (const [app, site] of Object.entries(JA_NO_SITE)) {
   if (!todas.some((f) => f.id === app)) console.warn(`Aviso: ${app} saiu do app; reveja JA_NO_SITE.`);

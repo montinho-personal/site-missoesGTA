@@ -937,4 +937,10 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "053_retrato_extra_do_app_0812",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 09/12 (commit 2b0ccaa do app): gentrifier-comet e rita-vidente novas; alien e slator-towing
+    // com pino em lugar novo; sete fichas com prova refeita. Só faz o seed rodar.
+    id: "054_retrato_do_app_0912",
+    sql: `select 1;`,
+  },
 ];
