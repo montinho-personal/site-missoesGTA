@@ -37,3 +37,11 @@ Três buscas na SerpApi: g1 a g3. Com elas, o total do dia chegou a 32.
   - a cartomante de Key Lento, perto do Wonder Whale, com conselhos por US$ 1 ou 5 e um cofre que só guarda uma mensagem.
   O carro raro não aparece em nenhuma fonte escrita. Mandado à sessão do app como F7. Total do dia no SerpApi: 37.
 - Intenções de busca: "gta 6 cartomante", "gta 6 fortune teller", "gta 6 psychic location", "scarlet sun gta 6".
+
+## 09/12/2026: Gentrificador (share BAZ3H168ZI)
+
+- Legenda (John Garcia): "Jogue uma GARRAFA DE CERVEJA neste trailer no GTA 6 e o Gentrificador vai partir para cima com tudo". Vídeo não transcrito (Apify sem chave).
+- "Gentrificador" bate com o **Gentrifier Comet**: carro de destaque da coleção Ultra-Luxe, versão única do Pfister Comet S2. Dá para registrar.
+- GTABase: carro de um corretor de imóveis, fora de um motel em Salton. A cena começa jogando o **ovo do ninho da torre de celular** em South Vice-Dale County. Notas: velocidade 7,7; aceleração 8,0; asfalto 7,5; fora de estrada 3,6; resistência 3,0.
+- **Divergência:** ovo e torre (GTABase) contra garrafa de cerveja e trailer (Reel). Uma fonte escrita só: candidato. A Dexerto não tem página.
+- Mandado ao app como item F7, com as palavras do Montinho. O site espera a ficha.

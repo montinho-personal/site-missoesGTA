@@ -16,18 +16,26 @@ const CORES = [
 ];
 const TOOL: Record<TipoComparavel, string> = { veiculos: "comparador_veiculos", armas: "comparador_armas" };
 
+type Vagas = (string | null)[];
+const VAZIAS: Vagas = Array(MAX_COMPARAR).fill(null);
+
 export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo: TipoComparavel; itens: ItemComparavel[]; exemplos: string[]; sugestoesIniciais: string[] }) {
   const id = useId();
   const estats = ESTATISTICAS[tipo];
   const porId = useMemo(() => new Map(itens.map((i) => [i.id, i])), [itens]);
-  const [escolhidos, setEscolhidos] = useState<string[]>([]);
+  // Cada vaga é um lugar fixo: tocar na vaga 2 abre a busca da vaga 2, e a cor acompanha a vaga.
+  const [vagas, setVagas] = useState<Vagas>(VAZIAS);
+  const [aberta, setAberta] = useState<number | null>(null);
   const [q, setQ] = useState("");
   const [ativo, setAtivo] = useState(0);
-  const [foco, setFoco] = useState(false);
   const [classe, setClasse] = useState("");
   const [ordem, setOrdem] = useState<string>("media");
   const lido = useRef(false);
   const campo = useRef<HTMLInputElement>(null);
+  const caixa = useRef<HTMLDivElement>(null);
+
+  const escolhidos = useMemo(() => vagas.filter((x): x is string => Boolean(x)), [vagas]);
+  const preencher = (ids: string[]) => setVagas(VAZIAS.map((_, i) => ids[i] ?? null));
 
   // Lê a escolha do link (?c=a,b,c) uma vez; depois, a URL acompanha a escolha para o link poder ser compartilhado.
   useEffect(() => {
@@ -35,7 +43,7 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
     lido.current = true;
     const ids = lerEscolhidos(new URLSearchParams(window.location.search).get("c"), itens);
     // eslint-disable-next-line react-hooks/set-state-in-effect -- a URL só existe no navegador; ler uma vez ao abrir é o caso de uso
-    if (ids.length > 0) setEscolhidos(ids);
+    if (ids.length > 0) setVagas(VAZIAS.map((_, i) => ids[i] ?? null));
   }, [itens]);
   useEffect(() => {
     if (!lido.current) return;
@@ -44,30 +52,50 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
     window.history.replaceState(null, "", url.toString().replace(/%2C/gi, ",")); // vírgula legível no link compartilhado
   }, [escolhidos]);
 
-  const busca = useMemo(() => buscarItens(itens, q, 8), [itens, q]);
-  // Campo vazio e em foco: já mostra os mais bem avaliados (da classe escolhida no ranking), para o toque nunca dar em nada.
+  // A vaga aberta já mostra os mais bem avaliados (da classe do ranking) antes de digitar: o toque nunca dá em nada.
   const vazio = q.trim() === "";
   const resultados = useMemo(
-    () => (!vazio ? busca : foco ? ranking(itens, tipo, "media", 8 + escolhidos.length, classe || undefined).filter((i) => !escolhidos.includes(i.id)).slice(0, 8) : []),
-    [vazio, busca, foco, itens, tipo, escolhidos, classe],
+    () => (aberta === null ? [] : !vazio ? buscarItens(itens, q, 8) : ranking(itens, tipo, "media", 8 + escolhidos.length, classe || undefined).filter((i) => !escolhidos.includes(i.id)).slice(0, 8)),
+    [aberta, vazio, itens, q, tipo, escolhidos, classe],
   );
-  // O campo vai para o topo: a lista abre embaixo dele, acima da barra fixa do celular.
-  const abrirBusca = () => { campo.current?.focus(); campo.current?.scrollIntoView({ block: "start", behavior: "smooth" }); };
   const cheio = escolhidos.length >= MAX_COMPARAR;
   const selecionados = escolhidos.map((x) => porId.get(x)!).filter(Boolean);
+  const cor = (x: string) => CORES[Math.max(0, vagas.indexOf(x))];
   const res = useMemo(() => comparar(selecionados, tipo), [selecionados, tipo]);
   const lista = useMemo(() => ranking(itens, tipo, ordem, 12, classe || undefined), [itens, tipo, ordem, classe]);
   const cls = useMemo(() => classes(itens), [itens]);
 
-  const adicionar = (item: ItemComparavel, origem: string) => {
-    if (escolhidos.includes(item.id) || cheio) return;
-    setEscolhidos([...escolhidos, item.id]);
-    setQ(""); setAtivo(0);
-    track("tool_compare_added", { tool: TOOL[tipo], item_id: item.id, placement: origem, total: escolhidos.length + 1 });
-    if (escolhidos.length + 1 >= 2) track("tool_compare_done", { tool: TOOL[tipo], total: escolhidos.length + 1 });
+  const abrir = (i: number) => { setAberta(i); setQ(""); setAtivo(0); };
+  const fechar = () => { setAberta(null); setQ(""); };
+  // Ao abrir, o foco vai para o campo da vaga e a vaga sobe para o topo: a lista abre embaixo, acima da barra fixa do celular.
+  useEffect(() => {
+    if (aberta === null) return;
     campo.current?.focus();
+    caixa.current?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }, [aberta]);
+  // Tocar fora da vaga aberta fecha a busca.
+  useEffect(() => {
+    if (aberta === null) return;
+    const fora = (e: PointerEvent) => { if (caixa.current && !caixa.current.contains(e.target as Node)) fechar(); };
+    document.addEventListener("pointerdown", fora);
+    return () => document.removeEventListener("pointerdown", fora);
+  }, [aberta]);
+
+  const colocar = (item: ItemComparavel, vaga: number, origem: string) => {
+    if (escolhidos.includes(item.id) && vagas[vaga] !== item.id) return;
+    const novas = [...vagas]; novas[vaga] = item.id;
+    setVagas(novas); fechar();
+    const total = novas.filter(Boolean).length;
+    track("tool_compare_added", { tool: TOOL[tipo], item_id: item.id, placement: origem, total });
+    if (total >= 2) track("tool_compare_done", { tool: TOOL[tipo], total });
   };
-  const remover = (x: string) => setEscolhidos(escolhidos.filter((y) => y !== x));
+  /** Do ranking: vai para a primeira vaga livre. */
+  const adicionar = (item: ItemComparavel, origem: string) => {
+    const livre = vagas.indexOf(null);
+    if (livre >= 0 && !escolhidos.includes(item.id)) colocar(item, livre, origem);
+  };
+  const remover = (x: string) => setVagas(vagas.map((y) => (y === x ? null : y)));
+  const setEscolhidos = (ids: string[]) => preencher(ids);
 
   useEffect(() => {
     const t = limparTermo(q);
@@ -77,80 +105,88 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
   }, [q, resultados.length, tipo]);
 
   const teclas = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (!resultados.length) return;
+    if (e.key === "Escape") { fechar(); return; }
+    if (!resultados.length || aberta === null) return;
     if (e.key === "ArrowDown") { e.preventDefault(); setAtivo((ativo + 1) % resultados.length); }
     else if (e.key === "ArrowUp") { e.preventDefault(); setAtivo((ativo - 1 + resultados.length) % resultados.length); }
-    else if (e.key === "Enter") { e.preventDefault(); adicionar(resultados[ativo] ?? resultados[0], "busca"); }
-    else if (e.key === "Escape") setQ("");
+    else if (e.key === "Enter") { e.preventDefault(); colocar(resultados[ativo] ?? resultados[0], aberta, "busca"); }
   };
   const palavra = tipo === "veiculos" ? "veículo" : "arma";
+  const fem = tipo === "armas";
+  const ordinal = fem ? ["a primeira", "a segunda", "a terceira"] : ["o primeiro", "o segundo", "o terceiro"];
   const opcaoId = (i: number) => `${id}-op-${i}`;
 
   return (
     <div>
-      {/* 1. Escolher */}
+      {/* 1. Escolher: cada vaga abre a própria busca */}
       <section aria-labelledby={`${id}-esc`} className="card p-4 sm:p-6">
         <h2 id={`${id}-esc`} className="text-xl sm:text-2xl font-extrabold">Escolha até {MAX_COMPARAR} {tipo === "veiculos" ? "veículos" : "armas"}</h2>
-        <p className="mt-1 text-fg-muted">Digite o nome. A lista já mostra as notas: toque para colocar na comparação.</p>
-        <ul className="mt-4 grid gap-2.5 sm:grid-cols-3" aria-label="Escolhidos">
-          {Array.from({ length: MAX_COMPARAR }, (_, i) => {
-            const it = selecionados[i];
+        <p className="mt-1 text-fg-muted">Toque numa vaga, digite o nome ou escolha na lista. As notas já aparecem antes de você escolher.</p>
+        <ul className="mt-4 grid gap-2.5 sm:grid-cols-3 sm:items-start" aria-label="Escolhidos">
+          {vagas.map((vid, i) => {
+            const it = vid ? porId.get(vid) : undefined;
+            const estaAberta = aberta === i;
             return (
-              <li key={i} className={`rounded-2xl border ${it ? CORES[i].borda : "border-dashed border-ink-500"} p-3 min-h-16 flex items-center gap-2`}>
-                {it ? (
-                  <>
-                    <span className={`h-3 w-3 shrink-0 rounded-full ${CORES[i].barra}`} aria-hidden />
-                    <span className="min-w-0 flex-1"><strong className="block leading-tight">{it.nome}</strong><span className="text-sm text-fg-subtle">{it.classe}</span></span>
+              <li key={i} className={estaAberta ? "sm:col-span-3" : ""}>
+                {estaAberta ? (
+                  <div ref={caixa} className={`rounded-2xl border-2 ${CORES[i].borda} p-2.5 scroll-mt-24`}>
+                    <div className="relative">
+                      <label htmlFor={`${id}-q`} className="sr-only">Procurar {ordinal[i]} {palavra} pelo nome</label>
+                      <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-fg-subtle pointer-events-none"><Icon name="search" size={20} /></span>
+                      <input ref={campo} id={`${id}-q`} type="search" role="combobox" aria-expanded={resultados.length > 0} aria-controls={`${id}-lista`} aria-autocomplete="list"
+                        aria-activedescendant={resultados.length ? opcaoId(ativo) : undefined} autoComplete="off" enterKeyHint="search" value={q}
+                        onChange={(e) => { setQ(e.target.value); setAtivo(0); }} onKeyDown={teclas}
+                        placeholder={exemplos.length ? `Ex.: ${exemplos[0]}` : "Digite o nome"} className="field !pl-12 !pr-24 !min-h-14 text-lg" />
+                      <button type="button" className="absolute right-2 top-1/2 -translate-y-1/2 chip !min-h-10" onClick={fechar}>Fechar</button>
+                    </div>
+                    {resultados.length > 0 && vazio && <p className="mt-2 px-1 text-sm text-fg-subtle">{classe ? `Os mais bem avaliados em ${classe}.` : "Os mais bem avaliados."} Toque para escolher ou digite um nome.</p>}
+                    {resultados.length > 0 && (
+                      <ul id={`${id}-lista`} role="listbox" aria-label="Resultados" className="mt-2 flex flex-col max-h-[60vh] overflow-y-auto">
+                        {resultados.map((r, k) => {
+                          const ja = escolhidos.includes(r.id) && vid !== r.id;
+                          return (
+                            <li key={r.id} id={opcaoId(k)} role="option" aria-selected={k === ativo} aria-disabled={ja}
+                              className={`rounded-xl px-3 py-2.5 ${ja ? "opacity-50" : "cursor-pointer"} ${k === ativo ? "bg-ink-600" : ""}`}
+                              onMouseEnter={() => setAtivo(k)} onClick={() => !ja && colocar(r, i, vazio ? "sugestao" : "busca")}>
+                              <span className="flex flex-wrap items-baseline justify-between gap-x-3">
+                                <strong>{r.nome}{ja && <span className="text-fg-subtle font-normal"> · já está em outra vaga</span>}</strong>
+                                <span className="text-sm text-fg-subtle">{r.classe}</span>
+                              </span>
+                              <span className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-sm text-fg-muted">
+                                {estats.map((e) => <span key={e.id}>{e.curto} <strong className="text-fg">{typeof r.notas[e.id] === "number" ? fmtNota(r.notas[e.id]) : "—"}</strong></span>)}
+                              </span>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    )}
+                    {!vazio && resultados.length === 0 && <p className="mt-3 px-1 text-fg-muted">Nenhum{tipo === "armas" ? "a arma" : " veículo"} com esse nome nas fontes. Tente parte do nome ou o modelo base.</p>}
+                  </div>
+                ) : it ? (
+                  <div className={`rounded-2xl border ${CORES[i].borda} p-3 min-h-16 flex items-center gap-2`}>
+                    <button type="button" className="min-w-0 flex-1 text-left flex items-center gap-2" onClick={() => abrir(i)} aria-label={`Trocar ${it.nome}`}>
+                      <span className={`h-3 w-3 shrink-0 rounded-full ${CORES[i].barra}`} aria-hidden />
+                      <span className="min-w-0"><strong className="block leading-tight">{it.nome}</strong><span className="text-sm text-fg-subtle">{it.classe} · toque para trocar</span></span>
+                    </button>
                     <button type="button" className="chip !min-h-9 !px-2.5" onClick={() => remover(it.id)} aria-label={`Tirar ${it.nome} da comparação`}><Icon name="close" size={15} /></button>
-                  </>
+                  </div>
                 ) : (
-                  <button type="button" className="w-full h-full text-left text-fg-subtle text-sm inline-flex items-center gap-2 hover:text-fg" onClick={abrirBusca} disabled={i > selecionados.length}>
-                    <Icon name="search" size={16} />{i === 0 ? `Escolher o primeiro ${palavra}` : i === 1 ? `Escolher o segundo ${palavra}` : "Escolher o terceiro (opcional)"}
+                  <button type="button" className="w-full rounded-2xl border border-dashed border-ink-500 p-3 min-h-16 text-left text-fg-muted inline-flex items-center gap-2.5 hover:border-cyan hover:text-fg" onClick={() => abrir(i)}>
+                    <span className={`h-3 w-3 shrink-0 rounded-full ${CORES[i].barra} opacity-60`} aria-hidden />
+                    <Icon name="search" size={16} />{i < 2 ? `Escolher ${ordinal[i]} ${palavra}` : `Escolher ${ordinal[2]} (opcional)`}
                   </button>
                 )}
               </li>
             );
           })}
         </ul>
-
-        <div className="relative mt-4">
-          <label htmlFor={`${id}-q`} className="sr-only">Procurar {palavra} pelo nome</label>
-          <div className="relative">
-          <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-fg-subtle pointer-events-none"><Icon name="search" size={20} /></span>
-          <input ref={campo} id={`${id}-q`} type="search" role="combobox" aria-expanded={resultados.length > 0} aria-controls={`${id}-lista`} aria-autocomplete="list"
-            aria-activedescendant={resultados.length ? opcaoId(ativo) : undefined} autoComplete="off" value={q} onChange={(e) => { setQ(e.target.value); setAtivo(0); }} onKeyDown={teclas} onFocus={() => setFoco(true)} onBlur={() => setTimeout(() => setFoco(false), 200)}
-            disabled={cheio} placeholder={cheio ? `Já tem ${MAX_COMPARAR}. Tire um para trocar.` : exemplos.length ? `Ex.: ${exemplos.slice(0, 3).join(", ")}` : "Nome"} className="field !pl-12 !min-h-14 text-lg scroll-mt-24" />
-          </div>
-          {resultados.length > 0 && vazio && <p className="mt-2 text-sm text-fg-subtle">{classe ? `Os mais bem avaliados em ${classe}.` : "Os mais bem avaliados."} Toque para escolher ou digite um nome.</p>}
-          {resultados.length > 0 && (
-            <ul id={`${id}-lista`} role="listbox" aria-label="Resultados" className="card mt-2 p-1.5 flex flex-col">
-              {resultados.map((r, i) => {
-                const ja = escolhidos.includes(r.id);
-                return (
-                  <li key={r.id} id={opcaoId(i)} role="option" aria-selected={i === ativo} aria-disabled={ja}
-                    className={`rounded-xl px-3 py-2.5 cursor-pointer ${i === ativo ? "bg-ink-600" : ""} ${ja ? "opacity-50" : ""}`}
-                    onMouseEnter={() => setAtivo(i)} onMouseDown={(e) => e.preventDefault()} onClick={() => adicionar(r, vazio ? "sugestao" : "busca")}>
-                    <span className="flex flex-wrap items-baseline justify-between gap-x-3">
-                      <strong>{r.nome}{ja && <span className="text-fg-subtle font-normal"> · já escolhido</span>}</strong>
-                      <span className="text-sm text-fg-subtle">{r.classe}</span>
-                    </span>
-                    <span className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-sm text-fg-muted">
-                      {estats.map((e) => <span key={e.id}>{e.curto} <strong className="text-fg">{typeof r.notas[e.id] === "number" ? fmtNota(r.notas[e.id]) : "—"}</strong></span>)}
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-          {q.trim().length >= 2 && resultados.length === 0 && <p className="mt-3 text-fg-muted">Nenhum{tipo === "armas" ? "a arma" : " veículo"} com esse nome nas fontes. Tente parte do nome ou o modelo base.</p>}
-        </div>
-        {escolhidos.length === 0 && sugestoesIniciais.length > 0 && (
+        {escolhidos.length === 0 && aberta === null && sugestoesIniciais.length > 0 && (
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <span className="label text-fg-subtle mr-1">Comparações prontas</span>
             {sugestoesIniciais.map((s) => {
               const ids = s.split(","); const nomes = ids.map((x) => porId.get(x)?.nome).filter(Boolean);
               if (nomes.length !== ids.length) return null;
-              return <button key={s} type="button" className="chip !h-auto !whitespace-normal text-left py-2" onClick={() => { setEscolhidos(ids); track("tool_compare_done", { tool: TOOL[tipo], total: ids.length, placement: "pronta" }); }}>{nomes.join(" x ")}</button>;
+              return <button key={s} type="button" className="chip !h-auto !whitespace-normal text-left py-2" onClick={() => { preencher(ids); track("tool_compare_done", { tool: TOOL[tipo], total: ids.length, placement: "pronta" }); }}>{nomes.join(" x ")}</button>;
             })}
           </div>
         )}
@@ -165,12 +201,12 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
               <div key={e.id}>
                 <p className="flex items-baseline justify-between gap-2"><strong>{e.nome}</strong><span className="text-sm text-fg-subtle">{e.ajuda}</span></p>
                 <ul className="mt-2 flex flex-col gap-1.5">
-                  {selecionados.map((it, i) => {
+                  {selecionados.map((it) => {
                     const n = it.notas[e.id]; const melhor = res.melhores[e.id]?.includes(it.id);
                     return (
                       <li key={it.id} className="grid grid-cols-[minmax(0,9rem)_1fr_3.2rem] sm:grid-cols-[minmax(0,14rem)_1fr_3.5rem] items-center gap-2.5 text-sm">
-                        <span className={`truncate ${CORES[i].texto}`}>{it.nome}</span>
-                        <span className="h-3 rounded-full bg-ink-600 overflow-hidden" aria-hidden><span className={`block h-full rounded-full ${CORES[i].barra}`} style={{ width: `${typeof n === "number" ? Math.max(2, n * 10) : 0}%` }} /></span>
+                        <span className={`truncate ${cor(it.id).texto}`}>{it.nome}</span>
+                        <span className="h-3 rounded-full bg-ink-600 overflow-hidden" aria-hidden><span className={`block h-full rounded-full ${cor(it.id).barra}`} style={{ width: `${typeof n === "number" ? Math.max(2, n * 10) : 0}%` }} /></span>
                         <span className={`text-right font-display font-black ${melhor ? "text-ok" : ""}`}>{typeof n === "number" ? fmtNota(n) : "—"}{melhor && <span className="sr-only"> (melhor)</span>}</span>
                       </li>
                     );
@@ -191,7 +227,7 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
           <div className="mt-6 overflow-x-auto">
             <table className="w-full text-[0.95rem] min-w-[30rem]">
               <caption className="sr-only">Ficha de cada {palavra} escolhido</caption>
-              <thead><tr className="text-left"><th className="p-2.5 font-medium text-fg-subtle">Dado</th>{selecionados.map((it, i) => <th key={it.id} scope="col" className={`p-2.5 font-semibold ${CORES[i].texto}`}>{it.nome}</th>)}</tr></thead>
+              <thead><tr className="text-left"><th className="p-2.5 font-medium text-fg-subtle">Dado</th>{selecionados.map((it) => <th key={it.id} scope="col" className={`p-2.5 font-semibold ${cor(it.id).texto}`}>{it.nome}</th>)}</tr></thead>
               <tbody>
                 <tr className="border-t border-ink-600"><th scope="row" className="p-2.5 text-left font-medium text-fg-subtle">Classe</th>{selecionados.map((it) => <td key={it.id} className="p-2.5">{it.classe}</td>)}</tr>
                 {[...new Set(selecionados.flatMap((it) => it.detalhes.map((d) => d.rotulo)))].map((rot) => (

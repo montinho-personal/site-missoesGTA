@@ -22,6 +22,15 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro, localizador de dinheiro escondido, localizador de missões e eventos e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md`, `docs/20-calculadora-de-dinheiro.md`, `docs/21-localizador-de-carros-raros.md`, `docs/22-calculadora-de-venda-de-carros.md`, `docs/23-localizador-de-dinheiro-escondido.md`, `docs/24-localizador-de-missoes-e-eventos.md` e `docs/25-localizador-de-armas.md`. Regra de requisito, bloqueio ou liberação usa o motor de `src/lib/disponibilidade.ts`.
 
+## Pense como o usuário (regra do Renato, 09/12/2026)
+
+Toda tela tem de ser intuitiva para quem nunca a viu, no celular:
+
+- O que parece botão faz alguma coisa ao toque, no lugar onde a pessoa tocou. Exemplo: no comparador, tocar no box do 1º abre a busca ali mesmo, e o mesmo vale para o box do 2º.
+- Antes de digitar, já mostrar opções. Toque nunca pode dar em nada.
+- Nada sai da tela nem fica escondido atrás da barra fixa do celular.
+- Antes de publicar, testar tocando como no celular (Playwright com aparelho simulado) e olhar a captura.
+
 ## Publicação automática (regra do Renato, 08/12/2026)
 
 O Renato autorizou publicar no ar **sem pedir o "pode"** estas tarefas de rotina:

@@ -15,14 +15,14 @@ const CONF: Record<TipoComparavel, { id: string; nome: string; icone: string; fi
   veiculos: {
     id: "comparar-veiculos", nome: "Comparador de veículos", icone: "car", finalidade: "Carros e veículos",
     h1: (j) => `Comparador de veículos do ${j}: qual é melhor?`,
-    intro: "Digite o nome de até três carros ou motos e veja, lado a lado, as cinco notas do registro de veículos do jogo: velocidade, aceleração, asfalto, fora de estrada e resistência.",
+    intro: "Toque numa vaga, escolha até três carros ou motos e veja, lado a lado, as cinco notas do registro de veículos do jogo: velocidade, aceleração, asfalto, fora de estrada e resistência.",
     exemplos: ["Vitello", "Emerus", "Kamacho"],
     prontas: [["dantes-vitello", "black-widow-emerus", "andrew-nodes-thrax"], ["black-moth-kamacho", "canis-kamacho"], ["honeycomb-emerus", "seaspray-emerus"]],
   },
   armas: {
     id: "comparar-armas", nome: "Comparador de armas", icone: "target", finalidade: "Armas e equipamentos",
     h1: (j) => `Comparador de armas do ${j}: dano, precisão, manejo e alcance`,
-    intro: "Digite o nome de até três armas e veja, lado a lado, as quatro notas de cada uma: dano, precisão, manejo e alcance.",
+    intro: "Toque numa vaga, escolha até três armas e veja, lado a lado, as quatro notas de cada uma: dano, precisão, manejo e alcance.",
     exemplos: ["Laird 350", "556", "K17"],
     prontas: [["fincredible-laird-350", "internal-affairs-ff-sr", "cruel-huntsmans-sm-69"], ["clunker-556", "kolt-and-associates-556", "rauls-heist-556"], ["duke-1922", "hawk-and-little-38"]],
   },

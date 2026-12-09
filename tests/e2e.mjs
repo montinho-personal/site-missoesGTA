@@ -538,23 +538,29 @@ if (PW) {
   ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
   const page = await newPage(390, 844);
   await page.goto(BASE + "/gta-6/comparar-veiculos/", { waitUntil: "networkidle" });
-  const campo = page.getByRole("combobox", { name: "Procurar veículo pelo nome" });
-  await campo.fill("dante's"); await page.getByRole("option").first().click();
-  await campo.fill("black widow"); await page.keyboard.press("Enter");
-  await campo.fill("thrax"); await page.getByRole("option").first().click();
-  ok("comparador: escolhe três pelo nome e o link guarda a escolha", /\?c=dantes-vitello,black-widow-emerus,andrew-nodes-thrax$/.test(page.url()));
-  ok("comparador: com três, o campo trava", await campo.isDisabled());
-  { const p2 = await newPage(390, 844);
-    for (const [rota, nome] of [["/gta-6/comparar-veiculos/", "veículo"], ["/gta-6/comparar-armas/", "arma"]]) {
-      await p2.goto(BASE + rota, { waitUntil: "networkidle" });
-      await p2.getByRole("button", { name: `Escolher o primeiro ${nome}` }).click();
-      const n = await p2.getByRole("listbox", { name: "Resultados" }).getByRole("option").count();
-      ok(`${rota}: tocar na vaga vazia abre a lista com sugestões`, n >= 5, `${n} opções`);
-      await p2.getByRole("listbox", { name: "Resultados" }).getByRole("option").first().click();
-      ok(`${rota}: escolher da sugestão preenche a primeira vaga`, /\?c=[a-z0-9-]+$/.test(p2.url()));
-    }
-    await p2.context().close(); }
+  const lista = () => page.getByRole("listbox", { name: "Resultados" }).getByRole("option");
+  for (const [n, termo] of [["primeiro", "dante's"], ["segundo", "black widow"]]) {
+    await page.getByRole("button", { name: `Escolher o ${n} veículo` }).click();
+    ok(`comparador: tocar na vaga do ${n} abre a lista ali mesmo`, (await lista().count()) >= 5);
+    await page.getByRole("combobox", { name: /^Procurar (o|a) / }).fill(termo); await page.keyboard.press("Enter");
+  }
+  await page.getByRole("button", { name: "Escolher o terceiro (opcional)" }).click();
+  await page.getByRole("combobox", { name: /^Procurar (o|a) / }).fill("thrax"); await lista().first().click();
+  ok("comparador: escolhe três, cada um na sua vaga, e o link guarda a escolha", /\?c=dantes-vitello,black-widow-emerus,andrew-nodes-thrax$/.test(page.url()));
   ok("comparador: resumo aponta o mais rápido com a nota", (await page.locator("body").innerText()).includes("Mais rápido: Andrew Node's Thrax (9,2)"));
+  await page.getByRole("button", { name: "Trocar Black Widow Emerus" }).click();
+  await page.getByRole("combobox", { name: /^Procurar (o|a) / }).fill("seaspray"); await lista().first().click();
+  ok("comparador: tocar num escolhido troca só aquela vaga", /\?c=dantes-vitello,seaspray-emerus,andrew-nodes-thrax$/.test(page.url()));
+  await page.getByRole("button", { name: "Tirar Dante's Vitello da comparação" }).click();
+  await page.getByRole("button", { name: "Escolher o primeiro veículo" }).click();
+  ok("comparador: vaga esvaziada abre de novo", (await lista().count()) >= 5);
+  await page.keyboard.press("Escape");
+  ok("comparador: Esc fecha a busca", (await page.getByRole("combobox", { name: /^Procurar (o|a) / }).count()) === 0);
+  await page.goto(BASE + "/gta-6/comparar-armas/", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Escolher a segunda arma" }).click();
+  ok("comparador de armas: tocar na vaga abre a lista ali mesmo", (await lista().count()) >= 5);
+  await lista().first().click();
+  ok("comparador de armas: a escolha entra na vaga tocada", /\?c=[a-z0-9-]+$/.test(page.url()) && (await page.locator('ul[aria-label="Escolhidos"] > li').nth(1).innerText()).includes("toque para trocar"));
   await page.goto(BASE + "/gta-6/comparar-armas/?c=fairview-ff-sr,xxx,clunker-556", { waitUntil: "networkidle" });
   const esc = await page.locator('ul[aria-label="Escolhidos"]').innerText();
   ok("comparador de armas: abre a escolha do link, ignora id desconhecido e mostra a divergência", esc.includes("Fairview FF-SR") && esc.includes("Clunker 556") && (await page.locator("body").innerText()).includes("Fontes divergem"));
