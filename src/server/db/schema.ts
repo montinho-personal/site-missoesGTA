@@ -949,4 +949,9 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "055_retrato_extra_do_app_0912",
     sql: `select 1;`,
   },
+  {
+    // Artigos do bloco 1 (09/12): os cinco Emerus e as cartomantes de GTA 6. Só faz o seed rodar.
+    id: "056_artigos_bloco_1",
+    sql: `select 1;`,
+  },
 ];

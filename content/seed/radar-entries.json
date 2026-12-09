@@ -2571,5 +2571,320 @@
   ],
   "seo_title": "Código do cofre da Avery Pawn no GTA 6: como pegar o seu",
   "seo_description": "O cofre da loja de penhores Avery Pawn, em Port Gellhorn, não tem código fixo. Veja como fazer o funcionário te dar o código e onde vender as joias."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-city",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "O Purple Drank sai a qualquer momento; os outros quatro pedem ferramentas do Capítulo 3",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada Emerus é único",
+  "missable": "Nenhuma fonte diz que algum se perde",
+  "common_mistakes": [
+   "Tentar a gazua do Capítulo 2 no Honeycomb ou no Seaspray: eles só abrem com o clonador de chaves.",
+   "Procurar o Honeycomb uma vez só: ele nem sempre está na locadora. Saia da área e volte, ou carregue o save.",
+   "Correr para o Pay 'n' Spray com um Emerus de rastreador avançado antes do trabalho do Mamba GT: o registro é recusado."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-09",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Quantos Emerus tem no GTA 6?",
+    "a": "Cinco versões únicas: Purple Drank, Royal Ruby, Honeycomb, Seaspray e Black Widow. Além delas, o Progen Emerus comum aparece pelo mapa."
+   },
+   {
+    "q": "Qual Emerus é o mais rápido?",
+    "a": "Honeycomb, Seaspray e Black Widow empatam no topo: velocidade 8,9 e aceleração 8,6. O Purple Drank é o melhor no asfalto (8,8)."
+   },
+   {
+    "q": "Qual Emerus não tem rastreador?",
+    "a": "O Black Widow, segundo a FinalBoss: ele sai destrancado do contêiner e se registra sem o trabalho do Mamba GT. Só uma fonte escrita diz isso."
+   },
+   {
+    "q": "O Emerus é qual carro na vida real?",
+    "a": "Os guias dizem que ele é inspirado no McLaren Senna. O jogo não usa marcas reais."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-09T12:00:00Z",
+  "created_at": "2026-12-09T12:00:00Z",
+  "updated_at": "2026-12-09T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 09/12/2026 a partir das fichas do app (chatfield, vespucci-mansao, emerus-honeycomb, emerus-seaspray, emerus-black-widow) e de 4 buscas no SerpApi.",
+  "id": "gta6-emerus-os-cinco",
+  "category_id": "gta6-veiculos",
+  "slug": "emerus-gta-6-onde-achar-os-5",
+  "title": "Os 5 Emerus de GTA 6: onde achar cada um",
+  "direct_answer": "GTA 6 tem cinco versões únicas do Progen Emerus, o supercarro que os guias comparam ao McLaren Senna. O Purple Drank fica num contêiner da Chatfield Storage, em Waxman Island. O Royal Ruby fica numa mansão de Vespucci Island. O Honeycomb fica na locadora Dolos Exotic Car Rental, em Crosstown. O Seaspray fica na garagem de uma mansão no noroeste de Capri. O Black Widow fica num contêiner amarelo do porto de Port Vice City. Só o Purple Drank sai antes do Capítulo 3.",
+  "location_text": "Waxman Island, Vespucci Island, Crosstown, Capri e Port Vice City; veja a tabela",
+  "steps": [
+   "Comece pelo Purple Drank, em Waxman Island: é o único que não pede nada do Capítulo 3.",
+   "No Capítulo 3, pegue o clonador de chaves: o Honeycomb e o Seaspray não têm chave física.",
+   "Ainda no Capítulo 3, a missão Meet the Heders dá a ferramenta de corte (Cut-Off Tool), que abre o contêiner do Black Widow.",
+   "Para registrar o Honeycomb e o Seaspray, que têm rastreador avançado, entregue antes o Declasse Mamba GT '64 ao Randy: só depois o Pay 'n' Spray aceita.",
+   "Use o comparador de veículos para decidir qual guardar."
+  ],
+  "reward": "Os cinco Progen Emerus: Purple Drank, Royal Ruby, Honeycomb, Seaspray e Black Widow",
+  "reward_type": "veiculo",
+  "body_md": "## Onde fica cada Emerus\n\n### Purple Drank (roxo, com nitro)\n\n- **Onde:** num contêiner aberto da Chatfield Storage and Logistics, em Waxman Island, ao norte de um Pay 'n' Spray.\n- **O que precisa:** nada do Capítulo 3. O portão abre pelo botão ao lado da guarita.\n- **Ficha completa:** [Chatfield Storage](/gta-6/veiculos/chatfield/), com o código do cofre do escritório.\n\n### Royal Ruby (vermelho rubi)\n\n- **Onde:** na garagem do pátio de uma mansão em Vespucci Island.\n- **O que precisa:** Capítulo 3. Há dois guardas no portão: entre pela sebe ou pelo muro.\n- **Ficha completa:** [Mansão de Vespucci Island](/gta-6/veiculos/vespucci-mansao/).\n\n### Honeycomb (amarelo e preto)\n\n- **Onde:** na locadora Dolos Exotic Car Rental, na North Vice Avenue, em Crosstown, em frente ao hospital.\n- **O que precisa:** o clonador de chaves (Capítulo 3). Tem capangas, alarme e rastreador avançado.\n- **Ficha completa:** [Honeycomb Emerus](/gta-6/veiculos/emerus-honeycomb/).\n\n### Seaspray (azul e branco, de corrida)\n\n- **Onde:** na garagem trancada de uma mansão na beira d'água, no noroeste de Capri, junto ao Capri Sound.\n- **O que precisa:** o clonador de chaves (Capítulo 3). Tem alarme e rastreador avançado.\n- **Ficha completa:** [Seaspray Emerus](/gta-6/veiculos/emerus-seaspray/).\n\n### Black Widow (preto)\n\n- **Onde:** no contêiner amarelo D-38, no chão, na ponta nordeste do pátio de contêineres de Port Vice City.\n- **O que precisa:** a ferramenta de corte da missão Meet the Heders (Capítulo 3). Sai sem rastreador.\n- **Ficha completa:** [Black Widow Emerus](/gta-6/veiculos/emerus-black-widow/).\n\n## Qual é o melhor\n\nPelas notas de duas fontes (GTABase e Dexerto), três empatam no topo:\n\n| Versão | Velocidade | Aceleração | Asfalto |\n|---|---|---|---|\n| Honeycomb | 8,9 | 8,6 | 8,4 |\n| Seaspray | 8,9 | 8,6 | 8,4 |\n| Black Widow | 8,9 | 8,6 | 8,4 |\n| Royal Ruby | 8,6 | 8,4 | 8,4 |\n| Purple Drank | 8,5 | 8,4 | 8,8 |\n\n[Compare os três mais rápidos lado a lado](/gta-6/comparar-veiculos/?c=black-widow-emerus,honeycomb-emerus,seaspray-emerus) no comparador de veículos. As notas do Honeycomb vêm de uma fonte só.\n\n## Vender ou registrar\n\n- **Purple Drank:** vendido ao Randy (a partir do Capítulo 3), rende US$ 30.000 se estiver perfeito. Registrar custa quase o mesmo (Game Rant).\n- **Honeycomb e Seaspray:** o registro custa US$ 59.900. O Pay 'n' Spray só aceita carro com rastreador avançado depois do trabalho do Mamba GT do Randy (AlcastHQ). Para o Seaspray, a AlcastHQ cita também uma missão de fotos no Capítulo 4.\n- **Black Widow:** registro de US$ 29.900, segundo a FinalBoss. Na fuga dela, os reparos custaram US$ 4.945 e a oferta caiu para US$ 25.115. Saia devagar.\n\nPara saber quanto vale cada carro, use a [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/).\n\n## Grau de certeza\n\n- Purple Drank, Royal Ruby, Honeycomb e Seaspray: o lugar aparece em vários guias. A ficha de cada um tem o selo provável.\n- Black Widow: o caminho completo vem de uma fonte escrita só (FinalBoss). Outros guias confirmam o contêiner do porto, mas não a ferramenta de corte nem o registro.\n- Os guias concordam no total de cinco versões únicas.\n\n## Mais carros raros\n\nVeja o [localizador de carros raros](/gta-6/carros-raros/) e a [coleção de carros dourados](/gta-6/veiculos/carros-dourados-colecao-blinged-up/).\n\n## Risco\n\nVaria: o Royal Ruby e o Honeycomb têm gente armada; o Purple Drank tem um guarda com escopeta no escritório.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: Black Widow Emerus",
+    "url": "https://www.gtabase.com/gta-6/vehicles/black-widow-emerus",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Seaspray Emerus",
+    "url": "https://www.gtabase.com/gta-6/vehicles/seaspray-emerus",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "AlcastHQ: Honeycomb Emerus",
+    "url": "https://alcasthq.com/gta-6-honeycomb-emerus/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "AlcastHQ: Seaspray Emerus",
+    "url": "https://alcasthq.com/gta-6-seaspray-emerus/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "FinalBoss: Black Widow Emerus",
+    "url": "https://finalboss.io/gta-6-black-widow-emerus",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Game Rant: Chatfield Storage",
+    "url": "https://gamerant.com/gta-6-chatfield-storage-logistics-safe-code-key-valuable/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: Seaspray Emerus",
+    "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-progen-seaspray-emerus-e-ver-seus-status/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: Black Widow Emerus",
+    "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-como-encontrar-a-progen-black-widow-emerus/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Detonated: carros raros",
+    "url": "https://detonated.com/gta-6-best-car-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [
+   "emerus",
+   "progen emerus",
+   "black widow emerus",
+   "honeycomb emerus",
+   "seaspray emerus",
+   "purple drank emerus",
+   "royal ruby emerus",
+   "supercarro",
+   "veiculo de destaque",
+   "mclaren senna"
+  ],
+  "seo_title": "Emerus no GTA 6: onde achar os 5 (Black Widow, Honeycomb e mais)",
+  "seo_description": "Onde ficam os cinco Progen Emerus únicos de GTA 6: Purple Drank, Royal Ruby, Honeycomb, Seaspray e Black Widow. O que cada um pede, qual é o mais rápido e qual não tem rastreador."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-mount-kalaga-e-lummox",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia, sozinho",
+  "requirements": null,
+  "chapter": 2,
+  "progress_required": "A missão da Scarlet Sun aparece no Capítulo 2; a Rita, sem capítulo confirmado",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "A Rita, algumas vezes; a segunda leitura da Scarlet Sun, uma vez",
+  "missable": "Nenhuma fonte diz que se perdem",
+  "common_mistakes": [
+   "Ir à casa da Rita de dia: ela atende à noite, e arrombar a porta de dia dispara o alarme.",
+   "Procurar a Scarlet Sun no mapa: a barraca não tem ícone. Se ela não estiver em Grayson, tente perto de Millport ou na praia do bar The Steel Drop.",
+   "Pegar o dinheiro do pote da Scarlet Sun antes de sentar: um leitor da GTABase recomenda esperar o fim da sessão."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-09",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde fica a cartomante do GTA 6?",
+    "a": "A Rita fica numa casa térrea à beira da San Malo Bay, em Grayson, no condado de Lummox. A Scarlet Sun tem uma barraca no estacionamento da estrada principal da mesma cidade."
+   },
+   {
+    "q": "Que horas a Rita atende?",
+    "a": "À noite, segundo as fontes escritas. Um Reel do Zetek diz que a porta só abre às 3h; nenhuma fonte escrita confirma o horário exato."
+   },
+   {
+    "q": "A vidente dá recompensa?",
+    "a": "Não. A Rita cobra US$ 50 pela leitura. A Scarlet Sun não paga nada, mas o pote de gorjetas dela tem uns US$ 30."
+   },
+   {
+    "q": "Como ativar a missão da Scarlet Sun?",
+    "a": "Faça a primeira leitura de aura e espere alguns dias no jogo. Ela manda uma mensagem e a missão aparece no Capítulo 2."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-09T12:00:00Z",
+  "created_at": "2026-12-09T12:00:00Z",
+  "updated_at": "2026-12-09T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 09/12/2026 a partir das fichas do app (rita-vidente, gravekeeper-walton) e de 4 buscas no SerpApi.",
+  "id": "gta6-cartomantes-e-videntes",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "cartomante-vidente-gta-6-rita-scarlet-sun",
+  "title": "Cartomantes e videntes de GTA 6: Rita, Scarlet Sun e a de Key Lento",
+  "direct_answer": "GTA 6 tem três videntes. A Rita atende à noite numa casa térrea à beira da San Malo Bay, em Grayson: a leitura comenta a sua história e custa US$ 50. A Scarlet Sun faz leitura de aura numa barraca com guarda-sol de arco-íris no estacionamento de Grayson; na segunda visita, ela olha para a câmera e vê você, o jogador. A terceira é um encontro à noite, com conselhos que vão de US$ 1 a US$ 1.000. Nenhuma dá item nem dinheiro.",
+  "location_text": "Grayson, no condado de Lummox, à beira da San Malo Bay; a terceira, num encontro à noite",
+  "steps": [
+   "Rita: vá só com o Jason ou só com a Lucia, à noite, até a casa térrea da estrada da costa de Grayson. Passe o Pay 'n' Spray e o posto, mantenha-se à direita e desça a trilha.",
+   "Não use viagem rápida até a porta: ela tranca. Vá até o Pay 'n' Spray de Grayson e siga a pé.",
+   "Acorde a Rita na mesa da bola de cristal, ouça a leitura e, no fim, pague US$ 50 ou recuse.",
+   "Scarlet Sun: procure a placa roxa e o guarda-sol de arco-íris no estacionamento da estrada principal de Grayson. Aceite a leitura de aura.",
+   "Espere alguns dias no jogo pela mensagem dela e volte sozinho para a segunda sessão, de graça."
+  ],
+  "reward": "Leituras que quebram a quarta parede; nenhuma dá item nem dinheiro",
+  "reward_type": "cena",
+  "body_md": "## As três videntes\n\n- **Rita (3rd Eye Psychic):** casa térrea na estrada da costa de Grayson, à beira da San Malo Bay. Atende à noite, lê a sua história e cobra US$ 50. [Ficha da Rita](/gta-6/missoes-secretas/rita-vidente/).\n- **Scarlet Sun:** barraca com placa roxa e guarda-sol de arco-íris no estacionamento de Grayson. Na segunda leitura, ela olha para a câmera e vê você.\n- **A de Key Lento:** encontro aleatório à noite, com conselhos de US$ 1 a US$ 1.000.\n\n## Rita, a vidente que conhece a sua partida\n\nA Rita comenta o que você já fez na história. Por isso, a leitura muda de um jogo para outro. O jogo não marca a casa no mapa. Depois de algumas visitas, ela faz uma leitura de graça e some para sempre.\n\nSegundo um Reel do Zetek, a porta só abre às 3h, e atrás da casa há um pacote de cogumelos. As fontes escritas dizem só \"à noite\" e não citam os cogumelos.\n\n**A picape da caveira:** na garagem dos fundos da casa em frente, fica o [Gravekeeper Walton](/gta-6/veiculos/gravekeeper-walton/), uma picape com uma caveira gigante. Ela não tem rastreador e não pode ser registrada.\n\n## Scarlet Sun, a leitura de aura\n\nA Scarlet Sun se apresenta como \"comunicadora psíquica e amiga de todos os anjos\". Ela faz a leitura, diz que um anjo da guarda está atrás do seu ombro e promete mandar uma mensagem. Alguns dias depois, ela chama você de volta. É aí que a missão aparece, no grupo de estranhos (Strangers & Freaks).\n\nNa segunda sessão, de graça, ela tenta falar com o seu anjo da guarda. **Spoiler:** ela olha para além do personagem e encara a câmera. O anjo é você, o jogador. Ela grita, foge de carro e depois manda uma mensagem dizendo que você não é real. Se você ligar, cai na caixa postal.\n\nA missão não dá troféu nem recompensa. No pote de gorjetas há cerca de US$ 30.\n\n## A vidente de Key Lento\n\nÉ um encontro aleatório à noite. Uma mulher diz que vê o futuro e cobra US$ 1 por um conselho ruim, US$ 5 por um bom, US$ 10 por um ótimo, US$ 100 por um segredo e US$ 1.000 pela leitura do futuro (Dexerto).\n\n## Mais segredos estranhos\n\nVeja os [easter eggs](/gta-6/easter-eggs/) e o [localizador de missões e eventos](/gta-6/missoes-e-eventos/).\n\n## Risco\n\nBaixo: ninguém atira. Arrombar a porta da Rita de dia dispara o alarme.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "Hold to Reset: a vidente Rita",
+    "url": "https://holdtoreset.com/where-to-find-rita-the-fortune-teller-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GameSpot: a vidente Rita",
+    "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "VICE: como achar a Rita",
+    "url": "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PlayGTA6: a vidente Rita",
+    "url": "https://playgta6.co.uk/gta-6-fortune-teller-location/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Leonida Hub: as três videntes",
+    "url": "https://leonidahub.org/en/news/the-gta-6-psychic-does-she-tell-you-your-ending-rita-scarlet-sun-and-the-key-lento-fortune-teller",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Scarlet Sun (Aura Reading)",
+    "url": "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: missão Leitura de Aura",
+    "url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-a-missao-leitura-de-aura-de-scarlet-sun/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: Scarlet Sun",
+    "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/scarlet-sun/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: a vidente dos conselhos pagos",
+    "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/paid-advice-from-a-meth-head/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: Gravekeeper Walton",
+    "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-onde-encontrar-a-picape-gravekeeper-walton/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Indicado por você: missão da cartomante + carro raro (Zetek)",
+    "url": "https://www.instagram.com/reel/DgqcvADzLRT/",
+    "tipo": "video",
+    "data": null,
+    "nota": "Reel: pista, não fonte"
+   }
+  ],
+  "tags": [
+   "cartomante",
+   "vidente",
+   "fortune teller",
+   "psychic",
+   "rita",
+   "scarlet sun",
+   "leitura de aura",
+   "grayson",
+   "quarta parede"
+  ],
+  "seo_title": "Cartomante do GTA 6: onde achar a Rita e a Scarlet Sun",
+  "seo_description": "As três videntes de GTA 6: a Rita, que lê a sua história à noite em Grayson; a Scarlet Sun, da leitura de aura que te encara; e a de Key Lento. Onde ficam e o que acontece."
  }
 ]
