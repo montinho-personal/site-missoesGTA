@@ -954,4 +954,9 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "056_artigos_bloco_1",
     sql: `select 1;`,
   },
+  {
+    // Vídeo do dono de 10/12 na ficha hyde (caçada de Hyde Island). Só faz o seed rodar.
+    id: "057_video_hyde_1012",
+    sql: `select 1;`,
+  },
 ];
