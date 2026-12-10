@@ -937,4 +937,26 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "053_retrato_extra_do_app_0812",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 09/12 (commit 2b0ccaa do app): gentrifier-comet e rita-vidente novas; alien e slator-towing
+    // com pino em lugar novo; sete fichas com prova refeita. Só faz o seed rodar.
+    id: "054_retrato_do_app_0912",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato extra do app de 09/12 (commit 61a5eff do app): gentrifier-comet (sem a linha do Reel), gentrifier-luta,
+    // gravekeeper-walton e comet-s2-gellhorn novas; 19 fichas alteradas. Só faz o seed rodar.
+    id: "055_retrato_extra_do_app_0912",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos do bloco 1 (09/12): os cinco Emerus e as cartomantes de GTA 6. Só faz o seed rodar.
+    id: "056_artigos_bloco_1",
+    sql: `select 1;`,
+  },
+  {
+    // Vídeo do dono de 10/12 na ficha hyde (caçada de Hyde Island). Só faz o seed rodar.
+    id: "057_video_hyde_1012",
+    sql: `select 1;`,
+  },
 ];

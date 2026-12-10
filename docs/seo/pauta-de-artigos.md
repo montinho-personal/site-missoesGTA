@@ -117,3 +117,33 @@ Do "As pessoas também perguntam" e das IAs, para entrar como FAQ nos artigos ac
 4. Depois, os P2 e P3, guiados pelo Search Console.
 
 Planilha completa, com as palavras de exemplo de cada artigo: `docs/seo/pauta-de-artigos.csv`.
+## Blocos de 2 artigos (a partir de 09/12/2026)
+
+O Montinho aprovou a lista inteira em 09/12, com quatro condições:
+- Fazer os artigos de 2 em 2.
+- Comparar cada artigo com o 1º lugar do Google antes de publicar.
+- Revisar os links internos e externos, nos artigos novos e nos antigos.
+- Guardar aqui as ideias que aparecerem nas buscas.
+
+### Bloco 1: os cinco Emerus e as cartomantes
+
+Buscas SerpApi (8): emerus gta 6 onde encontrar · gta 6 black widow emerus location · gta 6 honeycomb emerus seaspray emerus · gta 6 emerus todos · gta 6 cartomante · gta 6 fortune teller locations all · gta 6 vidente · gta 6 scarlet sun aura reading.
+
+| Artigo | Quem está em 1º hoje | Por que o nosso é melhor |
+|---|---|---|
+| `/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/` | "emerus gta 6 onde encontrar": um Reel do Instagram (só o Black Widow). "gta 6 black widow emerus location": um Short do YouTube; a GTABase vem em 2º, só com o Black Widow | Os cinco num lugar só, em português. Para cada um: onde fica, o que precisa e o link para a ficha. Tem a tabela de notas, o link para o comparador, o registro e a venda, e o grau de certeza |
+| `/gta-6/missoes-secretas/cartomante-vidente-gta-6-rita-scarlet-sun/` | "gta 6 cartomante": um vídeo do YouTube que não trata do assunto. A Critical Hits (só a Scarlet Sun) vem em 4º | As três videntes juntas, com o passo a passo da Rita e da Scarlet Sun, a picape da caveira e as perguntas frequentes. Diz o que é só do Reel e o que tem fonte escrita |
+
+### Ideias que apareceram nas buscas
+
+O volume não foi medido, porque o SerpApi não traz esse dado.
+
+| Ideia | Busca de onde veio | Observação |
+|---|---|---|
+| Fichas de carros raros por nome | REL: "mclaren senna gta 6", "carbonizzare gta 6", "growler gta 6", "elegy gta 6", "kamacho gta 6", "thrax gta 6", "furia gta 6" | O jogador busca pelo nome do carro, muitas vezes pelo nome real (McLaren Senna). As fichas e o comparador podem citar o "inspirado em", quando houver fonte |
+| Scarlet Sun não aparece | REL: "gta 6 scarlet sun not there", "not spawning" | Responder no artigo das cartomantes, se aparecer volume |
+| A menina fantasma | REL: "gta 6 ghost girl location" | Conferir se o app tem ficha |
+| La Llorona na Sassafrass Road | Critical Hits ("Chamar La Llorona ou fugir") | Conferir se o app tem ficha |
+| Coleção de carros clássicos do Wyman | Critical Hits | Possível artigo de coleção, como o dos Emerus |
+| Os 35 pontos de interesse do WAiNK | YouTube ("WAiNK! all 35 locations") | Possível artigo ou ferramenta (pede o "pode") |
+| Royal Ruby e Purple Drank pelo nome | REL: "royal ruby emerus gta 6", "purple drank emerus gta 6" | Já cobertos pelo artigo dos cinco Emerus |
