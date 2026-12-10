@@ -9,7 +9,8 @@ import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, near
 import { TipVideos } from "@/components/TipVideos";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { ehTreino } from "@/lib/treino";
-import { videosFor } from "@/server/tips";
+import { ehProprio, videosFor } from "@/server/tips";
+import { VideoDoGuia } from "@/components/VideoDoGuia";
 import { appUrl } from "@/server/access";
 import { saleConfig } from "@/server/mercadopago";
 import { AppPitch } from "@/components/AppPitch";
@@ -66,6 +67,8 @@ export default async function EntryPage({ params }: Props) {
   if (!e) await notFoundOrRedirect(path);
   const entry = e!;
   const [all, ctas, changes, sale, videos] = await Promise.all([getPublishedEntries(game), getCtas(), getEntryChanges(entry.id), saleConfig(), videosFor(entry.id)]);
+  // Vídeo do próprio canal: no site vira capa que leva ao app (D-073 do app). Só o YouTube tem capa estável.
+  const doGuia = videos.find((v) => ehProprio(v) && v.platform === "youtube");
   const nearby = nearbyEntries(entry, all);
   // O argumento do aplicativo usa os dados desta ficha; sem pino, vídeo ou vizinho, fica o CTA comum.
   const sameRegion = entry.region_id ? all.filter((x) => x.id !== entry.id && x.region_id === entry.region_id).length : 0;
@@ -174,10 +177,12 @@ export default async function EntryPage({ params }: Props) {
             {/* O código é o que a pessoa veio buscar: fica logo abaixo da resposta, antes de qualquer convite. */}
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
 
-            {entry.summary && entry.direct_answer && <p className="max-w-3xl text-fg-muted text-lg">{entry.summary}</p>}
-
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
-            <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />
+            {doGuia && entry.app_ref
+              ? <VideoDoGuia videoId={doGuia.video_id} title={doGuia.title} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
+              : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
+
+            {entry.summary && entry.direct_answer && <p className="max-w-3xl text-fg-muted text-lg">{entry.summary}</p>}
 
             {/* O app aparece cedo, ensinando a fazer ESTA descoberta nele, com o preço à vista. */}
             {!isGuideKind(entry) && <AppQuickPitch entry={entry} nearby={nearby.length} sameRegion={sameRegion} total={all.filter((x) => x.app_ref).length} sale={sale} />}
