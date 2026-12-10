@@ -20,6 +20,8 @@ for (const p of ["/", "/gta-6/", "/gta-6/segredos/", "/gta-6/perdiveis/", "/gta-
 for (const p of ["/gta-6/missoes-secretas/nao-existe/", "/gta-6/misterios/", "/gta-6/categoria-falsa/", "/gta-5/", "/qualquer/coisa/muito/funda/"]) ok(`404 real em ${p}`, (await status(p)) === 404);
 ok("admin exige login", [302, 303, 307].includes(await status("/admin/")));
 ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/entradas/")));
+const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
+ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);
 
 // Compartilhamento no WhatsApp: toda página aponta para a própria arte, e a arte sai em PNG leve (WhatsApp corta acima de ~300 KB)
 for (const p of ["/", "/app/", ENTRY, "/gta-6/dinheiro/", "/sobre/"]) {

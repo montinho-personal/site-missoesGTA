@@ -1,6 +1,8 @@
 // De onde a pessoa veio (só com consentimento, como a medição). Fica neste navegador e segue com o pedido,
 // para o painel mostrar a origem de cada compra sem depender do Google Analytics.
 // Primeiro toque: a primeira origem conhecida (90 dias). Último toque: a visita que trouxe a pessoa agora.
+import { chaveDaVisita, visitaDoEndereco } from "./visitas";
+
 const FIRST = "gs:origem-primeira";
 const LAST = "gs:origem";
 const DAYS90 = 90 * 864e5;
@@ -19,6 +21,7 @@ export function captureOrigin(now: number) {
     let ref = "";
     try { const r = document.referrer ? new URL(document.referrer) : null; if (r && r.hostname !== url.hostname && !r.hostname.endsWith(".missoessecretasgta.com.br")) ref = r.hostname; } catch {}
     if (ref) o.ref = clip(ref);
+    contarVisita(url);
     if (Object.keys(o).length === 0) return;
     o.landing = clip(url.pathname);
     o.at = new Date(now).toISOString().slice(0, 10);
@@ -46,4 +49,16 @@ export function originLabel(o: Origin | null | undefined): string {
   if (o.gclid) return "Google Ads";
   if (o.fbclid) return "Facebook/Instagram (link)";
   return o.ref ?? "direto";
+}
+
+/** Soma no painel a visita que chegou por link rastreável, uma vez por aba. Só roda depois do "Aceitar", como o resto daqui. */
+function contarVisita(url: URL) {
+  try {
+    const v = visitaDoEndereco(url.searchParams, url.pathname);
+    if (!v) return;
+    const k = chaveDaVisita(v);
+    if (sessionStorage.getItem(k)) return;
+    sessionStorage.setItem(k, "1");
+    navigator.sendBeacon("/api/visita/", new Blob([JSON.stringify(v)], { type: "application/json" }));
+  } catch {}
 }

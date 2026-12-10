@@ -1,0 +1,35 @@
+import { describe, expect, it } from "vitest";
+import { chaveDaVisita, rotuloDaOrigem, visitaDoEndereco, visitaSchema } from "@/lib/visitas";
+
+describe("visitas por link rastreável", () => {
+  it("lê o link do YouTube da descrição do vídeo", () => {
+    const p = new URLSearchParams("utm_source=youtube&utm_medium=video&utm_campaign=torre-badger");
+    expect(visitaDoEndereco(p, "/gta-6/armas-e-itens/torre-badger/")).toEqual({
+      utm_source: "youtube", utm_medium: "video", utm_campaign: "torre-badger", landing: "/gta-6/armas-e-itens/torre-badger/",
+    });
+  });
+
+  it("padroniza maiúsculas e aceita link sem meio nem campanha", () => {
+    const v = visitaDoEndereco(new URLSearchParams("utm_source=Instagram"), "/");
+    expect(v).toEqual({ utm_source: "instagram", utm_medium: "", utm_campaign: "", landing: "/" });
+  });
+
+  it("não conta visita sem utm_source", () => {
+    expect(visitaDoEndereco(new URLSearchParams("utm_campaign=natal"), "/")).toBeNull();
+    expect(visitaDoEndereco(new URLSearchParams(""), "/")).toBeNull();
+  });
+
+  it("recusa texto estranho, longo demais ou página fora do site", () => {
+    expect(visitaSchema.safeParse({ utm_source: "<script>", landing: "/" }).success).toBe(false);
+    expect(visitaSchema.safeParse({ utm_source: "a".repeat(61), landing: "/" }).success).toBe(false);
+    expect(visitaSchema.safeParse({ utm_source: "youtube", landing: "https://outro.site/" }).success).toBe(false);
+    expect(visitaSchema.safeParse({ utm_source: "youtube", landing: "/x?y=1" }).success).toBe(false);
+  });
+
+  it("conta uma vez por aba e mostra a origem curta", () => {
+    const v = { utm_source: "youtube", utm_medium: "video", utm_campaign: "caranguejo", landing: "/gta-6/dinheiro/caranguejo/" };
+    expect(chaveDaVisita(v)).toBe("gs:visita:youtube|video|caranguejo|/gta-6/dinheiro/caranguejo/");
+    expect(rotuloDaOrigem(v)).toBe("youtube / video");
+    expect(rotuloDaOrigem({ utm_source: "instagram", utm_medium: "" })).toBe("instagram");
+  });
+});

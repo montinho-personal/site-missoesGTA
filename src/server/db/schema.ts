@@ -964,4 +964,20 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "058_short_proprio_torre_badger",
     sql: `select 1;`,
   },
+  {
+    // Visitas por link rastreável (UTM), pedido do dono em 10/12/2026. Só a contagem por dia, origem, campanha e página.
+    id: "059_visitas_por_link",
+    sql: `
+create table if not exists link_visits (
+  dia date not null,
+  source text not null,
+  medium text not null default '',
+  campaign text not null default '',
+  landing text not null default '',
+  visitas int not null default 0,
+  primary key (dia, source, medium, campaign, landing)
+);
+create index if not exists link_visits_campaign on link_visits (campaign, dia);
+`,
+  },
 ];
