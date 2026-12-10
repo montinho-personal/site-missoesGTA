@@ -2,6 +2,7 @@ import Link from "next/link";
 import Markdown from "react-markdown";
 import { Explorer } from "@/components/Explorer";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { Icon } from "@/components/Icon";
 import { ConviteFerramenta } from "@/components/ferramentas/ui";
 import { MiniCalculadora } from "@/components/ferramentas/dinheiro-client";
@@ -101,6 +102,7 @@ export default async function CategoryPage({ params }: PageProps<"/[game]/[categ
       {ferramentasDaCategoria(cat.slug).sort((a, b) => Number(b.finalidade === cat.slug) - Number(a.finalidade === cat.slug) || Number(b.id === "corres") - Number(a.id === "corres") || Number(b.id === "armas") - Number(a.id === "armas")).map((f) => <div key={f.id} className="mt-12">{f.id === "dinheiro" ? <MiniCalculadora game={g.slug} placement="categoria" context={cat.slug} /> : <ConviteFerramenta f={f} game={g.slug} placement="categoria" context={cat.slug} />}</div>)}
 
       <div className="mt-12"><AppCta cta={ctas[cat.cta_key ?? "padrao"] ?? ctas.padrao} placement="category" context={cat.slug} /></div>
+      <div className="mt-10"><SeguirCanal context={cat.slug} placement="categoria" /></div>
 
       {faq.length > 0 && (
         <section className="mt-14" aria-labelledby="h-faq">

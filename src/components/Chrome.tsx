@@ -9,6 +9,7 @@ import { SearchDialog, SearchTrigger } from "./Search";
 import { SpoilerToggle } from "./client";
 import { getConsent, setConsent, track } from "@/lib/analytics";
 import { mainNav, site } from "@/lib/site";
+import { SeguirCanalCabecalho, SeguirCanalMenu } from "./SeguirCanal";
 
 export function Wordmark() {
   return (
@@ -33,8 +34,9 @@ export function Header({ secrets }: { secrets: number | null }) {
               className="px-2.5 py-2 rounded-lg text-[0.95rem] font-medium whitespace-nowrap text-fg-muted hover:text-fg aria-[current=page]:text-pink">{n.label}</Link>
           ))}
         </nav>
-        <div className="ml-auto flex items-center gap-1">
+        <div className="ml-auto flex items-center gap-0 sm:gap-1">
           <SearchTrigger variant="icon" />
+          <SeguirCanalCabecalho />
           <Link href="/app/" className="btn btn-app btn-sm hidden sm:inline-flex" onClick={() => track("cta_click", { cta_key: "header", placement: "header" })}>Aplicativo</Link>
           <button type="button" className="xl:hidden size-11 inline-flex items-center justify-center rounded-full" aria-label="Abrir menu" onClick={() => menu.current?.showModal()}><Icon name="menu" size={24} /></button>
         </div>
@@ -55,6 +57,7 @@ export function Header({ secrets }: { secrets: number | null }) {
             <span className="mt-1 block text-sm text-fg-muted">{hookFor(secrets)}, com mapa e vídeo. R$ 4,20, uma vez só.</span>
             <span className="btn btn-app mt-3 w-full">Conhecer o aplicativo<Icon name="arrow" size={18} /></span>
           </Link>
+          <SeguirCanalMenu />
           <nav aria-label="Menu" className="mt-4 flex flex-col">
             {[...mainNav, { href: "/gta-6/guia/", label: "Guia do jogador" }, { href: "/favoritos/", label: "Meus favoritos" }, { href: "/enviar-descoberta/", label: "Enviar uma descoberta" }, { href: "/ajuda/", label: "Central de ajuda" }, { href: "/sobre/", label: "Sobre o projeto" }].map((n) => (
               <Link key={n.href} href={n.href} aria-current={path === n.href ? "page" : undefined}

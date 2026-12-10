@@ -12,6 +12,7 @@ import { homeFaq } from "@/lib/game-facts";
 import { formatDate } from "@/lib/labels";
 import { hookFor } from "@/lib/app-story";
 import { TrailerFeature } from "@/components/TrailerVideo";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { appSecretCount } from "@/server/app-count";
 import { site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
@@ -186,6 +187,8 @@ export default async function Home() {
       </section>
 
       {/* Intervalo: sátira no espírito das rádios do jogo, sempre identificada como humor */}
+      <div className="wrap pt-16 sm:pt-24"><SeguirCanal context="home" placement="home" /></div>
+
       <section className="wrap pt-16 sm:pt-24" aria-labelledby="h-radio">
         <div className="card grid-paper p-6 sm:p-8">
           <p className="label text-orange inline-flex items-center gap-2"><Icon name="radar" size={16} />Rádio Arquivo FM · intervalo comercial (é piada)</p>
