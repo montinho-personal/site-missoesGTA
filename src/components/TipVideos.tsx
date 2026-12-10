@@ -34,7 +34,7 @@ function OneVideo({ v, context }: { v: PublicTipVideo; context: string }) {
             <span className="absolute inset-0 bg-gradient-to-t from-ink-950/95 via-ink-950/10 to-ink-950/30" />
             <span className="absolute inset-0 grid place-items-center"><Play /></span>
             <span className="absolute left-3 top-3 rounded-full bg-ink-950/80 px-2.5 py-1 text-xs font-semibold text-fg">{platformName[v.platform]}</span>
-            <span className="absolute inset-x-0 bottom-0 p-3 text-left text-sm font-semibold leading-snug text-fg line-clamp-3">{v.title}</span>
+            <span className="absolute inset-x-0 bottom-0 p-3 text-left text-sm font-semibold leading-snug text-fg"><span className="line-clamp-3">{v.title}</span></span>
           </button>
         ) : (
           <a href={v.url} target="_blank" rel="noopener noreferrer nofollow" className="absolute inset-0 grid place-items-center p-4 text-center" onClick={() => track("cta_click", { cta_key: "video_externo", placement: "dica", context })}>

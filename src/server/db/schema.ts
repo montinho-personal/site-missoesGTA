@@ -959,4 +959,9 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "057_video_hyde_1012",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha torre-badger: só o seed relê tip-videos.json.
+    id: "058_short_proprio_torre_badger",
+    sql: `select 1;`,
+  },
 ];

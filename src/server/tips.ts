@@ -13,8 +13,15 @@ export const getApprovedTipVideos = cache(async (): Promise<Map<string, TipVideo
   return out;
 });
 
+/** Canal do próprio site no YouTube. Vídeo dele é o único na página do artigo (pedido do dono, 10/12/2026). */
+export const CANAL_PROPRIO = "https://www.youtube.com/@missoessecretasgta";
+export const ehProprio = (v: Pick<TipVideo, "creator_url">) => v.creator_url?.replace(/\/$/, "").toLowerCase() === CANAL_PROPRIO;
+
+/** Vídeos da página do artigo. Com vídeo do próprio canal, só ele aparece; os de outros criadores ficam para o app. */
 export async function videosFor(entryId: string): Promise<TipVideo[]> {
-  return (await getApprovedTipVideos()).get(entryId) ?? [];
+  const todos = (await getApprovedTipVideos()).get(entryId) ?? [];
+  const proprios = todos.filter(ehProprio);
+  return proprios.length ? proprios : todos;
 }
 
 /** Dados públicos do criador e do vídeo (oEmbed). Sem chave; o Instagram não tem oEmbed aberto: fica o que o dono digitar. */
