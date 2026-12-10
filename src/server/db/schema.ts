@@ -1010,4 +1010,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "063_retrato_extra_do_app_1012",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha old-goliath: só o seed relê tip-videos.json.
+    id: "064_short_proprio_old_goliath",
+    sql: `select 1;`,
+  },
 ];
