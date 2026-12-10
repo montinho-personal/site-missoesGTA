@@ -1025,4 +1025,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "066_short_proprio_ganado_mcclane",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha spiderweb-coquette: só o seed relê tip-videos.json.
+    id: "067_short_proprio_spiderweb_coquette",
+    sql: `select 1;`,
+  },
 ];
