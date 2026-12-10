@@ -990,4 +990,19 @@ create index if not exists link_visits_campaign on link_visits (campaign, dia);
     id: "061_short_proprio_caranguejo",
     sql: `select 1;`,
   },
+  {
+    // Artigo dos 5 Emerus: trecho do Royal Ruby acertado com a ficha vespucci-mansao de 10/12 (lugar, vigias e selo). "Pode" do dono em 10/12/2026.
+    id: "062_artigo_emerus_royal_ruby",
+    sql: `
+update entries set body_md = replace(replace(body_md,
+'- **Onde:** na garagem do pátio de uma mansão em Vespucci Island.
+- **O que precisa:** Capítulo 3. Há dois guardas no portão: entre pela sebe ou pelo muro.',
+'- **Onde:** numa garagem pequena e aberta, junto da entrada de uma mansão em Vespucci Island, a ilha do meio das Rialto Islands, logo ao sul do ponto de ônibus da Rialto Causeway.
+- **O que precisa:** Capítulo 3. Há vigias no terraço e na varanda e um guarda no corredor: evite o portão da frente e entre pela sebe ou pelo muro. O carro está destrancado e sem rastreador.'),
+'- Purple Drank, Royal Ruby, Honeycomb e Seaspray: o lugar aparece em vários guias. A ficha de cada um tem o selo provável.',
+'- Royal Ruby: a ficha tem o selo confirmado desde 10/12/2026, com o lugar conferido no mapa.
+- Purple Drank, Honeycomb e Seaspray: o lugar aparece em vários guias. A ficha de cada um tem o selo provável.'), updated_at = now()
+where id = 'gta6-emerus-os-cinco';
+`,
+  },
 ];
