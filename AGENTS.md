@@ -31,6 +31,16 @@ Toda tela tem de ser intuitiva para quem nunca a viu, no celular:
 - Nada sai da tela nem fica escondido atrás da barra fixa do celular.
 - Antes de publicar, testar tocando como no celular (Playwright com aparelho simulado) e olhar a captura.
 
+## Vídeos nas páginas (regra do Renato, aprovada em 10/12/2026)
+
+Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem perguntar:
+
+- **Vídeo da missão (do canal @missoessecretasgta):** não toca no site. Entra em `content/seed/tip-videos.json` com `creator_url` do canal; a página mostra só a capa (`VideoDoGuia`), logo depois da resposta e dos códigos, com o rótulo "Assistir no app". O toque leva a `<app>/s/<app_ref>?utm_source=site&utm_medium=video&utm_campaign=<app_ref>`. Antes de publicar, confira que essa página do app mostra o vídeo no alto: o botão tem de cumprir o que diz. Com vídeo do canal, os vídeos de outros criadores saem da página (continuam em `/api/dicas`, para o app).
+- **Vídeo de apresentação do app (`src/lib/trailer.ts`):** toca no site, uma vez por página. Nos artigos (guias), no bloco `VideoDoApp`, logo depois da resposta, com botão para o app (`utm_medium=video-app`, `utm_campaign=<slug>`). Nas fichas, dentro do convite `AppQuickPitch`, depois da resposta. Nas outras páginas (ferramentas, mapa, institucionais), no rodapé (`FooterTrailer`).
+- Só a capa carrega; o YouTube (sem cookies) abre no toque. Play e clique são medidos. Nunca o mesmo vídeo duas vezes na página.
+- O quadro sempre diz para onde leva. Nada de botão com cara de vídeo que abre outra coisa sem avisar.
+- O teste e2e confere os três casos; página que foge do padrão é defeito.
+
 ## Publicação automática (regra do Renato, 08/12/2026)
 
 O Renato autorizou publicar no ar **sem pedir o "pode"** estas tarefas de rotina:

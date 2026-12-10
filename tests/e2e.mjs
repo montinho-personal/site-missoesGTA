@@ -28,6 +28,12 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   const pg = await (await fetch(BASE + "/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/")).text();
   ok("artigo mostra o vídeo do app logo depois da resposta, uma vez só, com link rastreável", (pg.match(/aria-label="Assistir: Trailer/g) ?? []).length === 1 && /data-video-app/.test(pg) && pg.includes("utm_medium=video-app&amp;utm_campaign=emerus-gta-6-onde-achar-os-5") && pg.indexOf("data-video-app") < pg.indexOf("Detalhes"));
 }
+{
+  const conta = async (u) => ((await (await fetch(BASE + u)).text()).match(/aria-label="Assistir: Trailer/g) ?? []).length;
+  const casos = ["/gta-6/armas-e-itens/baypoint/", "/gta-6/dinheiro/caranguejo/", "/gta-6/codigos-de-cofres/", "/gta-6/carros-raros/", "/gta-6/comparar-veiculos/", "/gta-6/perdiveis/", "/gta-6/veiculos/", "/gta-6/mapa/vice-city/", "/sobre/"];
+  const n = await Promise.all(casos.map(conta));
+  ok("vídeo do app aparece uma vez só em ficha, ferramenta, categoria, mapa e página institucional", n.every((x) => x === 1), casos.map((c, i) => `${c}=${n[i]}`).filter((_, i) => n[i] !== 1).join(" "));
+}
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
 ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);
 
