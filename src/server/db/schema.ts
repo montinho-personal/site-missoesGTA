@@ -985,4 +985,9 @@ create index if not exists link_visits_campaign on link_visits (campaign, dia);
     id: "060_retrato_do_app_1012",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha caranguejo: só o seed relê tip-videos.json.
+    id: "061_short_proprio_caranguejo",
+    sql: `select 1;`,
+  },
 ];
