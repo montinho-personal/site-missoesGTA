@@ -1015,4 +1015,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "064_short_proprio_old_goliath",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha growler-vanessa: só o seed relê tip-videos.json.
+    id: "065_short_proprio_growler_vanessa",
+    sql: `select 1;`,
+  },
 ];

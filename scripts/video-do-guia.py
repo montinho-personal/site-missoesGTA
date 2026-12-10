@@ -17,7 +17,8 @@ meta = json.loads(baixar("https://www.youtube.com/oembed?format=json&url=" + url
 assert meta["author_url"].rstrip("/").lower() == CANAL, f"o vídeo não é do canal: {meta['author_url']}"
 assert vid in baixar(f"https://app.missoessecretasgta.com.br/s/{ref}"), "a página do app ainda não mostra o vídeo: espere a publicação do app"
 
-fichas = json.load(open("content/seed/entries.json"))
+# As fichas do app ficam em entries.json; as que nasceram no site e ganharam app_ref depois, em radar-entries.json.
+fichas = json.load(open("content/seed/entries.json")) + json.load(open("content/seed/radar-entries.json"))
 ficha = next((f for f in fichas if f.get("app_ref") == ref), None)
 assert ficha, f"nenhuma ficha com app_ref {ref}"
 
