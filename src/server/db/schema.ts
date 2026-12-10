@@ -980,4 +980,9 @@ create table if not exists link_visits (
 create index if not exists link_visits_campaign on link_visits (campaign, dia);
 `,
   },
+  {
+    // Retrato do app de 10/12 (041cefa): 9 fichas alteradas; tsunami-zorrusso esperando. Só faz o seed rodar de novo.
+    id: "060_retrato_do_app_1012",
+    sql: `select 1;`,
+  },
 ];
