@@ -1005,4 +1005,9 @@ update entries set body_md = replace(replace(body_md,
 where id = 'gta6-emerus-os-cinco';
 `,
   },
+  {
+    // Retrato extra do app de 10/12 (bb2ad38): old-goliath, lovers-lookout, roda-gigante e ganado-mcclane. Só faz o seed rodar de novo.
+    id: "063_retrato_extra_do_app_1012",
+    sql: `select 1;`,
+  },
 ];
