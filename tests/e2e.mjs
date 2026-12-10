@@ -37,6 +37,7 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
 {
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   const home = await (await fetch(BASE + "/")).text();
+  { const idx = await (await fetch(BASE + "/search-index.json")).json(); const capri = idx.find((d) => d.id === "gta6-policiais-de-capri"); ok("busca: apelido popular no índice (milícia -> Capri Cops), sem aparecer no cartão", !!capri && capri.aliases.includes("milícia") && !String(capri.title).toLowerCase().includes("milícia")); }
   ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("Siga o canal no YouTube") && /data-seguir-canal/.test(home) && /data-seguir-canal/.test(await (await fetch(BASE + "/gta-6/veiculos/")).text()) && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta"]'));
 }
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });

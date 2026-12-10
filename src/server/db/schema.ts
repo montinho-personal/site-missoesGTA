@@ -1030,4 +1030,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "067_short_proprio_spiderweb_coquette",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha capri-cops: só o seed relê tip-videos.json.
+    id: "068_short_proprio_capri_cops",
+    sql: `select 1;`,
+  },
 ];
