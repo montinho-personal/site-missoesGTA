@@ -24,6 +24,10 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   ok("vídeo do guia: a capa leva ao app com link rastreável e o vídeo não toca no site", /data-video-guia/.test(pg) && pg.includes("/s/caranguejo?utm_source=site&amp;utm_medium=video&amp;utm_campaign=caranguejo") && pg.includes("Assistir no app") && !pg.includes("youtube-nocookie.com/embed/Axy0qQu0sUI"));
 }
+{
+  const pg = await (await fetch(BASE + "/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/")).text();
+  ok("artigo mostra o vídeo do app logo depois da resposta, uma vez só, com link rastreável", (pg.match(/aria-label="Assistir: Trailer/g) ?? []).length === 1 && /data-video-app/.test(pg) && pg.includes("utm_medium=video-app&amp;utm_campaign=emerus-gta-6-onde-achar-os-5") && pg.indexOf("data-video-app") < pg.indexOf("Detalhes"));
+}
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
 ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);
 

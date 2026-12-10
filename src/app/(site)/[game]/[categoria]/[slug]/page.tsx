@@ -11,6 +11,7 @@ import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { ehTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
 import { VideoDoGuia } from "@/components/VideoDoGuia";
+import { VideoDoApp } from "@/components/VideoDoApp";
 import { appUrl } from "@/server/access";
 import { saleConfig } from "@/server/mercadopago";
 import { AppPitch } from "@/components/AppPitch";
@@ -182,6 +183,9 @@ export default async function EntryPage({ params }: Props) {
               ? <VideoDoGuia videoId={doGuia.video_id} title={doGuia.title} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
 
+            {/* Artigo (guia): o vídeo de apresentação do app toca aqui, logo depois da resposta. Nas fichas ele já vem no convite abaixo. */}
+            {isGuideKind(entry) && <VideoDoApp slug={entry.slug} total={all.filter((x) => x.app_ref).length} context={entry.id} />}
+
             {entry.summary && entry.direct_answer && <p className="max-w-3xl text-fg-muted text-lg">{entry.summary}</p>}
 
             {/* O app aparece cedo, ensinando a fazer ESTA descoberta nele, com o preço à vista. */}
@@ -330,7 +334,7 @@ export default async function EntryPage({ params }: Props) {
               <p className="mt-4 text-sm"><Link className="link" href={`/enviar-descoberta/?tipo=correcao&ref=${entry.id}`}>Encontrou um erro ou tem uma prova? Envie uma correção.</Link></p>
             </section>
 
-            {!hasPitch && <div className="max-w-3xl"><AppCta cta={ctas[entry.category_cta ?? "padrao"] ?? ctas.padrao} placement="entry" context={entry.id} /></div>}
+            {!hasPitch && <div className="max-w-3xl"><AppCta cta={ctas[entry.category_cta ?? "padrao"] ?? ctas.padrao} placement="entry" context={entry.id} video={!isGuideKind(entry)} /></div>}
             {appConfig.deepLinkBase && entry.app_ref && <p className="max-w-3xl -mt-6"><a className="link" href={`${appConfig.deepLinkBase}${entry.app_ref}`}>Abrir esta descoberta no aplicativo</a></p>}
 
             {faq.length > 0 && (
