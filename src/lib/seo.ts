@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { abs, site } from "./site";
+import { abs, site, canal } from "./site";
 
 export const OG_VERSION = "2";
 export const ogUrl = (path: string) => abs(`/og/?p=${encodeURIComponent(path)}&v=${OG_VERSION}`);
@@ -23,7 +23,7 @@ export function pageMeta(o: { title: string; description: string; path: string; 
 
 export const orgLd = () => ({
   "@type": "Organization", "@id": abs("/#org"), name: site.name, url: abs("/"),
-  description: site.description, logo: abs("/icon.svg"),
+  description: site.description, logo: abs("/icon.svg"), sameAs: [canal.url],
 });
 
 export const websiteLd = () => ({

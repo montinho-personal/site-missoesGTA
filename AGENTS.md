@@ -40,6 +40,7 @@ Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem pergunt
 - Só a capa carrega; o YouTube (sem cookies) abre no toque. Play e clique são medidos. Nunca o mesmo vídeo duas vezes na página.
 - O quadro sempre diz para onde leva. Nada de botão com cara de vídeo que abre outra coisa sem avisar.
 - O teste e2e confere os três casos; página que foge do padrão é defeito.
+- **Canal do YouTube (pedido do Renato, 10/12/2026):** convite para seguir o canal em três lugares: linha logo abaixo da capa do vídeo do guia, cartão `SeguirCanal` no fim de toda ficha e artigo (depois das perguntas frequentes) e botão "Siga no YouTube" no rodapé. O link é `canal.inscrever` (`src/lib/site.ts`), que abre o pedido de inscrição do YouTube. Sem número de inscritos inventado e sem promessa que o canal não cumpre.
 
 ## Publicação automática (regra do Renato, 08/12/2026)
 

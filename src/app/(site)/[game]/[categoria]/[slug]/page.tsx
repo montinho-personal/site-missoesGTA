@@ -12,6 +12,7 @@ import { ehTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
 import { VideoDoGuia } from "@/components/VideoDoGuia";
 import { VideoDoApp } from "@/components/VideoDoApp";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { appUrl } from "@/server/access";
 import { saleConfig } from "@/server/mercadopago";
 import { AppPitch } from "@/components/AppPitch";
@@ -180,7 +181,7 @@ export default async function EntryPage({ params }: Props) {
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
             {doGuia && entry.app_ref
-              ? <VideoDoGuia videoId={doGuia.video_id} title={doGuia.title} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
+              ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} title={doGuia.title} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
 
             {/* Artigo (guia): o vídeo de apresentação do app toca aqui, logo depois da resposta. Nas fichas ele já vem no convite abaixo. */}
@@ -343,6 +344,9 @@ export default async function EntryPage({ params }: Props) {
                 <FaqList items={faq} />
               </section>
             )}
+
+            {/* Canal do YouTube: no fim, para quem leu tudo e quer mais. */}
+            <SeguirCanal context={entry.id} />
           </div>
 
           {toc.length > 2 && (

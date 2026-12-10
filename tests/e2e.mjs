@@ -34,6 +34,11 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   const n = await Promise.all(casos.map(conta));
   ok("vídeo do app aparece uma vez só em ficha, ferramenta, categoria, mapa e página institucional", n.every((x) => x === 1), casos.map((c, i) => `${c}=${n[i]}`).filter((_, i) => n[i] !== 1).join(" "));
 }
+{
+  const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
+  const home = await (await fetch(BASE + "/")).text();
+  ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta"]'));
+}
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
 ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);
 

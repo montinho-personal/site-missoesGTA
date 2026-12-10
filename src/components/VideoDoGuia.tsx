@@ -1,8 +1,9 @@
 // Vídeo do próprio guia: no site ele não toca. A capa leva para a página da missão no app, onde o vídeo abre no alto
 // (pedido do dono em 10/12/2026). O quadro diz para onde leva: "Assistir no app".
 import { thumbUrl } from "@/lib/video-url";
+import { SeguirCanalLinha } from "./SeguirCanal";
 
-export function VideoDoGuia({ videoId, title, href }: { videoId: string; title: string; href: string }) {
+export function VideoDoGuia({ videoId, title, href, context }: { videoId: string; title: string; href: string; context: string }) {
   const capa = thumbUrl({ platform: "youtube", id: videoId });
   return (
     <section aria-labelledby="h-video-guia" className="max-w-3xl">
@@ -25,6 +26,7 @@ export function VideoDoGuia({ videoId, title, href }: { videoId: string; title: 
           <span className="btn btn-primary mt-1 self-start">Assistir no app</span>
         </span>
       </a>
+      <SeguirCanalLinha context={context} />
     </section>
   );
 }
