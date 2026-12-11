@@ -1055,4 +1055,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "072_short_proprio_apollo",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha sunlite: só o seed relê tip-videos.json.
+    id: "073_short_proprio_sunlite",
+    sql: `select 1;`,
+  },
 ];
