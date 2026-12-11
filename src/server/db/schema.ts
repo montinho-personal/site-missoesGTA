@@ -1060,4 +1060,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "073_short_proprio_sunlite",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia de 11/12: ficha nova hung-carbon-rs (moto pendurada) e baypoint desmentida (duplicata).
+    id: "074_retrato_app_11_12",
+    sql: `select 1;`,
+  },
 ];

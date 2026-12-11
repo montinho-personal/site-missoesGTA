@@ -100,7 +100,7 @@ describe("Corre Fora do Radar: o catálogo sai das fichas", () => {
     expect(requisitoDaFicha({ id: "x", chapter: 0, progress_required: null, character_req: null, requirements: null, conditions: null })).toEqual({ tipo: "desconhecido" });
     expect(requisitoDaFicha({ id: "x", chapter: 1, progress_required: "A partir do Capítulo 1", character_req: null, requirements: null, conditions: null })).toEqual({ tipo: "capitulo", min: 1 });
     expect(disponibilidade(de("gta6-alan"), P({ capitulo: 1, personagem: "lucia" })).pendentes).toEqual(["Com Jason"]);
-    expect(disponibilidade(de("gta6-alan"), P({ capitulo: 1, personagem: "jason" })).situacao).toBe("disponivel");
+    expect(disponibilidade(de("gta6-alan"), P({ capitulo: 1, personagem: "jason" })).situacao).toBe("sob_condicao"); // retrato de 11/12: "depois da missão Down to Earth", que só o jogador confere
     expect(disponibilidade(de("gta6-arpao"), P({ capitulo: 1 })).situacao).toBe("sob_condicao"); // horário do jogo: só o jogador confere
     expect(disponibilidade(de("gta6-doca-leonida"), P({ capitulo: 5 })).situacao).toBe("desconhecida");
   });

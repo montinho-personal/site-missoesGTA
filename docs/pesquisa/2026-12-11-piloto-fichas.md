@@ -69,3 +69,9 @@ Os termos novos passam pelo app antes de entrar na lista de apelidos, porque ela
 1. **Vale fazer agora, em pequeno.** Cada busca custa 1 e rende 2 a 4 termos para a lista de apelidos. Fazer em lotes de 20, só nas missões com Short ou muito procuradas.
 2. **O que mais pesa não é o texto, é o vídeo.** A primeira página é de vídeos curtos. Os Shorts do canal são o caminho mais curto para aparecer; a página do site serve de destino com a resposta completa.
 3. **Não vale pesquisar as 190 de uma vez:** as missões menos famosas quase não têm busca, e o "as pessoas também perguntam" não traz nada específico.
+
+## Ficha nova: hung-carbon-rs (11/12/2026)
+
+Busca: "moto pendurada na arvore gta 6" (1 consulta, Google Brasil). O site não aparece no top 10; a primeira página é de Reels e Shorts. A visão geral de IA do Google já dá o nome (Nagasaki Hung Carbon RS) e o lugar (entre Ambrosia e Belville).
+Termos dos jogadores, propostos ao app como apelidos: moto pendurada na árvore, moto da árvore, moto presa por correntes, moto pichada, moto rara.
+O "mais rápida do jogo" aparece em vários títulos; a ficha do app desmente (velocidade 6,7).
