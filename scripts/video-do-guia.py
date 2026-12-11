@@ -38,6 +38,22 @@ videos.append({"entry_id": ficha["id"], "platform": "youtube", "video_id": vid, 
                "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.", "sort": -1, "status": "aprovado"})
 open(p, "w").write(json.dumps(videos, ensure_ascii=False, indent=1) + "\n")
 
+# Data e duração do YouTube, para o VideoObject da página (o Google exige a data). O YouTube às vezes
+# responde sem os dados: tenta algumas vezes e, se não vier, avisa (a página fica sem o VideoObject).
+import time
+canal_p = "content/seed/videos-do-canal.json"
+canal = json.load(open(canal_p))
+for tentativa in range(5):
+    h = baixar(f"https://www.youtube.com/shorts/{vid}")
+    d, seg = re.search(r'"publishDate":"([^"]+)"', h), re.search(r'"lengthSeconds":"(\d+)"', h)
+    if d and seg:
+        canal[vid] = {"publicado": d.group(1), "segundos": int(seg.group(1))}
+        open(canal_p, "w").write(json.dumps(dict(sorted(canal.items())), ensure_ascii=False, indent=1) + "\n")
+        break
+    time.sleep(3)
+else:
+    print(f"AVISO: o YouTube não deu a data de {vid}; acrescente à mão em {canal_p}")
+
 p = "src/server/db/schema.ts"
 s = open(p).read()
 fim = s.rindex("];")

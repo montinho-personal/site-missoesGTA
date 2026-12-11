@@ -13,6 +13,7 @@ import { formatDate } from "@/lib/labels";
 import { hookFor } from "@/lib/app-story";
 import { TrailerFeature } from "@/components/TrailerVideo";
 import { SeguirCanal } from "@/components/SeguirCanal";
+import { NovidadesDoApp } from "@/components/NovidadesDoApp";
 import { appSecretCount } from "@/server/app-count";
 import { site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
@@ -62,6 +63,9 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      {/* 1a. Novidades do app: as últimas missões que subiram, logo abaixo da abertura */}
+      <NovidadesDoApp entries={entries} />
 
       {/* 1b. Quem escreve: a história do arquivo, contada pelos narradores */}
       <section className="wrap pt-14 sm:pt-20" aria-labelledby="h-quem">
