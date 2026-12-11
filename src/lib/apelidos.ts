@@ -13,6 +13,7 @@ export const APELIDOS: Record<string, string[]> = {
   "ecto-parkland": ["carro dos Caça-Fantasmas", "Caça-Fantasmas", "Ghostbusters", "Ecto-1"],
   "murais-1010": ["Ferrari roxa", "Ferrari de graça", "supercarro roxo", "carro dos murais", "carro dos grafites", "fotos dos murais"],
   "sunlite": ["arma do Scarface", "Tony Montana", "motel do Scarface"],
+  "quatro-cavaleiros": ["70 mil dólares", "70 mil em 2 minutos", "67 mil em joias", "joias", "cabana do ritual", "sala do ritual", "Four Horsemen"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
