@@ -1085,4 +1085,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "078_short_proprio_cool_dog",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha hung-carbon-rs: só o seed relê tip-videos.json.
+    id: "079_short_proprio_hung_carbon_rs",
+    sql: `select 1;`,
+  },
 ];
