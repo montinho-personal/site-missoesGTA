@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
 import { Icon } from "@/components/Icon";
@@ -46,6 +47,7 @@ export async function PaginaDeRecorte({ game, gameNome, path, titulo, nome, text
         </section>
       )}
       <div className="mt-14"><AppCta cta={convitesDoApp.armas} placement={placement} video={false} /></div>
+      <div className="mt-8"><SeguirCanal placement={placement} /></div>
     </div>
   );
 }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Shell } from "@/components/Shell";
 import { EmptyState, StatusBadge } from "@/components/ui";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { getPublicChanges } from "@/server/content";
 import { pageMeta } from "@/lib/seo";
 import { formatDate } from "@/lib/labels";
@@ -26,6 +27,7 @@ export default async function Radar() {
           ))}
         </ol>
       )}
+      <div className="mt-12"><SeguirCanal placement="radar" /></div>
     </Shell>
   );
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { CategoryCard } from "@/components/CategoryCard";
 import { AppCta, Breadcrumbs, EntryGrid, FaqList, JsonLd, SectionHead } from "@/components/ui";
 import { Icon } from "@/components/Icon";
@@ -86,6 +87,7 @@ export default async function GamePage({ params }: PageProps<"/[game]">) {
         </section>
       )}
       <div className="mt-14"><AppCta cta={ctas.padrao} placement="game_hub" /></div>
+      <div className="mt-8"><SeguirCanal placement="game_hub" /></div>
     </div>
   );
 }

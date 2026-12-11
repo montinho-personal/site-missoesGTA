@@ -24,6 +24,12 @@ export const canal = {
   inscrever: "https://www.youtube.com/@missoessecretasgta?sub_confirmation=1",
 };
 
+/** Perfil do Instagram do Montinho (pedido de 11/12/2026). */
+export const instagram = {
+  usuario: "@missoessecretasgta",
+  url: "https://www.instagram.com/missoessecretasgta/",
+};
+
 export const abs = (path: string) => `${site.url}${path.startsWith("/") ? path : `/${path}`}`;
 
 // Navegação principal: poucos itens, rótulos de jogador.

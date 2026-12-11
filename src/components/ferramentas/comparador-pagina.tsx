@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
 import { Icon } from "@/components/Icon";
@@ -90,6 +91,8 @@ export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { ti
       </section>
 
       <div className="mt-14"><AppCta cta={tipo === "veiculos" ? convitesDoApp.veiculos : convitesDoApp.armas} placement={`ferramenta_${c.id}`} video={false} /></div>
+
+      <div className="mt-8"><SeguirCanal placement={`ferramenta_${c.id}`} /></div>
 
       {outras.length > 0 && (
         <section className="mt-14" aria-labelledby="h-outras">
