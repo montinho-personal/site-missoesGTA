@@ -1040,4 +1040,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "069_short_proprio_murais_1010",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha quatro-cavaleiros: só o seed relê tip-videos.json.
+    id: "070_short_proprio_quatro_cavaleiros",
+    sql: `select 1;`,
+  },
 ];
