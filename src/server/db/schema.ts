@@ -1065,4 +1065,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "074_retrato_app_11_12",
     sql: `select 1;`,
   },
+  {
+    // Guia novo do site: GTA 6 x GTA 5 (gta6-g009).
+    id: "075_guia_gta6_vs_gta5",
+    sql: `select 1;`,
+  },
 ];
