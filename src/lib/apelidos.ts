@@ -15,6 +15,7 @@ export const APELIDOS: Record<string, string[]> = {
   "sunlite": ["arma do Scarface", "Tony Montana", "motel do Scarface"],
   "quatro-cavaleiros": ["70 mil dólares", "70 mil em 2 minutos", "67 mil em joias", "joias", "cabana do ritual", "sala do ritual", "Four Horsemen"],
   "weed-big-pine": ["fábrica de maconha", "fábrica abandonada", "plantação de maconha", "caminhonete da fábrica", "caminhonete de graça", "submetralhadora lendária"],
+  "apollo": ["armazém vermelho", "armazém dos 20 mil", "armazém com 20 mil", "vans dos ursinhos", "van dos ursinhos", "carta Leroy Rook"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
