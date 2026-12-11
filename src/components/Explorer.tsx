@@ -7,6 +7,7 @@ import { statusInfo, rewardTypeLabel } from "@/lib/labels";
 import { track } from "@/lib/analytics";
 import type { EntryCardData } from "@/lib/types";
 import Link from "next/link";
+import { TIPOS_VEICULO, type TipoVeiculo } from "@/lib/tipo-veiculo";
 
 type Key = "cat" | "status" | "region" | "rewardType" | "character";
 const LABELS: Record<Key, string> = { cat: "Tipo de descoberta", status: "Verificação", region: "Região", rewardType: "Recompensa", character: "Personagem" };
@@ -15,7 +16,8 @@ const LABELS: Record<Key, string> = { cat: "Tipo de descoberta", status: "Verifi
  * Lista com filtros no cliente. Todos os itens saem no HTML do servidor;
  * os filtros só escondem. Nenhuma combinação vira URL (nada de páginas infinitas para indexar).
  */
-export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Key[] }) {
+export function Explorer({ entries, show, tiposVeiculo = false }: { entries: EntryCardData[]; show: Key[]; tiposVeiculo?: boolean }) {
+  const [tipo, setTipo] = useState<TipoVeiculo | null>(null);
   const [sel, setSel] = useState<Partial<Record<Key, string>>>({});
   const [noSpoilers, setNoSpoilers] = useState(false);
   const [soRelogios, setSoRelogios] = useState(false);
@@ -40,6 +42,7 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
   const visible = entries.filter((e) => {
     if (noSpoilers && e.spoiler !== "nenhum") return false;
     if (soRelogios && !e.watch) return false;
+    if (tipo && !e.vtipos?.includes(tipo)) return false;
     for (const k of show) {
       const want = sel[k]; if (!want) continue;
       const have = k === "cat" ? e.cat : k === "status" ? e.status : k === "region" ? e.region : k === "rewardType" ? e.rewardType : e.character;
@@ -57,6 +60,16 @@ export function Explorer({ entries, show }: { entries: EntryCardData[]; show: Ke
 
   return (
     <div>
+      {tiposVeiculo && (
+        <div role="group" aria-label="Tipo de veículo" data-filtro-tipo className="flex flex-wrap gap-2 mb-3">
+          {[{ key: null, label: "Todos", n: entries.length }, ...TIPOS_VEICULO.map((t) => ({ ...t, n: entries.filter((e) => e.vtipos?.includes(t.key)).length }))].filter((t) => t.n > 0).map((t) => (
+            <button key={t.label} type="button" className="chip text-base px-4 py-2" aria-pressed={tipo === t.key}
+              onClick={() => { setTipo(t.key); track("filter_use", { filter: "tipo_veiculo", value: t.key ?? "todos" }); }}>
+              {t.label}<span className="opacity-60 text-xs">{t.n}</span>
+            </button>
+          ))}
+        </div>
+      )}
       <div className="flex flex-wrap items-center gap-2.5 mb-4">
         {usable.length > 0 && (
           <button type="button" className="chip" aria-expanded={open} aria-controls="filtros" onClick={() => setOpen(!open)}>
