@@ -1,4 +1,4 @@
-# Piloto: pesquisa SerpApi por missão (12/12/2026)
+# Piloto: pesquisa SerpApi por missão (11/12/2026)
 
 **Por quê:** ver se pesquisar missão por missão no SerpApi rende algo para as páginas das fichas (pedido do Renato).
 **Como foi feita:** 5 buscas no Google Brasil (`gl=br`, `hl=pt-br`), uma por missão. Lemos os 8 primeiros resultados, a visão geral de IA, "as pessoas também perguntam" e os vídeos curtos. As páginas não foram abertas. O que vem dos títulos é pista, não fato de jogo.
