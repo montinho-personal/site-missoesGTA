@@ -20,6 +20,31 @@ for (const p of ["/", "/gta-6/", "/gta-6/segredos/", "/gta-6/perdiveis/", "/gta-
 for (const p of ["/gta-6/missoes-secretas/nao-existe/", "/gta-6/misterios/", "/gta-6/categoria-falsa/", "/gta-5/", "/qualquer/coisa/muito/funda/"]) ok(`404 real em ${p}`, (await status(p)) === 404);
 ok("admin exige login", [302, 303, 307].includes(await status("/admin/")));
 ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/entradas/")));
+{
+  const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
+  ok("vídeo do guia: a capa leva ao app com link rastreável e o vídeo não toca no site", /data-video-guia/.test(pg) && pg.includes("/s/caranguejo?utm_source=site&amp;utm_medium=video&amp;utm_campaign=caranguejo") && pg.includes("Assistir no app") && !pg.includes("youtube-nocookie.com/embed/Axy0qQu0sUI"));
+}
+{
+  const pg = await (await fetch(BASE + "/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/")).text();
+  ok("artigo mostra o vídeo do app logo depois da resposta, uma vez só, com link rastreável", (pg.match(/aria-label="Assistir: Trailer/g) ?? []).length === 1 && /data-video-app/.test(pg) && pg.includes("utm_medium=video-app&amp;utm_campaign=emerus-gta-6-onde-achar-os-5") && pg.indexOf("data-video-app") < pg.indexOf("Detalhes"));
+}
+{
+  const conta = async (u) => ((await (await fetch(BASE + u)).text()).match(/aria-label="Assistir: Trailer/g) ?? []).length;
+  const casos = ["/gta-6/armas-e-itens/baypoint/", "/gta-6/dinheiro/caranguejo/", "/gta-6/codigos-de-cofres/", "/gta-6/carros-raros/", "/gta-6/comparar-veiculos/", "/gta-6/perdiveis/", "/gta-6/veiculos/", "/gta-6/mapa/vice-city/", "/sobre/"];
+  const n = await Promise.all(casos.map(conta));
+  ok("vídeo do app aparece uma vez só em ficha, ferramenta, categoria, mapa e página institucional", n.every((x) => x === 1), casos.map((c, i) => `${c}=${n[i]}`).filter((_, i) => n[i] !== 1).join(" "));
+}
+{
+  const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
+  const home = await (await fetch(BASE + "/")).text();
+  { const idx = await (await fetch(BASE + "/search-index.json")).json(); const capri = idx.find((d) => d.id === "gta6-policiais-de-capri"); ok("busca: apelido popular no índice (milícia -> Capri Cops), sem aparecer no cartão", !!capri && capri.aliases.includes("milícia") && !String(capri.title).toLowerCase().includes("milícia")); }
+  ok("home: novidades do app em destaque, com data, até 6 missões e link rastreável para o app", /data-novidades/.test(home) && (home.match(/data-novidade=/g) ?? []).length >= 3 && (home.match(/data-novidade=/g) ?? []).length <= 6 && home.includes("utm_medium=home_novidades") && home.indexOf("data-novidades") < home.indexOf("h-quem"));
+  { const cg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text(); const cp = await (await fetch(BASE + "/gta-6/missoes-secretas/missao-secreta-policiais-de-capri/")).text();
+    ok("página do Short do canal: VideoObject no schema e nome popular visível", cg.includes('"@type":"VideoObject"') && cg.includes("Axy0qQu0sUI/hqdefault.jpg") && /data-apelidos[^>]*>[\s\S]{0,200}milícia/.test(cp)); }
+  ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("Siga o canal no YouTube") && /data-seguir-canal/.test(home) && /data-seguir-canal/.test(await (await fetch(BASE + "/gta-6/veiculos/")).text()) && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta"]'));
+}
+const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
+ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);
 
 // Compartilhamento no WhatsApp: toda página aponta para a própria arte, e a arte sai em PNG leve (WhatsApp corta acima de ~300 KB)
 for (const p of ["/", "/app/", ENTRY, "/gta-6/dinheiro/", "/sobre/"]) {

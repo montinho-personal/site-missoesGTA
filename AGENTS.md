@@ -13,6 +13,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - A conta do SerpApi é uma só para todos os sites do Renato (plano de 1.000 buscas por mês).
 - Este site usa no máximo **3 chamadas por dia** no Radar diário (~90 por mês) e até **24 na rotina mensal do dia 16** (visão de IA e ideias de artigo).
 - **Regra do Renato (06/12/2026): antes de escrever ou reformar qualquer artigo, página ou ferramenta, pesquise no SerpApi as intenções de busca do assunto** (resultados, "as pessoas também perguntam", buscas relacionadas) e escreva o melhor conteúdo possível para responder a elas. Guarde o resumo da pesquisa em `docs/pesquisa/`.
+- **Vale também para missão (regra do Renato, 11/12/2026): antes de criar a página de uma missão nova (importada do app), faça 1 busca no SerpApi com o jeito que o jogador fala** (ex.: "carro do toretto gta 6"). Anote no arquivo de pesquisa do dia, em `docs/pesquisa/`, os termos que os jogadores usam, e mande os novos para a sessão do app aprovar como apelidos (`src/lib/apelidos.ts`). Missão que só muda de texto, sem página nova, não precisa de busca. Quando o lote de importação tiver mais de 20 missões novas, peça o ok do Renato antes das buscas.
 - Gaste pouco: de 3 a 8 consultas por assunto, sem repetir consulta já guardada em `docs/pesquisa/`. Lote grande (mais de 20 consultas de uma vez) pede o ok do Renato antes.
 - **Como chamar neste ambiente:** pelo servidor MCP `https://mcp.serpapi.com/mcp` (ferramenta `search`). A chave é segredo de rede do ambiente para `mcp.serpapi.com`; chamar `serpapi.com` direto dá chave inválida.
 - A busca comum (WebSearch) complementa: serve para abrir e ler as páginas que o SerpApi apontar.
@@ -30,6 +31,17 @@ Toda tela tem de ser intuitiva para quem nunca a viu, no celular:
 - Antes de digitar, já mostrar opções. Toque nunca pode dar em nada.
 - Nada sai da tela nem fica escondido atrás da barra fixa do celular.
 - Antes de publicar, testar tocando como no celular (Playwright com aparelho simulado) e olhar a captura.
+
+## Vídeos nas páginas (regra do Renato, aprovada em 10/12/2026)
+
+Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem perguntar:
+
+- **Vídeo da missão (do canal @missoessecretasgta):** não toca no site. Entra em `content/seed/tip-videos.json` com `creator_url` do canal; a página mostra só a capa (`VideoDoGuia`), logo depois da resposta e dos códigos, com o rótulo "Assistir no app". O toque leva a `<app>/s/<app_ref>?utm_source=site&utm_medium=video&utm_campaign=<app_ref>`. Antes de publicar, confira que essa página do app mostra o vídeo no alto: o botão tem de cumprir o que diz. Com vídeo do canal, os vídeos de outros criadores saem da página (continuam em `/api/dicas`, para o app).
+- **Vídeo de apresentação do app (`src/lib/trailer.ts`):** toca no site, uma vez por página. Nos artigos (guias), no bloco `VideoDoApp`, logo depois da resposta, com botão para o app (`utm_medium=video-app`, `utm_campaign=<slug>`). Nas fichas, dentro do convite `AppQuickPitch`, depois da resposta. Nas outras páginas (ferramentas, mapa, institucionais), no rodapé (`FooterTrailer`).
+- Só a capa carrega; o YouTube (sem cookies) abre no toque. Play e clique são medidos. Nunca o mesmo vídeo duas vezes na página.
+- O quadro sempre diz para onde leva. Nada de botão com cara de vídeo que abre outra coisa sem avisar.
+- O teste e2e confere os três casos; página que foge do padrão é defeito.
+- **Canal do YouTube (pedido do Renato, 10/12/2026):** convite para seguir o canal em três lugares: linha logo abaixo da capa do vídeo do guia, cartão `SeguirCanal` no fim de toda ficha e artigo (depois das perguntas frequentes) e botão "Siga no YouTube" no rodapé. O link é `canal.inscrever` (`src/lib/site.ts`), que abre o pedido de inscrição do YouTube. Sem número de inscritos inventado e sem promessa que o canal não cumpre.
 
 ## Publicação automática (regra do Renato, 08/12/2026)
 

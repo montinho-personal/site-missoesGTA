@@ -76,7 +76,9 @@ export function TrailerCompact({ placement }: { placement: string }) {
  * No rodapé de toda página que ainda não mostra o trailer no conteúdo (mapa, sobre, radar, ajuda, favoritos...).
  * Some onde o vídeo já está no corpo da página, para não repetir, e nas telas de compra e de conta.
  */
-const JA_TEM = [/^\/$/, /^\/app\//, /^\/conta\//, /^\/gta-6\/$/, /^\/gta-6\/segredos\//, /^\/gta-6\/(?!mapa\/)[^/]+\//];
+// As páginas das ferramentas (cofres, calculadoras, localizadores, comparadores) não têm o trailer no corpo: o rodapé mostra.
+const SEM_TRAILER_NO_CORPO = "mapa|ferramentas|comparar-veiculos|comparar-armas|codigos-de-cofres|calculadora-de-dinheiro|calculadora-de-venda-de-carros|dinheiro-escondido|armas-secretas|missoes-e-eventos|carros-raros";
+const JA_TEM = [/^\/$/, /^\/app\//, /^\/conta\//, /^\/gta-6\/$/, /^\/gta-6\/segredos\//, new RegExp(`^/gta-6/(?!(?:${SEM_TRAILER_NO_CORPO})/)[^/]+/`)];
 export function FooterTrailer() {
   const path = usePathname() ?? "/";
   const p = path.endsWith("/") ? path : `${path}/`;

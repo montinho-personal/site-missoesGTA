@@ -959,4 +959,105 @@ create index if not exists orders_coupon on orders (coupon_code);
     id: "057_video_hyde_1012",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha torre-badger: só o seed relê tip-videos.json.
+    id: "058_short_proprio_torre_badger",
+    sql: `select 1;`,
+  },
+  {
+    // Visitas por link rastreável (UTM), pedido do dono em 10/12/2026. Só a contagem por dia, origem, campanha e página.
+    id: "059_visitas_por_link",
+    sql: `
+create table if not exists link_visits (
+  dia date not null,
+  source text not null,
+  medium text not null default '',
+  campaign text not null default '',
+  landing text not null default '',
+  visitas int not null default 0,
+  primary key (dia, source, medium, campaign, landing)
+);
+create index if not exists link_visits_campaign on link_visits (campaign, dia);
+`,
+  },
+  {
+    // Retrato do app de 10/12 (041cefa): 9 fichas alteradas; tsunami-zorrusso esperando. Só faz o seed rodar de novo.
+    id: "060_retrato_do_app_1012",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha caranguejo: só o seed relê tip-videos.json.
+    id: "061_short_proprio_caranguejo",
+    sql: `select 1;`,
+  },
+  {
+    // Artigo dos 5 Emerus: trecho do Royal Ruby acertado com a ficha vespucci-mansao de 10/12 (lugar, vigias e selo). "Pode" do dono em 10/12/2026.
+    id: "062_artigo_emerus_royal_ruby",
+    sql: `
+update entries set body_md = replace(replace(body_md,
+'- **Onde:** na garagem do pátio de uma mansão em Vespucci Island.
+- **O que precisa:** Capítulo 3. Há dois guardas no portão: entre pela sebe ou pelo muro.',
+'- **Onde:** numa garagem pequena e aberta, junto da entrada de uma mansão em Vespucci Island, a ilha do meio das Rialto Islands, logo ao sul do ponto de ônibus da Rialto Causeway.
+- **O que precisa:** Capítulo 3. Há vigias no terraço e na varanda e um guarda no corredor: evite o portão da frente e entre pela sebe ou pelo muro. O carro está destrancado e sem rastreador.'),
+'- Purple Drank, Royal Ruby, Honeycomb e Seaspray: o lugar aparece em vários guias. A ficha de cada um tem o selo provável.',
+'- Royal Ruby: a ficha tem o selo confirmado desde 10/12/2026, com o lugar conferido no mapa.
+- Purple Drank, Honeycomb e Seaspray: o lugar aparece em vários guias. A ficha de cada um tem o selo provável.'), updated_at = now()
+where id = 'gta6-emerus-os-cinco';
+`,
+  },
+  {
+    // Retrato extra do app de 10/12 (bb2ad38): old-goliath, lovers-lookout, roda-gigante e ganado-mcclane. Só faz o seed rodar de novo.
+    id: "063_retrato_extra_do_app_1012",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha old-goliath: só o seed relê tip-videos.json.
+    id: "064_short_proprio_old_goliath",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha growler-vanessa: só o seed relê tip-videos.json.
+    id: "065_short_proprio_growler_vanessa",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha ganado-mcclane: só o seed relê tip-videos.json.
+    id: "066_short_proprio_ganado_mcclane",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha spiderweb-coquette: só o seed relê tip-videos.json.
+    id: "067_short_proprio_spiderweb_coquette",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha capri-cops: só o seed relê tip-videos.json.
+    id: "068_short_proprio_capri_cops",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha murais-1010: só o seed relê tip-videos.json.
+    id: "069_short_proprio_murais_1010",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha quatro-cavaleiros: só o seed relê tip-videos.json.
+    id: "070_short_proprio_quatro_cavaleiros",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha weed-big-pine: só o seed relê tip-videos.json.
+    id: "071_short_proprio_weed_big_pine",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha apollo: só o seed relê tip-videos.json.
+    id: "072_short_proprio_apollo",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha sunlite: só o seed relê tip-videos.json.
+    id: "073_short_proprio_sunlite",
+    sql: `select 1;`,
+  },
 ];

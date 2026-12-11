@@ -1,7 +1,7 @@
 import MiniSearch from "minisearch";
 import type { EntryCardData } from "./types";
 
-export interface SearchDoc extends EntryCardData { text: string }
+export interface SearchDoc extends EntryCardData { text: string; aliases?: string }
 
 export const normalize = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
@@ -35,14 +35,17 @@ export function expandQuery(query: string): string {
 
 const STOP = new Set(["de", "do", "da", "dos", "das", "o", "a", "os", "as", "em", "no", "na", "um", "uma", "e", "gta", "6", "vi", "para", "que"]);
 
+/** O texto sem acento, pontuação e palavras vazias, para comparar frases. */
+const significativas = (s: string) => normalize(s).replace(/[^a-z0-9]+/g, " ").split(" ").filter((w) => w && !STOP.has(w)).join(" ");
+
 export function buildIndex(docs: SearchDoc[]) {
   const ms = new MiniSearch<SearchDoc>({
-    fields: ["title", "answer", "catName", "regionName", "tagText", "text"],
-    storeFields: ["id", "url", "title", "answer", "catName", "icon", "regionName", "status", "spoiler", "kind"],
+    fields: ["title", "aliases", "answer", "catName", "regionName", "tagText", "text"],
+    storeFields: ["id", "url", "title", "answer", "catName", "icon", "regionName", "status", "spoiler", "kind", "aliases"],
     extractField: (doc, field) => (field === "tagText" ? doc.tags.join(" ") : ((doc as unknown as Record<string, string>)[field] ?? "")),
     processTerm: (term) => { const t = normalize(term); return STOP.has(t) ? null : t; },
     searchOptions: {
-      boost: { title: 4, tagText: 2.5, catName: 2, answer: 1.5 },
+      boost: { title: 4, aliases: 4, tagText: 2.5, catName: 2, answer: 1.5 },
       prefix: true,
       fuzzy: (term) => (term.length > 3 ? 0.25 : false), // tolera erro de digitação
       combineWith: "OR",
@@ -61,7 +64,11 @@ export function runSearch(ms: MiniSearch<SearchDoc>, query: string, limit = 8): 
   const results = ms.search(expandQuery(query), {
     boostTerm: (term) => (original.some((o) => term.startsWith(o) || o.startsWith(term)) ? 2 : 0.6),
   });
-  return results.slice(0, limit) as unknown as SearchHit[];
+  // Frase inteira de um apelido ("missão da milícia") põe a ficha na frente.
+  const frase = significativas(query);
+  const temFrase = (r: { aliases?: string }) => (r.aliases ?? "").split(" | ").some((a) => { const ap = significativas(a); return ap.length > 0 && (frase.includes(ap) || (frase.length >= 4 && ap.includes(frase))); });
+  const ordenados = results.map((r) => ({ r, s: r.score * (temFrase(r as { aliases?: string }) ? 3 : 1) })).sort((a, b) => b.s - a.s).map((x) => x.r);
+  return ordenados.slice(0, limit) as unknown as SearchHit[];
 }
 
 let cached: Promise<MiniSearch<SearchDoc>> | null = null;

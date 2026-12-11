@@ -9,7 +9,12 @@ import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, near
 import { TipVideos } from "@/components/TipVideos";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { ehTreino } from "@/lib/treino";
-import { videosFor } from "@/server/tips";
+import { ehProprio, videosFor } from "@/server/tips";
+import { VideoDoGuia } from "@/components/VideoDoGuia";
+import { tituloLimpo, videoDoGuiaLd } from "@/lib/videos-do-canal";
+import { apelidosDe } from "@/lib/apelidos";
+import { VideoDoApp } from "@/components/VideoDoApp";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { appUrl } from "@/server/access";
 import { saleConfig } from "@/server/mercadopago";
 import { AppPitch } from "@/components/AppPitch";
@@ -66,6 +71,8 @@ export default async function EntryPage({ params }: Props) {
   if (!e) await notFoundOrRedirect(path);
   const entry = e!;
   const [all, ctas, changes, sale, videos] = await Promise.all([getPublishedEntries(game), getCtas(), getEntryChanges(entry.id), saleConfig(), videosFor(entry.id)]);
+  // Vídeo do próprio canal: no site vira capa que leva ao app (D-073 do app). Só o YouTube tem capa estável.
+  const doGuia = videos.find((v) => ehProprio(v) && v.platform === "youtube");
   const nearby = nearbyEntries(entry, all);
   // O argumento do aplicativo usa os dados desta ficha; sem pino, vídeo ou vizinho, fica o CTA comum.
   const sameRegion = entry.region_id ? all.filter((x) => x.id !== entry.id && x.region_id === entry.region_id).length : 0;
@@ -113,6 +120,9 @@ export default async function EntryPage({ params }: Props) {
     faq.length > 0 && { id: "perguntas", label: "Perguntas frequentes" },
   ].filter(Boolean) as { id: string; label: string }[];
 
+  // O Short do canal entra no schema do artigo: a capa dele está na página (e leva ao app).
+  const videoLd = doGuia && entry.app_ref ? videoDoGuiaLd(doGuia, entry.direct_answer || entry.summary) : null;
+  const apelidos = apelidosDe(entry.app_ref);
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
@@ -125,6 +135,7 @@ export default async function EntryPage({ params }: Props) {
         about: { "@type": "VideoGame", name: "Grand Theft Auto VI" },
         ...(entry.media.filter((m) => m.tipo === "imagem").length ? { image: entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url) } : {}),
         citation: entry.sources.map((s) => s.url),
+        ...(videoLd ? { video: videoLd } : {}),
       },
       ...(faq.length ? [faqLd(faq)] : []),
     ],
@@ -140,6 +151,10 @@ export default async function EntryPage({ params }: Props) {
         <p className="label text-cyan inline-flex items-center gap-2"><Icon name={entry.category_icon} size={16} />{entry.category_name}</p>
         <p className="label text-fg-subtle mt-1.5">Arquivo {entry.id.toUpperCase()}</p>
         <h1 className="mt-3 text-[2rem] leading-[1.08] sm:text-5xl font-black">{entry.title}</h1>
+        {apelidos.length > 0 && (
+          // Como os jogadores procuram (lista do app, D-074). Não diz que o jogo usa esses nomes.
+          <p data-apelidos className="mt-3 text-[0.95rem] text-fg-muted"><span className="text-fg-subtle">Como os jogadores procuram:</span> {apelidos.slice(0, 4).join(" · ")}</p>
+        )}
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <StatusBadge status={entry.verification_status} full />
           <SpoilerBadge level={entry.spoiler_level} />
@@ -174,10 +189,15 @@ export default async function EntryPage({ params }: Props) {
             {/* O código é o que a pessoa veio buscar: fica logo abaixo da resposta, antes de qualquer convite. */}
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
 
-            {entry.summary && entry.direct_answer && <p className="max-w-3xl text-fg-muted text-lg">{entry.summary}</p>}
-
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
-            <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />
+            {doGuia && entry.app_ref
+              ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
+              : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
+
+            {/* Artigo (guia): o vídeo de apresentação do app toca aqui, logo depois da resposta. Nas fichas ele já vem no convite abaixo. */}
+            {isGuideKind(entry) && <VideoDoApp slug={entry.slug} total={all.filter((x) => x.app_ref).length} context={entry.id} />}
+
+            {entry.summary && entry.direct_answer && <p className="max-w-3xl text-fg-muted text-lg">{entry.summary}</p>}
 
             {/* O app aparece cedo, ensinando a fazer ESTA descoberta nele, com o preço à vista. */}
             {!isGuideKind(entry) && <AppQuickPitch entry={entry} nearby={nearby.length} sameRegion={sameRegion} total={all.filter((x) => x.app_ref).length} sale={sale} />}
@@ -325,7 +345,7 @@ export default async function EntryPage({ params }: Props) {
               <p className="mt-4 text-sm"><Link className="link" href={`/enviar-descoberta/?tipo=correcao&ref=${entry.id}`}>Encontrou um erro ou tem uma prova? Envie uma correção.</Link></p>
             </section>
 
-            {!hasPitch && <div className="max-w-3xl"><AppCta cta={ctas[entry.category_cta ?? "padrao"] ?? ctas.padrao} placement="entry" context={entry.id} /></div>}
+            {!hasPitch && <div className="max-w-3xl"><AppCta cta={ctas[entry.category_cta ?? "padrao"] ?? ctas.padrao} placement="entry" context={entry.id} video={false} /></div>}
             {appConfig.deepLinkBase && entry.app_ref && <p className="max-w-3xl -mt-6"><a className="link" href={`${appConfig.deepLinkBase}${entry.app_ref}`}>Abrir esta descoberta no aplicativo</a></p>}
 
             {faq.length > 0 && (
@@ -334,6 +354,9 @@ export default async function EntryPage({ params }: Props) {
                 <FaqList items={faq} />
               </section>
             )}
+
+            {/* Canal do YouTube: no fim, para quem leu tudo e quer mais. */}
+            <SeguirCanal context={entry.id} />
           </div>
 
           {toc.length > 2 && (

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ConsentReopen, Wordmark } from "./Chrome";
 import { SpoilerToggle } from "./client";
 import { FooterTrailer } from "./TrailerVideo";
+import { SeguirCanalRodape } from "./SeguirCanal";
 import { site } from "@/lib/site";
 import type { Category } from "@/lib/types";
 
@@ -14,6 +15,7 @@ export function Footer({ categories }: { categories: Category[] }) {
         <div>
           <Wordmark />
           <p className="mt-3 text-fg-muted max-w-sm">{site.tagline}</p>
+          <SeguirCanalRodape />
           <div className="mt-5"><SpoilerToggle /></div>
           <FooterTrailer />
         </div>

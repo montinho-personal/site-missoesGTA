@@ -17,6 +17,13 @@ export const site = {
     "Este é um portal independente, criado por fãs. Não é afiliado, patrocinado nem endossado pela Rockstar Games ou pela Take-Two Interactive. Grand Theft Auto e GTA são marcas de seus respectivos titulares, citadas aqui apenas para identificar o jogo sobre o qual escrevemos.",
 };
 
+/** Canal do YouTube do Montinho. O link de inscrição abre o pedido de inscrição do próprio YouTube. */
+export const canal = {
+  nome: "Missões Secretas GTA",
+  url: "https://www.youtube.com/@missoessecretasgta",
+  inscrever: "https://www.youtube.com/@missoessecretasgta?sub_confirmation=1",
+};
+
 export const abs = (path: string) => `${site.url}${path.startsWith("/") ? path : `/${path}`}`;
 
 // Navegação principal: poucos itens, rótulos de jogador.
