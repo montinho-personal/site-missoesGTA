@@ -1080,4 +1080,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "077_short_vice_city_no_guia",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha cool-dog: só o seed relê tip-videos.json.
+    id: "078_short_proprio_cool_dog",
+    sql: `select 1;`,
+  },
 ];
