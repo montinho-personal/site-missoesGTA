@@ -9,6 +9,8 @@ const docs = [
   doc("capri", "Policiais de Capri: a missão By Invitation Only", apelidosDe("capri-cops").join(" | ")),
   doc("spider", "Spiderweb Coquette: a casa da festa de Key Lento", apelidosDe("spiderweb-coquette").join(" | ")),
   doc("jason", "Ganado do Jason: o carro de volta", apelidosDe("ganado-mcclane").join(" | ")),
+  doc("cofre", "Posto de pesquisa do caranguejo", apelidosDe("caranguejo").join(" | ")),
+  doc("tommy", "Portal para a Vice City de 2002", apelidosDe("portal-vice-city").join(" | ")),
   doc("outra", "Missão do barco em Leonida Keys", "", "missão secreta no barco"),
 ];
 const ms = buildIndex(docs);
@@ -27,6 +29,10 @@ describe("apelidos na busca", () => {
   });
   it("a frase inteira do apelido vence palavras soltas", () => {
     expect(primeiro("carro do jason")).toBe("jason");
+  });
+  it("acha pelos termos da pesquisa de 11/12", () => {
+    expect(primeiro("caranguejo gigante")).toBe("cofre");
+    expect(primeiro("tommy vercetti")).toBe("tommy");
   });
   it("o nome do jogo continua achando", () => {
     expect(primeiro("spiderweb")).toBe("spider");
