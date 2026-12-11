@@ -1075,4 +1075,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "076_shorts_tocam_no_site",
     sql: `select 1;`,
   },
+  {
+    // Segundo Short no guia GTA 6 x GTA 5: Vice City 24 anos depois (MU0DagqCvqo). Só o seed relê tip-videos.json.
+    id: "077_short_vice_city_no_guia",
+    sql: `select 1;`,
+  },
 ];

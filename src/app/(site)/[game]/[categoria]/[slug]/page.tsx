@@ -73,7 +73,8 @@ export default async function EntryPage({ params }: Props) {
   const entry = e!;
   const [all, ctas, changes, sale, videos] = await Promise.all([getPublishedEntries(game), getCtas(), getEntryChanges(entry.id), saleConfig(), videosFor(entry.id)]);
   // Vídeo do próprio canal: no site vira capa que leva ao app (D-073 do app). Só o YouTube tem capa estável.
-  const doGuia = videos.find((v) => ehProprio(v) && v.platform === "youtube");
+  const doCanal = videos.filter((v) => ehProprio(v) && v.platform === "youtube");
+  const doGuia = doCanal[0];
   const nearby = nearbyEntries(entry, all);
   // O argumento do aplicativo usa os dados desta ficha; sem pino, vídeo ou vizinho, fica o CTA comum.
   const sameRegion = entry.region_id ? all.filter((x) => x.id !== entry.id && x.region_id === entry.region_id).length : 0;
@@ -123,7 +124,9 @@ export default async function EntryPage({ params }: Props) {
 
   // O Short do canal entra no schema do artigo: a capa dele está na página (e leva ao app).
   // Sem lugar no app, o Short toca na própria página: o schema ganha o embedUrl.
-  const videoLd = doGuia ? videoDoGuiaLd(doGuia, entry.direct_answer || entry.summary, !entry.app_ref) : null;
+  // Página sem lugar no app pode ter mais de um Short (o guia GTA 6 x GTA 5 tem dois): todos entram no schema.
+  const videosLd = (entry.app_ref ? doCanal.slice(0, 1) : doCanal).map((v) => videoDoGuiaLd(v, entry.direct_answer || entry.summary, !entry.app_ref)).filter((v) => v !== null);
+  const videoLd = videosLd.length > 1 ? videosLd : videosLd[0] ?? null;
   const apelidos = apelidosDe(entry.app_ref);
   const ld = {
     "@context": "https://schema.org",
@@ -193,7 +196,7 @@ export default async function EntryPage({ params }: Props) {
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
             {doGuia && !entry.app_ref
-              ? <VideoDoCanal context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} inscrever={canal.inscrever} />
+              ? <VideoDoCanal context={entry.id} videos={doCanal.map((v) => ({ videoId: v.video_id, title: tituloLimpo(v.title) }))} inscrever={canal.inscrever} />
               : doGuia && entry.app_ref
               ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
