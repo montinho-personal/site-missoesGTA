@@ -7,6 +7,7 @@ import { ShareSheet } from "@/components/ShareSheet";
 import { Icon } from "@/components/Icon";
 import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, nearbyEntries, relatedEntries, toCard } from "@/server/content";
 import { TipVideos } from "@/components/TipVideos";
+import { VideoDoCanal } from "@/components/VideoDoCanal";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { ehTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
@@ -23,7 +24,7 @@ import { notFoundOrRedirect } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/seo-entry";
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
-import { abs, site } from "@/lib/site";
+import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
@@ -121,7 +122,8 @@ export default async function EntryPage({ params }: Props) {
   ].filter(Boolean) as { id: string; label: string }[];
 
   // O Short do canal entra no schema do artigo: a capa dele está na página (e leva ao app).
-  const videoLd = doGuia && entry.app_ref ? videoDoGuiaLd(doGuia, entry.direct_answer || entry.summary) : null;
+  // Sem lugar no app, o Short toca na própria página: o schema ganha o embedUrl.
+  const videoLd = doGuia ? videoDoGuiaLd(doGuia, entry.direct_answer || entry.summary, !entry.app_ref) : null;
   const apelidos = apelidosDe(entry.app_ref);
   const ld = {
     "@context": "https://schema.org",
@@ -190,7 +192,9 @@ export default async function EntryPage({ params }: Props) {
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
-            {doGuia && entry.app_ref
+            {doGuia && !entry.app_ref
+              ? <VideoDoCanal context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} inscrever={canal.inscrever} />
+              : doGuia && entry.app_ref
               ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
 

@@ -1070,4 +1070,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "075_guia_gta6_vs_gta5",
     sql: `select 1;`,
   },
+  {
+    // Shorts do canal sem lugar no app tocando na página: praias (gta6-g009) e botões (gta6-dica-comandos). Só o seed relê tip-videos.json.
+    id: "076_shorts_tocam_no_site",
+    sql: `select 1;`,
+  },
 ];

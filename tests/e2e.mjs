@@ -23,6 +23,11 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
 {
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   ok("vídeo do guia: a capa leva ao app com link rastreável e o vídeo não toca no site", /data-video-guia/.test(pg) && pg.includes("/s/caranguejo?utm_source=site&amp;utm_medium=video&amp;utm_campaign=caranguejo") && pg.includes("Assistir no app") && !pg.includes("youtube-nocookie.com/embed/Axy0qQu0sUI"));
+  {
+    // Short do canal sem lugar no app: toca na própria página (dono, 11/12/2026), só depois do toque.
+    const dica = await (await fetch(BASE + "/gta-6/dicas/comandos-ps5-xbox/")).text();
+    ok("vídeo do canal: a dica de comandos mostra o Short que toca aqui, sem capa para o app", /data-video-canal/.test(dica) && dica.includes("AmEDvx1g0iE") && dica.includes("Assistir aqui") && !/data-video-guia/.test(dica) && !dica.includes("youtube-nocookie.com/embed/AmEDvx1g0iE?autoplay"));
+  }
 }
 {
   const pg = await (await fetch(BASE + "/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/")).text();
