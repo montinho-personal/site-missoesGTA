@@ -1,4 +1,5 @@
 import { AppCta, Breadcrumbs, JsonLd } from "@/components/ui";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { TrackView } from "@/components/client";
 import { CartaoFerramenta } from "@/components/ferramentas/ui";
 import { getCtas, getGames } from "@/server/content";
@@ -65,6 +66,7 @@ export default async function Ferramentas({ params }: Props) {
         ))}
       </div>
       <div className="mt-14"><AppCta cta={ctas.padrao} placement="central_ferramentas" video={false} /></div>
+      <div className="mt-8"><SeguirCanal placement="central_ferramentas" /></div>
     </div>
   );
 }

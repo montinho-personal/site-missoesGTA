@@ -23,6 +23,11 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
 {
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   ok("vídeo do guia: a capa leva ao app com link rastreável e o vídeo não toca no site", /data-video-guia/.test(pg) && pg.includes("/s/caranguejo?utm_source=site&amp;utm_medium=video&amp;utm_campaign=caranguejo") && pg.includes("Assistir no app") && !pg.includes("youtube-nocookie.com/embed/Axy0qQu0sUI"));
+  {
+    // Short do canal sem lugar no app: toca na própria página (dono, 11/12/2026), só depois do toque.
+    const dica = await (await fetch(BASE + "/gta-6/dicas/comandos-ps5-xbox/")).text();
+    ok("vídeo do canal: a dica de comandos mostra o Short que toca aqui, sem capa para o app", /data-video-canal/.test(dica) && dica.includes("AmEDvx1g0iE") && dica.includes("Assistir aqui") && !/data-video-guia/.test(dica) && !dica.includes("youtube-nocookie.com/embed/AmEDvx1g0iE?autoplay"));
+  }
 }
 {
   const pg = await (await fetch(BASE + "/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/")).text();
@@ -41,7 +46,9 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   ok("home: novidades do app em destaque, com data, até 6 missões e link rastreável para o app", /data-novidades/.test(home) && (home.match(/data-novidade=/g) ?? []).length >= 3 && (home.match(/data-novidade=/g) ?? []).length <= 6 && home.includes("utm_medium=home_novidades") && home.indexOf("data-novidades") < home.indexOf("h-quem"));
   { const cg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text(); const cp = await (await fetch(BASE + "/gta-6/missoes-secretas/missao-secreta-policiais-de-capri/")).text();
     ok("página do Short do canal: VideoObject no schema e nome popular visível", cg.includes('"@type":"VideoObject"') && cg.includes("Axy0qQu0sUI/hqdefault.jpg") && /data-apelidos[^>]*>[\s\S]{0,200}milícia/.test(cp)); }
-  ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("Siga o canal no YouTube") && /data-seguir-canal/.test(home) && /data-seguir-canal/.test(await (await fetch(BASE + "/gta-6/veiculos/")).text()) && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta"]'));
+  ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("Siga o canal no YouTube") && /data-seguir-canal/.test(home) && /data-seguir-canal/.test(await (await fetch(BASE + "/gta-6/veiculos/")).text()) && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta","https://www.instagram.com/missoessecretasgta/"]'));
+  { const v = await (await fetch(BASE + "/gta-6/veiculos/")).text(); ok("veículos: filtro Carros, Motos e Barcos no topo da lista", /data-filtro-tipo/.test(v) && v.includes("Motos") && v.includes("Barcos e outros")); }
+  ok("Instagram junto do YouTube: no fim do artigo, no rodapé, na home e nas ferramentas", /data-seguir-redes/.test(pg) && (pg.match(/instagram\.com\/missoessecretasgta\//g) ?? []).length >= 2 && (home.match(/instagram\.com\/missoessecretasgta\//g) ?? []).length >= 2 && /data-seguir-redes/.test(await (await fetch(BASE + "/gta-6/codigos-de-cofres/")).text()));
 }
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
 ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);

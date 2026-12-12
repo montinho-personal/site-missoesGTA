@@ -7,6 +7,7 @@ import { ShareSheet } from "@/components/ShareSheet";
 import { Icon } from "@/components/Icon";
 import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, nearbyEntries, relatedEntries, toCard } from "@/server/content";
 import { TipVideos } from "@/components/TipVideos";
+import { VideoDoCanal } from "@/components/VideoDoCanal";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { ehTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
@@ -23,7 +24,7 @@ import { notFoundOrRedirect } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/seo-entry";
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
-import { abs, site } from "@/lib/site";
+import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
@@ -72,7 +73,8 @@ export default async function EntryPage({ params }: Props) {
   const entry = e!;
   const [all, ctas, changes, sale, videos] = await Promise.all([getPublishedEntries(game), getCtas(), getEntryChanges(entry.id), saleConfig(), videosFor(entry.id)]);
   // Vídeo do próprio canal: no site vira capa que leva ao app (D-073 do app). Só o YouTube tem capa estável.
-  const doGuia = videos.find((v) => ehProprio(v) && v.platform === "youtube");
+  const doCanal = videos.filter((v) => ehProprio(v) && v.platform === "youtube");
+  const doGuia = doCanal[0];
   const nearby = nearbyEntries(entry, all);
   // O argumento do aplicativo usa os dados desta ficha; sem pino, vídeo ou vizinho, fica o CTA comum.
   const sameRegion = entry.region_id ? all.filter((x) => x.id !== entry.id && x.region_id === entry.region_id).length : 0;
@@ -121,7 +123,10 @@ export default async function EntryPage({ params }: Props) {
   ].filter(Boolean) as { id: string; label: string }[];
 
   // O Short do canal entra no schema do artigo: a capa dele está na página (e leva ao app).
-  const videoLd = doGuia && entry.app_ref ? videoDoGuiaLd(doGuia, entry.direct_answer || entry.summary) : null;
+  // Sem lugar no app, o Short toca na própria página: o schema ganha o embedUrl.
+  // Página sem lugar no app pode ter mais de um Short (o guia GTA 6 x GTA 5 tem dois): todos entram no schema.
+  const videosLd = (entry.app_ref ? doCanal.slice(0, 1) : doCanal).map((v) => videoDoGuiaLd(v, entry.direct_answer || entry.summary, !entry.app_ref)).filter((v) => v !== null);
+  const videoLd = videosLd.length > 1 ? videosLd : videosLd[0] ?? null;
   const apelidos = apelidosDe(entry.app_ref);
   const ld = {
     "@context": "https://schema.org",
@@ -190,7 +195,9 @@ export default async function EntryPage({ params }: Props) {
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
-            {doGuia && entry.app_ref
+            {doGuia && !entry.app_ref
+              ? <VideoDoCanal context={entry.id} videos={doCanal.map((v) => ({ videoId: v.video_id, title: tituloLimpo(v.title) }))} inscrever={canal.inscrever} />
+              : doGuia && entry.app_ref
               ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
 

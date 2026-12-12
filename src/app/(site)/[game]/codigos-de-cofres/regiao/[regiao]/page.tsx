@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
 import { Icon } from "@/components/Icon";
@@ -82,6 +83,7 @@ export default async function CodigosPorRegiao({ params }: Props) {
         </nav>
       )}
       <div className="mt-14"><AppCta cta={convitesDoApp.cofres} placement="ferramenta_cofres_regiao" context={r.slug} video={false} /></div>
+      <div className="mt-8"><SeguirCanal placement="ferramenta_cofres_regiao" context={r.slug} /></div>
     </div>
   );
 }

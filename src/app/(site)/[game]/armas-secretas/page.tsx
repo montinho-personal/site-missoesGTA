@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
 import { Icon } from "@/components/Icon";
@@ -130,6 +131,8 @@ export default async function ArmasSecretas({ params }: Props) {
       </section>
 
       <div className="mt-14"><AppCta cta={convitesDoApp.armas} placement="ferramenta_armas" video={false} /></div>
+
+      <div className="mt-8"><SeguirCanal placement="ferramenta_armas" /></div>
 
       <section className="mt-14" aria-labelledby="h-outras">
         <h2 id="h-outras" className="text-2xl sm:text-3xl font-extrabold mb-5">Mais para o seu corre</h2>

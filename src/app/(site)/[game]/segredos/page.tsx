@@ -1,4 +1,5 @@
 import { Explorer } from "@/components/Explorer";
+import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, JsonLd } from "@/components/ui";
 import { getCtas, getGames, getPublishedEntries, toCard } from "@/server/content";
 import { requireGame } from "@/server/route-helpers";
@@ -39,6 +40,7 @@ export default async function AllSecrets({ params }: PageProps<"/[game]/segredos
       </header>
       <Explorer entries={cards} show={["cat", "region", "rewardType", "status", "character"]} />
       <div className="mt-12"><AppCta cta={ctas.padrao} placement="all_secrets" /></div>
+      <div className="mt-8"><SeguirCanal placement="all_secrets" /></div>
     </div>
   );
 }

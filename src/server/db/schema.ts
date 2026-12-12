@@ -1060,4 +1060,39 @@ where id = 'gta6-emerus-os-cinco';
     id: "073_short_proprio_sunlite",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia de 11/12: ficha nova hung-carbon-rs (moto pendurada) e baypoint desmentida (duplicata).
+    id: "074_retrato_app_11_12",
+    sql: `select 1;`,
+  },
+  {
+    // Guia novo do site: GTA 6 x GTA 5 (gta6-g009).
+    id: "075_guia_gta6_vs_gta5",
+    sql: `select 1;`,
+  },
+  {
+    // Shorts do canal sem lugar no app tocando na página: praias (gta6-g009) e botões (gta6-dica-comandos). Só o seed relê tip-videos.json.
+    id: "076_shorts_tocam_no_site",
+    sql: `select 1;`,
+  },
+  {
+    // Segundo Short no guia GTA 6 x GTA 5: Vice City 24 anos depois (MU0DagqCvqo). Só o seed relê tip-videos.json.
+    id: "077_short_vice_city_no_guia",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha cool-dog: só o seed relê tip-videos.json.
+    id: "078_short_proprio_cool_dog",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha hung-carbon-rs: só o seed relê tip-videos.json.
+    id: "079_short_proprio_hung_carbon_rs",
+    sql: `select 1;`,
+  },
+  {
+    // Parte 3 dos botões (fkDAF_sJzzE) na dica de comandos, depois do Mais 7 botões. Só o seed relê tip-videos.json.
+    id: "080_short_botoes_parte_3",
+    sql: `select 1;`,
+  },
 ];

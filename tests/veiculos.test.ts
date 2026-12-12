@@ -103,12 +103,13 @@ describe("filtros, grupos, coleção e caçada", () => {
     expect(p.porTipo.find((t) => t.nome === "Moto")!.achados).toBe(1);
   });
   it("caçada: tira o incompatível, mantém o incerto com aviso e explica", () => {
-    const r = planejarCacada(vs, { regiao: "vice-city", capitulo: 2, objetivo: "raros", soNaoAchados: true, garagem: { "principe-emilios-lectro": "encontrado", "declasse-gin-tulip": "quero" } });
-    expect(r.sugestoes.every((s) => s.veiculo.regiao === "vice-city" && s.veiculo.capitulo <= 2)).toBe(true);
+    const r = planejarCacada(vs, { regiao: "vice-city", capitulo: 3, objetivo: "raros", soNaoAchados: true, garagem: { "principe-emilios-lectro": "encontrado", "declasse-gin-tulip": "quero" } });
+    expect(r.sugestoes.every((s) => s.veiculo.regiao === "vice-city" && s.veiculo.capitulo <= 3)).toBe(true); // Gin Tulip do Janjak: Cap. 3 desde o retrato de 11/12
     expect(r.sugestoes.some((s) => s.veiculo.id === "principe-emilios-lectro")).toBe(false);
     expect(r.sugestoes[0].veiculo.id).toBe("declasse-gin-tulip"); // lista de desejos primeiro
     expect(r.sugestoes[0].motivo).toContain("lista de desejos");
-    expect(r.fora.some((f) => f.porque.includes("capítulo"))).toBe(true);
+    const cap2 = planejarCacada(vs, { regiao: "vice-city", capitulo: 2, objetivo: "raros", soNaoAchados: true, garagem: { "declasse-gin-tulip": "quero" } });
+    expect(cap2.fora.find((f) => f.veiculo.id === "declasse-gin-tulip")!.porque).toContain("capítulo"); // mesmo na lista de desejos, fica fora antes do Cap. 3
     const todos = planejarCacada(vs, { capitulo: 0, objetivo: "raros", soNaoAchados: false, garagem: {} });
     expect(todos.sugestoes.find((s) => s.veiculo.incerto)!.aviso).toContain("fonte única"); // o Vitello saiu daqui em 08/12: ganhou duas fontes
     const vender = planejarCacada(vs, { capitulo: 0, objetivo: "vender", soNaoAchados: false, garagem: {} });

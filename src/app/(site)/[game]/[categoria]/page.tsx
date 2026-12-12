@@ -2,6 +2,7 @@ import Link from "next/link";
 import Markdown from "react-markdown";
 import { Explorer } from "@/components/Explorer";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
+import { tiposDeVeiculo } from "@/lib/tipo-veiculo";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { Icon } from "@/components/Icon";
 import { ConviteFerramenta } from "@/components/ferramentas/ui";
@@ -39,7 +40,7 @@ export default async function CategoryPage({ params }: PageProps<"/[game]/[categ
   const cat = c!;
   const [all, ctas, tipVideos] = await Promise.all([getPublishedEntries(g.slug), getCtas(), getApprovedTipVideos()]);
   const inCat = all.filter((e) => e.category_id === cat.id);
-  const cards = inCat.map(toCard);
+  const cards = inCat.map((e) => (cat.slug === "veiculos" ? { ...toCard(e), vtipos: tiposDeVeiculo(e.title, e.reward) } : toCard(e)));
   const faq = [...cat.faq, ...categoryFaq(cat.name, inCat)];
   const crumbs = [{ name: "Início", href: "/" }, { name: g.short_name, href: `/${g.slug}/` }, { name: cat.name }];
   return (
@@ -96,7 +97,7 @@ export default async function CategoryPage({ params }: PageProps<"/[game]/[categ
         </section>
       )}
 
-      <Explorer entries={cards} show={["region", "rewardType", "status", "character"]} />
+      <Explorer entries={cards} show={["region", "rewardType", "status", "character"]} tiposVeiculo={cat.slug === "veiculos"} />
 
       {/* Ferramentas que combinam com esta categoria (catálogo em src/lib/ferramentas.ts). */}
       {ferramentasDaCategoria(cat.slug).sort((a, b) => Number(b.finalidade === cat.slug) - Number(a.finalidade === cat.slug) || Number(b.id === "corres") - Number(a.id === "corres") || Number(b.id === "armas") - Number(a.id === "armas")).map((f) => <div key={f.id} className="mt-12">{f.id === "dinheiro" ? <MiniCalculadora game={g.slug} placement="categoria" context={cat.slug} /> : <ConviteFerramenta f={f} game={g.slug} placement="categoria" context={cat.slug} />}</div>)}
