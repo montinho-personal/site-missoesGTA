@@ -908,5 +908,18 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-dica-comandos",
+  "platform": "youtube",
+  "video_id": "fkDAF_sJzzE",
+  "url": "https://www.youtube.com/watch?v=fkDAF_sJzzE",
+  "title": "MAIS 5 BOTÕES QUE O GTA 6 NÃO TE EXPLICA (PARTE 3)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": "comandos",
+  "note": "Vídeo próprio do canal (Short), parte 3 dos botões: toca na própria página, depois do Mais 7 botões (pedido do dono em 11/12/2026).",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]

@@ -1090,4 +1090,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "079_short_proprio_hung_carbon_rs",
     sql: `select 1;`,
   },
+  {
+    // Parte 3 dos botões (fkDAF_sJzzE) na dica de comandos, depois do Mais 7 botões. Só o seed relê tip-videos.json.
+    id: "080_short_botoes_parte_3",
+    sql: `select 1;`,
+  },
 ];
