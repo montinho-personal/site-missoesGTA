@@ -75,3 +75,13 @@ Os termos novos passam pelo app antes de entrar na lista de apelidos, porque ela
 Busca: "moto pendurada na arvore gta 6" (1 consulta, Google Brasil). O site não aparece no top 10; a primeira página é de Reels e Shorts. A visão geral de IA do Google já dá o nome (Nagasaki Hung Carbon RS) e o lugar (entre Ambrosia e Belville).
 Termos dos jogadores, propostos ao app como apelidos: moto pendurada na árvore, moto da árvore, moto presa por correntes, moto pichada, moto rara.
 O "mais rápida do jogo" aparece em vários títulos; a ficha do app desmente (velocidade 6,7).
+
+## Fichas novas do retrato de 12/12 (3 buscas no SerpApi, 12/12/2026)
+
+Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O site não aparece no top 10 em nenhuma. Os termos vão para o app aprovar como apelidos.
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `estacoes-burg` | gta 6 estação submarina boia amarela | reels do Instagram, Critical Hits (código do cofre da instalação da Burg), GTABase (mapa subaquático) | base submersa, instalação subaquática, laboratório no fundo do mar, instalações secretas no fundo do mar, boia gigante |
+| `faca-amaldicoada` | gta 6 faca amaldiçoada navio fantasma farol | TechTudo (guia), reels, Shorts e TikTok | navio fantasma, navio fantasma do farol, faca lendária, faca mais rara |
+| `emerus-ocean-beach` | gta 6 emerus garagem ocean beach | Facebook, reels, YouTube, Critical Hits (garagens) | McLaren Senna, McLaren Senna GTR, carro de 2 milhões, garagem de Ocean Beach |

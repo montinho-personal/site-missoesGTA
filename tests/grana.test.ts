@@ -36,7 +36,7 @@ describe("Faro de Grana: o catálogo sai das fichas, sem nada inventado", () => 
     for (const a of as) for (const t of a.tipos) expect(a.recompensa ?? "", `${a.id}: ${t}`).toMatch(palavra[t]);
   });
   it("quem diz 'sem dinheiro', veículo para entregar e preço de loja ficam de fora", () => {
-    for (const id of ["gta6-ritual-capri", "gta6-alvan-west", "gta6-infernus", "gta6-rsx", "gta6-sound4sound", "gta6-vamos-moses", "gta6-ffsr-watson", "gta6-0019"]) expect(ids, id).not.toContain(id);
+    for (const id of ["gta6-ritual-capri", "gta6-alvan-west", "gta6-infernus", "gta6-rsx", "gta6-vamos-moses", "gta6-ffsr-watson", "gta6-0019"]) expect(ids, id).not.toContain(id);
     expect(tiposDoAchado({ reward: "Sequência sobrenatural; sem dinheiro nem item", reward_type: "cena" })).toEqual([]);
     expect(tiposDoAchado({ reward: "Cerca de US$ 2.300", reward_type: "dinheiro" })).toEqual(["dinheiro"]);
     expect(tiposDoAchado({ reward: "Dois cofres (US$ 3.100 a 3.700) e o revólver", reward_type: "dinheiro" })).toEqual(["dinheiro", "cofre"]);
@@ -174,9 +174,9 @@ describe("Faro de Grana: contas e integridade (Missão 05, item 47)", () => {
     expect(planejarCaca([aprox], { capitulo: 0, objetivo: "maior_valor", soLugar: false, garimpo: {}, feitosFora: [] }).sugestoes[0].aviso).toMatch(/Só a região é conhecida/);
   });
   it("cenário 10: recompensa variável mostra o que a ficha diz, sem média", () => {
-    const variavel = as.find((a) => a.id === "gta6-sunrise")!; // a ficha traz a faixa "US$ 3.100 a 3.700"
-    expect(variavel.recompensa).toMatch(/3\.100 a 3\.700/);
-    expect(variavel.valor).toBe(3_700); // o número usado é o teto relatado, nunca a média
+    const variavel = as.find((a) => a.id === "gta6-sunrise")!; // a ficha traz a faixa "US$ 10.700 a 17.900" (retrato de 12/12)
+    expect(variavel.recompensa).toMatch(/10\.700 a 17\.900/);
+    expect(variavel.valor).toBe(17_900); // o número usado é o teto relatado, nunca a média
   });
   it("caça ao tesouro: objetivo muda a lista e explica quem ficou de fora", () => {
     const venda = sint("v", 50_000, { tipos: ["mercadoria"], dependeDeVenda: true }), perigo = sint("x", 40_000, { risco: "alto" }), calmo = sint("y", 1_000, { risco: "nenhum" }), evento = sint("z", 3_000, { lugarLivre: false });

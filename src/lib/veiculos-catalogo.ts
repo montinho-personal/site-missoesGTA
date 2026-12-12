@@ -44,7 +44,7 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("royal-sanchez", "gta6-conteineres", "Royal Sanchez", null, "moto"),
   v("caliente-picador", "gta6-conteineres", "Caliente Picador", null, "carro", { estilo: "picape" }),
   v("bravado-banshee", "gta6-banshee", "Bravado Banshee", "Bravado", "carro", { estilo: "esportivo", registro: um(24500, { umaFonte: true }), venda: um(6650, { umaFonte: true }), alarme: true, rastreador: "sim" }),
-  v("elegy-de-drift", "gta6-elegy-drift", "Elegy de drift", null, "carro", { marcas: ["preparado para drift"], registro: um(14000, { para: "Moses" }), alarme: true, rastreador: "sim" }),
+  v("elegy-de-drift", "gta6-elegy-drift", "Elegy de drift", null, "carro", { marcas: ["preparado para drift"], alarme: true, rastreador: "sim" }),
   v("emperor-sultan", "gta6-sultan-moses", "Emperor Sultan", "Emperor", "carro", { registro: um(1600) }),
   v("muscle-car-do-trailer", "gta6-charger-rv", "Muscle car preto do trailer trancado", null, "carro", { semNome: true, estilo: "muscle", cores: ["preto"], lembra: "o Charger de Velozes e Furiosos" }),
   v("lcc-monarch-avarus", "gta6-motoqueiros", "LCC Monarch Avarus", "LCC", "moto", { cores: ["roxo"], marcas: ["chopper"] }),
@@ -58,7 +58,8 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("pegassi-tempesta", "gta6-tempesta", "Pegassi Tempesta", "Pegassi", "carro"),
   v("pegassi-toros", "gta6-toros", "Pegassi Toros", "Pegassi", "carro"),
   v("piccia-furia", "gta6-furia", "Piccia Furia", "Piccia", "carro"),
-  v("seda-dourado-sound4sound", "gta6-sound4sound", "Sedã de luxo dourado do Sound4Sound", null, "carro", { semNome: true, estilo: "sedan", cores: ["dourado"], venda: um(25000) }),
+  // Retrato de 12/12: a ficha passou a dar o modelo (Buckingham Bourbon Windsor) e a venda de US$ 22.150. O id fica (progresso salvo).
+  v("seda-dourado-sound4sound", "gta6-sound4sound", "Bourbon Windsor dourado do Sound4Sound", "Buckingham", "carro", { cores: ["dourado"], venda: um(22150) }),
   v("supercarro-roxo-chatfield", "gta6-chatfield", "Supercarro roxo com nitro do Chatfield", null, "carro", { semNome: true, estilo: "supercarro", cores: ["roxo"], marcas: ["nitro"] }),
   v("maibatsu-penumbra-ff", "gta6-penumbra", "Maibatsu '97 Penumbra FF", "Maibatsu", "carro", { cores: ["verde"], lembra: "o Eclipse de Velozes e Furiosos", registro: um(6750, { para: "Moses" }), alarme: true }),
   v("progen-emerus", "gta6-vespucci-mansao", "Progen Emerus", "Progen", "carro", { marcas: ["rubi"] }),

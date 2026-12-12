@@ -31,12 +31,14 @@ describe("dados coletados", () => {
     for (const e of entries as { title: string; body?: string; content?: string }[]) {
       const texto = JSON.stringify(e);
       for (const m of texto.matchAll(/Ficha técnica: (velocidade [^(]*)\(fonte: [a-z]+-([a-z-]+)\)/g)) {
-        const alvo = V.find((v) => v.id.startsWith(m[2]) || v.id === `${m[2]}-emerus`);
+        // "gauntlet" serve a vários Gauntlet (Hellfire, Devil's Rope...): vale o modelo cujas notas batem todas.
+        // Vale o modelo cujo id começa pelo nome da fonte; se outro modelo com esse nome no id bate em todas as notas
+        // ("gauntlet" na Hog Stars é o Devil's Rope Gauntlet, não o Gauntlet Hellfire), é ele.
+        const pares = m[1].split(";").map((par) => par.trim().match(/^([a-zçãéê ]+) ([\d,]+)$/) ?? []).filter(([, rot]) => rot && chave[rot]);
+        const bate = (v: ItemComparavel) => pares.every(([, rot, num]) => v.notas[chave[rot]] === Number(num.replace(",", ".")));
+        const alvo = V.find((v) => v.id.includes(m[2]) && bate(v)) ?? V.find((v) => v.id.startsWith(m[2]) || v.id === `${m[2]}-emerus`);
         if (!alvo) continue;
-        for (const par of m[1].split(";")) {
-          const [, rot, num] = par.trim().match(/^([a-zçãéê ]+) ([\d,]+)$/) ?? [];
-          if (rot && chave[rot]) { expect(alvo.notas[chave[rot]], `${alvo.nome} ${rot}`).toBe(Number(num.replace(",", "."))); conferidas++; }
-        }
+        for (const [, rot, num] of pares) { expect(alvo.notas[chave[rot]], `${alvo.nome} ${rot}`).toBe(Number(num.replace(",", "."))); conferidas++; }
       }
     }
     expect(conferidas).toBeGreaterThanOrEqual(10);
