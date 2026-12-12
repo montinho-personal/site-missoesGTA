@@ -1095,4 +1095,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "080_short_botoes_parte_3",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha hyde: só o seed relê tip-videos.json.
+    id: "081_short_proprio_hyde",
+    sql: `select 1;`,
+  },
 ];
