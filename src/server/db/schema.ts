@@ -1120,4 +1120,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "085_short_proprio_emerus_black_widow",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia de 13/12 (rodada extra): ficha nova dante-vitello e 17 fichas revistas.
+    id: "086_retrato_app_13_12",
+    sql: `select 1;`,
+  },
 ];

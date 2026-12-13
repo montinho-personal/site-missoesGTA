@@ -85,3 +85,9 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `estacoes-burg` | gta 6 estação submarina boia amarela | reels do Instagram, Critical Hits (código do cofre da instalação da Burg), GTABase (mapa subaquático) | base submersa, instalação subaquática, laboratório no fundo do mar, instalações secretas no fundo do mar, boia gigante |
 | `faca-amaldicoada` | gta 6 faca amaldiçoada navio fantasma farol | TechTudo (guia), reels, Shorts e TikTok | navio fantasma, navio fantasma do farol, faca lendária, faca mais rara |
 | `emerus-ocean-beach` | gta 6 emerus garagem ocean beach | Facebook, reels, YouTube, Critical Hits (garagens) | McLaren Senna, McLaren Senna GTR, carro de 2 milhões, garagem de Ocean Beach |
+
+## Ficha nova da rodada extra de 13/12 (1 busca no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `dante-vitello` | gta 6 lamborghini dante fresh starfish island | YouTube, reels, Shorts, TikTok, HotCars; o site não aparece no top 10 | Lamborghini, Lamborghini Aventador, lambo, Pegassi Vitello, carros de Starfish Island, carro raro de Starfish Island |
