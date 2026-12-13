@@ -1115,4 +1115,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "084_short_proprio_hog_stars",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha emerus-black-widow: só o seed relê tip-videos.json.
+    id: "085_short_proprio_emerus_black_widow",
+    sql: `select 1;`,
+  },
 ];
