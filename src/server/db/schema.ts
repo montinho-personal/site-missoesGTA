@@ -1135,4 +1135,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "088_retrato_app_13_12_b",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha gauntlet-dom: só o seed relê tip-videos.json.
+    id: "089_short_proprio_gauntlet_dom",
+    sql: `select 1;`,
+  },
 ];
