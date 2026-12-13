@@ -49,7 +49,9 @@ describe("Arsenal Escondido: o catálogo sai das fichas, sem nada inventado", ()
     expect(as[0].perdivel).toBe(true); // perdível vem primeiro: é o que some
   });
   it("marca a dúvida que a própria ficha registra", () => {
-    expect(as.find((a) => a.id === "gta6-farm-fix")?.parteIncerta).toBe(true);
+    expect(as.find((a) => a.id === "gta6-saber")?.parteIncerta).toBe(true); // "uma fonte fala em US$ 7 mil a 12 mil"
+    expect(as.find((a) => a.id === "gta6-farm-fix")!.parteIncerta).toBe(false); // o retrato de 13/12 tirou o "provavelmente"
+    expect(as.find((a) => a.id === "gta6-faca-amaldicoada")!.parteIncerta).toBe(false); // "Nenhuma fonte cita dinheiro" não é dúvida sobre a arma
     expect(as.find((a) => a.id === "gta6-comshot")!.parteIncerta).toBe(false);
   });
   it("liga com cofres, dinheiro e carros pelo mesmo id", () => {

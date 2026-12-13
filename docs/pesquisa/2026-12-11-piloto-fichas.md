@@ -91,3 +91,9 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | Ficha | Busca | Quem aparece | Termos do jogador |
 |---|---|---|---|
 | `dante-vitello` | gta 6 lamborghini dante fresh starfish island | YouTube, reels, Shorts, TikTok, HotCars; o site não aparece no top 10 | Lamborghini, Lamborghini Aventador, lambo, Pegassi Vitello, carros de Starfish Island, carro raro de Starfish Island |
+
+## Ficha nova do retrato b3c07e5, 13/12 (1 busca no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `lombank-downtown` | gta 6 banco que mais paga roubo lombank | Pizza Fria (os 22 bancos), reels, Mobalytics, G2A; o site não aparece no top 10 | banco que mais paga, banco mais rico, roubo de banco, assaltar banco, cofre do banco, caixa-forte, Lombank centro |

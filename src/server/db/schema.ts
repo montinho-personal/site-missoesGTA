@@ -1130,4 +1130,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "087_short_proprio_dante_vitello",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia b3c07e5 (13/12): ficha nova lombank-downtown e 37 fichas revistas.
+    id: "088_retrato_app_13_12_b",
+    sql: `select 1;`,
+  },
 ];
