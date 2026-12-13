@@ -1095,4 +1095,24 @@ where id = 'gta6-emerus-os-cinco';
     id: "080_short_botoes_parte_3",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha hyde: só o seed relê tip-videos.json.
+    id: "081_short_proprio_hyde",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia de 12/12: fichas novas estacoes-burg, faca-amaldicoada e emerus-ocean-beach; 14 selos subiram; 13 fichas revistas.
+    id: "082_retrato_app_12_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha papagaio: só o seed relê tip-videos.json.
+    id: "083_short_proprio_papagaio",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha hog-stars: só o seed relê tip-videos.json.
+    id: "084_short_proprio_hog_stars",
+    sql: `select 1;`,
+  },
 ];

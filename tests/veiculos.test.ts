@@ -45,7 +45,7 @@ describe("catálogo automotivo: nada inventado", () => {
     expect(raridadeDe({ ...base, unico: null })).toBe("especial");
     expect(raridadeDe({ ...base, unico: null, versaoDe: null, marcas: [] })).toBe("fixo");
     expect(raridadeDe({ ...base, incerto: true })).toBe("incerto");
-    expect(raridadeDe(catalogoDeVeiculos.find((v) => v.id === "seda-dourado-sound4sound")!)).toBe("fixo"); // vale US$ 25.000 e nem por isso é "exclusivo"
+    expect(raridadeDe(catalogoDeVeiculos.find((v) => v.id === "seda-dourado-sound4sound")!)).toBe("fixo"); // vale US$ 22.150 e nem por isso é "exclusivo"
   });
   it("uma ficha pode ter mais de um veículo, e o mesmo modelo não se duplica por cor", () => {
     expect(vs.filter((v) => v.ficha === "gta6-conteineres").map((v) => v.id).sort()).toEqual(["caliente-picador", "royal-sanchez"]);
@@ -64,7 +64,7 @@ describe("busca de veículos", () => {
   it("nome exato, parcial, sem acento e com erro de digitação", () => {
     expect(primeiro("Pegassi Infernus")).toBe("pegassi-infernus-1996");
     expect(primeiro("infern")).toBe("pegassi-infernus-1996");
-    expect(primeiro("seda dourado")).toBe("seda-dourado-sound4sound");
+    expect(primeiro("windsor dourado")).toBe("seda-dourado-sound4sound");
     expect(primeiro("infernuz")).toBe("pegassi-infernus-1996");
     expect(primeiro("banshe")).toBe("bravado-banshee");
   });
