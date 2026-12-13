@@ -1125,4 +1125,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "086_retrato_app_13_12",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha dante-vitello: só o seed relê tip-videos.json.
+    id: "087_short_proprio_dante_vitello",
+    sql: `select 1;`,
+  },
 ];
