@@ -1140,4 +1140,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "089_short_proprio_gauntlet_dom",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia 1f51fe4 (13/12): nenhuma ficha nova, 29 fichas revistas.
+    id: "090_retrato_app_13_12_c",
+    sql: `select 1;`,
+  },
 ];
