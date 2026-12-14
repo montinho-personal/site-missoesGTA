@@ -1150,4 +1150,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "091_short_proprio_ritual_capri",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia 282af38 (14/12): nenhuma ficha nova, 16 fichas revistas.
+    id: "092_retrato_app_14_12",
+    sql: `select 1;`,
+  },
 ];
