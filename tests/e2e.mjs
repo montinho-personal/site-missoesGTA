@@ -11,6 +11,9 @@ const results = [];
 const problemaRe = (t) => new RegExp(t, "i");
 const ok = (name, pass, detail = "") => { results.push({ name, pass, detail }); console.log(`${pass ? "PASS" : "FAIL"}  ${name}${detail ? "  — " + detail : ""}`); };
 
+// Fichas com spoiler de história no retrato atual (o app muda o selo de spoiler; o teste segue o conteúdo, sem id fixo).
+const FICHAS = fs.readFileSync(new URL("../content/seed/entries.json", import.meta.url), "utf8").split("\n").map((l) => l.trim().replace(/,$/, "")).filter((l) => l.startsWith("{")).map((l) => JSON.parse(l));
+const SPOILER_HISTORIA = FICHAS.filter((e) => e.spoiler_level === "historia" && e.workflow_status === "publicado");
 const status = async (p, opts) => (await fetch(BASE + p, { redirect: "manual", ...opts })).status;
 const ENTRY = "/gta-6/easter-eggs/skunk-ape/";
 
@@ -746,8 +749,8 @@ if (PW) {
   const total = await vis.count();
   const primeiro = async () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) > [data-achado]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order))[0]?.getAttribute("data-achado"));
   const ls = (k) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) || "null"), k);
-  const Q = "gta6-quatro-cavaleiros", cartao = page.locator(`[data-achado="${Q}"]`);
-  ok("ranking: o de maior valor relatado vem primeiro e quem não tem valor fica num bloco à parte", (await primeiro()) === Q && (await page.getByRole("heading", { name: "Recompensa registrada, valor que ninguém informou" }).count()) === 1 && (await page.locator("[data-achado]").filter({ hasText: "valor não informado" }).count()) > 20);
+  const Q = "gta6-quatro-cavaleiros", TOPO = "gta6-lombank-downtown", cartao = page.locator(`[data-achado="${Q}"]`);
+  ok("ranking: o de maior valor relatado vem primeiro e quem não tem valor fica num bloco à parte", (await primeiro()) === TOPO && (await page.getByRole("heading", { name: "Recompensa registrada, valor que ninguém informou" }).count()) === 1 && (await page.locator("[data-achado]").filter({ hasText: "valor não informado" }).count()) > 20);
   const busca = page.getByRole("searchbox");
   await busca.fill("papagaio"); await page.waitForTimeout(400);
   ok("busca acha pelo nome e explica", (await primeiro()) === "gta6-papagaio" && /Casou com: papagaio/.test(await page.locator('[data-achado="gta6-papagaio"]').innerText()));
@@ -828,7 +831,9 @@ if (PW) {
   ok("missões e eventos: todas as atividades já vêm no HTML, com lista e perguntas nos dados estruturados", nCorres >= 30 && mh.includes('"ItemList"') && mh.includes('"FAQPage"'));
   ok("missões e eventos: diz que é não oficial, que não é o jogo todo, que desconhecido não vira liberado e que não há chance inventada", mh.includes("sem ligação com a Rockstar Games") && mh.includes("Não é tudo o que o jogo tem") && mh.includes("não vira &quot;liberado&quot;") && mh.includes("o site não inventa uma"));
   ok("missões e eventos: sem imagem nem mapa do jogo, e sem lucro por hora", !/<img[^>]+(mapa|map|missao|mission)/i.test(mh) && mh.includes("Não calculamos lucro por hora"));
-  ok("missões e eventos: nome de atividade com spoiler de história não vai para os dados estruturados", !(mh.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || []).join("").includes("/missoes-secretas/gene/"));
+  const corresHist = SPOILER_HISTORIA.filter((e) => mh.includes(`data-corre="${e.id}"`));
+  const ldCorres = (mh.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || []).join("");
+  ok(`missões e eventos: nome de atividade com spoiler de história não vai para os dados estruturados (${corresHist.length} no retrato)`, corresHist.every((e) => !ldCorres.includes(`/${e.slug}/`)));
   for (const pth of ["/gta-6/missoes-e-eventos/eventos-aleatorios/", "/gta-6/missoes-e-eventos/roubos/", "/gta-6/missoes-e-eventos/regiao/vice-city/", "/gta-6/missoes-e-eventos/regiao/leonida-keys/"]) ok(`200 ${pth}`, (await status(pth)) === 200);
   ok("tipo e região sem atividades suficientes não viram página", [404, 307, 308].includes(await status("/gta-6/missoes-e-eventos/atividades-secretas/")) && [404, 307, 308].includes(await status("/gta-6/missoes-e-eventos/regiao/nao-existe/")));
   const eh = await (await fetch(BASE + "/gta-6/missoes-e-eventos/eventos-aleatorios/")).text();
@@ -934,8 +939,13 @@ if (PW) {
   ok("dá para esconder de novo e pular direto para a solução", !/Solução completa/.test(await cd.innerText()) && (await cd.getByRole("button", { name: /Pode entregar tudo/ }).count()) === 1);
 
   // Spoiler
-  const gene = page.locator('[data-corre="gta6-gene"]');
-  ok("proteção contra spoiler: atividade que entrega a história fica coberta no cartão até revelar", (await gene.locator(".spoiler-veil").isVisible()) && /entrega parte da história/.test(await gene.locator(".spoiler-veil").innerText()));
+  // Com atividade de spoiler no retrato, ela fica coberta; sem nenhuma, nenhum cartão aparece coberto à toa.
+  const histNaPagina = [];
+  for (const e of SPOILER_HISTORIA) if (await page.locator(`[data-corre="${e.id}"]`).count()) histNaPagina.push(e.id);
+  if (histNaPagina.length) {
+    const veu = page.locator(`[data-corre="${histNaPagina[0]}"] .spoiler-veil`);
+    ok("proteção contra spoiler: atividade que entrega a história fica coberta no cartão até revelar", (await veu.isVisible()) && /entrega parte da história/.test(await veu.innerText()));
+  } else ok("proteção contra spoiler: sem atividade de história no retrato, nenhum cartão fica coberto", (await page.locator("[data-corre] .spoiler-veil:visible").count()) === 0);
 
   // Falhei. E agora?
   await page.locator('[data-corre="gta6-hyde"]').getByRole("button", { name: /^Falhei\. E agora\?/ }).click(); await page.waitForTimeout(400);
@@ -943,7 +953,8 @@ if (PW) {
   ok("'Falhei. E agora?' abre o consultor já na atividade e guarda o estado", (await cons.locator("select").inputValue()) === "gta6-hyde" && (await ls("gs:dossie"))["gta6-hyde"].estado === "falhei");
   const origens = await cons.locator("[data-origem]").evaluateAll((e) => e.map((x) => x.dataset.origem));
   ok("consultor: cada resposta diz se está na ficha ou se não sabemos, sem prazo inventado nem mandar apagar save", origens.length > 0 && origens.every((o) => o === "ficha" || o === "sem_registro") && /não mandamos apagar save/.test(await cons.innerText()) && !/espere \d+|aguarde \d+|\d+ (horas|dias) (do jogo|de jogo)/i.test(await cons.locator("dl").innerText()));
-  ok("consultor: o seletor não entrega nome de atividade com spoiler de história", (await cons.locator("select option").allInnerTexts()).some((t) => /com spoiler/.test(t)));
+  { const opcoes = await cons.locator("select option").allInnerTexts();
+    ok("consultor: o seletor não entrega nome de atividade com spoiler de história", histNaPagina.length ? opcoes.some((t) => /com spoiler/.test(t)) && SPOILER_HISTORIA.every((e) => !opcoes.includes(e.title)) : !opcoes.some((t) => /com spoiler/.test(t))); }
   await cons.getByRole("button", { name: problemaRe("aparece") }).first().click(); await page.waitForTimeout(200);
   ok("consultor: trocar o problema troca a resposta", (await cons.locator("[data-origem]").count()) > 0);
 

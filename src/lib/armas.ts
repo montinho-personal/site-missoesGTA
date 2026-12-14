@@ -44,7 +44,7 @@ export const itemInfo: Record<ItemDoArsenal, string> = { colete: "Colete", paraq
 const ITENS: Record<ItemDoArsenal, RegExp> = { colete: /\bcolete\b/i, paraquedas: /paraquedas/i, relogio: /rel[óo]gios?\b/i, carta: /\bcartas?\b/i };
 
 /** Trecho que a própria ficha põe em dúvida: a tela avisa que parte da lista vem de uma fonte só. */
-const DUVIDA = /segundo uma fonte|uma fonte (cita|fala)|provavelmente|segundo os guias|uma lista de armas/i;
+const DUVIDA = /segundo uma fonte|(?<!nenh)uma fonte (cita|fala)|provavelmente|segundo os guias|uma lista de armas/i;
 
 export interface FichaDeArma {
   id: string; app_ref?: string | null; kind: string; title: string; direct_answer: string; body_md: string; tags: string[];

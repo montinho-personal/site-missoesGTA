@@ -1115,4 +1115,34 @@ where id = 'gta6-emerus-os-cinco';
     id: "084_short_proprio_hog_stars",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha emerus-black-widow: só o seed relê tip-videos.json.
+    id: "085_short_proprio_emerus_black_widow",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia de 13/12 (rodada extra): ficha nova dante-vitello e 17 fichas revistas.
+    id: "086_retrato_app_13_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha dante-vitello: só o seed relê tip-videos.json.
+    id: "087_short_proprio_dante_vitello",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia b3c07e5 (13/12): ficha nova lombank-downtown e 37 fichas revistas.
+    id: "088_retrato_app_13_12_b",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha gauntlet-dom: só o seed relê tip-videos.json.
+    id: "089_short_proprio_gauntlet_dom",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia 1f51fe4 (13/12): nenhuma ficha nova, 29 fichas revistas.
+    id: "090_retrato_app_13_12_c",
+    sql: `select 1;`,
+  },
 ];
