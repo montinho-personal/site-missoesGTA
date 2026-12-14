@@ -1145,4 +1145,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "090_retrato_app_13_12_c",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha ritual-capri: só o seed relê tip-videos.json.
+    id: "091_short_proprio_ritual_capri",
+    sql: `select 1;`,
+  },
 ];
