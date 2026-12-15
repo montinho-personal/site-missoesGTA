@@ -1175,4 +1175,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "096_retrato_app_15_12_b",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha terminal-e-porto: só o seed relê tip-videos.json.
+    id: "097_short_proprio_terminal_e_porto",
+    sql: `select 1;`,
+  },
 ];
