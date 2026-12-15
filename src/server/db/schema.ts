@@ -1170,4 +1170,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "095_bloco2_cheats_e_online",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia 2c2e1b9 (15/12): 1 ficha nova (black-eagle-armazem) e 18 revistas.
+    id: "096_retrato_app_15_12_b",
+    sql: `select 1;`,
+  },
 ];

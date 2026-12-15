@@ -105,3 +105,9 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `homem-imortal` | gta 6 homem imortal key lento | guias e notícias em português, reels e vídeos do YouTube | NPC imortal, NPC que não morre, assassino imortal, NPC Terminator, NPC invencível, torre da Badger |
 | `fonte-juventude` | gta 6 fonte da juventude | vídeos do YouTube, reels e guias em português; buscas relacionadas: "localização", "mapa", "Capri" e "fountain of youth" | fonte secreta, fonte que aumenta a vida, fonte de Capri, fountain of youth |
 | `terminal-e-porto` | gta 6 terminal e porto garagem relogio | listas de relógios de luxo, um vídeo "relógio que fica na garagem do porto" e guias do relógio de US$ 2 milhões do iate (é outra ficha) | relógio da garagem do porto, garagem do porto, relógio de luxo, relógio raro |
+
+## Ficha nova do retrato 2c2e1b9, 15/12 (1 busca no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `black-eagle-armazem` | gta 6 armazém black eagle kalinga | guias em português (código do cofre e armas lendárias), Shorts e reels | pistola .50 lendária, rifle lendário, armas lendárias, cofre da Black Eagle, depósito da Black Eagle, loja de armas de Balsero |
