@@ -97,3 +97,11 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | Ficha | Busca | Quem aparece | Termos do jogador |
 |---|---|---|---|
 | `lombank-downtown` | gta 6 banco que mais paga roubo lombank | Pizza Fria (os 22 bancos), reels, Mobalytics, G2A; o site não aparece no top 10 | banco que mais paga, banco mais rico, roubo de banco, assaltar banco, cofre do banco, caixa-forte, Lombank centro |
+
+## Fichas novas do retrato 27ac5a2, 15/12 (3 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `homem-imortal` | gta 6 homem imortal key lento | guias e notícias em português, reels e vídeos do YouTube | NPC imortal, NPC que não morre, assassino imortal, NPC Terminator, NPC invencível, torre da Badger |
+| `fonte-juventude` | gta 6 fonte da juventude | vídeos do YouTube, reels e guias em português; buscas relacionadas: "localização", "mapa", "Capri" e "fountain of youth" | fonte secreta, fonte que aumenta a vida, fonte de Capri, fountain of youth |
+| `terminal-e-porto` | gta 6 terminal e porto garagem relogio | listas de relógios de luxo, um vídeo "relógio que fica na garagem do porto" e guias do relógio de US$ 2 milhões do iate (é outra ficha) | relógio da garagem do porto, garagem do porto, relógio de luxo, relógio raro |

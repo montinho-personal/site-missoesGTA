@@ -1160,4 +1160,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "093_short_proprio_lombank_downtown",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia 27ac5a2 (15/12): 3 fichas novas (homem-imortal, fonte-juventude, terminal-e-porto) e 12 revistas.
+    id: "094_retrato_app_15_12",
+    sql: `select 1;`,
+  },
 ];
