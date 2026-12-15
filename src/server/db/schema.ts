@@ -1155,4 +1155,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "092_retrato_app_14_12",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha lombank-downtown: só o seed relê tip-videos.json.
+    id: "093_short_proprio_lombank_downtown",
+    sql: `select 1;`,
+  },
 ];
