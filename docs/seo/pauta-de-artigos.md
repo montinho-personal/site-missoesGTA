@@ -147,3 +147,100 @@ O volume não foi medido, porque o SerpApi não traz esse dado.
 | Coleção de carros clássicos do Wyman | Critical Hits | Possível artigo de coleção, como o dos Emerus |
 | Os 35 pontos de interesse do WAiNK | YouTube ("WAiNK! all 35 locations") | Possível artigo ou ferramenta (pede o "pode") |
 | Royal Ruby e Purple Drank pelo nome | REL: "royal ruby emerus gta 6", "purple drank emerus gta 6" | Já cobertos pelo artigo dos cinco Emerus |
+
+### Bloco 2: cheats e GTA 6 Online (15/12/2026)
+
+O Montinho pediu o próximo bloco em 15/12. 8 buscas no SerpApi (4 por artigo). Respostas guardadas fora do repositório.
+
+#### Cheats e códigos de GTA 6
+
+Buscas SerpApi (4, google, gl=br, hl=pt-br, em 15/12/2026): gta 6 cheats · códigos gta 6 ps5 · gta 6 cheat dinheiro infinito · gta 6 como colocar código. Respostas guardadas fora do repositório.
+
+| Artigo | Quem está em 1º hoje | Por que o nosso é melhor |
+|---|---|---|
+| `/gta-6/guia/cheats/` | "gta 6 cheats": a wiki da IGN, aberta pelo Google Tradutor (27/11). O Tecnoblog vem em 2º (18/11, de antes do lançamento). "códigos gta 6 ps5": a Quero Bolsa (18/11). "gta 6 cheat dinheiro infinito": um vídeo do YouTube de glitch; o TechTudo (glitch) vem em 4º. "gta 6 como colocar código": a página de suporte da PlayStation sobre **código de resgate** da compra, que não é cheat; em 2º, um Reel do Instagram. As quatro buscas abrem com resumo de IA, e o de "gta 6 cheats" mostra uma sequência errada para o Drunk, com Triângulo, X e O | Separa os 21 com duas fontes ou mais dos 40 que ainda não têm, em vez de jogar 61 sequências sem dizer de onde vieram. Mostra onde as fontes divergem (desafio do $250,000, do Unlimited Focus, do Attack Force e do Cycle Weather; Cataclysm com 9 ou 10 setas) e qual vale. Avisa das listas falsas (números de GTA 5, sequências com botões de ação, "código de PC"). Explica troféus, conquistas e save, diz que dinheiro infinito por código não existe e leva para o dinheiro de verdade. Responde o "código de resgate". Tudo em português e com data de conferência (15/12/2026) |
+
+#### Contagem de fontes por código
+
+Fontes lidas: K = KeenGamer, I = Insider Gaming, S = Shacknews (lidas em 15/12); T = tracker.gg, B = The Big Lead, G = G2A News (lidas na pesquisa de 26/11). A G2A só serve para cruzar.
+
+| Cheat | Fontes iguais | Observação |
+|---|---|---|
+| $250,000 | 6 (K, I, S, T, B, G) | Desafio: história (K, T, B, G, Critical Hits) ou US$ 250 mil em mercadoria roubada (I, S) |
+| Drunk | 5 (I, S, T, B, G) | K: "não descoberta" |
+| Raise Heat Level | 6 | S escreve "Down Up" sem vírgula, mesma sequência |
+| Raise Wanted Level | 4 (I, T, B, G) | |
+| Unlimited Focus | 6 | Desafio: história ou 100 tiros na cabeça (I, S) |
+| Body Armor | 6 | |
+| Max Ammo | 6 | 25 bronzes; a PC Gamer falou em 20 em 21/11 (segundo a G2A) |
+| Infinite Ammo | 5 (K, I, T, B, G) | |
+| No Reload | 5 (K, I, T, B, G) | |
+| Attack Force | 6 | Desafio: história ou 100 nocautes no corpo a corpo (I) |
+| Exploding Balls | 6 | |
+| Vehicle Force | 5 (K, I, T, B, G) | |
+| Maibatsu Boomazoom | 6 | |
+| MTL Pumper | 6 | |
+| HVY Bulldozer | 6 | |
+| Cycle Weather | 6 | Desafio: história (K, T, Critical Hits) ou mapa inteiro (I, S, B) |
+| Cataclysm | 5 (K, I, S, T, G) | B publica 9 setas |
+| Videotape | 4 (I, S, T, G) | |
+| Dark Mirror | 4 (I, S, T, G) | |
+| Dollhouse | 6 | |
+| Faded Glory | 5 (K, I, T, B, G) | |
+
+Ficaram de fora (fonte única ou só resumo de busca): All Explosive Weapons, Explosive Shotgun, Hauners H-AT e Pinhole (só a Insider Gaming); Exploding Bottles (Insider Gaming, e a GameSpot só pelo resumo da busca); Move Time Forward (Shacknews, e a GameSpot só pelo resumo); Pause Time of Day, Interstate Ambulance, Inflatable Flamingo, Golden Hour e Powdered Sugar (só a GameSpot, pelo resumo); Unlimited Nitrous (só o resumo de IA do Google). Os outros cheats não têm sequência em nenhuma fonte lida.
+
+Não abriram nesta rede: PC Gamer (a de 30/11, citada no radar), GTABase (403), GameSpot, GamesRadar, PowerPyx, Polygon, IGN Brasil, Tecnoblog, Adrenaline, Exame, Olhar Digital, Eurogamer.pt, Red Bull, TrueAchievements, Quero Bolsa e Xboxygen. Vale conferir a PC Gamer e a GameSpot quando abrirem: podem dar a segunda fonte para Exploding Bottles e Move Time Forward.
+
+#### As pessoas também perguntam
+- Vai ter cheats no GTA 6? / O GTA 6 terá códigos?
+- Quais são os códigos para GTA 6? / Quais são os códigos de GTA para PS5?
+- Qual é o código de munição infinita?
+- Como conseguir dinheiro no GTA 6?
+- Qual é o código no GTA?
+- Onde colocar o código do GTA? / Como ativar o cheat?
+
+#### Buscas relacionadas
+GTA 6 cheats PS5 · Lista de cheats GTA 6 · GTA 6 cheats Xbox · Códigos GTA 6 Xbox · Códigos GTA 6 Xbox Series S · Código de resgate GTA 6 PS5 · Código de resgate GTA 6 Xbox · Código GTA 6 carro · Código dinheiro GTA 6 · Código dinheiro GTA 6 PS5 · GTA 6 vai ter código de trapaça
+
+#### Ideias que apareceram nas buscas
+
+| Ideia | Busca de onde veio | Observação |
+|---|---|---|
+| Código de resgate do GTA 6 (PS5 e Xbox) | REL: "código de resgate gta 6 ps5", "código de resgate gta 6 xbox"; 1º lugar de "gta 6 como colocar código" é o suporte da PlayStation | Quem compra a caixa recebe só um código de download (já está em `gta6-g003`). Pode virar uma pergunta no artigo de plataformas ou um artigo curto de "como resgatar", com a página oficial da PlayStation e a do Xbox |
+| Código de carro no GTA 6 | REL: "código gta 6 carro" | O artigo responde com os 3 veículos confirmados. Quando saírem as setas do Rhino e do Lazer, vale uma ficha "tanque e caça por cheat" (a pesquisa de 26/11 já sugeria) |
+| Glitch de dinheiro infinito | 1º lugar de "gta 6 cheat dinheiro infinito" é vídeo; TechTudo em 4º | **Não fazer** (regra: nada de glitch nem exploit). O artigo só diz que dinheiro infinito por código não existe e leva para `/gta-6/dinheiro/` |
+| Cheats e jailbreak de PS5 | Resultado do Reddit (r/PS5_Jailbreak) na busca de dinheiro infinito | **Não fazer**: é mod e console desbloqueado |
+| Resumos de IA com setas erradas | O resumo de IA de "gta 6 cheats" mostra o Drunk com Triângulo, X e O | Já entrou no aviso de listas falsas. Bom ponto de venda: o nosso diz de onde vem cada sequência |
+| Página que se atualiza quando sai sequência nova | Várias fontes se dizem "em atualização"; uma diz que achou os 61 | Rever o artigo no radar diário e acrescentar cada sequência quando ganhar a segunda fonte |
+
+Atenção para a revisão de links: o link para a dica de comandos foi escrito como `/gta-6/dicas/comandos-ps5-xbox/` (categoria `gta6-dicas`, slug `comandos-ps5-xbox`). Confirmar se é esse o caminho no site.
+
+#### GTA 6 Online
+
+Buscas SerpApi (4, google, gl=br, hl=pt-br): gta 6 online · gta 6 online quando lança · gta 6 tem multiplayer · gta 6 online vai ser de graça. Saídas fora do repositório.
+
+| Artigo | Quem está em 1º hoje | Por que o nosso é melhor |
+|---|---|---|
+| `/gta-6/guia/online/` | "gta 6 online": um vídeo em inglês do YouTube ("GTA 6 ONLINE IS GOING TO TAKE A WHILE"); o TudoCelular vem em 2º. "gta 6 online quando lança": TechTudo (de 19/11, sem a reportagem do Kotaku). "gta 6 tem multiplayer": um tópico do Reddit; TechTudo e games.gg vêm depois. "gta 6 online vai ser de graça": um Reel do Instagram ("GTA 6 ONLINE VAI SER PAGO?!"); a IGN Brasil vem em 5º. Em três das quatro buscas, o Google mostra antes uma resposta de IA que mistura boato e reportagem (cita "entre junho e setembro" e "US$ 40") | Separa com clareza o que é oficial, o que é reportagem e o que é boato, com quem disse e a data. Já traz a reportagem do Kotaku de 09/12 e a "expansão lateral" de Schreier, que o TechTudo e a IGN Brasil ainda não têm. Responde em tabela as oito perguntas do jogador (tem hoje, quando, pago, PS Plus, crossplay, progresso, jogar de 2, PC) e diz "não se sabe" onde não há fonte. Avisa sobre o falso "online no PC" sem dar link e manda para o guia do PC |
+
+
+#### Buscas relacionadas e "as pessoas também perguntam"
+
+- PAA: Vai ter GTA Online 6? · Quanto tempo vai demorar para sair o GTA 6 Online? · O GTA Online é pago? · O GTA 6 vai ter modo online? · Vai ter multiplayer no GTA 6? · Tem como jogar GTA 6 de 2? · Tem como jogar GTA multiplayer? · O GTA VI tem modo cooperativo local? · Vai dar para jogar GTA 6 na TV? · O GTA 6 vai custar 600 reais? · Quando o GTA 6 será lançado para PC? · Quanto o GTA 6 vai custar?
+- REL: GTA 6 online vai ser pago · GTA 6 online PC · Vai ter GTA VI online · Gta 6 online 2027 · GTA 6 online vai ter crossplay · GTA 6 online previsão · Gta 6 online comprar · GTA 6 vai ter multiplayer local · GTA 6 tem coop · GTA 6 tem modo online · GTA 6 multiplayer · Gta 5 tem multiplayer · GTA 5 Online · Gta vi pc · Vodka gta 6 pc · GTA 6 Steam · GTA 6 GOTY · GTA 6 Lucia · GTA 6 Xbox
+
+#### Ideias que apareceram nas buscas
+
+O volume não foi medido, porque o SerpApi não traz esse dado.
+
+| Ideia | Busca de onde veio | Observação |
+|---|---|---|
+| "Vai dar para jogar GTA 6 na TV?" | PAA em 3 das 4 buscas | Pergunta de quem não tem console (ou confunde com nuvem nas TVs Samsung, que está pendente no radar). Pode virar FAQ no guia de plataformas (`gta6-g003`), sem prometer o Brasil |
+| "O GTA 6 vai custar 600 reais?" | PAA (2 buscas) | Reforçar a FAQ do guia de preço com o valor em reais e a fonte |
+| "Vodka gta 6 pc" | REL (2 buscas) | É o nome do programa que roda a cópia vazada no PC. Não ensinar nem linkar; vale uma frase no guia do PC (`gta6-g006`) dizendo que é versão pirata, sem citar onde baixar |
+| "Gta 6 online comprar" | REL | Gente tentando comprar um online que não existe: risco de golpe com "acesso antecipado". Pode virar aviso no artigo do online quando houver anúncio |
+| "GTA 6 vai ter multiplayer local" / "tem coop" | REL | Já respondido no artigo novo e no `gta6-g009`; vale uma FAQ curta "GTA 6 tem tela dividida?" |
+| Expansão de história (DLC) do GTA 6 | Reportagens de Schreier e do Kotaku | Possível artigo "GTA 6 vai ter DLC?" quando houver mais do que a "expansão lateral"; hoje seria só reportagem |
+| "GTA 6 GOTY" | REL | O Jogo do Ano já está no `gta6-g009`; talvez uma nota curta própria |
+| Atualizar `gta6-g009` | — | A seção "Online" do g009 pode ganhar um link para o artigo novo e a menção à reportagem do Kotaku (sem mudar o que diz) |

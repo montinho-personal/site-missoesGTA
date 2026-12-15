@@ -1165,4 +1165,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "094_retrato_app_15_12",
     sql: `select 1;`,
   },
+  {
+    // Bloco 2 de artigos: cheats e GTA 6 Online. Só o seed relê radar-entries.json.
+    id: "095_bloco2_cheats_e_online",
+    sql: `select 1;`,
+  },
 ];
