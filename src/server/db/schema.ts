@@ -1195,4 +1195,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "100_short_proprio_schutzen_catalan",
     sql: `select 1;`,
   },
+  {
+    // Short certo da black-eagle-armazem (hGaiaOw-B10) entra na frente do antigo (sort -2). O antigo fica no banco até o Montinho decidir.
+    id: "101_short_black_eagle_corrigido",
+    sql: `select 1;`,
+  },
 ];
