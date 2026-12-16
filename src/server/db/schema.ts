@@ -1180,4 +1180,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "097_short_proprio_terminal_e_porto",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha black-eagle-armazem e o retrato do guia 1f385a5 (16/12, sunrise-motel revista): o seed relê os arquivos.
+    id: "098_short_proprio_black_eagle_armazem",
+    sql: `select 1;`,
+  },
 ];
