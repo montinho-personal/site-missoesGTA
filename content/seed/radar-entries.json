@@ -2886,5 +2886,404 @@
   ],
   "seo_title": "Cartomante do GTA 6: onde achar a Rita e a Scarlet Sun",
   "seo_description": "As três videntes de GTA 6: a Rita, que lê a sua história à noite em Grayson; a Scarlet Sun, da leitura de aura que te encara; e a de Key Lento. Onde ficam e o que acontece."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "n/a",
+  "requirements": "Terminar a história principal e cumprir o desafio de cada cheat",
+  "chapter": 0,
+  "progress_required": "Depois dos créditos da história principal",
+  "conditions": "Só no modo história",
+  "reward_value": null,
+  "repeatable": "Sim: cada cheat liberado pode ser usado quantas vezes quiser",
+  "missable": "Não: o menu de cheats continua aberto depois da história",
+  "common_mistakes": [
+   "Discar número de telefone: as listas de números são de GTA 5. No GTA 6 se digitam setas no direcional.",
+   "Usar sequência com Triângulo, Quadrado, X ou O: os cheats do GTA 6 usam só o direcional.",
+   "Testar antes de terminar a história: a sequência não faz nada.",
+   "Contar com os US$ 250 mil do cheat: o jogo não deixa salvar depois, e o dinheiro some ao carregar o save.",
+   "Usar cheat sem salvar antes: o que você faz depois do cheat não pode ser salvo."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-15",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Vai ter cheats no GTA 6?",
+    "a": "Já tem. São 61, só no modo história, e só depois de terminar a história principal. Cada um ainda pede um desafio, que aparece no menu Progresso > Cheats."
+   },
+   {
+    "q": "Como ativar cheat no GTA 6?",
+    "a": "Aperte ↑ no direcional para abrir o celular. No PS5, segure L1 e aperte R1; no Xbox, segure LB e aperte RB. Depois, digite as setas do cheat. As setas são iguais nos dois consoles."
+   },
+   {
+    "q": "Qual é o código de munição infinita no GTA 6?",
+    "a": "Infinite Ammo: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓. Ele libera com 25 medalhas de prata ou melhores nos estandes de tiro."
+   },
+   {
+    "q": "Tem código de dinheiro no GTA 6?",
+    "a": "Tem um: $250,000 (↑ → ↓ ← ↑ ← ↓ →), que dá US$ 250 mil uma vez. Mas o jogo não deixa salvar depois de usar cheat, então o dinheiro não fica. Dinheiro infinito por código não existe."
+   },
+   {
+    "q": "Cheat desativa troféu no GTA 6?",
+    "a": "Sim. Depois de usar um cheat, troféus e conquistas param de liberar e o jogo não salva até você sair e carregar o save."
+   },
+   {
+    "q": "Os códigos do GTA 5 funcionam no GTA 6?",
+    "a": "Não. Os números de telefone e as sequências com Triângulo, X ou O são do GTA 5. No GTA 6, os cheats são setas no direcional."
+   },
+   {
+    "q": "O que é o código de resgate do GTA 6?",
+    "a": "Não é cheat. É o código da compra digital do jogo, que se resgata na conta da loja do console. No PS5, a PlayStation explica o passo a passo na página de suporte (Resgatar código)."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-15T12:00:00Z",
+  "created_at": "2026-12-15T12:00:00Z",
+  "updated_at": "2026-12-15T12:00:00Z",
+  "summary": "GTA 6 tem 61 cheats, mas até 15/12/2026 só 21 sequências têm duas fontes ou mais. Os cheats usam setas no direcional, depois de terminar a história, e bloqueiam troféus e save naquela sessão.",
+  "_change_note": "Artigo criado em 15/12/2026. Sequências cruzadas entre KeenGamer, Insider Gaming e Shacknews (lidos em 15/12) e tracker.gg, The Big Lead e G2A (lidos na pesquisa de 26/11). Requisitos conferidos também na Critical Hits (12/12) e no VGC (04/12). Só entrou sequência com pelo menos 2 fontes escritas iguais. 4 buscas no SerpApi e buscas comuns. Nada testado no jogo.",
+  "id": "gta6-cheats-e-codigos",
+  "category_id": "gta6-guia",
+  "slug": "cheats",
+  "title": "Cheats de GTA 6: os 21 códigos confirmados e como usar",
+  "direct_answer": "GTA 6 tem 61 cheats, só no modo história e só depois de terminar a história principal; cada um ainda pede um desafio. Para usar, aperte ↑ no direcional para abrir o celular, segure L1 e aperte R1 no PS5 (LB e RB no Xbox) e digite as setas. Até 15/12/2026, 21 sequências têm pelo menos duas fontes iguais. Usar cheat bloqueia troféus, conquistas e o save até você sair do jogo, e números de telefone de GTA 5 não funcionam.",
+  "location_text": null,
+  "steps": [
+   "Termine a história principal: o menu de cheats só aparece depois dos créditos.",
+   "Abra o menu Progresso > Cheats e veja o desafio de cada cheat. Cumpra o desafio para tirar o cadeado.",
+   "Salve à mão antes de testar (pausa > Jogo > Salvar): depois do cheat, o jogo não salva.",
+   "No PS5: aperte ↑ no direcional para abrir o celular, segure L1 e aperte R1. No Xbox: aperte ↑, segure LB e aperte RB.",
+   "Digite as setas do cheat no direcional. São as mesmas no PS5 e no Xbox.",
+   "Para voltar a salvar e ganhar troféus, saia e carregue o save."
+  ],
+  "reward": "n/a",
+  "reward_type": "nenhuma",
+  "body_md": "## Como funcionam os cheats de GTA 6\n\n- **São 61 cheats**, em cinco grupos: jogador (10), combate (11), veículos (21), ambiente (3) e filtros de tela (16).\n- **Só valem no modo história** e só depois de terminar a história principal. Antes disso, a sequência não faz nada.\n- **Cada cheat tem um desafio.** Depois dos créditos, abra o menu **Progresso > Cheats**: ali aparecem os 61, com o desafio de cada um e um cadeado nos que faltam.\n- **Não se digita número.** No celular do personagem você digita setas no direcional.\n\n**No PS5:** aperte ↑ no direcional para abrir o celular, segure **L1** e aperte **R1**. Depois, digite as setas.\n**No Xbox Series X|S:** aperte ↑ no direcional, segure **LB** e aperte **RB**. Depois, digite as setas.\n\nAs setas são as mesmas nos dois consoles. Se você ainda está se acostumando com os botões, veja os [comandos do GTA 6 no PS5 e no Xbox](/gta-6/dicas/comandos-ps5-xbox/).\n\n## Os 21 cheats com sequência confirmada\n\nA Rockstar não publicou uma lista oficial. Aqui só entram as sequências que pelo menos duas fontes escritas publicam iguais (a lista de fontes está no fim). Até 15/12/2026, são 21 de 61.\n\n### Jogador\n\n| Cheat (nome no jogo) | O que faz | Como liberar | Setas (PS5 e Xbox) |\n|---|---|---|---|\n| $250,000 | Dá US$ 250.000 de uma vez | Terminar a história (veja as divergências) | ↑ → ↓ ← ↑ ← ↓ → |\n| Drunk | Deixa você e o parceiro bêbados | Gastar US$ 2.500 em bebida | ↑ ← → ↑ ↑ ← → ↑ ← → |\n| Raise Heat Level | Sobe o nível de \"calor\" no mapa | Perder 3 estrelas de procurado 25 vezes | ← ↓ → ↓ ↑ ↓ ↑ |\n| Raise Wanted Level | Sobe o nível de procurado | Perder 3 estrelas de procurado 50 vezes | ← ↓ → ↓ ↑ → ↑ |\n| Unlimited Focus | O foco nunca acaba | Terminar a história (veja as divergências) | ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ → |\n| Body Armor | Dá colete à prova de balas | Fazer 100 treinos | ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓ |\n\n### Combate\n\n| Cheat (nome no jogo) | O que faz | Como liberar | Setas (PS5 e Xbox) |\n|---|---|---|---|\n| Max Ammo | Enche a munição de todas as armas | 25 medalhas de bronze ou melhores nos estandes de tiro | ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ← |\n| Infinite Ammo | A munição não acaba | 25 medalhas de prata ou melhores nos estandes | ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓ |\n| No Reload | Atira sem gastar munição e sem recarregar | 25 medalhas de ouro nos estandes | ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑ |\n| Attack Force | Tiros e golpes jogam os alvos longe | Terminar a história (veja as divergências) | ↓ ↑ ← ← → ↓ ↓ ↑ ↓ |\n| Exploding Balls | Bolas de esporte explodem quando batem | Acertar 20 inimigos com explosão | ↓ ↑ ← ← → ↓ ↓ ↑ → |\n| Vehicle Force | Batidas de carro jogam os alvos longe | Matar 25 inimigos com veículo | ↓ ↑ ← ← → ↓ ← ↑ ↓ |\n\n### Veículos\n\n| Cheat (nome no jogo) | O que faz | Como liberar | Setas (PS5 e Xbox) |\n|---|---|---|---|\n| Maibatsu Boomazoom | Faz aparecer o veículo | 5 desafios de compras | ← ↑ → ↓ ← ← ↑ ← |\n| MTL Pumper | Faz aparecer um caminhão de bombeiros | Descobrir o MTL Pumper no menu Progresso | ← ↑ → ↓ ← → → ↑ |\n| HVY Bulldozer | Faz aparecer uma escavadeira | Descobrir o HVY Bulldozer no menu Progresso | ← ↑ → ↓ ← → → ↓ |\n\n### Ambiente\n\n| Cheat (nome no jogo) | O que faz | Como liberar | Setas (PS5 e Xbox) |\n|---|---|---|---|\n| Cycle Weather | Troca o clima | Terminar a história ou revelar o mapa inteiro (as fontes se dividem) | ↓ → ↑ ↓ → ↑ → |\n\n### Filtros de tela\n\n| Cheat (nome no jogo) | O que faz | Como liberar | Setas (PS5 e Xbox) |\n|---|---|---|---|\n| Cataclysm | Enche o mundo de fumaça | Descobrir o Vamos da Martha no menu Progresso | ↓ ↓ ↑ → → ↑ ← ← → → |\n| Videotape | Imagem de fita de vídeo | 50 atividades com o parceiro | ↓ ↓ ↑ → → ↑ ← ← → ↓ |\n| Dark Mirror | Mundo de cabeça para baixo e escuro | Ganhar US$ 500.000 vendendo veículos | ↓ ↓ ↑ → → ↑ ← ← → ← |\n| Dollhouse | Cores fortes e tela estreita | Passar 8 horas com o parceiro | ↓ ↓ ↑ → → ↑ ← ← ↓ → |\n| Faded Glory | Imagem de TV de tubo colorida | Roubar 50 lojas com o parceiro | ↓ ↓ ↑ → → ↑ ← ← ← → |\n\nOs nomes da tabela estão em inglês, como nas fontes. Com o jogo em português, o menu pode mostrar outro nome: confira pelo efeito e pelo desafio.\n\n## Onde as fontes divergem\n\n- **O desafio de alguns cheats.** Para $250,000, Unlimited Focus e Attack Force, a maioria das fontes diz \"terminar a história\". Duas fontes pedem outra coisa: vender US$ 250 mil em mercadoria roubada (para o $250,000), 100 tiros na cabeça (Unlimited Focus) e, numa delas, 100 inimigos derrubados no corpo a corpo (Attack Force).\n- **Cycle Weather.** Metade das fontes diz \"terminar a história\"; a outra metade, \"revelar o mapa inteiro\".\n- **Max Ammo.** Quase todas falam em 25 medalhas de bronze; uma fonte antiga falava em 20.\n- **Cataclysm.** Uma fonte publica a sequência com 9 setas, sem o último →. As outras cinco trazem 10 setas. Vale a de 10.\n\n**Qual vale:** as setas acima são as mesmas em todas as fontes que as publicam. No desafio, quem decide é o seu jogo: o menu **Progresso > Cheats** mostra o requisito de cada cheat.\n\n## O que ainda não tem sequência confirmada\n\nOs outros 40 cheats existem no menu, com desafio conhecido, mas a sequência de setas ainda não tem duas fontes que concordem. Entre eles estão o tanque Rhino, o caça P-996 Lazer, o Progen Emerus, o paraquedas, o \"sem dano de queda\", o reparo de veículo, o nitro infinito, os cheats de explosivos e os de avançar e parar o tempo.\n\nAlguns sites já publicam setas para parte deles, mas cada sequência aparece numa fonte só, ou as fontes discordam. Há site dizendo que achou os 61; até 15/12/2026, nenhuma outra fonte séria repetiu a lista completa. Quando uma sequência ganhar a segunda fonte, ela entra aqui.\n\n## Cuidado com as listas falsas\n\n- **Número de telefone não funciona.** As listas de números para discar no celular (as do tipo 1-999-...) são de GTA 5. No GTA 6, o celular recebe setas, não números.\n- **Sequência com Triângulo, Quadrado, X ou O é do jeito antigo.** Os cheats do GTA 6 usam só o direcional, depois de L1 + R1 (ou LB + RB). Até resumos automáticos de busca mostram sequências erradas com esses botões.\n- **\"Código para PC\" é falso.** O GTA 6 ainda não saiu no PC. Veja o [GTA 6 no PC](/gta-6/guia/pc/).\n- **Vídeo não é fonte.** Muitos vídeos mostram sequências que nenhuma matéria escrita confirma.\n\n## Dinheiro infinito por código não existe\n\nO único cheat de dinheiro é o **$250,000**, que dá US$ 250 mil uma vez. Como o jogo não deixa salvar depois de usar um cheat, esse dinheiro some quando você carrega o save. Para ganhar dinheiro que fica, veja [como ganhar dinheiro no início](/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/) e os [segredos de dinheiro](/gta-6/dinheiro/).\n\n## Troféus, conquistas e save\n\n- Usou um cheat, os troféus (PS5) e as conquistas (Xbox) param de liberar **até o fim daquela sessão**.\n- O jogo também **não deixa salvar** enquanto a sessão tem cheat.\n- Para voltar ao normal, saia e carregue o save. O que você fez depois do cheat se perde.\n- Dica: salve à mão antes de testar (pausa > Jogo > Salvar).\n\n## Ainda não zerou?\n\nOs cheats são o prêmio do fim. Veja os [finais de GTA 6](/gta-6/guia/finais/) e os [segredos de Leonida](/gta-6/segredos/) enquanto chega lá.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "KeenGamer: todos os cheats de GTA 6 e como liberar",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/",
+    "tipo": "imprensa",
+    "data": "2026-11-18",
+    "nota": "Lido na íntegra em 15/12/2026: 17 sequências, como digitar, troféus e save."
+   },
+   {
+    "nome": "Insider Gaming: todos os cheats de GTA 6",
+    "url": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+    "tipo": "imprensa",
+    "data": "2026-11-27",
+    "nota": "Lido na íntegra em 15/12/2026: 26 sequências, 5 delas sem segunda fonte. Diverge em alguns desafios."
+   },
+   {
+    "nome": "Shacknews: todos os cheats de GTA 6",
+    "url": "https://www.shacknews.com/article/151457/all-cheat-codes-gta6",
+    "tipo": "imprensa",
+    "data": "2026-11-22",
+    "nota": "Lido na íntegra em 15/12/2026: 17 sequências."
+   },
+   {
+    "nome": "tracker.gg: os 61 cheats de GTA 6",
+    "url": "https://tracker.gg/gta6/cheats",
+    "tipo": "imprensa",
+    "data": "2026-11-26",
+    "nota": "Lido na íntegra na pesquisa de 26/11/2026. Não abriu nesta rede em 15/12."
+   },
+   {
+    "nome": "The Big Lead: cheats de GTA 6",
+    "url": "https://www.thebiglead.com/gta-6-cheat-codes/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Lido na íntegra na pesquisa de 26/11/2026."
+   },
+   {
+    "nome": "G2A News: guia dos 61 cheats",
+    "url": "https://www.g2a.com/news/gta-6-news/gta-6-cheat-codes-guide-all-cheats/",
+    "tipo": "imprensa",
+    "data": "2026-11-23",
+    "nota": "Blog de uma loja de chaves, lido na pesquisa de 26/11/2026. Usado só para cruzar, nunca como fonte única."
+   },
+   {
+    "nome": "Critical Hits: cheats de GTA 6 no PS5",
+    "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-cheats-para-ps5-como-desbloquear-e-usar",
+    "tipo": "imprensa",
+    "data": "2026-12-12",
+    "nota": "Lido em 15/12/2026: os 61 desafios em português, troféus e save. Não traz as setas."
+   },
+   {
+    "nome": "VGC: cheats de GTA 6 e como liberar",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/",
+    "tipo": "imprensa",
+    "data": "2026-12-04",
+    "nota": "Lido em 15/12/2026: desafios, troféus e save. Não traz as setas."
+   },
+   {
+    "nome": "GameSpot: todos os cheats de GTA 6",
+    "url": "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Visto só pelo resumo da busca: não conta como segunda fonte."
+   },
+   {
+    "nome": "Tecnoblog: códigos de GTA 6",
+    "url": "https://tecnoblog.net/responde/codigos-de-gta-6-todos-os-cheats-liberados-para-ps5-e-xbox/",
+    "tipo": "imprensa",
+    "data": "2026-11-18",
+    "nota": "Visto só pelo resumo da busca: as listas de números de telefone são de GTA 5."
+   },
+   {
+    "nome": "Red Bull: como liberar os 61 cheats",
+    "url": "https://www.redbull.com/us-en/gta-6-cheat-codes",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Visto só pelo resumo da busca: os números do tipo 1-999 são de GTA 5."
+   },
+   {
+    "nome": "PlayStation Brasil: suporte a códigos de GTA VI",
+    "url": "https://www.playstation.com/pt-br/support/games/gta-vi-code/",
+    "tipo": "oficial",
+    "data": null,
+    "nota": "Código de resgate da compra digital, não cheat."
+   }
+  ],
+  "tags": [
+   "gta 6 cheats",
+   "cheats gta 6",
+   "códigos gta 6",
+   "códigos gta 6 ps5",
+   "códigos gta 6 xbox",
+   "trapaças",
+   "manhas",
+   "código dinheiro gta 6",
+   "munição infinita",
+   "como colocar código gta 6",
+   "troféus"
+  ],
+  "seo_title": "GTA 6 cheats: os 21 códigos confirmados e como usar",
+  "seo_description": "Cheats de GTA 6 para PS5 e Xbox: os 21 códigos confirmados, como digitar no celular, o que bloqueia troféus e save e por que os códigos do GTA 5 não valem."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "n/a",
+  "requirements": "n/a",
+  "chapter": 0,
+  "progress_required": "n/a",
+  "conditions": "n/a",
+  "reward_value": null,
+  "repeatable": "n/a",
+  "missable": "n/a",
+  "common_mistakes": [
+   "Achar que o GTA 6 tem modo online: ele saiu só com a história.",
+   "Tratar \"meados de 2027\" como data oficial: é reportagem do Kotaku, com fontes anônimas.",
+   "Acreditar no preço de US$ 40 do online: é boato de um post sem fonte.",
+   "Baixar \"GTA 6 online para PC\": não existe versão oficial para PC, e esses arquivos trazem risco de vírus e de conta roubada."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-15",
+  "evidence_type": "oficial",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Vai ter GTA 6 Online?",
+    "a": "Ainda não foi anunciado. GTA 6 saiu em 19/11/2026 só com o modo história, e a Rockstar não deu nome, data nem detalhes de um modo online. A imprensa dá como certo que ele vem, mas é reportagem, não anúncio."
+   },
+   {
+    "q": "Quanto tempo vai demorar para sair o GTA 6 Online?",
+    "a": "Não se sabe. Uma reportagem do Kotaku, de 09/12/2026, ouviu de fontes anônimas que ele dificilmente sai antes de meados de 2027. A Rockstar não confirmou."
+   },
+   {
+    "q": "O GTA 6 Online vai ser pago?",
+    "a": "Não se sabe. A Rockstar não falou de preço. O valor de US$ 40 que circula veio de um post sem fonte e é boato."
+   },
+   {
+    "q": "O GTA Online é pago?",
+    "a": "O GTA Online de hoje vem junto com o GTA 5 e, nos consoles novos, também é vendido separado. No PS5, a loja avisa que é preciso ter PS Plus para jogar online. Para o GTA 6 Online, não há regra anunciada."
+   },
+   {
+    "q": "GTA 6 Online vai ter crossplay?",
+    "a": "Não se sabe. O GTA Online de hoje não junta PlayStation e Xbox na mesma sessão, e a Rockstar não falou de crossplay no GTA 6."
+   },
+   {
+    "q": "Tem como jogar GTA 6 de 2?",
+    "a": "Não. GTA 6 é para um jogador só: sem online, sem cooperativo e sem tela dividida."
+   },
+   {
+    "q": "GTA 6 Online vai ter no PC?",
+    "a": "Não se sabe. Nem o GTA 6 tem versão de PC anunciada. Qualquer \"online no PC\" que circula hoje usa a cópia vazada e é perigoso."
+   },
+   {
+    "q": "Meu personagem do GTA Online passa para o GTA 6?",
+    "a": "Não se sabe. A Rockstar não disse nada sobre levar personagem, dinheiro ou carros do GTA Online para o GTA 6."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-15T12:00:00Z",
+  "created_at": "2026-12-15T12:00:00Z",
+  "updated_at": "2026-12-15T12:00:00Z",
+  "summary": "GTA 6 saiu em 19/11/2026 só com o modo história. Abaixo, separado com clareza, o que é oficial, o que é reportagem e o que é boato sobre o modo online, com a fonte e a data de cada ponto.",
+  "_change_note": "Artigo criado em 15/12/2026 a partir do radar diário de 15/12, dos guias gta6-g003, gta6-g006 e gta6-g009, de buscas na web e de 4 consultas ao SerpApi (gta 6 online; gta 6 online quando lança; gta 6 tem multiplayer; gta 6 online vai ser de graça). Várias páginas não abriram nesta rede; parte dos fatos vem do título e do resumo das buscas. O selo \"oficial/confirmado\" vale para a resposta direta (sem online e sem data); previsões estão marcadas como reportagem ou boato no texto.",
+  "id": "gta6-online",
+  "category_id": "gta6-guia",
+  "slug": "online",
+  "title": "GTA 6 Online: quando sai, se vai ser pago e o que é boato",
+  "direct_answer": "GTA 6 ainda não tem modo online. O jogo saiu em 19/11/2026 só com a história, e até 15/12/2026 a Rockstar não anunciou nome, data, preço nem detalhes do GTA 6 Online. Uma reportagem do Kotaku, de 09/12/2026, diz que ele dificilmente sai antes de meados de 2027, mas a Rockstar não confirmou. Preço, crossplay e transferência do GTA Online 5: não se sabe.",
+  "location_text": null,
+  "steps": [],
+  "reward": "n/a",
+  "reward_type": "nenhuma",
+  "body_md": "Muita gente compra o GTA 6 achando que vai encontrar os amigos online, como no GTA 5. Não vai, pelo menos por enquanto. Abaixo, o que a Rockstar e a Take-Two disseram de fato, o que a imprensa apurou e o que é só boato.\n\n## Resposta rápida\n\n| Pergunta | Resposta | De onde vem |\n|---|---|---|\n| GTA 6 tem online hoje? | Não. Saiu só com o modo história | Oficial |\n| Quando sai o GTA 6 Online? | Não se sabe. A Rockstar não anunciou data | Oficial (sem anúncio) |\n| Existe previsão? | Uma reportagem fala em meados de 2027, no mínimo | Reportagem (Kotaku) |\n| Vai ser pago? | Não se sabe | Sem anúncio |\n| Precisa de PS Plus ou Game Pass? | Não se sabe | Sem anúncio |\n| Vai ter crossplay? | Não se sabe | Sem anúncio |\n| O progresso do GTA Online 5 passa para o 6? | Não se sabe | Sem anúncio |\n| Dá para jogar a história com amigo? | Não. É para um jogador só | Oficial |\n\n## O que é oficial\n\n- **GTA 6 é um jogo para um jogador.** Ao anunciar a pré-venda, em 18/06/2026, a Rockstar descreveu o jogo como uma \"experiência para um jogador\", sem citar o online. Segundo a imprensa, as lojas do PlayStation e do Xbox repetem a frase. O jogo saiu assim em 19/11/2026.\n- **Não existe anúncio do online.** Até 15/12/2026, a Rockstar não deu nome, data, preço, número de jogadores nem plataformas para um modo online do GTA 6. Quando procurada pelo Kotaku, ela não comentou.\n- **O GTA Online de hoje continua.** A Take-Two diz que segue apoiando o GTA Online ligado ao GTA 5. O assunto voltou na conversa com investidores de 07/08/2026, quando a empresa falou das atualizações do modo.\n- **O próximo jogo será mais rápido.** Em entrevista à Bloomberg, que repercutiu em 14 e 15/12/2026, os chefes da Rockstar disseram que o motor, as ferramentas e a equipe feitos para o GTA 6 devem acelerar o que vem depois. Não disseram o que é nem quando sai. Não é anúncio de online.\n\n## O que a imprensa apurou\n\nNada disto foi confirmado pela Rockstar.\n\n- **Kotaku, 09/12/2026:** fontes anônimas contaram que o modo online ainda estava longe de pronto em setembro e que dificilmente chega antes de meados de 2027. Uma das ideias seria lançar cerca de seis meses depois do jogo, talvez como versão de testes (beta), como foi com o Red Dead Online. As próprias fontes não garantem a data.\n- **Jason Schreier, da Bloomberg, no fim de novembro de 2026:** num podcast, ele contou que a Rockstar planeja o que chama de \"expansão lateral\": usar o que já foi construído no GTA 6 para entregar conteúdo novo mais rápido. Ninguém disse se isso é história nova, mapa novo ou online. Schreier também disse que ainda não está definido como o online vai conviver com o modo história, e arriscou que o online deve sair \"provavelmente no ano que vem\", como palpite dele.\n- **Documentos de um processo trabalhista no Reino Unido:** no caso dos funcionários demitidos pela Rockstar, aparece um \"formato online para 32 jogadores\" tratado como segredo. A imprensa entende que é o online do GTA 6, mas o documento não garante como ele vai sair. Para comparar, a loja do PS5 diz que no GTA Online de hoje dá para jogar com até 30 outros jogadores.\n\n## Previsões de fora (não são da Rockstar)\n\n- **Presidente da Twitch:** em setembro de 2026, disse esperar o multiplayer do GTA 6 para o ano seguinte. A Rockstar não confirmou.\n- **Bancos e analistas:** o Bank of America projetou para investidores que o novo online sai em 2027. É estimativa de mercado, não informação do estúdio.\n\n## O que é boato\n\n- **\"O online vai custar US$ 40, vendido separado\":** veio de um post sem fonte no X, no começo de dezembro de 2026. Antes disso, em janeiro de 2025, um vazador já dizia que o online seria vendido à parte. Nada confirmado.\n- **\"Mais de 100 jogadores, bichos de estimação, data marcada\":** vídeos no YouTube falam em \"vazamentos do online\". Nenhuma fonte séria confirma.\n- **\"GTA 6 já roda online no PC\":** não existe versão oficial para PC. O que circula usa a cópia vazada do console, viola os termos da Rockstar e é risco de vírus e conta roubada. Leia o nosso [guia de GTA 6 no PC](/gta-6/guia/pc/).\n\n## Vai ser pago?\n\nNão se sabe. A Rockstar não falou de preço nem de modelo de venda. Para comparar: no GTA 5, o online vem junto com o jogo, e nos consoles novos ele também é vendido separado. No PS5, a loja avisa que o GTA Online de hoje pede PS Plus para jogar online. Se o online do GTA 6 vai seguir a mesma regra, ou pedir PS Plus ou Game Pass Ultimate, ninguém anunciou.\n\n## Vai ter crossplay?\n\nNão se sabe. Hoje, o GTA Online não junta jogadores de PlayStation e de Xbox na mesma sessão. Para o GTA 6, a Rockstar não disse nada.\n\n## Meu personagem do GTA Online passa para o GTA 6?\n\nNão se sabe. A Rockstar só explicou como levar o personagem do GTA Online do PS4 para o PS5 e do Xbox One para o Xbox Series. Nada foi dito sobre levar personagem, dinheiro ou carros para o GTA 6. Desconfie de quem promete isso, e nunca entregue a sua senha da conta Rockstar a ninguém.\n\n## Dá para jogar com amigos hoje?\n\nNo GTA 6, não. Jason e Lucia são controlados por um jogador só, e não há cooperativo nem tela dividida. Quem quer jogar com amigos agora continua no GTA Online do GTA 5. As diferenças entre os dois jogos estão em [GTA 6 x GTA 5](/gta-6/guia/gta-6-vs-gta-5/).\n\n## Precisa de internet para jogar GTA 6?\n\nSó na primeira vez que abre o jogo. Depois, a história roda offline, segundo guias de imprensa. Os detalhes de cada console estão em [GTA 6 roda em quais consoles?](/gta-6/guia/plataformas/).\n\n## Quando a Rockstar anunciar\n\nEsta página muda no mesmo dia, com a fonte oficial e a data.\n\n## Enquanto o online não chega\n\nNo modo história já dá para usar [os cheats de GTA 6](/gta-6/guia/cheats/), depois de terminar a história. Leonida tem muito mais do que a história mostra. Veja [todos os segredos de GTA 6](/gta-6/segredos/), com o selo de confiança de cada um, e o app Missões Secretas, com o pino no mapa e o passo a passo.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "Kotaku: o online de GTA 6 pode ficar para meados de 2027",
+    "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+    "tipo": "imprensa",
+    "data": "2026-12-09",
+    "nota": "Fontes anônimas; a Rockstar não comentou."
+   },
+   {
+    "nome": "Insider Gaming: resumo da reportagem do Kotaku",
+    "url": "https://insider-gaming.com/gta-6-online-reportedly-wont-release-until-at-least-summer-2027/",
+    "tipo": "imprensa",
+    "data": "2026-12-09",
+    "nota": "Seis meses depois do jogo; o modo não estava perto de pronto."
+   },
+   {
+    "nome": "Digital Trends: a Rockstar anuncia a pré-venda de 25 de junho",
+    "url": "https://www.digitaltrends.com/gaming/gta-6-pre-orders-open-june-25-as-rockstar-ramps-up-its-launch-campaign",
+    "tipo": "imprensa",
+    "data": "2026-06-18",
+    "nota": "Repercute o anúncio oficial."
+   },
+   {
+    "nome": "KitGuru: a pré-venda chama GTA 6 de jogo para um jogador",
+    "url": "https://www.kitguru.net/gaming/matthew-wilson/rockstar-avoids-mentioning-gta-online-in-new-gta-6-pre%e2%80%91order-details/",
+    "tipo": "imprensa",
+    "data": "2026-06",
+    "nota": "Frase da Rockstar: \"single-player experience\"."
+   },
+   {
+    "nome": "Kotaku: GTA 6 foi feito para crescer além do GTA Online",
+    "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+    "tipo": "imprensa",
+    "data": "2026-11",
+    "nota": "A \"expansão lateral\" relatada por Jason Schreier."
+   },
+   {
+    "nome": "Digital Trends: o que é a expansão lateral",
+    "url": "https://digitaltrends.com/gaming/gta-6-expansion-sideways-content-rockstar",
+    "tipo": "imprensa",
+    "data": "2026-11",
+    "nota": "Nada anunciado sobre história nova, mapa ou online."
+   },
+   {
+    "nome": "VGC: o próximo jogo da Rockstar não leva mais oito anos",
+    "url": "https://www.videogameschronicle.com/news/rockstar-says-its-next-game-after-grand-theft-auto-6-wont-take-another-eight-years-to-make/",
+    "tipo": "imprensa",
+    "data": "2026-12",
+    "nota": "Entrevista dos chefes da Rockstar à Bloomberg."
+   },
+   {
+    "nome": "Zacks: a conversa da Take-Two com investidores",
+    "url": "https://www.zacks.com/stock/news/2971917/ttwo-q1-earnings-call-keeps-gta-vi-at-center-of-fy27-outlook",
+    "tipo": "imprensa",
+    "data": "2026-08-07",
+    "nota": "Apoio contínuo ao GTA Online de hoje."
+   },
+   {
+    "nome": "Kotaku: GTA 6 não é o fim do GTA Online, diz a Take-Two",
+    "url": "https://kotaku.com/gta-6-gta-online-support-2027-november-post-launch-take-two-ceo-strauss-2000665489",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Fala de Strauss Zelnick."
+   },
+   {
+    "nome": "Kotaku: o presidente da Twitch espera o multiplayer para o ano seguinte",
+    "url": "https://kotaku.com/twitch-ceo-expects-gta-6-will-lead-to-a-huge-influx-of-viewers-and-anticipates-multiplayer-mode-is-coming-next-year-2000735285",
+    "tipo": "imprensa",
+    "data": "2026-09",
+    "nota": "Opinião de terceiro; a Rockstar não confirmou."
+   },
+   {
+    "nome": "GamesRadar: o formato online para 32 jogadores no processo",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/top-secret-gta-6-feature-that-some-developers-were-reportedly-fired-over-was-32-player-online-according-to-rockstar-court-documents",
+    "tipo": "imprensa",
+    "data": "2026",
+    "nota": "Documento de tribunal; não garante o formato final."
+   },
+   {
+    "nome": "Omelete: banco americano aposta no online em 2027",
+    "url": "https://www.omelete.com.br/gta-6/gta-6-modo-online-deve-chegar-em-2027-diz-banco-americano",
+    "tipo": "imprensa",
+    "data": "2026-11-05",
+    "nota": "Estimativa do Bank of America para investidores."
+   },
+   {
+    "nome": "TweakTown: o boato do online a US$ 40",
+    "url": "https://www.tweaktown.com/news/115128/gta-6-online-leak-claims-rockstar-will-sell-multiplayer-separately-for-40-from-day-one/index.html",
+    "tipo": "imprensa",
+    "data": "2026-12",
+    "nota": "Post sem fonte no X; boato."
+   },
+   {
+    "nome": "PlayStation Store: GTA Online para PS5",
+    "url": "https://store.playstation.com/en-br/product/UP1004-PPSA03420_00-GTAOSTANDALONE01",
+    "tipo": "oficial",
+    "data": null,
+    "nota": "PS Plus para jogar online; até 30 outros jogadores. É o GTA Online do GTA 5."
+   },
+   {
+    "nome": "PC Gamer: como funciona o crossplay no GTA Online",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-online-crossplay-enhanced-pc-ps5",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "PlayStation e Xbox não jogam juntos no GTA Online."
+   },
+   {
+    "nome": "IGN Brasil: quando sai o GTA 6 Online",
+    "url": "https://br.ign.com/grand-theft-auto-vi/157875/quando-sera-lancado-gta-6-online-veja-o-que-sabemos-e-o-que-esperar-do-modo-que-ainda-nem-foi-anunci",
+    "tipo": "imprensa",
+    "data": "2026-11-24",
+    "nota": "Sem anúncio; preço desconhecido."
+   }
+  ],
+  "tags": [
+   "gta 6 online",
+   "gta 6 online quando lança",
+   "gta 6 tem multiplayer",
+   "gta 6 online vai ser pago",
+   "gta 6 online vai ter crossplay",
+   "gta 6 online 2027",
+   "gta 6 online pc",
+   "gta 6 tem coop",
+   "jogar gta 6 de 2",
+   "multiplayer"
+  ],
+  "seo_title": "GTA 6 Online: quando sai, se vai ser pago e o que é boato",
+  "seo_description": "GTA 6 tem online? Ainda não. Veja o que a Rockstar disse, o que a imprensa apurou sobre 2027 e o que é boato: preço, crossplay e progresso do GTA Online."
  }
 ]

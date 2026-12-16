@@ -1155,4 +1155,34 @@ where id = 'gta6-emerus-os-cinco';
     id: "092_retrato_app_14_12",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha lombank-downtown: só o seed relê tip-videos.json.
+    id: "093_short_proprio_lombank_downtown",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia 27ac5a2 (15/12): 3 fichas novas (homem-imortal, fonte-juventude, terminal-e-porto) e 12 revistas.
+    id: "094_retrato_app_15_12",
+    sql: `select 1;`,
+  },
+  {
+    // Bloco 2 de artigos: cheats e GTA 6 Online. Só o seed relê radar-entries.json.
+    id: "095_bloco2_cheats_e_online",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia 2c2e1b9 (15/12): 1 ficha nova (black-eagle-armazem) e 18 revistas.
+    id: "096_retrato_app_15_12_b",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha terminal-e-porto: só o seed relê tip-videos.json.
+    id: "097_short_proprio_terminal_e_porto",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha black-eagle-armazem e o retrato do guia 1f385a5 (16/12, sunrise-motel revista): o seed relê os arquivos.
+    id: "098_short_proprio_black_eagle_armazem",
+    sql: `select 1;`,
+  },
 ];
