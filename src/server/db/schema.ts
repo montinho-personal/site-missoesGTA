@@ -1200,4 +1200,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "101_short_black_eagle_corrigido",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia c9625338 (16/12, noite): 6 fichas novas e 24 revistas.
+    id: "102_retrato_app_16_12_noite",
+    sql: `select 1;`,
+  },
 ];
