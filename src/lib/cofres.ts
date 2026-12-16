@@ -189,9 +189,12 @@ export function buscarCofres(ms: MiniSearch<Doc>, q: string): string[] | null {
   const { originais, todos } = expandirBusca(q);
   if (originais.length === 0) return null;
   // Palavra que não aparece em ficha nenhuma (ex.: "tenente") só fala pelos sinônimos: eles valem como a palavra digitada.
+  // Ela também sai da busca aproximada: "boliche" não pode puxar "police" por parecença quando "bowling" já diz o que é.
   const fortes = new Set<string>();
-  for (const o of originais) if (ms.search(o, { prefix: false, fuzzy: false }).length === 0) for (const s of SIN.get(o) ?? []) fortes.add(s);
-  const res = ms.search(todos, { boostTerm: (t) => (originais.some((o) => t.startsWith(o) || o.startsWith(t)) || fortes.has(t) ? 2 : 0.5) });
+  const soPelosSinonimos = new Set<string>();
+  for (const o of originais) if (ms.search(o, { prefix: false, fuzzy: false }).length === 0 && SIN.has(o)) { soPelosSinonimos.add(o); for (const s of SIN.get(o) ?? []) fortes.add(s); }
+  const consulta = todos.split(" ").filter((t) => !soPelosSinonimos.has(t)).join(" ");
+  const res = ms.search(consulta, { boostTerm: (t) => (originais.some((o) => t.startsWith(o) || o.startsWith(t)) || fortes.has(t) ? 2 : 0.5) });
   if (res.length === 0) return [];
   // Corta a cauda fraca: quem casou só um sinônimo solto não aparece ao lado de quem casou a descrição inteira.
   const topo = res[0].score;

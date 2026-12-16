@@ -111,3 +111,11 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | Ficha | Busca | Quem aparece | Termos do jogador |
 |---|---|---|---|
 | `black-eagle-armazem` | gta 6 armazém black eagle kalinga | guias em português (código do cofre e armas lendárias), Shorts e reels | pistola .50 lendária, rifle lendário, armas lendárias, cofre da Black Eagle, depósito da Black Eagle, loja de armas de Balsero |
+
+## Fichas novas do retrato faae0b7, 16/12 (3 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `dolce-vita-rsx` | gta 6 dolce vita rsx onde encontrar | guias em inglês e português, reels e Shorts | Ferrari, Ferrari SF90, Ferrari SF90 Stradale, Grotti Itali RSX, carro da garagem de Vespucci, casa do portão verde |
+| `schutzen-catalan` | gta 6 maybach catalan island | Shorts, reels e guias em inglês | Maybach, Mercedes-Maybach, Maybach Vision 6, Maybach branco, conversível de luxo, mansão de Catalan Island |
+| `armazem-bluegrass` | gta 6 armazem porta azul bluegrass armas | reels e guias de depósito de armas; um Short da pistola .50 da Black Eagle aparece junto | portão azul, depósito secreto de armas, galpão de armas, armas grátis |

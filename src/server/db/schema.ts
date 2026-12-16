@@ -1185,4 +1185,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "098_short_proprio_black_eagle_armazem",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia faae0b7 (16/12): 3 fichas novas (dolce-vita-rsx, schutzen-catalan, armazem-bluegrass) e 28 revistas.
+    id: "099_retrato_app_16_12",
+    sql: `select 1;`,
+  },
 ];
