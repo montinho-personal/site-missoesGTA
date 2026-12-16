@@ -1190,4 +1190,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "099_retrato_app_16_12",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha schutzen-catalan e o retrato do guia 7f59325 (16/12, 24 fichas revistas): o seed relê os arquivos.
+    id: "100_short_proprio_schutzen_catalan",
+    sql: `select 1;`,
+  },
 ];
