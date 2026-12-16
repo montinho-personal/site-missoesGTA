@@ -244,3 +244,78 @@ O volume não foi medido, porque o SerpApi não traz esse dado.
 | Expansão de história (DLC) do GTA 6 | Reportagens de Schreier e do Kotaku | Possível artigo "GTA 6 vai ter DLC?" quando houver mais do que a "expansão lateral"; hoje seria só reportagem |
 | "GTA 6 GOTY" | REL | O Jogo do Ano já está no `gta6-g009`; talvez uma nota curta própria |
 | Atualizar `gta6-g009` | — | A seção "Online" do g009 pode ganhar um link para o artigo novo e a menção à reportagem do Kotaku (sem mudar o que diz) |
+
+## Rotina mensal de 16/12/2026: ideias da visão de IA
+
+Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
+
+O que o Google mostra diz o que as pessoas perguntam. Não é fonte de fato do jogo: cada artigo abaixo só sai com as fichas do app e fontes escritas, como os outros.
+
+Antes de propor, cada tema foi conferido na lista das 243 páginas publicadas e nesta pauta.
+
+### Vale um artigo
+
+Na ordem em que eu faria.
+
+| # | Artigo (sugestão de endereço) | De onde veio | Por que vale | O que já existe para apoiar |
+|---|---|---|---|---|
+| 1 | **Missões secretas que aumentam seus atributos para sempre**<br>`/gta-6/missoes-secretas/missoes-que-aumentam-atributos/` | Visão de IA de "missões secretas gta 6" (abre com "quests secretas com recompensa": vigor e status para sempre); vídeos citados ("5 missões secretas que aumentam seus atributos") | É a cara do nome do site, e a visão de IA dessa busca hoje só cita vídeo e Instagram. Artigo de coleção, como o dos 5 Emerus | Fichas The Final Flush, Fonte da Juventude, Luta de quintal com o Gentrifier e outras que o app registrar com melhoria de atributo |
+| 2 | **Estranhos e Doidos do GTA 6: a lista por capítulo**<br>`/gta-6/missoes-secretas/estranhos-e-doidos/` | 1º e 2º lugar de "missões secretas gta 6" (GTABase e Insider Gaming); REL "Missões Estranhos e doidos GTA 6", "Lista de missões GTA 6", "Missões secundárias GTA 6 capítulo 1" e "capítulo 2"; AC "todas as missoes secretas gta 6" | É o que o Google entende hoje por "missões secretas gta 6". O site ainda não tem uma página com esse nome | O localizador de missões e eventos (`/gta-6/missoes-e-eventos/`) e as fichas de missão. Só entra o que o app tiver com fonte; o que faltar fica escrito como desconhecido |
+| 3 | **Lista de desejos do Randy: onde achar cada carro de luxo**<br>`/gta-6/veiculos/lista-de-desejos-do-randy/` | Visão de IA de "carros raros gta 6" (bloco "lista de luxo do Randy", cita a IGN Brasil) | Coleção com nome próprio, que o jogador busca pelo nome. As fichas já citam o Randy | Fichas do Banshee, Paragon, Furia, Infernus, Tempesta, Schutzen e Big Shot Baller, e a calculadora de venda de carros |
+| 4 | **Carros raros sem rastreador: os que dá para pegar cedo**<br>`/gta-6/veiculos/carros-raros-sem-rastreador/` (ou um grupo novo no localizador) | AC "carros raros gta 6 sem rastreador" e "capitulo 2"; a visão de IA abre com "achados rápidos e sem rastreador"; vídeos citados ("16 carros raros sem rastreador", "10 carros raros grátis cedo") | É o recorte que mais aparece no topo da resposta. As fichas já anotam o rastreador | Campo de rastreador nas fichas de veículo. Como grupo do localizador, é mudança de ferramenta: pede o "pode" |
+| 5 | **Receptadores do GTA 6: quem compra o quê e quando libera**<br>`/gta-6/dinheiro/receptadores/` | REL "Receptadores GTA 6"; a visão de IA de "como ganhar dinheiro gta 6" põe os receptadores como o primeiro método | Nenhuma página do site responde. Liga dinheiro, venda de carros (Moses) e o app | O artigo "Como ganhar dinheiro no começo" e fichas que citam receptador. Precisa de pesquisa (de 3 a 8 buscas) |
+| 6 | **Como ganhar dinheiro no GTA 6 sem roubar**<br>`/gta-6/dinheiro/como-ganhar-dinheiro-sem-roubar/` | AC "sem roubar", "honestamente" e "legalmente" | Intenção diferente das páginas de dinheiro que já existem. Nenhum concorrente da primeira página responde | Fichas de dinheiro escondido, corridas e atividades. Só o que tiver fonte |
+| 7 | **Quantas missões e capítulos tem o GTA 6** (é o item 33 da pauta) | REL "Quantos capítulos tem GTA 6", "Lista de missões GTA 6"; a visão de IA de "gta 6 cheats" fala em número de missões da história | Já está na pauta como P2. As buscas de agora pedem para subir a prioridade | `/gta-6/guia/finais/` e os capítulos nas fichas |
+| 8 | **Effigies do GTA 6** (só depois de conferir) | REL "Effigies GTA 6" em "segredos gta 6" | Não sei o que é. Primeiro conferir com a sessão do app se há ficha; sem ficha e sem fonte, não sai | Nada ainda |
+
+### Não recomendo
+
+| Tema | De onde veio | Motivo |
+|---|---|---|
+| Glitch de dinheiro infinito e duplicação | REL "Glitch dinheiro GTA 6"; a visão de IA de "como ganhar dinheiro" tem uma parte de glitches; Critical Hits citado | Regra do projeto: nada de glitch nem exploit. As páginas de dinheiro só dizem que dinheiro infinito por código não existe |
+| "Vodka gta 6 pc" | REL em "carros raros gta 6" e "segredos gta 6" | É o programa que roda a cópia pirata no PC. Pirataria: nem artigo nem link (o guia do PC já trata do perigo das versões piratas) |
+| "Is there a nudist colony in GTA 6?" | PAA (em inglês) de "easter eggs gta 6" | Tema perto de teor sexual. Fora |
+| Mapa para imprimir, PDF ou pôster | AC "mapa gta 6 para imprimir", "pdf", "poster" | É o mapa da Rockstar: não podemos publicar. Só cabe uma frase no guia do mapa (ver abaixo) |
+| Códigos de GTA 6 para PS4, Xbox 360 e PS2 | AC de "códigos de cofre gta 6" | O GTA 6 não sai nesses consoles; quem busca quer códigos de jogos antigos. A resposta já está em `/gta-6/guia/plataformas/` |
+| "Qual o nome do GTA 6?" | PAA de "gta 6 cheats" | Pergunta sem artigo: uma linha de FAQ basta, se for o caso |
+| Forza Horizon 6, Requiem e GTA 5 nas perguntas | PAA de "carros raros" e "códigos de cofre" | Outros jogos. O Google mistura; não é o nosso público |
+
+### Cabe em página existente
+
+| Tema | De onde veio | Página | O que acrescentar |
+|---|---|---|---|
+| Dá para usar cheat antes de zerar? Como desbloquear | AC "gta 6 cheats without beating the game", "how to unlock cheats on gta 6"; visão de IA | `/gta-6/guia/cheats/` | Uma pergunta frequente com a resposta curta e a fonte |
+| Cheat de dinheiro | AC "cheats money gta 6", "gta 6 cheats ps5 money"; REL "Código dinheiro GTA 6" | `/gta-6/guia/cheats/` | Pôr o cheat de $250,000 em destaque no começo, com o desafio, e o link para `/gta-6/dinheiro/` |
+| Cheats desligam troféus e conquistas | AC "gta 6 cheats disable achievements" | `/gta-6/guia/cheats/` | Já responde; vale subir a frase para o resumo do topo |
+| Senha de cofre por lugar (joalheria, loja de penhores Avery, depósito portuário, parque de trailers Sunrise, boliche Kingpin) | REL de "códigos de cofre gta 6" | `/gta-6/codigos-de-cofres/` e as fichas `/gta-6/dinheiro/avery-pawn-cofre/`, `/gta-6/dinheiro/kingpin/`, `/gta-6/dinheiro/sunrise/`, `/gta-6/dinheiro/casa-de-empeno/`, as joalherias | Usar a palavra "senha" no título e na descrição (o brasileiro busca "senha do cofre"); dar a cada ficha a pergunta "qual a senha do cofre de X?" |
+| Oportunidade de roubo com cofre | REL "Oportunidade de roubo GTA 6 cofre" | `/gta-6/missoes-e-eventos/` (roubos) e `/gta-6/codigos-de-cofres/` | Uma linha explicando código fixo e código aleatório (a IGN separa os dois) |
+| Dinheiro por capítulo (1, 2 e 3) | AC "como ganhar dinheiro gta 6 capitulo 1", "capitulo 2", "capitulo 3" | `/gta-6/dinheiro-escondido/<capítulo>/` | Títulos no jeito da busca: "Como ganhar dinheiro no Capítulo 2 do GTA 6: dinheiro escondido" |
+| Como guardar dinheiro (BuckMe) | REL "Como guardar dinheiro no GTA 6"; a visão de IA fecha com "Como não perder o que você ganhou" | `/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/` | Já fala do BuckMe; subir uma seção "Como não perder o dinheiro" com título próprio |
+| Como vender carros e o Moses | REL "Como vender carros no GTA 6", "Moses GTA 6" | `/gta-6/calculadora-de-venda-de-carros/` e `/gta-6/dicas/como-guardar-carros-roubados/` | Uma pergunta frequente "Quem compra carro no GTA 6?" com link entre as duas |
+| US$ 2 milhões para o melhor final | Visão de IA de "como ganhar dinheiro" (cita a Critical Hits) | `/gta-6/guia/finais/` | Conferir se o guia dos finais já diz isso com fonte; se disser, ligar das páginas de dinheiro para ele |
+| Easter eggs por capítulo | AC "easter eggs capitulo 3", "chapter 1", "chapter 2" | `/gta-6/easter-eggs/` e `/gta-6/perdiveis/` | Filtro ou bloco por capítulo na categoria, com link para os perdíveis |
+| Easter eggs do Dexter, do alien e do ET | AC "easter eggs gta 6 dexter", "alien", "et"; REL "OVNI GTA 6", "Skunk Ape GTA 6", "Ache o local misterioso GTA 6 - ALIEN" | `/gta-6/easter-eggs/dexter/`, `/gta-6/easter-eggs/ufo/`, `/gta-6/lugares-secretos/alien/`, `/gta-6/easter-eggs/skunk-ape/` | Já existem. Conferir se "Ache o local misterioso" é o objetivo do resgate do alien; se for, pôr a frase na ficha e como apelido no app |
+| O ovo de Páscoa da torre | REL (em inglês) "Easter egg in GTA 6 tower", "Literal Easter egg GTA 6" | `/gta-6/easter-eggs/ovo/` | Já existe; pôr "ovo de Páscoa de verdade" e "torre mais alta de Vice City" na descrição |
+| Alvan e Dr. Merle | REL de "missões secretas gta 6" | `/gta-6/easter-eggs/alvan-west/` e `/gta-6/easter-eggs/final-flush/` | Já existem; ligar as duas a partir de `/gta-6/missoes-secretas/` |
+| Mapa interativo, colecionáveis e Belpoint | REL "Mapa GTA 6 interativo", "colecionáveis", "belpoint"; AC "mapa gta 6 interativo" | `/gta-6/mapa/` | Título com "mapa interativo"; dizer o número de pontos (contado, não estimado); Belpoint já tem `/gta-6/dinheiro/iate-belpoint/` |
+| Tamanho do mapa, GTA 6 x GTA 5 e x Red Dead 2 | REL "Mapa GTA 6 tamanho"; AC "mapa gta 6 vs gta 5", "comparado com gta 5", "vs red dead redemption 2" | `/gta-6/guia/mapa/` e `/gta-6/guia/gta-6-vs-gta-5/` | Uma pergunta frequente sobre a comparação com Red Dead 2, só com fonte; senão, "não se sabe" |
+| Mapa físico e mapa para comprar | AC "mapa gta 6 fisico", "comprar"; visão de IA (edição de colecionador) | `/gta-6/guia/mapa/` | Uma frase: de onde vem o mapa físico, com o link oficial, sem a imagem |
+| Missões secretas do GTA 5 e do Vice City | AC "missões secretas gta v", "gta v online", "gta vice city" | Itens 38 a 40 desta pauta | O autocompletar confirma: continuam na fila da área de GTA 5 |
+| "Will Franklin appear in GTA 6?" | PAA de "easter eggs gta 6" | Item 17 da pauta (personagens) | Uma pergunta frequente, só com fonte |
+
+### Páginas a ajustar no formato da resposta citada
+
+Quase todas as respostas da visão de IA têm o mesmo desenho: **uma frase de resposta, depois subtítulos com listas em tópicos ("nome: o que é, onde fica, o que ganha")**. As páginas citadas abrem com uma lista ou uma tabela e trazem um número no título. Em "mapa gta 6", só aparecem mapas interativos.
+
+| Página | Como está o que o Google cita | O que mudar na nossa |
+|---|---|---|
+| `/gta-6/guia/cheats/` | A resposta tem "Como ativar" em 4 passos e as categorias com a quantidade de cada uma | Logo depois da frase de resposta: os passos de ativação numerados e uma tabela curta "categoria, quantos existem, quantos confirmados aqui". O nosso diferencial (a fonte de cada sequência) continua logo abaixo |
+| `/gta-6/codigos-de-cofres/` | Lista "lugar: código" no começo da página (OP.GG, Sortiraparis, IGN) | Uma tabela "lugar, código, região" visível no HTML sem depender da busca (o robô do Google não digita), com "senha" no título |
+| `/gta-6/missoes-secretas/` | Dois blocos: missões com recompensa e Estranhos e Doidos por capítulo | Abrir com a frase de resposta e uma lista curta "missão: o que você ganha", com o capítulo de cada uma |
+| `/gta-6/carros-raros/` e `/gta-6/veiculos/` | Lista "carro: onde fica, tem rastreador, custo do registro" | Lista numerada no topo com esses três dados; "localização" no título (o AC mais forte é "carros raros gta 6 localização") |
+| `/gta-6/dicas/como-ganhar-dinheiro-rapido/` e `/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/` | Frase de resposta, "métodos" em tópicos e "como não perder o dinheiro" | Dar a cada uma um papel diferente (uma para métodos, outra para o começo do jogo) e ligar uma à outra, porque hoje disputam a mesma busca. Lista de métodos em tópicos no topo |
+| `/gta-6/easter-eggs/` | Grupos por tema (mistérios, referências a jogos, cinema e TV); a conquestcapped abre com uma tabela de resumo | Tabela de resumo no topo ("easter egg, região, o que ganha") e os grupos por tema |
+| `/gta-6/mapa/` e `/gta-6/guia/mapa/` | Os quatro citados são mapas interativos com filtros e o número de pontos | `/gta-6/mapa/`: "mapa interativo" no título e o número real de pontos e de categorias. `/gta-6/guia/mapa/`: abrir com a frase de resposta, a lista das regiões e o link para o nosso mapa interativo |
+| `/gta-6/segredos/` e `/` | Listas com número no título ("44 mistérios", "25 detalhes") | Pôr no título o número real de segredos da lista (contado pela própria página, sem inflar) e uma lista curta dos destaques no topo |
+
+Observação: em "carros raros" e "segredos", a maioria das fontes da visão de IA é vídeo. Os vídeos do canal @missoessecretasgta podem ajudar mais nessas buscas do que o texto.
