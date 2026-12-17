@@ -1235,4 +1235,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "108_short_proprio_pixel_elegy",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 25aff1e (17/12, atualização diária): 11 fichas revistas; o seed relê entries.json.
+    id: "109_retrato_app_17_12_diario",
+    sql: `select 1;`,
+  },
 ];
