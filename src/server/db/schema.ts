@@ -1230,4 +1230,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "107_retrato_app_17_12",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha pixel-elegy: só o seed relê tip-videos.json.
+    id: "108_short_proprio_pixel_elegy",
+    sql: `select 1;`,
+  },
 ];
