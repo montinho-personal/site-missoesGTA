@@ -33,6 +33,8 @@ export const APELIDOS: Record<string, string[]> = {
   "camera-turista": ["câmera do turista", "câmera fotográfica", "roubar câmera"],
   "pixel-elegy": ["Skyline do Brian", "Skyline", "carro do Brian", "Velozes e Furiosos", "Paul Walker", "Skyline R34"],
   "leviatan": ["Leviatã", "monstro marinho", "esqueleto gigante", "monstro do mar"],
+  "chameleon-elegy": ["Skyline camaleão", "Nissan Skyline camaleão", "Skyline que muda de cor", "carro que muda de cor"],
+  "chapeu-faca-donnie": ["faca do Donnie", "chapéu do Donnie", "faca lendária", "herança do Donnie"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
