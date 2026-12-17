@@ -1225,4 +1225,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "106_short_proprio_casanova",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 2dd682f (17/12): fichas chameleon-elegy e chapeu-faca-donnie; o seed relê entries.json.
+    id: "107_retrato_app_17_12",
+    sql: `select 1;`,
+  },
 ];

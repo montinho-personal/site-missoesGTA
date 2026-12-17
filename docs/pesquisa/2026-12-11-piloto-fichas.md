@@ -130,3 +130,10 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `camera-turista` | gta 6 camera do turista grassrivers | guias em português e em inglês, Shorts | câmera do turista, câmera fotográfica, roubar câmera, Grassrivers Visitor Center |
 | `pixel-elegy` | gta 6 skyline do brian velozes e furiosos | Shorts e vídeos; buscas relacionadas: "skyline gta 6 localização", "carro do Brian gta 6" | Skyline do Brian, Skyline, carro do Brian, Velozes e Furiosos, Paul Walker, Skyline R34, Annis Elegy |
 | `leviatan` | gta 6 esqueleto monstro marinho leviathan | guias em português, reels e Shorts | Leviatã, monstro marinho, esqueleto gigante, monstro do mar |
+
+## Fichas novas do retrato 2dd682f, 17/12 (2 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `chameleon-elegy` | skyline camaleão gta 6 | vídeos e guias em português ("Skyline camaleão que muda de cor"); buscas relacionadas: "Skyline GTA 6 localização", "Skyline do Brian GTA 6" | Skyline camaleão, Nissan Skyline camaleão, Skyline que muda de cor, carro que muda de cor |
+| `chapeu-faca-donnie` | faca lendária donnie gta 6 | guias em português e em inglês, vídeos | faca do Donnie, chapéu do Donnie, faca lendária, herança do Donnie |
