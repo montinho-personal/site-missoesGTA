@@ -160,6 +160,12 @@ describe("buscador de códigos de cofres", () => {
     expect(achar("loja de penhores avery")[0]).toBe("gta6-avery-pawn");
     expect(achar("avery pawn safe code")[0]).toBe("gta6-avery-pawn");
   });
+  it("palavra que só existe pelos sinônimos não põe parecidas na frente (boliche x police)", () => {
+    // Sem a única ficha que escreve "boliche", a palavra fala só por "bowling": a delegacia (police, parecida com "boliche") não pode vir na frente.
+    const semBoliche = locais.filter((l) => l.id !== "gta6-avery-pawn");
+    const m = indiceDeCofres(semBoliche);
+    expect((buscarCofres(m, "boliche") ?? [])[0]).toBe("gta6-kingpin");
+  });
   it("busca sem resultado devolve lista vazia, e busca vazia devolve tudo", () => {
     expect(buscarCofres(ms, "xyzqwk")).toEqual([]);
     expect(buscarCofres(ms, "  ")).toBeNull();

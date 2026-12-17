@@ -389,10 +389,12 @@ if (PW) {
   page.on("pageerror", (e) => errors.push(String(e)));
   await page.goto(BASE + T, { waitUntil: "networkidle" });
   const visiveis = () => page.locator("[data-local]:visible").count();
+  // A lista reordena por CSS (order), sem mover os cartões no HTML: o primeiro é o de menor order entre os visíveis.
+  const primeiroNaTela = () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) [data-local]")].map((a) => [Number(a.closest("li").style.order || 0), a.getAttribute("data-local")]).sort((x, y) => x[0] - y[0])[0]?.[1]);
   const total = await visiveis();
   const campo = page.getByRole("searchbox", { name: /Buscar código/ });
   await campo.fill("carangejo do pantano"); await page.waitForTimeout(400);
-  ok("busca com erro de digitação e sem acento acha o lugar", (await page.locator("[data-local]:visible").first().getAttribute("data-local")) === "gta6-caranguejo");
+  ok("busca com erro de digitação e sem acento acha o lugar", (await primeiroNaTela()) === "gta6-caranguejo");
   ok("o endereço acompanha a busca", page.url().includes("q=carangejo"));
   await campo.fill("safe code motel"); await page.waitForTimeout(400);
   ok("busca em inglês acha o motel", (await page.locator('[data-local="gta6-cascara"]:visible').count()) === 1);
@@ -420,7 +422,7 @@ if (PW) {
   const ev = await page.evaluate(() => (window.dataLayer || []).map((e) => e.event));
   ok("eventos de medição da ferramenta", ["tool_view"].every((e) => ev.includes(e)), ev.join(","));
   await page.goto(BASE + T + "?q=boliche", { waitUntil: "networkidle" }); await page.waitForTimeout(400);
-  ok("link direto com a busca pronta (?q=)", (await page.locator("[data-local]:visible").first().getAttribute("data-local")) === "gta6-kingpin");
+  ok("link direto com a busca pronta (?q=)", (await primeiroNaTela()) === "gta6-kingpin");
   ok("sem rolagem lateral no buscador (390px)", await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
   await page.addScriptTag({ content: axeSrc });
   const ax = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ["wcag2a", "wcag2aa"] })).violations.map((v) => `${v.id} (${v.nodes.length})`));

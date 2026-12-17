@@ -111,3 +111,22 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | Ficha | Busca | Quem aparece | Termos do jogador |
 |---|---|---|---|
 | `black-eagle-armazem` | gta 6 armazém black eagle kalinga | guias em português (código do cofre e armas lendárias), Shorts e reels | pistola .50 lendária, rifle lendário, armas lendárias, cofre da Black Eagle, depósito da Black Eagle, loja de armas de Balsero |
+
+## Fichas novas do retrato faae0b7, 16/12 (3 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `dolce-vita-rsx` | gta 6 dolce vita rsx onde encontrar | guias em inglês e português, reels e Shorts | Ferrari, Ferrari SF90, Ferrari SF90 Stradale, Grotti Itali RSX, carro da garagem de Vespucci, casa do portão verde |
+| `schutzen-catalan` | gta 6 maybach catalan island | Shorts, reels e guias em inglês | Maybach, Mercedes-Maybach, Maybach Vision 6, Maybach branco, conversível de luxo, mansão de Catalan Island |
+| `armazem-bluegrass` | gta 6 armazem porta azul bluegrass armas | reels e guias de depósito de armas; um Short da pistola .50 da Black Eagle aparece junto | portão azul, depósito secreto de armas, galpão de armas, armas grátis |
+
+## Fichas novas do retrato c9625338, 16/12 à noite (6 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `montana-cereza` | gta 6 carro do tony montana scarface | guias em português (easter egg de Scarface), Arkade, Shorts | carro do Tony Montana, carro do Scarface, easter egg de Scarface, conversível vermelho, Scarface |
+| `picape-palafita-gellhorn` | gta 6 picape snorkel palafita | Shorts, reels, Reddit e uma lista de mecânicas escondidas | picape com snorkel, caminhonete que anda na água, Bison Gator, picape secreta |
+| `status-rsx` | gta 6 ferrari sf90 de corrida reboque | Shorts e guias em português | Ferrari de corrida, Ferrari SF90, Ferrari no guincho, Ferrari no reboque, SF90 de corrida |
+| `camera-turista` | gta 6 camera do turista grassrivers | guias em português e em inglês, Shorts | câmera do turista, câmera fotográfica, roubar câmera, Grassrivers Visitor Center |
+| `pixel-elegy` | gta 6 skyline do brian velozes e furiosos | Shorts e vídeos; buscas relacionadas: "skyline gta 6 localização", "carro do Brian gta 6" | Skyline do Brian, Skyline, carro do Brian, Velozes e Furiosos, Paul Walker, Skyline R34, Annis Elegy |
+| `leviatan` | gta 6 esqueleto monstro marinho leviathan | guias em português, reels e Shorts | Leviatã, monstro marinho, esqueleto gigante, monstro do mar |

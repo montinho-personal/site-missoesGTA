@@ -1185,4 +1185,29 @@ where id = 'gta6-emerus-os-cinco';
     id: "098_short_proprio_black_eagle_armazem",
     sql: `select 1;`,
   },
+  {
+    // Retrato do guia faae0b7 (16/12): 3 fichas novas (dolce-vita-rsx, schutzen-catalan, armazem-bluegrass) e 28 revistas.
+    id: "099_retrato_app_16_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha schutzen-catalan e o retrato do guia 7f59325 (16/12, 24 fichas revistas): o seed relê os arquivos.
+    id: "100_short_proprio_schutzen_catalan",
+    sql: `select 1;`,
+  },
+  {
+    // Short certo da black-eagle-armazem (hGaiaOw-B10) entra na frente do antigo (sort -2). O antigo fica no banco até o Montinho decidir.
+    id: "101_short_black_eagle_corrigido",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do guia c9625338 (16/12, noite): 6 fichas novas e 24 revistas.
+    id: "102_retrato_app_16_12_noite",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha rsx: só o seed relê tip-videos.json.
+    id: "103_short_proprio_rsx",
+    sql: `select 1;`,
+  },
 ];
