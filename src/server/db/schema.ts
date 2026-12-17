@@ -1240,4 +1240,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "109_retrato_app_17_12_diario",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha chameleon-elegy: só o seed relê tip-videos.json.
+    id: "110_short_proprio_chameleon_elegy",
+    sql: `select 1;`,
+  },
 ];
