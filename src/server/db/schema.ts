@@ -1205,4 +1205,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "102_retrato_app_16_12_noite",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha rsx: só o seed relê tip-videos.json.
+    id: "103_short_proprio_rsx",
+    sql: `select 1;`,
+  },
 ];
