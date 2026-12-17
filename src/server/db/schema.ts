@@ -1220,4 +1220,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "105_short_proprio_status_rsx",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha casanova: só o seed relê tip-videos.json.
+    id: "106_short_proprio_casanova",
+    sql: `select 1;`,
+  },
 ];
