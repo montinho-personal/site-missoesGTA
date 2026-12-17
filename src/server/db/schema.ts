@@ -1245,4 +1245,14 @@ where id = 'gta6-emerus-os-cinco';
     id: "110_short_proprio_chameleon_elegy",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha ufo: só o seed relê tip-videos.json.
+    id: "111_short_proprio_ufo",
+    sql: `select 1;`,
+  },
+  {
+    // Vídeo deitado do próprio canal na ficha alien: só o seed relê tip-videos.json.
+    id: "112_video_proprio_alien",
+    sql: `select 1;`,
+  },
 ];

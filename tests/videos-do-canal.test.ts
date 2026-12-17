@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { tituloLimpo, videoDoGuiaLd } from "@/lib/videos-do-canal";
+import { segundosDoVideo, tituloLimpo, videoDoGuiaLd } from "@/lib/videos-do-canal";
 
 describe("Shorts do canal na página da ficha", () => {
   it("limpa a caixa alta e os emojis do título do YouTube", () => {
@@ -21,5 +21,12 @@ describe("Shorts do canal na página da ficha", () => {
   });
   it("sem data conhecida, não monta", () => {
     expect(videoDoGuiaLd({ video_id: "naoexiste00", title: "x" }, "y")).toBeNull();
+  });
+  it("vídeo deitado com só a duração: a página sabe quanto dura, mas não monta o VideoObject sem data", () => {
+    expect(segundosDoVideo("ywCXlLNe6-E")).toBe(86);
+    expect(videoDoGuiaLd({ video_id: "ywCXlLNe6-E", title: "x" }, "y")).toBeNull();
+  });
+  it("OVNI fica em maiúsculas", () => {
+    expect(tituloLimpo("OVNI NO GTA 6: MISSÃO COMPLETA 👽")).toBe("OVNI no GTA 6: missão completa");
   });
 });

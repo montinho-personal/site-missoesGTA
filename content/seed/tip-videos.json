@@ -1142,5 +1142,31 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-ufo",
+  "platform": "youtube",
+  "video_id": "_FTaRDA41x4",
+  "url": "https://www.youtube.com/watch?v=_FTaRDA41x4",
+  "title": "Seja abduzido por um OVNI no GTA 6: onde fica o segredo que dá troféu (parte 1)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-alien",
+  "platform": "youtube",
+  "video_id": "ywCXlLNe6-E",
+  "url": "https://www.youtube.com/watch?v=ywCXlLNe6-E",
+  "title": "OVNI no GTA 6: missão completa (abdução + resgate do alien) 👽",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (deitado, 86 s: abdução e resgate do alien). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
