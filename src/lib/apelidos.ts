@@ -1,5 +1,5 @@
 // Nomes populares que os jogadores digitam na busca, por ficha do app (app_ref).
-// Vêm da sessão do app (D-074, listas de 10/12 e 11/12/2026; a de 11/12 saiu da pesquisa em docs/pesquisa/2026-12-11-piloto-fichas.md, conferida pelo app): título de vídeo do guia, reel indicado
+// Vêm da sessão do app (D-074, listas de 10/12, 11/12 e 17/12/2026; a de 11/12 saiu da pesquisa em docs/pesquisa/2026-12-11-piloto-fichas.md, conferida pelo app): título de vídeo do guia, reel indicado
 // pelo Montinho ou referência que a própria ficha cita. O apelido só leva até a ficha:
 // não aparece no texto dela e nada diz que o jogo usa esse nome.
 export const APELIDOS: Record<string, string[]> = {
@@ -27,6 +27,12 @@ export const APELIDOS: Record<string, string[]> = {
   "ovo": ["ninho", "torre mais alta"],
   "tunel-prisao": ["túnel secreto", "túnel da prisão"],
   "vault": ["rádio secreta", "The Sniper of La Perle"],
+  "montana-cereza": ["carro do Tony Montana", "carro do Scarface", "easter egg de Scarface", "conversível vermelho"],
+  "picape-palafita-gellhorn": ["picape com snorkel", "caminhonete que anda na água", "picape secreta"],
+  "status-rsx": ["Ferrari de corrida", "Ferrari no guincho", "Ferrari no reboque"],
+  "camera-turista": ["câmera do turista", "câmera fotográfica", "roubar câmera"],
+  "pixel-elegy": ["Skyline do Brian", "Skyline", "carro do Brian", "Velozes e Furiosos", "Paul Walker", "Skyline R34"],
+  "leviatan": ["Leviatã", "monstro marinho", "esqueleto gigante", "monstro do mar"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
