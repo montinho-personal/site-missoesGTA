@@ -1210,4 +1210,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "103_short_proprio_rsx",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha picape-palafita-gellhorn: só o seed relê tip-videos.json.
+    id: "104_short_proprio_picape_palafita_gellhorn",
+    sql: `select 1;`,
+  },
 ];
