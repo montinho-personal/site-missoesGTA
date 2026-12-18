@@ -137,3 +137,11 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 |---|---|---|---|
 | `chameleon-elegy` | skyline camaleão gta 6 | vídeos e guias em português ("Skyline camaleão que muda de cor"); buscas relacionadas: "Skyline GTA 6 localização", "Skyline do Brian GTA 6" | Skyline camaleão, Nissan Skyline camaleão, Skyline que muda de cor, carro que muda de cor |
 | `chapeu-faca-donnie` | faca lendária donnie gta 6 | guias em português e em inglês, vídeos | faca do Donnie, chapéu do Donnie, faca lendária, herança do Donnie |
+
+## Fichas novas do retrato b0b8224, 17/12, segunda leva (3 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `fr36-gellhorn` | gta 6 fathom fr36 carro mais rápido | vídeos e guias em português e em inglês ("o carro mais rápido do GTA 6") | carro mais rápido do GTA 6, carro mais rápido, Fathom FR36, FR36 |
+| `schutzen-dwnply` | gta 6 schutzen rosa dwnply | guias (Critical Hits, Fandom), vídeos e Reddit ("carro do rapper DWNPLY"); buscas relacionadas: "Downplays car", "Benefactor Schutzen" | carro do DWNPLY, carro do rapper, Schutzen rosa, carro do Downplay |
+| `cofre-mount-hailes` | gta 6 cofre clube de golfe código | listas de códigos de cofres; buscas relacionadas: "senha cofre GTA 6" e uma por lugar (boliche, balsero, estaleiro) | senha do cofre do clube de golfe, código do cofre do golfe, cofre do golfe, senha cofre golfe |

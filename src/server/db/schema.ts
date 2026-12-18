@@ -1255,4 +1255,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "112_video_proprio_alien",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app b0b8224 (17/12, segunda leva): fr36-gellhorn, schutzen-dwnply e cofre-mount-hailes; o seed relê entries.json.
+    id: "113_retrato_app_17_12_segunda_leva",
+    sql: `select 1;`,
+  },
 ];

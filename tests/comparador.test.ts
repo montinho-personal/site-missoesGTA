@@ -30,7 +30,13 @@ describe("dados coletados", () => {
     let conferidas = 0;
     for (const e of entries as { title: string; body?: string; content?: string }[]) {
       const texto = JSON.stringify(e);
-      for (const m of texto.matchAll(/Ficha técnica: (velocidade [^(]*)\(fonte: [a-z]+-([a-z-]+)\)/g)) {
+      const linhas = [...texto.matchAll(/Ficha técnica: (velocidade [^(]*)\(fonte: [a-z]+-([a-z-]+)\)/g)];
+      const paresDe = (t: string) => t.split(";").map((par) => par.trim().match(/^([a-zçãéê ]+) ([\d,]+)$/) ?? []).filter(([, rot]) => rot && chave[rot]);
+      const bateLinha = (l: RegExpMatchArray) => V.some((v) => v.id.includes(l[2]) && paresDe(l[1]).every(([, rot, num]) => v.notas[chave[rot]] === Number(num.replace(",", "."))));
+      for (const m of linhas) {
+        // A ficha que traz duas fichas técnicas do mesmo carro, de fontes que divergem (Schutzen do DWNPLY: 6,7 numa, 6,6 noutra),
+        // já mostra a divergência: basta que uma delas bata com os dados coletados.
+        if (!bateLinha(m) && linhas.some((o) => o !== m && o[2] === m[2] && bateLinha(o))) continue;
         // "gauntlet" serve a vários Gauntlet (Hellfire, Devil's Rope...): vale o modelo cujas notas batem todas.
         // Vale o modelo cujo id começa pelo nome da fonte; se outro modelo com esse nome no id bate em todas as notas
         // ("gauntlet" na Hog Stars é o Devil's Rope Gauntlet, não o Gauntlet Hellfire), é ele.
