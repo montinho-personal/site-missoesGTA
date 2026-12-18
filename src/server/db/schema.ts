@@ -1260,4 +1260,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "113_retrato_app_17_12_segunda_leva",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha alien (parte 2 do OVNI), na frente do vídeo deitado: só o seed relê tip-videos.json.
+    id: "114_short_proprio_alien",
+    sql: `select 1;`,
+  },
 ];
