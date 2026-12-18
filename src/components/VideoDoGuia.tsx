@@ -3,7 +3,10 @@
 import { thumbUrl } from "@/lib/video-url";
 import { SeguirCanalLinha } from "./SeguirCanal";
 
-export function VideoDoGuia({ videoId, title, href, context }: { videoId: string; title: string; href: string; context: string }) {
+// Sem a duração conhecida, vale a dos Shorts do canal (uns 40 segundos); o vídeo deitado passa disso e diz quanto dura.
+const duracao = (seg?: number) => !seg || seg <= 60 ? "Uns 40 segundos" : seg < 120 ? "Pouco mais de 1 minuto" : `Uns ${Math.round(seg / 60)} minutos`;
+
+export function VideoDoGuia({ videoId, title, href, context, segundos }: { videoId: string; title: string; href: string; context: string; segundos?: number }) {
   const capa = thumbUrl({ platform: "youtube", id: videoId });
   return (
     <section aria-labelledby="h-video-guia" className="max-w-3xl">
@@ -22,7 +25,7 @@ export function VideoDoGuia({ videoId, title, href, context }: { videoId: string
         <span className="flex min-w-0 flex-col justify-center gap-2">
           <span className="label text-pink">Vídeo do guia</span>
           <span id="h-video-guia" className="font-display text-xl font-extrabold leading-tight text-fg sm:text-2xl">{title}</span>
-          <span className="text-[0.95rem] text-fg-muted">Uns 40 segundos, com o mapa e o passo a passo. O vídeo abre no app.</span>
+          <span className="text-[0.95rem] text-fg-muted">{duracao(segundos)}, com o mapa e o passo a passo. O vídeo abre no app.</span>
           <span className="btn btn-primary mt-1 self-start">Assistir no app</span>
         </span>
       </a>

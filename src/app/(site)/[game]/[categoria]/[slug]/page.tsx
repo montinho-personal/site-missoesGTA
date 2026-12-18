@@ -12,7 +12,7 @@ import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { ehTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
 import { VideoDoGuia } from "@/components/VideoDoGuia";
-import { tituloLimpo, videoDoGuiaLd } from "@/lib/videos-do-canal";
+import { segundosDoVideo, tituloLimpo, videoDoGuiaLd } from "@/lib/videos-do-canal";
 import { apelidosDe } from "@/lib/apelidos";
 import { VideoDoApp } from "@/components/VideoDoApp";
 import { SeguirCanal } from "@/components/SeguirCanal";
@@ -198,7 +198,7 @@ export default async function EntryPage({ params }: Props) {
             {doGuia && !entry.app_ref
               ? <VideoDoCanal context={entry.id} videos={doCanal.map((v) => ({ videoId: v.video_id, title: tituloLimpo(v.title) }))} inscrever={canal.inscrever} />
               : doGuia && entry.app_ref
-              ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
+              ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} segundos={segundosDoVideo(doGuia.video_id)} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
 
             {/* Artigo (guia): o vídeo de apresentação do app toca aqui, logo depois da resposta. Nas fichas ele já vem no convite abaixo. */}

@@ -2,9 +2,13 @@
 // A data e a duração vêm do YouTube e ficam em content/seed/videos-do-canal.json (scripts/video-do-guia.py grava).
 import dados from "../../content/seed/videos-do-canal.json";
 
-const canal = dados as Record<string, { publicado: string; segundos: number }>;
+// Vídeo deitado (não Short) pode vir só com a duração, dada pelo app: sem data, a página não monta o VideoObject.
+const canal = dados as Record<string, { publicado?: string; segundos: number }>;
 
-const SIGLAS = new Set(["GTA", "US$", "SM-69", "J+L", "CPD", "PS", "PC"]);
+/** Duração do vídeo do canal, em segundos, quando conhecida. */
+export const segundosDoVideo = (videoId: string): number | undefined => canal[videoId]?.segundos;
+
+const SIGLAS = new Set(["GTA", "US$", "SM-69", "J+L", "CPD", "PS", "PC", "OVNI"]);
 const NOMES = ["Homem-Aranha", "Jason", "Lucia", "Vanessa", "Capri", "Ferrari", "Porsche", "Leonida", "Vice City"];
 
 /** Tira os emojis e a caixa alta do título do YouTube ("CARRO DO HOMEM-ARANHA DE GRAÇA 🕷️" vira "Carro do Homem-Aranha de graça"). */
@@ -31,7 +35,7 @@ const iso8601 = (seg: number) => `PT${Math.floor(seg / 60) ? `${Math.floor(seg /
  *  Artigo ou dica sem lugar no app: o vídeo toca na página (pedido do dono em 11/12/2026), com embedUrl. */
 export function videoDoGuiaLd(v: { video_id: string; title: string }, descricao: string, tocaAqui = false) {
   const d = canal[v.video_id];
-  if (!d) return null;
+  if (!d?.publicado) return null;
   return {
     "@type": "VideoObject",
     name: tituloLimpo(v.title),

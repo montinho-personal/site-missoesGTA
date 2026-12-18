@@ -1210,4 +1210,54 @@ where id = 'gta6-emerus-os-cinco';
     id: "103_short_proprio_rsx",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha picape-palafita-gellhorn: só o seed relê tip-videos.json.
+    id: "104_short_proprio_picape_palafita_gellhorn",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha status-rsx: só o seed relê tip-videos.json.
+    id: "105_short_proprio_status_rsx",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha casanova: só o seed relê tip-videos.json.
+    id: "106_short_proprio_casanova",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app 2dd682f (17/12): fichas chameleon-elegy e chapeu-faca-donnie; o seed relê entries.json.
+    id: "107_retrato_app_17_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha pixel-elegy: só o seed relê tip-videos.json.
+    id: "108_short_proprio_pixel_elegy",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app 25aff1e (17/12, atualização diária): 11 fichas revistas; o seed relê entries.json.
+    id: "109_retrato_app_17_12_diario",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha chameleon-elegy: só o seed relê tip-videos.json.
+    id: "110_short_proprio_chameleon_elegy",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha ufo: só o seed relê tip-videos.json.
+    id: "111_short_proprio_ufo",
+    sql: `select 1;`,
+  },
+  {
+    // Vídeo deitado do próprio canal na ficha alien: só o seed relê tip-videos.json.
+    id: "112_video_proprio_alien",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app b0b8224 (17/12, segunda leva): fr36-gellhorn, schutzen-dwnply e cofre-mount-hailes; o seed relê entries.json.
+    id: "113_retrato_app_17_12_segunda_leva",
+    sql: `select 1;`,
+  },
 ];
