@@ -1265,4 +1265,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "114_short_proprio_alien",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 9056b45 (18/12): flusher, crimsonpalms e tallaloko revistas; o seed relê entries.json.
+    id: "115_retrato_app_18_12",
+    sql: `select 1;`,
+  },
 ];
