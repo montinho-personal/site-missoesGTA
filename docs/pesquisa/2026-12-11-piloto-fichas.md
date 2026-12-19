@@ -145,3 +145,9 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `fr36-gellhorn` | gta 6 fathom fr36 carro mais rápido | vídeos e guias em português e em inglês ("o carro mais rápido do GTA 6") | carro mais rápido do GTA 6, carro mais rápido, Fathom FR36, FR36 |
 | `schutzen-dwnply` | gta 6 schutzen rosa dwnply | guias (Critical Hits, Fandom), vídeos e Reddit ("carro do rapper DWNPLY"); buscas relacionadas: "Downplays car", "Benefactor Schutzen" | carro do DWNPLY, carro do rapper, Schutzen rosa, carro do Downplay |
 | `cofre-mount-hailes` | gta 6 cofre clube de golfe código | listas de códigos de cofres; buscas relacionadas: "senha cofre GTA 6" e uma por lugar (boliche, balsero, estaleiro) | senha do cofre do clube de golfe, código do cofre do golfe, cofre do golfe, senha cofre golfe |
+
+## Ficha nova do retrato 7aa3207, 19/12 (1 busca no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `moto-franklin` | gta 6 moto do franklin | Shorts em português ("encontraram a moto do Franklin"), vídeos em inglês; perguntas: "qual é a moto do Franklin?", "o GTA 6 terá Franklin?" | moto do Franklin, Franklin, easter egg do Franklin, moto do GTA 5 |

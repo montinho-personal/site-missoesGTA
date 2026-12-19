@@ -1270,4 +1270,14 @@ where id = 'gta6-emerus-os-cinco';
     id: "115_retrato_app_18_12",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 7aa3207 (19/12): ficha moto-franklin e 3 revistas; o seed relê entries.json.
+    id: "116_retrato_app_19_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha fr36-gellhorn: só o seed relê tip-videos.json.
+    id: "117_short_proprio_fr36_gellhorn",
+    sql: `select 1;`,
+  },
 ];
