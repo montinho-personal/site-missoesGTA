@@ -1,5 +1,5 @@
 // Nomes populares que os jogadores digitam na busca, por ficha do app (app_ref).
-// Vêm da sessão do app (D-074, listas de 10/12, 11/12 e 17/12/2026; a de 11/12 saiu da pesquisa em docs/pesquisa/2026-12-11-piloto-fichas.md, conferida pelo app): título de vídeo do guia, reel indicado
+// Vêm da sessão do app (D-074, listas de 10/12, 11/12, 17/12 e 19/12/2026; a de 11/12 saiu da pesquisa em docs/pesquisa/2026-12-11-piloto-fichas.md, conferida pelo app): título de vídeo do guia, reel indicado
 // pelo Montinho ou referência que a própria ficha cita. O apelido só leva até a ficha:
 // não aparece no texto dela e nada diz que o jogo usa esse nome.
 export const APELIDOS: Record<string, string[]> = {
@@ -35,6 +35,9 @@ export const APELIDOS: Record<string, string[]> = {
   "leviatan": ["Leviatã", "monstro marinho", "esqueleto gigante", "monstro do mar"],
   "chameleon-elegy": ["Skyline camaleão", "Nissan Skyline camaleão", "Skyline que muda de cor", "carro que muda de cor"],
   "chapeu-faca-donnie": ["faca do Donnie", "chapéu do Donnie", "faca lendária", "herança do Donnie"],
+  "fr36-gellhorn": ["carro mais rápido do GTA 6", "carro mais rápido", "Fathom FR36", "FR36"],
+  "schutzen-dwnply": ["carro do DWNPLY", "carro do rapper", "Schutzen rosa", "carro do Downplay"],
+  "cofre-mount-hailes": ["senha do cofre do clube de golfe", "código do cofre do golfe", "cofre do golfe", "senha cofre golfe"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
