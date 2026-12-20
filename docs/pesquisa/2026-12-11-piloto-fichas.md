@@ -151,3 +151,9 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | Ficha | Busca | Quem aparece | Termos do jogador |
 |---|---|---|---|
 | `moto-franklin` | gta 6 moto do franklin | Shorts em português ("encontraram a moto do Franklin"), vídeos em inglês; perguntas: "qual é a moto do Franklin?", "o GTA 6 terá Franklin?" | moto do Franklin, Franklin, easter egg do Franklin, moto do GTA 5 |
+
+## Ficha nova do retrato 5228068, 20/12 (1 busca no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `gato-fantasma-grayson` | gta 6 gato fantasma cemitério de animais | guias em português (Adrenaline e outros), vídeos ("ressuscitar o gato fantasma"); pergunta: "qual o nome do gato do cemitério maldito?" | gato fantasma, gato preto, cemitério de animais, cemitério maldito, ressuscitar o gato |

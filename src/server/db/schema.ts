@@ -1280,4 +1280,14 @@ where id = 'gta6-emerus-os-cinco';
     id: "117_short_proprio_fr36_gellhorn",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 5228068 (20/12): ficha gato-fantasma-grayson e 4 revistas; o seed relê entries.json.
+    id: "118_retrato_app_20_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha emerus-ocean-beach: só o seed relê tip-videos.json.
+    id: "119_short_proprio_emerus_ocean_beach",
+    sql: `select 1;`,
+  },
 ];
