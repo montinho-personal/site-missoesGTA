@@ -149,6 +149,7 @@ describe("buscador de códigos de cofres", () => {
     expect(achar("casa guardia")[0]).toBe("gta6-casa-guardia");
     expect(achar("caranguejo")[0]).toBe("gta6-caranguejo");
     expect(achar("carangejo")[0]).toBe("gta6-caranguejo"); // erro de digitação
+    expect(achar("carangejo do pantano")[0]).toBe("gta6-caranguejo"); // bate com as duas palavras; o carro do pântano, só com uma
     expect(achar("estaleiro port gellhorn")).toContain("gta6-brooks");
     expect(achar("safe code motel")).toContain("gta6-cascara");
     expect(achar("senha do bunker")).toContain("gta6-russo");

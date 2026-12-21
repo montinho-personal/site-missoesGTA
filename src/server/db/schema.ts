@@ -1290,4 +1290,14 @@ where id = 'gta6-emerus-os-cinco';
     id: "119_short_proprio_emerus_ocean_beach",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 4dbdf27 (21/12): 11 fichas novas e 23 revistas; o seed relê entries.json.
+    id: "120_retrato_app_21_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha lovers-lookout: só o seed relê tip-videos.json.
+    id: "121_short_proprio_lovers_lookout",
+    sql: `select 1;`,
+  },
 ];

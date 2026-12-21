@@ -198,7 +198,10 @@ export function buscarCofres(ms: MiniSearch<Doc>, q: string): string[] | null {
   if (res.length === 0) return [];
   // Corta a cauda fraca: quem casou só um sinônimo solto não aparece ao lado de quem casou a descrição inteira.
   const topo = res[0].score;
-  return res.filter((r) => r.score >= topo * 0.12).map((r) => String(r.id));
+  // Quem bate com mais palavras digitadas (por elas mesmas ou por um sinônimo) vem antes: "carangejo do pantano" é o caranguejo,
+  // que fica numa ilhota do pântano, e não o carro do pântano, que só bate com "pantano".
+  const cobre = (r: (typeof res)[number]) => originais.filter((o) => r.queryTerms.some((t) => t === o || (SIN.get(o) ?? []).includes(t))).length;
+  return res.filter((r) => r.score >= topo * 0.12).map((r, i) => ({ r, i, c: cobre(r) })).sort((a, b) => b.c - a.c || a.i - b.i).map(({ r }) => String(r.id));
 }
 
 /** O termo que vai para a medição: curto, sem e-mail e sem sequência longa de números. Nada que identifique alguém. */
