@@ -1310,4 +1310,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "123_short_proprio_black_eagle_armazem",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha comet-buttermilk: só o seed relê tip-videos.json.
+    id: "124_short_proprio_comet_buttermilk",
+    sql: `select 1;`,
+  },
 ];
