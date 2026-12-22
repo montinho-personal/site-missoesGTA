@@ -1315,4 +1315,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "124_short_proprio_comet_buttermilk",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha roda-gigante: só o seed relê tip-videos.json.
+    id: "125_short_proprio_roda_gigante",
+    sql: `select 1;`,
+  },
 ];
