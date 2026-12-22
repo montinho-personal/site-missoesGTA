@@ -157,3 +157,19 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | Ficha | Busca | Quem aparece | Termos do jogador |
 |---|---|---|---|
 | `gato-fantasma-grayson` | gta 6 gato fantasma cemitério de animais | guias em português (Adrenaline e outros), vídeos ("ressuscitar o gato fantasma"); pergunta: "qual o nome do gato do cemitério maldito?" | gato fantasma, gato preto, cemitério de animais, cemitério maldito, ressuscitar o gato |
+
+## Fichas novas do retrato 4dbdf27, 21/12 (11 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `low-point-nipper` | gta 6 pistola da lucia prólogo | Shorts e guias em português; pergunta: "qual é a arma da Lucia no GTA 6?" | arma da Lucia, pistola da Lucia, pistola do prólogo, arma do prólogo |
+| `driveshaft-devanity` | gta 6 carro christine | vídeos em português ("Christine, o carro assassino") | carro da Christine, Christine, carro assassino, Plymouth Fury |
+| `martha-lyle` | gta 6 bonnie e clyde easter egg | vídeos e guias em inglês e português | Bonnie e Clyde, carro do Bonnie e Clyde, armas do Bonnie e Clyde |
+| `chapeu-arthur` | gta 6 chapéu do arthur morgan | guias em português (Arkade e outros); buscas relacionadas: "chapéu Arthur Morgan GTA 6 localização" | chapéu do Arthur Morgan, chapéu do Arthur, Arthur Morgan, Red Dead, chapéu lendário |
+| `casa-barbie` | gta 6 casa da barbie carro rosa | Shorts e guias ("Cadillac da Barbie") | casa da Barbie, carro da Barbie, Cadillac da Barbie, carro rosa |
+| `represa-kalaga` | gta 6 esvaziar represa pistola | Shorts ("secar a represa", "pistola lendária") | secar a represa, esvaziar a represa, secar o lago, pistola lendária |
+| `cottonmouth-carro` | gta 6 carro pântano cocaína porta-malas | vídeos que chamam de "glitch" e "loot infinito" | carro do pântano, porta-malas que enche, carro abandonado no pântano |
+| `selkie-hole` | gta 6 caverna submersa faca | guias em português ("caverna submersa com meteoritos"), Reddit | caverna submersa, caverna de mergulho, faca do explorador, meteoritos |
+| `key-lento-destaques` | gta 6 carros raros key lento | buscas relacionadas: "carros raros GTA 6 localização", "carros raros sem rastreador" | carros raros de Key Lento, carros de Key Lento, carros raros |
+| `caverna-stranger-things` | gta 6 caverna stranger things | guias e Shorts em português | Stranger Things, caverna de Stranger Things, Vecna, Mundo Invertido |
+| `caverna-cachoeira-kalaga` | gta 6 caverna atrás da cachoeira festa | vídeos ("caverna misteriosa") | caverna atrás da cachoeira, caverna da cachoeira, caverna misteriosa, festa na caverna |
