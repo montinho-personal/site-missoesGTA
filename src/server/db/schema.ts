@@ -1327,4 +1327,9 @@ where id = 'gta6-emerus-os-cinco';
     sql: `update entries set title = 'Cheats de GTA 6: os 21 códigos confirmados e como usar', seo_title = 'GTA 6 cheats: os 21 códigos confirmados e como usar', seo_description = 'Cheats de GTA 6 para PS5 e Xbox: os 21 códigos confirmados, como digitar no celular, o que bloqueia troféus e save e por que os códigos do GTA 5 não valem.' where id = 'gta6-cheats-e-codigos' and title = 'Cheats e códigos de GTA 6: os 21 confirmados e como usar no PS5 e no Xbox';
 update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é boato', seo_title = 'GTA 6 Online: quando sai, se vai ser pago e o que é boato', seo_description = 'GTA 6 tem online? Ainda não. Veja o que a Rockstar disse, o que a imprensa apurou sobre 2027 e o que é boato: preço, crossplay e progresso do GTA Online.' where id = 'gta6-online' and title = 'GTA 6 Online: o que já se sabe (data, preço, crossplay e boatos)';`,
   },
+  {
+    // Short do próprio canal na ficha armazem-bluegrass: só o seed relê tip-videos.json.
+    id: "127_short_proprio_armazem_bluegrass",
+    sql: `select 1;`,
+  },
 ];
