@@ -1305,4 +1305,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "122_retrato_app_22_12",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha black-eagle-armazem (fuzil e códigos), na frente do anterior: só o seed relê tip-videos.json.
+    id: "123_short_proprio_black_eagle_armazem",
+    sql: `select 1;`,
+  },
 ];

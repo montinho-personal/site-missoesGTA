@@ -1220,5 +1220,18 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-black-eagle-armazem",
+  "platform": "youtube",
+  "video_id": "FuiQ15P1Gm0",
+  "url": "https://www.youtube.com/watch?v=FuiQ15P1Gm0",
+  "title": "Fuzil lendário da Black Eagle no GTA 6 (com os 2 códigos)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). Fica na frente do hGaiaOw-B10, que o app trocou por este em 22/12.",
+  "sort": -3,
+  "status": "aprovado"
  }
 ]
