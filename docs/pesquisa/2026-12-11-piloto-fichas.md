@@ -173,3 +173,11 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `key-lento-destaques` | gta 6 carros raros key lento | buscas relacionadas: "carros raros GTA 6 localização", "carros raros sem rastreador" | carros raros de Key Lento, carros de Key Lento, carros raros |
 | `caverna-stranger-things` | gta 6 caverna stranger things | guias e Shorts em português | Stranger Things, caverna de Stranger Things, Vecna, Mundo Invertido |
 | `caverna-cachoeira-kalaga` | gta 6 caverna atrás da cachoeira festa | vídeos ("caverna misteriosa") | caverna atrás da cachoeira, caverna da cachoeira, caverna misteriosa, festa na caverna |
+
+## Fichas novas do retrato 224e8d7, 22/12 (3 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `jaqueta-andy` | gta 6 jaqueta do andy | guias em inglês (Viced.gg), Reddit, matéria em português sobre a missão "Home Sweet Home"; buscas relacionadas: "Andy's jacket GTA 6" | jaqueta do Andy, jaqueta de couro, jaqueta da Lucia, Andy's jacket |
+| `crawler-nancy` | gta 6 nancy torre de celular garagem | vídeos e guias em português ("mistério da torre de celular", "corpo de Nancy") | mistério da torre de celular, torre de celular, Nancy, carro da Nancy |
+| `rainy-day-fund` | gta 6 rainy day fund dinheiro | guias em português ("esconderijo de Jason em Key Lento", "você perde seu dinheiro após o Capítulo 1?"), Reddit | dinheiro escondido do Jason, esconderijo do Jason, casa queimada, Rainy Day Fund |

@@ -1300,4 +1300,9 @@ where id = 'gta6-emerus-os-cinco';
     id: "121_short_proprio_lovers_lookout",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 224e8d7 (22/12): jaqueta-andy, crawler-nancy e rainy-day-fund, 11 revistas; o seed relê entries.json.
+    id: "122_retrato_app_22_12",
+    sql: `select 1;`,
+  },
 ];
