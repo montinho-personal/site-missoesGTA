@@ -65,3 +65,9 @@ Antes de publicar, sempre:
 - Ferramenta ou seção nova.
 - Qualquer coisa que custe dinheiro.
 - Qualquer coisa que não tenha volta.
+
+## Mapa oficial de Leonida (decisão do dono em 23/12/2026)
+- O Montinho decidiu usar o mapa do jogo ("É decisão minha, pode fazer!"), avisado do risco de pedido de retirada. No app é a D-083.
+- No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.
+- Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento.
+- Se a Rockstar ou a Take-Two reclamar, tirar a imagem e o bloco da página na hora e avisar o app.

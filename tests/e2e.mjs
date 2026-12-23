@@ -574,6 +574,10 @@ if (PW) {
   ok("sitemap e central apontam para os comparadores", sm.includes("/gta-6/comparar-veiculos/</loc>") && sm.includes("/gta-6/comparar-armas/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/comparar-armas/"));
   ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
   {
+    const hm = await (await fetch(BASE + "/gta-6/mapa/")).text();
+    ok("mapa: mostra o mapa de Leonida com link rastreável para o mapa do app e crédito", /data-mapa-oficial/.test(hm) && hm.includes("mapa-leonida.webp") && hm.includes("/app/mapa?utm_source=site&amp;utm_medium=mapa") && hm.includes("Mapa de Leonida: Rockstar Games"));
+  }
+  {
     // Armas da vida real (docs/28): mesma regra dos carros, por modelo base.
     const R = "/gta-6/armas-da-vida-real/";
     ok(`200 ${R}`, (await status(R)) === 200);
