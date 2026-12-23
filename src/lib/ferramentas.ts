@@ -118,6 +118,15 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Qual é a Ferrari do jogo?", texto: "Digite o carro de verdade e veja o nome dele no GTA 6 e onde achar.", botao: "Abrir os carros da vida real" },
   },
   {
+    id: "vida-real-armas", nome: "Armas da vida real", finalidade: "armas",
+    descricao: "O jogo não usa o nome de verdade de nenhuma arma. Digite a arma real e veja como ela se chama no GTA 6, as versões e as notas. Só entra o que duas fontes confirmam.",
+    rota: "/armas-da-vida-real/", icone: "target", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["armas do gta 6 na vida real", "ak 47 gta 6", "glock gta 6", "qual o nome da desert eagle no gta 6", "armas reais gta 6", "gta 6 guns in real life"],
+    entidades: { tags: [], categorias: [] }, // as equivalências não vêm das fichas
+    noSite: true, noApp: "pendente", acesso: "gratis",
+    convite: { titulo: "Qual é a AK-47 do jogo?", texto: "Digite a arma de verdade e veja o nome dela no GTA 6.", botao: "Abrir as armas da vida real" },
+  },
+  {
     id: "comparar-armas", nome: "Comparador de armas", finalidade: "armas",
     descricao: "Digite o nome de até três armas e veja lado a lado dano, precisão, manejo e alcance, com a conferência de duas fontes.",
     rota: "/comparar-armas/", icone: "target", status: "disponivel", tipo: "ferramenta",

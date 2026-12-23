@@ -30,6 +30,11 @@ export interface LinhaVR {
   fontes: FonteVR[];
   /** Fichas do arquivo com esse modelo ou uma versão dele (onde achar). */
   fichas: string[];
+  /** Armas: os nomes das versões do modelo que existem no comparador, e os ids para abrir a comparação. */
+  versoes?: string[];
+  comparar?: string[];
+  /** Outros jeitos de procurar a arma de verdade ("colt 1911", "calibre 12"). Só para a busca: não aparece na tela. */
+  busca?: string[];
 }
 export interface GrupoVR { marcaReal: string; ancora: string; marcasDoJogo: string[]; fontesDaMarca: FonteVR[]; linhas: LinhaVR[];
   /** Fichas de outros carros da marca do jogo (a ligação é só de marca, não de modelo). */
@@ -44,6 +49,8 @@ export const ancoraDaMarca = (marca: string) => limpar(marca).replace(/ /g, "-")
 const SINONIMOS: Record<string, string[]> = {
   fusca: ["beetle"], kombi: ["type 2", "transporter", "bus"], vw: ["volkswagen"], volks: ["volkswagen"], chevy: ["chevrolet"], gm: ["chevrolet"],
   merc: ["mercedes"], mercedes: ["mercedes benz"], bmw: ["bmw"], lambo: ["lamborghini"], lamborguini: ["lamborghini"], ferari: ["ferrari"], porshe: ["porsche"], porche: ["porsche"],
+  ak: ["ak 47", "akm", "kalashnikov"], ak47: ["ak 47", "akm", "kalashnikov"], ar15: ["ar 15", "m4", "m16"], ar: ["ar 15"], m4: ["m4", "ar 15"], m16: ["m16", "ar 15"],
+  deagle: ["desert eagle"], colt: ["colt"], "1911": ["1911", "m1911"], doze: ["12"], calibre: ["gauge"], bazuca: ["rpg"], fuzil: ["fuzil", "rifle"], "38": ["38"], trintaeoito: ["38"],
   skyline: ["gt r", "gtr"], gtr: ["gt r", "skyline"], harley: ["harley davidson"], camaro: ["camaro"], mustang: ["mustang"], rolls: ["rolls royce"], land: ["land rover"],
 };
 
@@ -84,8 +91,41 @@ export function montarLinhas(dados: DadosVR, itens: ItemComparavel[], catalogo: 
   return linhas.sort((a, b) => pt(a.marcaReal, b.marcaReal) || pt(a.modeloReal ?? "", b.modeloReal ?? "") || pt(a.nomeJogo, b.nomeJogo));
 }
 
+/** Armas: a equivalência é por MODELO BASE do jogo ("K17"), que tem várias versões no comparador ("EJ's K17", "Caminos Signature K17"). */
+export interface ModeloArmaVR { modelo: string; classe: string; ids: string[]; marcaReal: string; modeloReal: string | null; fontes: FonteVR[]; divergencia?: string | null; tambem?: string | null; busca?: string[] }
+export interface DadosArmasVR { marcas: MarcaVR[]; modelos: ModeloArmaVR[] }
+
+/** Uma linha por modelo base, com as versões que existem no comparador. Modelo sem nenhuma versão no comparador ou com menos de duas fontes fica de fora. */
+export function montarLinhasDeArmas(dados: DadosArmasVR, itens: ItemComparavel[]): LinhaVR[] {
+  const porId = new Map(itens.map((i) => [i.id, i]));
+  const vistos = new Set<string>();
+  const linhas: LinhaVR[] = [];
+  for (const m of dados.modelos) {
+    const versoes = m.ids.map((id) => porId.get(id)).filter((i): i is ItemComparavel => !!i);
+    if (versoes.length === 0 || m.fontes.length < MIN_FONTES || !m.marcaReal.trim() || vistos.has(m.modelo)) continue;
+    vistos.add(m.modelo);
+    const modeloReal = m.modeloReal?.trim() || null;
+    linhas.push({ id: versoes[0].id, nomeJogo: m.modelo, classe: m.classe, marcaReal: m.marcaReal.trim(), modeloReal, real: modeloReal ? `${m.marcaReal.trim()} ${modeloReal}` : m.marcaReal.trim(),
+      divergencia: m.divergencia?.trim() || null, tambem: m.tambem?.trim() || null, fontes: m.fontes, fichas: [], versoes: versoes.map((v) => v.nome), comparar: versoes.slice(0, 3).map((v) => v.id), busca: m.busca ?? [] });
+  }
+  const pt = (a: string, b: string) => a.localeCompare(b, "pt-BR");
+  return linhas.sort((a, b) => pt(a.marcaReal, b.marcaReal) || pt(a.modeloReal ?? "", b.modeloReal ?? "") || pt(a.nomeJogo, b.nomeJogo));
+}
+
+/** Fichas cuja recompensa ou título cita uma versão da arma pelo nome inteiro ("EJ's K17"). Nome de uma palavra só é genérico demais e não conta. */
+export function fichasDaArma(versoes: string[], fichas: { id: string; texto: string }[], limite = 6): string[] {
+  const nomes = versoes.map(limpar).filter((n) => n.split(" ").length >= 2);
+  const out: string[] = [];
+  for (const f of fichas) {
+    const t = ` ${limpar(f.texto)} `;
+    if (nomes.some((n) => t.includes(` ${n} `)) && !out.includes(f.id)) out.push(f.id);
+    if (out.length === limite) break;
+  }
+  return out;
+}
+
 /** Uma prateleira por marca real, com as marcas do jogo que as fontes ligam a ela. Marca sem nenhum modelo conferido ainda aparece, só com a ligação de marca. */
-export function agrupar(dados: DadosVR, linhas: LinhaVR[], catalogo: VeiculoBase[] = []): GrupoVR[] {
+export function agrupar(dados: { marcas: MarcaVR[] }, linhas: LinhaVR[], catalogo: VeiculoBase[] = []): GrupoVR[] {
   const grupos = new Map<string, GrupoVR>();
   const pegar = (marcaReal: string) => {
     const k = ancoraDaMarca(marcaReal);
@@ -106,7 +146,7 @@ export function agrupar(dados: DadosVR, linhas: LinhaVR[], catalogo: VeiculoBase
   return [...grupos.values()].sort((a, b) => b.linhas.length - a.linhas.length || a.marcaReal.localeCompare(b.marcaReal, "pt-BR"));
 }
 
-const termosDe = (q: string) => limpar(q).split(" ").filter((t) => t && !["gta", "6", "vi", "no", "do", "da", "de", "o", "a", "qual", "nome", "carro", "moto", "tem"].includes(t));
+const termosDe = (q: string) => limpar(q).split(" ").filter((t) => t && !["gta", "6", "vi", "no", "do", "da", "de", "o", "a", "qual", "nome", "carro", "moto", "tem", "arma", "e"].includes(t));
 const casa = (chave: string, palavras: string[], t: string) => [t, ...(SINONIMOS[t] ?? [])].some((s) => (s.includes(" ") ? chave.includes(s) : palavras.some((w) => w.startsWith(s))));
 
 /** Procura pelo carro de verdade (marca ou modelo) ou pelo nome no jogo. Todas as palavras têm de aparecer; quem casa pelo nome real vem antes. */
@@ -115,7 +155,7 @@ export function buscarVidaReal(linhas: LinhaVR[], q: string, limite = 30): Linha
   if (termos.length === 0) return [];
   const out: { l: LinhaVR; p: number }[] = [];
   for (const l of linhas) {
-    const real = limpar(l.real), jogo = limpar(`${l.nomeJogo} ${l.classe}`);
+    const real = limpar(`${l.real} ${(l.busca ?? []).join(" ")}`), jogo = limpar(`${l.nomeJogo} ${l.classe} ${(l.versoes ?? []).join(" ")}`);
     const pr = real.split(" "), pj = jogo.split(" ");
     if (!termos.every((t) => casa(real, pr, t) || casa(jogo, pj, t))) continue;
     out.push({ l, p: termos.filter((t) => casa(real, pr, t)).length * 2 + (l.modeloReal ? 1 : 0) + (l.fichas.length ? 0.5 : 0) });

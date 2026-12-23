@@ -6,31 +6,39 @@ import { track } from "@/lib/analytics";
 import { buscarFamosos, buscarMarcas, buscarVidaReal, type GrupoFamosos, type GrupoVR, type LinhaVR } from "@/lib/vida-real";
 
 export interface FichaVR { url: string; titulo: string }
+export type TipoVR = "veiculos" | "armas";
+const T: Record<TipoVR, { tool: string; coisa: string; daMarca: string; pergunta: string; rotulo: string; comparar: string; assunto: string; plural: string }> = {
+  veiculos: { tool: "vida-real", coisa: "carro", daMarca: "Lembra um carro da", pergunta: "Qual carro de verdade ou de filme você procura?", rotulo: "Marca, modelo ou filme", comparar: "comparar-veiculos", assunto: "veiculo", plural: "carros" },
+  armas: { tool: "vida-real-armas", coisa: "arma", daMarca: "Lembra", pergunta: "Qual arma de verdade você procura?", rotulo: "Marca ou modelo da arma de verdade", comparar: "comparar-armas", assunto: "arma", plural: "armas" },
+};
 
-function Linha({ l, game, fichas, origem }: { l: LinhaVR; game: string; fichas: Record<string, FichaVR>; origem: string }) {
+function Linha({ l, game, fichas, origem, tipo }: { l: LinhaVR; game: string; fichas: Record<string, FichaVR>; origem: string; tipo: TipoVR }) {
+  const t = T[tipo];
   const onde = l.fichas.map((id) => fichas[id]).filter(Boolean);
   return (
     <li className="card p-4">
-      <p className="text-sm text-fg-subtle">{l.modeloReal ? "Lembra" : "Lembra um carro da"} <strong className="text-fg">{l.real}</strong></p>
+      <p className="text-sm text-fg-subtle">{l.modeloReal ? "Lembra" : t.daMarca} <strong className="text-fg">{l.real}</strong></p>
       <p className="mt-1 text-xl font-extrabold leading-tight">{l.nomeJogo}</p>
       <p className="mt-0.5 text-sm text-fg-muted">{l.classe} · nome no jogo</p>
+      {l.versoes && l.versoes.length > 1 && <p className="mt-2 text-sm text-fg-muted">{l.versoes.length} versões no jogo: {l.versoes.slice(0, 6).join(", ")}{l.versoes.length > 6 ? ` e mais ${l.versoes.length - 6}` : ""}.</p>}
       {l.tambem && <p className="mt-2 text-sm text-fg-muted">Uma das fontes também cita: {l.tambem}.</p>}
       {l.divergencia && <p className="mt-2 text-sm text-orange">{l.divergencia}</p>}
       {onde.length > 0 && (
         <ul className="mt-3 flex flex-col gap-1.5">
-          {onde.map((f) => <li key={f.url}><Link className="link inline-flex items-start gap-1.5" href={f.url} onClick={() => track("real_car_result_clicked", { tool: "vida-real", item_id: l.id, placement: origem })}><Icon name="pin" size={16} /><span>Onde achar: {f.titulo}</span></Link></li>)}
+          {onde.map((f) => <li key={f.url}><Link className="link inline-flex items-start gap-1.5" href={f.url} onClick={() => track("real_car_result_clicked", { tool: t.tool, item_id: l.id, placement: origem })}><Icon name="pin" size={16} /><span>Onde achar: {f.titulo}</span></Link></li>)}
         </ul>
       )}
       <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-        <Link className="link" href={`/${game}/comparar-veiculos/?c=${l.id}`}>Ver as notas</Link>
+        <Link className="link" href={`/${game}/${t.comparar}/?c=${(l.comparar ?? [l.id]).join(",")}`}>Ver as notas</Link>
         <span className="text-fg-subtle">Fontes: {l.fontes.map((f, i) => <span key={f.url}>{i > 0 && ", "}<a className="underline" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a></span>)}</span>
       </p>
     </li>
   );
 }
 
-export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos }: { game: string; grupos: GrupoVR[]; fichas: Record<string, FichaVR>; famosos: GrupoFamosos[]; exemplos: string[] }) {
+export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos, tipo = "veiculos" }: { game: string; grupos: GrupoVR[]; fichas: Record<string, FichaVR>; famosos: GrupoFamosos[]; exemplos: string[]; tipo?: TipoVR }) {
   const id = useId();
+  const t = T[tipo];
   const [q, setQ] = useState("");
   const linhas = useMemo(() => grupos.flatMap((g) => g.linhas), [grupos]);
   const achados = useMemo(() => buscarVidaReal(linhas, q), [linhas, q]);
@@ -42,23 +50,23 @@ export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos }: { 
   useEffect(() => {
     if (!buscando) return;
     // A medição nunca leva o que a pessoa digitou (diretriz 8): só se achou ou não.
-    const h = setTimeout(() => track(achados.length || marcas.length || deFilme.length ? "real_car_search" : "real_car_search_no_results", { tool: "vida-real", total: achados.length }), 900);
+    const h = setTimeout(() => track(achados.length || marcas.length || deFilme.length ? "real_car_search" : "real_car_search_no_results", { tool: t.tool, total: achados.length }), 900);
     return () => clearTimeout(h);
-  }, [buscando, achados.length, marcas.length, deFilme.length]);
+  }, [buscando, achados.length, marcas.length, deFilme.length, t.tool]);
 
   return (
     <div>
       <section className="card p-4 sm:p-6" aria-labelledby={`${id}-t`}>
-        <h2 id={`${id}-t`} className="text-xl font-extrabold">Qual carro de verdade ou de filme você procura?</h2>
+        <h2 id={`${id}-t`} className="text-xl font-extrabold">{t.pergunta}</h2>
         <div className="relative mt-3">
-          <label htmlFor={`${id}-q`} className="sr-only">Marca, modelo ou filme</label>
+          <label htmlFor={`${id}-q`} className="sr-only">{t.rotulo}</label>
           <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-fg-subtle pointer-events-none"><Icon name="search" size={20} /></span>
           <input id={`${id}-q`} type="search" autoComplete="off" enterKeyHint="search" value={q} onChange={(e) => setQ(e.target.value)}
             placeholder={exemplos.length ? `Ex.: ${exemplos[0]}` : "Digite a marca ou o modelo"} className="field !pl-12 !min-h-14 text-lg" />
         </div>
         {exemplos.length > 0 && (
           <p className="mt-3 flex flex-wrap gap-2" aria-label="Exemplos de busca">
-            {exemplos.map((e) => <button key={e} type="button" className="chip" onClick={() => { setQ(e); track("filter_use", { tool: "vida-real", filter: "exemplo", value: e }); }}>{e}</button>)}
+            {exemplos.map((e) => <button key={e} type="button" className="chip" onClick={() => { setQ(e); track("filter_use", { tool: t.tool, filter: "exemplo", value: e }); }}>{e}</button>)}
           </p>
         )}
         <div aria-live="polite">
@@ -72,13 +80,13 @@ export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos }: { 
               {deFilme.map((f) => fichas[f.ficha] && <li key={f.ficha} className="card p-4"><p className="text-sm text-fg-subtle">{f.obra}</p><p className="mt-1 text-lg font-extrabold leading-tight">{f.rotulo}</p><p className="mt-2"><Link className="link inline-flex items-start gap-1.5" href={fichas[f.ficha].url} onClick={() => track("real_car_result_clicked", { tool: "vida-real", item_id: f.ficha, placement: "busca_filme" })}><Icon name="pin" size={16} /><span>Onde achar: {fichas[f.ficha].titulo}</span></Link></p></li>)}
             </ul>
           )}
-          {buscando && achados.length > 0 && <ul className="mt-4 grid gap-3 sm:grid-cols-2">{achados.map((l) => <Linha key={l.id} l={l} game={game} fichas={fichas} origem="busca" />)}</ul>}
-          {nada && <p className="mt-4 text-fg-muted">Ainda não temos esse carro conferido em duas fontes. Não vamos chutar: veja a lista por marca aqui embaixo ou <Link className="link" href="/enviar-descoberta/?tipo=correcao&assunto=veiculo">avise a gente</Link> se você sabe qual é.</p>}
+          {buscando && achados.length > 0 && <ul className="mt-4 grid gap-3 sm:grid-cols-2">{achados.map((l) => <Linha key={l.id} l={l} game={game} fichas={fichas} origem="busca" tipo={tipo} />)}</ul>}
+          {nada && <p className="mt-4 text-fg-muted">{tipo === "armas" ? "Ainda não temos essa arma conferida em duas fontes." : "Ainda não temos esse carro conferido em duas fontes."} Não vamos chutar: veja a lista por marca aqui embaixo ou <Link className="link" href={`/enviar-descoberta/?tipo=correcao&assunto=${t.assunto}`}>avise a gente</Link> se você sabe qual é.</p>}
         </div>
       </section>
 
       <nav className="mt-8" aria-label="Marcas de verdade">
-        <p className="label text-fg-subtle mb-2">Ir direto para a marca</p>
+        <p className="label text-fg-subtle mb-2">{tipo === "armas" ? "Ir direto para a arma" : "Ir direto para a marca"}</p>
         <ul className="flex flex-wrap gap-2">{famosos.length > 0 && <li><a className="chip" href="#filmes-e-famosos">Filmes e famosos</a></li>}{grupos.map((g) => <li key={g.ancora}><a className="chip" href={`#${g.ancora}`}>{g.marcaReal}{g.linhas.length > 0 && <span className="text-fg-subtle"> {g.linhas.length}</span>}</a></li>)}</ul>
       </nav>
 
@@ -104,9 +112,9 @@ export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos }: { 
           <h2 id={`${id}-${g.ancora}`} className="text-2xl sm:text-3xl font-extrabold">{g.marcaReal} no GTA 6</h2>
           {g.marcasDoJogo.length > 0
             ? <p className="mt-2 text-fg-muted">Não existe {g.marcaReal} com esse nome no jogo. Quem lembra a marca é a <strong className="text-fg">{g.marcasDoJogo.join(" e a ")}</strong>, segundo {g.fontesDaMarca.map((f, i) => <span key={f.url}>{i > 0 && (i === g.fontesDaMarca.length - 1 ? " e " : ", ")}<a className="link" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a></span>)}.</p>
-            : <p className="mt-2 text-fg-muted">Não existe {g.marcaReal} com esse nome no jogo. Estes são os carros que as fontes dizem que lembram a marca.</p>}
+            : <p className="mt-2 text-fg-muted">Não existe {g.marcaReal} com esse nome no jogo. {tipo === "armas" ? "Segundo as fontes, este é o modelo que lembra:" : "Estes são os carros que as fontes dizem que lembram a marca."}</p>}
           {g.linhas.length > 0
-            ? <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{g.linhas.map((l) => <Linha key={l.id} l={l} game={game} fichas={fichas} origem="lista" />)}</ul>
+            ? <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{g.linhas.map((l) => <Linha key={l.id} l={l} game={game} fichas={fichas} origem="lista" tipo={tipo} />)}</ul>
             : <p className="mt-3 text-sm text-fg-subtle">Ainda não temos um modelo dessa marca conferido em duas fontes.</p>}
           {g.fichasDaMarca.length > 0 && (
             <div className="mt-4">

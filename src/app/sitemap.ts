@@ -1,5 +1,5 @@
 import { getEstatisticas } from "@/server/estatisticas";
-import { getVidaReal } from "@/server/vida-real";
+import { getArmasVidaReal, getVidaReal } from "@/server/vida-real";
 import type { MetadataRoute } from "next";
 import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } from "@/server/content";
 import { abs } from "@/lib/site";
@@ -35,6 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const t of ["veiculos", "armas"] as const) if (getEstatisticas(t, g.slug).itens.length > 0) out.push({ url: abs(`/${g.slug}/comparar-${t}/`), lastModified: getEstatisticas(t, g.slug).coletadoEm ?? undefined });
     // Carros da vida real: só quando há equivalência conferida (content/vida-real/, só GTA 6).
     if (getVidaReal(g.slug).dados.modelos.length > 0) out.push({ url: abs(`/${g.slug}/carros-da-vida-real/`), lastModified: getVidaReal(g.slug).coletadoEm ?? undefined });
+    if (getArmasVidaReal(g.slug).dados.modelos.length > 0) out.push({ url: abs(`/${g.slug}/armas-da-vida-real/`), lastModified: getArmasVidaReal(g.slug).coletadoEm ?? undefined });
     if (cofres.length > 0) {
       out.push({ url: abs(`/${g.slug}/codigos-de-cofres/`), lastModified: latest(cofres.map((l) => l.atualizado)) });
       for (const r of regioesComPagina(cofres)) out.push({ url: abs(`/${g.slug}/codigos-de-cofres/regiao/${r.slug}/`), lastModified: latest(cofres.filter((l) => l.regiao === r.slug).map((l) => l.atualizado)) });

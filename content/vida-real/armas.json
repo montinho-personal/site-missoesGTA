@@ -1,0 +1,505 @@
+{
+ "coletado_em": "2026-12-23",
+ "marcas": [],
+ "modelos": [
+  {
+   "modelo": "K17",
+   "classe": "Pistola",
+   "ids": [
+    "caminos-signature-k17",
+    "dwnplys-k17",
+    "ejs-k17",
+    "klose-k17",
+    "nite-raptor-k17",
+    "ptt-youngin-k17",
+    "san4san-k17"
+   ],
+   "marcaReal": "Glock",
+   "modeloReal": "17",
+   "tambem": "SIG Sauer P320, em alguns detalhes",
+   "divergencia": null,
+   "busca": [],
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    }
+   ]
+  },
+  {
+   "modelo": "ES9",
+   "classe": "Pistola",
+   "ids": [
+    "duval-signature-es9",
+    "girardi-es9",
+    "quarter-mile-es9",
+    "sand-storm-es9"
+   ],
+   "marcaReal": "Beretta",
+   "modeloReal": "92FS",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "beretta 92"
+   ],
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sand-storm-es9"
+    }
+   ]
+  },
+  {
+   "modelo": "1922",
+   "classe": "Pistola",
+   "ids": [
+    "brainwasher-1922",
+    "brians-1922",
+    "deadringer-1922",
+    "duke-1922",
+    "marthas-1922",
+    "money-bag-1922",
+    "montys-1922",
+    "rauls-1922",
+    "russos-1922",
+    "the-silver-1922"
+   ],
+   "marcaReal": "M1911",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "As fontes dizem M1911, a pistola conhecida como \"Colt 1911\". Nenhuma escreve a marca.",
+   "busca": [
+    "colt 1911",
+    "colt 45",
+    "1911"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-5-melhores-armas-de-gta-6-para-comprar/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/the-silver-1922"
+    }
+   ]
+  },
+  {
+   "modelo": "Kalinga .50",
+   "classe": "Pistola",
+   "ids": [
+    "black-eagle-import-kalinga",
+    "convict-kalinga-50",
+    "fairview-kalinga-50",
+    "gils-kalinga-50"
+   ],
+   "marcaReal": "Desert Eagle",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "Uma das fontes fala em mistura de Desert Eagle com FK BRNO.",
+   "busca": [
+    "deagle"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/listas/gta-vi-tier-list-11-melhores-armas/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kalinga-50"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    }
+   ]
+  },
+  {
+   "modelo": "H&L .38",
+   "classe": "Revólver",
+   "ids": [
+    "cargo-h-and-l-38",
+    "donnies-h-and-l-38",
+    "hawk-and-little-38",
+    "jack-sheepe-h-and-l-38",
+    "lyles-h-and-l-38",
+    "ride-free-h-and-l-38"
+   ],
+   "marcaReal": "Smith & Wesson",
+   "modeloReal": "Model 10",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "revolver 38",
+    "trinta e oito",
+    "tres oitao"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/38"
+    }
+   ]
+  },
+  {
+   "modelo": "Morgan",
+   "classe": "Revólver",
+   "ids": [
+    "hawk-and-little-morgan"
+   ],
+   "marcaReal": "Smith & Wesson",
+   "modeloReal": "Model 629",
+   "tambem": "Model 29, a versão escura do mesmo revólver .44 Magnum",
+   "divergencia": null,
+   "busca": [
+    "44 magnum",
+    "revolver 44"
+   ],
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    }
+   ]
+  },
+  {
+   "modelo": "Mustang .357",
+   "classe": "Revólver",
+   "ids": [
+    "couch-potato-mustang-357",
+    "duke-mustang-357",
+    "honky-tonk-mustang-357"
+   ],
+   "marcaReal": "Colt",
+   "modeloReal": "Python",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "357 magnum",
+    "revolver 357"
+   ],
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    }
+   ]
+  },
+  {
+   "modelo": "556",
+   "classe": "Fuzil de assalto",
+   "ids": [
+    "clunker-556",
+    "cockroach-xtreme-556",
+    "cold-war-556",
+    "duke-556",
+    "grx-556",
+    "kolt-and-associates-556",
+    "rauls-cqb-556",
+    "rauls-heist-556",
+    "star-spangled-556"
+   ],
+   "marcaReal": "AR-15 / M4",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "AR-15 e M4 são da mesma família: as fontes alternam os dois nomes.",
+   "busca": [
+    "ar 15",
+    "m4",
+    "m4a1",
+    "m16",
+    "colt ar"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-7-melhores-armas-silenciadas-de-gta-6-para-assaltos/"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    }
+   ]
+  },
+  {
+   "modelo": "KZ-59",
+   "classe": "Fuzil de assalto",
+   "ids": [
+    "drug-mule-kz-59",
+    "kozlov-kz-59",
+    "la-polilla-negra-kz-59",
+    "marabunta-grande-kz-59",
+    "nightmare-kz-59",
+    "petes-kz-59",
+    "san4san-kz-59"
+   ],
+   "marcaReal": "AK-47",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "Duas fontes dizem AK-47 e duas dizem AKM, a versão modernizada da AK-47.",
+   "busca": [
+    "ak 47",
+    "akm",
+    "kalashnikov"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/assault-rifle"
+    },
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/listas/gta-vi-12-lugares-dinheiro-armas-gratis/"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-secret-golden-ak-47-location-safe-code/"
+    }
+   ]
+  },
+  {
+   "modelo": "VF5",
+   "classe": "Submetralhadora",
+   "ids": [
+    "crabshack-vf5",
+    "guardia-brothers-vf5",
+    "midlife-crisis-vf5",
+    "vom-feuer-vf5"
+   ],
+   "marcaReal": "Heckler & Koch",
+   "modeloReal": "MP5",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "hk mp5"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    }
+   ]
+  },
+  {
+   "modelo": "Vatra",
+   "classe": "Submetralhadora",
+   "ids": [
+    "bzi-vatra",
+    "chronic-vatra",
+    "double-cross-vatra",
+    "kolt-and-associates-vatra",
+    "spangled-vatra"
+   ],
+   "marcaReal": "Uzi",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "imi uzi",
+    "micro uzi"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/micro-smg"
+    }
+   ]
+  },
+  {
+   "modelo": "PD-90",
+   "classe": "Submetralhadora",
+   "ids": [
+    "adb-pd-90"
+   ],
+   "marcaReal": "FN",
+   "modeloReal": "P90",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "fn p90"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/pd-90"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    }
+   ]
+  },
+  {
+   "modelo": "Moreland 850",
+   "classe": "Escopeta",
+   "ids": [
+    "cpd-moreland-850",
+    "fortune-and-son-moreland-850",
+    "gutterball-moreland-850",
+    "watcher-pro-moreland-850"
+   ],
+   "marcaReal": "Remington",
+   "modeloReal": "870",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "escopeta 12",
+    "calibre 12",
+    "doze"
+   ],
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    }
+   ]
+  },
+  {
+   "modelo": "KVGA-12",
+   "classe": "Escopeta",
+   "ids": [
+    "final-chapter-kvga-12",
+    "kozlov-kvga-12"
+   ],
+   "marcaReal": "Saiga-12",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "saiga",
+    "escopeta 12",
+    "calibre 12"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kvga-12"
+    }
+   ]
+  },
+  {
+   "modelo": "Laird 350",
+   "classe": "Rifle de precisão",
+   "ids": [
+    "fincredible-laird-350",
+    "fortune-and-son-laird-350",
+    "hunters-laird-350",
+    "kingfishers-laird-350",
+    "mister-mangrove-laird-350",
+    "twins-laird-350"
+   ],
+   "marcaReal": "Remington",
+   "modeloReal": "700",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "sniper",
+    "rifle de caca"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/bolt-action-sniper"
+    }
+   ]
+  }
+ ],
+ "brasil": {
+  "texto": "Nenhuma fonte escrita confirma uma Taurus no jogo. O que duas fontes dizem é que a pistola da Lucia na arte oficial traz gravado “Made in Brazil”. Uma delas diz que é a Nipper .38, que a Taurus é só o palpite mais citado pelos fãs e que não confirmou a gravação dentro do jogo.",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "url": "https://criticalhits.com.br/games/novas-artes-de-gta-6-divulgadas-mostram-uma-conexao-inesperada-com-o-brasil-atraves-da-lucia/"
+   },
+   {
+    "nome": "Game Over Drive",
+    "url": "https://gameoverdrive.com.br/gta-6-referencias-brasil/"
+   }
+  ]
+ }
+}

@@ -25,6 +25,7 @@ export async function GET() {
     `- [Localizador de missões e eventos](${abs("/gta-6/missoes-e-eventos/")}): missões secundárias, roubos, encontros e eventos aleatórios catalogados pela equipe, por tipo e por região, com requisito, recompensa relatada e selo da ficha de origem. Requisito não registrado aparece como desconhecido; evento aleatório não tem ponto fixo nem chance informada. Não é a lista completa do jogo`,
     `- [Localizador de armas secretas](${abs("/gta-6/armas-secretas/")}): lugares com arma catalogados pela equipe, por tipo, região e capítulo, com o que precisa, se a ficha diz que é única ou tem silenciador, o que dá para perder e o selo da ficha de origem. O tipo é classificação do site; não há dano nem estatística. Não é a lista completa de armas do jogo`,
     `- [Carros da vida real](${abs("/gta-6/carros-da-vida-real/")}): o carro de verdade que cada veículo do jogo lembra, só quando duas fontes escritas concordam; é semelhança apontada pela imprensa, não licença oficial`,
+    `- [Armas da vida real](${abs("/gta-6/armas-da-vida-real/")}): a arma de verdade que cada modelo de arma do jogo lembra, só quando duas fontes escritas concordam; é semelhança apontada pela imprensa, não licença oficial`,
     `- [Ferramentas](${abs("/gta-6/ferramentas/")}): central de ferramentas`,
     `- [Como verificamos](${abs("/metodologia/")}): critérios de cada status`,
     `- [Radar](${abs("/radar/")}): histórico de atualizações`, "",

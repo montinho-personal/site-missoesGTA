@@ -574,6 +574,26 @@ if (PW) {
   ok("sitemap e central apontam para os comparadores", sm.includes("/gta-6/comparar-veiculos/</loc>") && sm.includes("/gta-6/comparar-armas/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/comparar-armas/"));
   ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
   {
+    // Armas da vida real (docs/28): mesma regra dos carros, por modelo base.
+    const R = "/gta-6/armas-da-vida-real/";
+    ok(`200 ${R}`, (await status(R)) === 200);
+    const h = await (await fetch(BASE + R)).text();
+    ok("armas reais: um H1, canonical próprio, FAQ e aviso de não oficial", (h.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/armas-da-vida-real\/"/.test(h) && h.includes('"FAQPage"') && h.includes("sem ligação com a Rockstar Games"));
+    ok("armas reais: mostra a Glock 17 como K17, com fonte, versões e link do comparador", h.includes("Glock 17") && h.includes("K17") && h.includes("gundigest.com") && h.includes("versões no jogo") && h.includes("/gta-6/comparar-armas/?c=") && h.includes("não licença oficial"));
+    ok("armas reais: não afirma Taurus e cita as fontes do Made in Brazil", h.includes("Nenhuma fonte escrita confirma uma Taurus") && h.includes("gameoverdrive.com.br"));
+    ok("armas reais: sitemap, central e llms.txt apontam para ela", sm.includes("/gta-6/armas-da-vida-real/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/armas-da-vida-real/") && (await (await fetch(BASE + "/llms.txt")).text()).includes("/gta-6/armas-da-vida-real/"));
+    const pa = await newPage(390, 844);
+    await pa.goto(BASE + R, { waitUntil: "networkidle" });
+    await pa.fill('input[type="search"]', "ak 47");
+    await pa.waitForTimeout(300);
+    ok("armas reais: busca por AK-47 acha a KZ-59", await pa.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("KZ-59")));
+    await pa.fill('input[type="search"]', "taurus");
+    await pa.waitForTimeout(300);
+    ok("armas reais: o que não tem fonte diz que não vai chutar", await pa.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));
+    ok("armas reais: sem rolagem lateral no celular", await pa.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+    await pa.close();
+  }
+  {
     // Carros da vida real (docs/27): semelhança apontada por duas fontes, nunca "é".
     const R = "/gta-6/carros-da-vida-real/";
     ok(`200 ${R}`, (await status(R)) === 200);
