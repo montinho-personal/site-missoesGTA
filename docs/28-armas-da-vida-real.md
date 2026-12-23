@@ -19,7 +19,7 @@ Pedido do Montinho em 23/12/2026: "Agora faz o mesmo com as armas da vida real".
 - O campo "Based on" do Beebom repete a GTABase: conta como a mesma origem.
 - Origens que serviram: Garand Thumb Blog, Gun Digest, GTABase, Critical Hits, Pizza Fria e National Armory (naguns.com, liberado pelo Montinho em 23/12).
 - **National Armory é o blog de uma loja de armas.** A página tem texto próprio, explica cada identificação e traz armas que a GTABase não tem. Por ser página de loja, a fonte aparece **pelo nome, sem link clicável** (`semLink` no dado).
-- **Ponto de atenção:** 28 dos 29 modelos da segunda leva têm só o par GTABase + National Armory, e os dois coincidem em detalhes raros (Mini-14 GB-F, Gepard GM6 Lynx). Não achamos sinal de cópia, mas é o par mais fraco. Se aparecer, esses modelos caem.
+- **Ponto de atenção:** 28 dos 29 modelos da segunda leva têm só o par GTABase + National Armory, e os dois coincidem em detalhes raros (Mini-14 GB-F, Gepard GM6 Lynx). Não achamos sinal de cópia, mas é o par mais fraco. Se aparecer, esses modelos caem. **O Montinho foi avisado desse ponto e decidiu manter os 44 modelos no ar em 23/12/2026 ("Pode manter as 44 armas").**
 - Nenhuma dupla de fontes liga fabricante do jogo a marca real (só a National Armory faz isso): `marcas` fica vazio.
 
 ## O que está no ar (44 modelos, 148 versões)
