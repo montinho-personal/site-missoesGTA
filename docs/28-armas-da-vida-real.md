@@ -17,19 +17,20 @@ Pedido do Montinho em 23/12/2026: "Agora faz o mesmo com as armas da vida real".
 ## A regra das fontes
 - Só entra o que **duas origens escritas independentes** dizem igual. Vídeo, fórum, rede social e wiki de fãs (Fandom e IMFDB) não contam.
 - O campo "Based on" do Beebom repete a GTABase: conta como a mesma origem.
-- Origens que serviram: Garand Thumb Blog, Gun Digest, GTABase, Critical Hits, Pizza Fria.
-- **Ponto de atenção:** em 6 modelos (H&L .38, VF5, Vatra, PD-90, KVGA-12, Laird 350) o par é Garand Thumb Blog + GTABase. Não achamos sinal de cópia. Se aparecer, esses caem.
-- Nenhuma fonte liga fabricante do jogo a marca real: `marcas` fica vazio.
+- Origens que serviram: Garand Thumb Blog, Gun Digest, GTABase, Critical Hits, Pizza Fria e National Armory (naguns.com, liberado pelo Montinho em 23/12).
+- **National Armory é o blog de uma loja de armas.** A página tem texto próprio, explica cada identificação e traz armas que a GTABase não tem. Por ser página de loja, a fonte aparece **pelo nome, sem link clicável** (`semLink` no dado).
+- **Ponto de atenção:** 28 dos 29 modelos da segunda leva têm só o par GTABase + National Armory, e os dois coincidem em detalhes raros (Mini-14 GB-F, Gepard GM6 Lynx). Não achamos sinal de cópia, mas é o par mais fraco. Se aparecer, esses modelos caem.
+- Nenhuma dupla de fontes liga fabricante do jogo a marca real (só a National Armory faz isso): `marcas` fica vazio.
 
-## O que está no ar (15 modelos, 73 versões)
-K17 (Glock 17), ES9 (Beretta 92FS), 1922 (M1911), Kalinga .50 (Desert Eagle), H&L .38 (Smith & Wesson Model 10), Morgan (Smith & Wesson Model 629), Mustang .357 (Colt Python), 556 (AR-15 / M4), KZ-59 (AK-47), VF5 (Heckler & Koch MP5), Vatra (Uzi), PD-90 (FN P90), Moreland 850 (Remington 870), KVGA-12 (Saiga-12), Laird 350 (Remington 700).
+## O que está no ar (44 modelos, 148 versões)
+- Primeira leva (15): K17 (Glock 17), ES9 (Beretta 92FS), 1922 (M1911), Kalinga .50 (Desert Eagle), H&L .38 (Smith & Wesson Model 10), Morgan (Smith & Wesson Model 29 / 629), Mustang .357 (Colt Python), 556 (AR-15 / M4), KZ-59 (AK-47), VF5 (Heckler & Koch MP5), Vatra (Uzi), PD-90 (FN P90), Moreland 850 (Remington 870), KVGA-12 (Saiga-12), Laird 350 (Remington 700).
+- Segunda leva (29), com a National Armory: K17 MCD, ES18 (Beretta 93R), Nipper .38 (Bersa Thunder 380), Akulus (Taurus Raging Hunter), WCR1, DRX, Hind, Heathen, M306 (M14 / M1A), FRA (FN FAL), VF-G1, VF5C, Type 9 (TEC-DC9), Gorse 425, Super400 (Benelli M4), AZ1200, Verro, Comshot 12 (SPAS-12), Longshot, Shortstraw, SM-69, SMS-01, FF-SR, FF-50, Mediator, W-14 (Mini-14), Boomer (M79), GLR40 (Milkor MGL), H-AT (RPG).
 
 ## O que ficou de fora
-- 32 modelos com uma origem só (quase todos só GTABase): SPAS-12, Benelli M4, FN FAL, TEC-9, M14, RPG-7, lança-granadas e outros. Estão em `candidatos-equivalencias-armas.json`.
-- 6 modelos sem fonte nenhuma: W-10, DW-9, DSG, LMG 6, M350, W-22.
+- Com uma origem só: Drifter e Hobo (a National Armory não dá o modelo), W-10, DW-9, DSG, LMG 6, M350 e W-22 (só a National Armory).
 - Barrett e minigun: nenhuma fonte.
-- **Taurus:** nenhuma fonte escrita confirma. A página conta só o que duas fontes dizem: a pistola da Lucia na arte oficial traz "Made in Brazil" (Critical Hits e Game Over Drive). A Game Over Drive diz que é a Nipper .38 e que não confirmou a gravação dentro do jogo. O Gun Digest, sozinho, diz que a Nipper lembra a Bersa Thunder 380.
-- Sites que não abriram: Ammunition Depot e IMFDB (bloqueio do próprio site), naguns.com e hookandbarrel.com (não liberados).
+- **Brasil:** o Akulus lembra o Taurus Raging Hunter (duas fontes). A pistola "Made in Brazil" da arte oficial (Critical Hits e Game Over Drive) seria a Nipper .38, que as fontes de armas ligam à argentina Bersa Thunder 380. A página conta as duas coisas e não afirma que a Nipper é Taurus.
+- Sites que não abriram: Ammunition Depot, IMFDB e Hook & Barrel (bloqueio do próprio site).
 
 ## No app
 Ainda não existe. Sugestão enviada à sessão do app junto com a dos carros: nome real na busca.

@@ -38,7 +38,7 @@ export function faqVR(grupos: GrupoVR[], jogo: string, famosos: GrupoFamosos[] =
 /** Armas de verdade mais procuradas (pesquisa de 23/12): só vira exemplo ou pergunta a que tem resposta conferida. */
 const ARMAS_PROCURADAS: { termo: string; re: RegExp }[] = [
   { termo: "AK-47", re: /AK-47/ }, { termo: "Glock", re: /^Glock/ }, { termo: "Desert Eagle", re: /Desert Eagle/ }, { termo: "AR-15", re: /AR-15/ },
-  { termo: "Colt 1911", re: /1911/ }, { termo: "Uzi", re: /Uzi/ }, { termo: "MP5", re: /MP5/ }, { termo: "Beretta", re: /^Beretta/ }, { termo: "Taurus", re: /^Taurus/ },
+  { termo: "Colt 1911", re: /1911/ }, { termo: "Uzi", re: /Uzi/ }, { termo: "MP5", re: /MP5/ }, { termo: "Beretta", re: /^Beretta/ }, { termo: "Taurus", re: /^Taurus/ }, { termo: "SPAS-12", re: /SPAS-12/ },
 ];
 const linhasDe = (grupos: GrupoVR[], a: (typeof ARMAS_PROCURADAS)[number]) => grupos.flatMap((g) => g.linhas).filter((l) => a.re.test(l.real));
 
@@ -53,9 +53,9 @@ export function faqArmasVR(grupos: GrupoVR[], jogo: string, brasil: string | nul
   ];
   for (const a of ARMAS_PROCURADAS) {
     const ls = linhasDe(grupos, a);
-    if (ls.length > 0 && faq.length < 7) faq.push({ q: `Tem ${a.termo} no ${jogo}?`, a: `Com esse nome, não. Segundo as fontes, quem lembra ${ls.length === 1 ? "essa arma é" : "essa família é"} ${lista(ls.slice(0, 4).map((l) => `${l.nomeJogo} (lembra ${l.real})`))}.` });
+    if (ls.length > 0 && faq.length < 8) faq.push({ q: `Tem ${a.termo} no ${jogo}?`, a: `Com esse nome, não. Segundo as fontes, quem lembra ${ls.length === 1 ? "essa arma é" : "essa família é"} ${lista(ls.slice(0, 4).map((l) => `${l.nomeJogo} (lembra ${l.real})`))}.` });
   }
-  if (brasil && linhasDe(grupos, ARMAS_PROCURADAS[ARMAS_PROCURADAS.length - 1]).length === 0) faq.push({ q: `Tem Taurus ou arma brasileira no ${jogo}?`, a: brasil });
+  if (brasil) faq.push({ q: `Tem arma brasileira no ${jogo}?`, a: brasil });
   faq.push({ q: `Por que o ${jogo} não usa os nomes de verdade?`, a: "A série sempre criou os próprios fabricantes em vez de licenciar marcas de armas. Por isso as semelhanças são apontadas por quem cobre armas e jogos, e alguns modelos misturam mais de uma arma real." });
   faq.push({ q: "De onde vêm as equivalências?", a: "De matérias escritas da imprensa de armas e de jogos. Um modelo só entra quando duas fontes dizem a mesma coisa. Vídeo, fórum, rede social e wiki de fãs não contam, e o que ninguém conferiu fica de fora." });
   return faq;

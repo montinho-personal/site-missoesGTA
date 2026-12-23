@@ -580,14 +580,14 @@ if (PW) {
     const h = await (await fetch(BASE + R)).text();
     ok("armas reais: um H1, canonical próprio, FAQ e aviso de não oficial", (h.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/armas-da-vida-real\/"/.test(h) && h.includes('"FAQPage"') && h.includes("sem ligação com a Rockstar Games"));
     ok("armas reais: mostra a Glock 17 como K17, com fonte, versões e link do comparador", h.includes("Glock 17") && h.includes("K17") && h.includes("gundigest.com") && h.includes("versões no jogo") && h.includes("/gta-6/comparar-armas/?c=") && h.includes("não licença oficial"));
-    ok("armas reais: não afirma Taurus e cita as fontes do Made in Brazil", h.includes("Nenhuma fonte escrita confirma uma Taurus") && h.includes("gameoverdrive.com.br"));
+    ok("armas reais: Made in Brazil com fontes, e fonte de loja citada sem link", h.includes("não confirmou a gravação dentro do jogo") && h.includes("gameoverdrive.com.br") && h.includes("National Armory") && !h.includes("naguns.com"));
     ok("armas reais: sitemap, central e llms.txt apontam para ela", sm.includes("/gta-6/armas-da-vida-real/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/armas-da-vida-real/") && (await (await fetch(BASE + "/llms.txt")).text()).includes("/gta-6/armas-da-vida-real/"));
     const pa = await newPage(390, 844);
     await pa.goto(BASE + R, { waitUntil: "networkidle" });
     await pa.fill('input[type="search"]', "ak 47");
     await pa.waitForTimeout(300);
     ok("armas reais: busca por AK-47 acha a KZ-59", await pa.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("KZ-59")));
-    await pa.fill('input[type="search"]', "taurus");
+    await pa.fill('input[type="search"]', "barrett");
     await pa.waitForTimeout(300);
     ok("armas reais: o que não tem fonte diz que não vai chutar", await pa.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));
     ok("armas reais: sem rolagem lateral no celular", await pa.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));

@@ -6,7 +6,8 @@ import { normalize } from "./search";
 import type { ItemComparavel } from "./comparador";
 import type { VeiculoBase } from "./veiculos-catalogo";
 
-export interface FonteVR { nome: string; url: string }
+/** `semLink`: a fonte é citada pelo nome, sem link clicável (página de loja). */
+export interface FonteVR { nome: string; url: string; semLink?: boolean }
 /** A marca do jogo e a marca de verdade que as fontes dizem que ela lembra. */
 export interface MarcaVR { marcaJogo: string; marcaReal: string; fontes: FonteVR[] }
 /** Um veículo do jogo (id de content/estatisticas/veiculos.json) e o carro real que as fontes apontam. `modeloReal` null = as fontes só concordam na marca. */
@@ -49,7 +50,7 @@ export const ancoraDaMarca = (marca: string) => limpar(marca).replace(/ /g, "-")
 const SINONIMOS: Record<string, string[]> = {
   fusca: ["beetle"], kombi: ["type 2", "transporter", "bus"], vw: ["volkswagen"], volks: ["volkswagen"], chevy: ["chevrolet"], gm: ["chevrolet"],
   merc: ["mercedes"], mercedes: ["mercedes benz"], bmw: ["bmw"], lambo: ["lamborghini"], lamborguini: ["lamborghini"], ferari: ["ferrari"], porshe: ["porsche"], porche: ["porsche"],
-  ak: ["ak 47", "akm", "kalashnikov"], ak47: ["ak 47", "akm", "kalashnikov"], ar15: ["ar 15", "m4", "m16"], ar: ["ar 15"], m4: ["m4", "ar 15"], m16: ["m16", "ar 15"],
+  ak: ["ak 47", "akm", "kalashnikov"], ak47: ["ak 47", "akm", "kalashnikov"], ar15: ["ar 15"], ar: ["ar 15"], m4: ["m4", "ar 15"], m16: ["m16", "ar 15"],
   deagle: ["desert eagle"], colt: ["colt"], "1911": ["1911", "m1911"], doze: ["12"], calibre: ["gauge"], bazuca: ["rpg"], fuzil: ["fuzil", "rifle"], "38": ["38"], trintaeoito: ["38"],
   skyline: ["gt r", "gtr"], gtr: ["gt r", "skyline"], harley: ["harley davidson"], camaro: ["camaro"], mustang: ["mustang"], rolls: ["rolls royce"], land: ["land rover"],
 };
@@ -158,7 +159,9 @@ export function buscarVidaReal(linhas: LinhaVR[], q: string, limite = 30): Linha
     const real = limpar(`${l.real} ${(l.busca ?? []).join(" ")}`), jogo = limpar(`${l.nomeJogo} ${l.classe} ${(l.versoes ?? []).join(" ")}`);
     const pr = real.split(" "), pj = jogo.split(" ");
     if (!termos.every((t) => casa(real, pr, t) || casa(jogo, pj, t))) continue;
-    out.push({ l, p: termos.filter((t) => casa(real, pr, t)).length * 2 + (l.modeloReal ? 1 : 0) + (l.fichas.length ? 0.5 : 0) });
+    // Casar no nome de verdade vale mais do que casar só no apelido de busca.
+    const nome = limpar(l.real), pn = nome.split(" ");
+    out.push({ l, p: termos.filter((t) => casa(real, pr, t)).length * 2 + termos.filter((t) => casa(nome, pn, t)).length * 2 + (l.modeloReal ? 1 : 0) + (l.fichas.length ? 0.5 : 0) });
   }
   return out.sort((a, b) => b.p - a.p || a.l.real.localeCompare(b.l.real, "pt-BR") || a.l.nomeJogo.localeCompare(b.l.nomeJogo, "pt-BR")).slice(0, limite).map((x) => x.l);
 }
