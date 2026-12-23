@@ -206,3 +206,11 @@ Três buscas (Google, Brasil). A ficha banco-sinfrontera ficou em espera (ensina
 | Ficha | Busca | O que apareceu | Termos do jogador |
 |---|---|---|---|
 | wendy-ronny | mulher de roupão pedindo ajuda estrada gta 6 | República DG "Vale a pena ajudar a se livrar de Ronny?"; reels "sempre pare quando te pedirem ajuda", "uma mulher de roupão vai parar seu carro implorando" | mulher de roupão, mulher pedindo ajuda na estrada, Ronny, Wendy, ajudar a mulher na estrada |
+
+## Fichas novas do quarto retrato de 23/12/2026 (569dd0a)
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| mascaras-onde-pegar | onde comprar máscara gta 6 | Eurogamer, Critical Hits, Solo Jugadores; relacionadas "onde comprar balaclava", "ski mask", "hockey mask", "todas as máscaras" | onde comprar máscara, todas as máscaras, balaclava, loja de máscaras, máscara de hóquei |
+| mascara-cirurgica | máscara cirúrgica gta 6 onde achar | Só vídeos e redes ("como pegar a máscara cirúrgica", "máscaras escondidas") | máscara cirúrgica, máscara grátis, máscara escondida, Surgical Mask |
+| mascara-senador | máscara de senador gta 6 | GamerGeek "todas as máscaras"; vídeos "senator mask random event jewelry store heist" | máscara do senador, Senator Mask, assalto à joalheria, máscara de político |
