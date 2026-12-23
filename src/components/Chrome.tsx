@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Icon } from "./Icon";
-import { captureOrigin } from "@/lib/attribution";
+import { captureOrigin, contarChegada } from "@/lib/attribution";
 import { hookFor } from "@/lib/app-story";
 import { SearchDialog, SearchTrigger } from "./Search";
 import { SpoilerToggle } from "./client";
@@ -107,6 +107,8 @@ export function Consent() {
   // "ssr" no servidor e na hidratação: o aviso só aparece depois de lermos a escolha salva.
   const consent = useSyncExternalStore(subConsent, () => getConsent() ?? "none", () => "ssr");
   const [reopened, setReopened] = useState(false);
+  // Chegada por link de campanha: contagem anônima, com ou sem aceite (ver contarChegada).
+  useEffect(() => { contarChegada(); }, []);
   useEffect(() => {
     if (consent === "granted") loadGtm();
     const reopen = () => setReopened(true);

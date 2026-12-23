@@ -54,7 +54,7 @@ export default async function Campanhas({ searchParams }: { searchParams: Promis
 
       <section className="card p-5" aria-labelledby="h-visitas">
         <h2 id="h-visitas" className="text-xl font-bold">Visitas por link rastreável</h2>
-        <p className="text-fg-muted mt-1 max-w-3xl">Quantas pessoas chegaram ao site por cada link com UTM (o da descrição de um vídeo do YouTube, de uma campanha, do app), nos últimos 30 dias. Conta uma vez por aba e só quem aceitou a medição do site, como o Google Analytics.</p>
+        <p className="text-fg-muted mt-1 max-w-3xl">Quantas pessoas chegaram ao site por cada link com UTM (o da descrição de um vídeo do YouTube, de uma campanha, do app), nos últimos 30 dias. Conta toda chegada, com ou sem o “Aceitar” da medição, desde 23/12/2026 (antes, só quem aceitava). Por isso o número aqui é maior que o do Google Analytics. Caminho que começa com “app:” é chegada no aplicativo.</p>
         {visitas.length === 0 ? (
           <p className="mt-4 rounded-lg border border-ink-600 p-3 text-fg-muted">Nenhuma visita por link rastreável nos últimos 30 dias. Exemplo de link: <span className="font-mono text-sm break-all">{`${site.url.replace(/\/$/, "")}/gta-6/dinheiro/caranguejo/?utm_source=youtube&utm_medium=video&utm_campaign=caranguejo`}</span></p>
         ) : (
