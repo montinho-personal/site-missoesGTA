@@ -1,0 +1,120 @@
+{
+ "itens": [
+  {
+   "ficha": "gta6-gauntlet-dom",
+   "obra": "Velozes e Furiosos",
+   "tipo": "filme",
+   "rotulo": "Charger do Dom Toretto",
+   "prova": [
+    "Toretto",
+    "Charger"
+   ]
+  },
+  {
+   "ficha": "gta6-vamos-dom",
+   "obra": "Velozes e Furiosos",
+   "tipo": "filme",
+   "rotulo": "Chevelle do Dom Toretto",
+   "prova": [
+    "Toretto",
+    "Chevelle"
+   ]
+  },
+  {
+   "ficha": "gta6-penumbra",
+   "obra": "Velozes e Furiosos",
+   "tipo": "filme",
+   "rotulo": "Eclipse verde do Brian (Paul Walker)",
+   "prova": [
+    "Velozes e Furiosos",
+    "Eclipse"
+   ]
+  },
+  {
+   "ficha": "gta6-pixel-elegy",
+   "obra": "Velozes e Furiosos",
+   "tipo": "filme",
+   "rotulo": "Skyline do Brian (Paul Walker)",
+   "prova": [
+    "Skyline",
+    "Brian"
+   ]
+  },
+  {
+   "ficha": "gta6-casa-barbie",
+   "obra": "Barbie",
+   "tipo": "filme",
+   "rotulo": "Carro rosa da casa da Barbie",
+   "prova": [
+    "Barbie"
+   ]
+  },
+  {
+   "ficha": "gta6-ecto-parkland",
+   "obra": "Os Caça-Fantasmas",
+   "tipo": "filme",
+   "rotulo": "Ecto-1",
+   "prova": [
+    "Ecto-1",
+    "caça-fantasmas"
+   ]
+  },
+  {
+   "ficha": "gta6-montana-cereza",
+   "obra": "Scarface",
+   "tipo": "filme",
+   "rotulo": "Conversível do Tony Montana",
+   "prova": [
+    "Tony Montana"
+   ]
+  },
+  {
+   "ficha": "gta6-driveshaft-devanity",
+   "obra": "Christine, o Carro Assassino",
+   "tipo": "filme",
+   "rotulo": "Carro do Christine",
+   "prova": [
+    "Christine"
+   ]
+  },
+  {
+   "ficha": "gta6-martha-lyle",
+   "obra": "Bonnie e Clyde",
+   "tipo": "historia",
+   "rotulo": "Carro de Bonnie e Clyde",
+   "prova": [
+    "Bonnie e Clyde"
+   ]
+  },
+  {
+   "ficha": "gta6-portal-vice-city",
+   "obra": "GTA Vice City",
+   "tipo": "jogo",
+   "rotulo": "Moto do Tommy Vercetti",
+   "prova": [
+    "Tommy Vercetti",
+    "moto"
+   ]
+  },
+  {
+   "ficha": "gta6-cuban-hermes",
+   "obra": "GTA Vice City",
+   "tipo": "jogo",
+   "rotulo": "Cuban Hermes, o carro dos cubanos",
+   "prova": [
+    "Cuban Hermes",
+    "Vice City"
+   ]
+  },
+  {
+   "ficha": "gta6-moto-franklin",
+   "obra": "GTA 5",
+   "tipo": "jogo",
+   "rotulo": "Moto do Franklin",
+   "prova": [
+    "Franklin",
+    "GTA 5"
+   ]
+  }
+ ]
+}

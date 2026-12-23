@@ -5,7 +5,9 @@ import entries from "../content/seed/entries.json";
 import radar from "../content/seed/radar-entries.json";
 import { catalogoDeVeiculos, type VeiculoBase } from "@/lib/veiculos-catalogo";
 import type { ItemComparavel } from "@/lib/comparador";
-import { agrupar, ancoraDaMarca, buscarMarcas, buscarVidaReal, fichasDoModelo, montarLinhas, resumoVR, type DadosVR } from "@/lib/vida-real";
+import famosos from "../content/vida-real/famosos.json";
+import { agrupar, ancoraDaMarca, buscarFamosos, buscarMarcas, buscarVidaReal, fichasDoModelo, montarFamosos, montarLinhas, resumoVR, type DadosVR, type FamosoVR } from "@/lib/vida-real";
+import { normalize } from "@/lib/search";
 import { exemplosVR, faqVR } from "@/lib/vida-real-texto";
 
 const item = (id: string, nome: string, fab: string, classe = "Superesportivo"): ItemComparavel =>
@@ -105,5 +107,33 @@ describe("tradutor de carros da vida real: dados publicados", () => {
     expect(linhas.length).toBe(d.modelos.length);
     expect(linhas.length).toBeGreaterThanOrEqual(40);
     for (const x of faqVR(agrupar(d, linhas), "GTA 6")) expect(`${x.q} ${x.a}`).not.toMatch(/undefined|NaN|null/);
+  });
+});
+
+describe("carros de filmes e de famosos", () => {
+  type E = { id: string; title: string; reward?: string | null; direct_answer: string; body_md?: string; verification_status: string; kind: string };
+  const fichas = new Map(([...entries, ...radar] as E[]).map((e) => [e.id, e]));
+  const itens = famosos.itens as FamosoVR[];
+
+  test("toda ficha existe, não é guia, e o texto dela diz o que o rótulo promete", () => {
+    const vistos = new Set<string>();
+    for (const i of itens) {
+      const e = fichas.get(i.ficha);
+      expect(e, i.ficha).toBeTruthy();
+      expect(e!.kind, i.ficha).not.toBe("guia");
+      expect(vistos.has(i.ficha), `repetida: ${i.ficha}`).toBe(false); vistos.add(i.ficha);
+      const texto = normalize(`${e!.title} ${e!.reward ?? ""} ${e!.direct_answer} ${e!.body_md ?? ""}`);
+      expect(i.prova.length, i.ficha).toBeGreaterThan(0);
+      for (const p of i.prova) expect(texto.includes(normalize(p)), `${i.ficha}: a ficha não fala em "${p}"`).toBe(true);
+    }
+  });
+  test("só aparece ficha liberada; busca pelo filme ou pelo personagem", () => {
+    const g = montarFamosos(itens, new Set(["gta6-gauntlet-dom", "gta6-casa-barbie", "gta6-pixel-elegy"]));
+    expect(g.map((x) => x.obra)).toEqual(["Velozes e Furiosos", "Barbie"]);
+    expect(buscarFamosos(g, "velozes e furiosos").map((x) => x.ficha)).toEqual(["gta6-gauntlet-dom", "gta6-pixel-elegy"]);
+    expect(buscarFamosos(g, "carro da barbie no gta 6").map((x) => x.ficha)).toEqual(["gta6-casa-barbie"]);
+    expect(buscarFamosos(g, "toretto")[0].ficha).toBe("gta6-gauntlet-dom");
+    expect(buscarFamosos(g, "batman")).toEqual([]);
+    expect(montarFamosos(itens, new Set())).toEqual([]);
   });
 });

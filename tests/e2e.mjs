@@ -587,6 +587,10 @@ if (PW) {
     await pv.fill('input[type="search"]', "qual o nome da lamborguini no gta 6");
     await pv.waitForTimeout(300);
     ok("vida real: busca com erro de digitação acha o Toros e a marca Pegassi", await pv.evaluate(() => { const t = document.querySelector('[aria-live="polite"]')?.textContent ?? ""; return t.includes("Toros") && t.includes("Pegassi"); }));
+    ok("vida real: seção de filmes e famosos com o Charger do Dom e a Barbie, ligados às fichas", h.includes('id="filmes-e-famosos"') && h.includes("Velozes e Furiosos") && h.includes("/gta-6/veiculos/gauntlet-dom/") && h.includes("Barbie"));
+    await pv.fill('input[type="search"]', "carro do velozes e furiosos");
+    await pv.waitForTimeout(300);
+    ok("vida real: busca por filme acha o Charger do Dom", await pv.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Charger do Dom")));
     await pv.fill('input[type="search"]', "fusca");
     await pv.waitForTimeout(300);
     ok("vida real: carro sem fonte não vira chute", await pv.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));

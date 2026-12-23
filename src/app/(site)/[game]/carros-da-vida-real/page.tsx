@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { getGames, getPublishedEntries } from "@/server/content";
 import { getEstatisticas } from "@/server/estatisticas";
-import { getVidaReal } from "@/server/vida-real";
+import { getFamosos, getVidaReal } from "@/server/vida-real";
 import { requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { abs } from "@/lib/site";
 import { formatDate } from "@/lib/labels";
 import { catalogoDeVeiculos } from "@/lib/veiculos-catalogo";
-import { agrupar, montarLinhas, pluralVR, resumoVR } from "@/lib/vida-real";
+import { agrupar, montarFamosos, montarLinhas, pluralVR, resumoVR } from "@/lib/vida-real";
 import { exemplosVR, faqVR } from "@/lib/vida-real-texto";
 import { convitesDoApp, ferramentas } from "@/lib/ferramentas";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
@@ -33,7 +33,11 @@ async function montar(game: string) {
   for (const g of grupos) for (const id of g.fichasDaMarca) { const e = publicadas.get(id); if (e && e.verification_status !== "desmentido") fichas[id] = { url: `/${e.game_slug}/${e.category_slug}/${e.slug}/`, titulo: e.title }; }
   for (const l of linhas) l.fichas = l.fichas.filter((id) => fichas[id]);
   for (const g of grupos) g.fichasDaMarca = g.fichasDaMarca.filter((id) => fichas[id]);
-  return { grupos, fichas, coletadoEm, r: resumoVR(grupos) };
+  // Carros de filmes e de famosos: só ficha publicada com selo confirmado ou provável.
+  const ok = new Set<string>();
+  for (const f of getFamosos(game)) { const e = publicadas.get(f.ficha); if (e && (e.verification_status === "confirmado" || e.verification_status === "provavel")) { ok.add(f.ficha); fichas[f.ficha] = { url: `/${e.game_slug}/${e.category_slug}/${e.slug}/`, titulo: e.title }; } }
+  const famosos = montarFamosos(getFamosos(game), ok);
+  return { grupos, fichas, famosos, coletadoEm, r: resumoVR(grupos) };
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -42,17 +46,17 @@ export async function generateMetadata({ params }: Props) {
   if (!g) return {};
   const { r } = await montar(g.slug);
   return pageMeta({ title: `Carros do ${g.short_name} na vida real: qual é o nome de cada um no jogo`, absoluteTitle: true,
-    description: `Procure pelo carro de verdade (Ferrari, Lamborghini, Porsche, Skyline) e veja o nome dele no ${g.short_name}, as notas e onde achar. ${pluralVR(r.modelos, "carro", "carros")} de ${pluralVR(r.marcas, "marca", "marcas")}, cada um conferido em duas fontes.`,
+    description: `Procure pelo carro de verdade (Ferrari, Lamborghini, Porsche, Skyline) ou pelo carro de filme (Velozes e Furiosos, Barbie) e veja o nome dele no ${g.short_name} e onde achar. ${pluralVR(r.modelos, "carro", "carros")} de ${pluralVR(r.marcas, "marca", "marcas")}, cada um conferido em duas fontes.`,
     path: `/${g.slug}/carros-da-vida-real/`, noindex: r.modelos === 0 });
 }
 
 export default async function CarrosDaVidaReal({ params }: Props) {
   const { game } = await params;
   const g = await requireGame(game, `/${game}/carros-da-vida-real/`);
-  const { grupos, fichas, coletadoEm, r } = await montar(g.slug);
+  const { grupos, fichas, famosos, coletadoEm, r } = await montar(g.slug);
   const path = `/${g.slug}/carros-da-vida-real/`;
   const jogo = g.short_name;
-  const faq = faqVR(grupos, jogo);
+  const faq = faqVR(grupos, jogo, famosos);
   const crumbs = [{ name: "Início", href: "/" }, { name: jogo, href: `/${g.slug}/` }, { name: "Ferramentas", href: `/${g.slug}/ferramentas/` }, { name: "Carros da vida real" }];
   const outras = ferramentas.filter((f) => f.status === "disponivel" && ["comparar-veiculos", "veiculos", "venda"].includes(f.id));
   const linhas = grupos.flatMap((x) => x.linhas);
@@ -70,11 +74,11 @@ export default async function CarrosDaVidaReal({ params }: Props) {
       <header className="mt-5 mb-6 max-w-3xl">
         <p className="label text-gold mb-3 inline-flex items-center gap-2"><Icon name="car" size={16} />Ferramenta · Carros e veículos</p>
         <h1 className="text-[1.7rem] leading-[1.1] sm:text-5xl font-black">Carros do {jogo} na vida real: qual é o nome de cada um no jogo</h1>
-        <p className="mt-3 sm:mt-4 sm:text-lg text-fg-muted">O {jogo} não tem Ferrari, Lamborghini nem Skyline com esse nome: cada carro ganha uma marca inventada. Digite o carro de verdade e veja como ele se chama no jogo, as notas e onde achar. São <strong className="text-fg">{pluralVR(r.modelos, "carro", "carros")}</strong> de {pluralVR(r.marcas, "marca de verdade", "marcas de verdade")}.</p>
+        <p className="mt-3 sm:mt-4 sm:text-lg text-fg-muted">O {jogo} não tem Ferrari, Lamborghini nem Skyline com esse nome: cada carro ganha uma marca inventada. Digite o carro de verdade, ou o filme, e veja como ele se chama no jogo, as notas e onde achar. São <strong className="text-fg">{pluralVR(r.modelos, "carro", "carros")}</strong> de {pluralVR(r.marcas, "marca de verdade", "marcas de verdade")}.</p>
         <p className="mt-2 text-sm text-fg-subtle">Semelhança apontada por duas fontes, não licença oficial. {coletadoEm && <>Conferido em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games nem com as montadoras.</p>
       </header>
 
-      <TradutorVidaReal game={g.slug} grupos={grupos} fichas={fichas} exemplos={exemplosVR(grupos)} />
+      <TradutorVidaReal game={g.slug} grupos={grupos} fichas={fichas} famosos={famosos} exemplos={[...exemplosVR(grupos, 4), ...famosos.slice(0, 2).map((f) => f.obra)]} />
 
       <section className="mt-14 max-w-3xl" aria-labelledby="h-metodo">
         <h2 id="h-metodo" className="text-2xl sm:text-3xl font-extrabold mb-3">Como a gente sabe qual carro é qual</h2>

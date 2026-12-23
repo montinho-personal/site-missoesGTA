@@ -130,6 +130,34 @@ export function buscarMarcas(grupos: GrupoVR[], q: string): GrupoVR[] {
   return grupos.filter((g) => { const c = limpar(`${g.marcaReal} ${g.marcasDoJogo.join(" ")}`), p = c.split(" "); return termos.some((t) => casa(c, p, t)); });
 }
 
+/** Carro de filme, de jogo antigo ou de gente famosa: quem diz é a FICHA do arquivo (com as fontes dela). `prova` são as palavras que têm de estar no texto da ficha. */
+export interface FamosoVR { ficha: string; obra: string; tipo: "filme" | "jogo" | "historia"; rotulo: string; prova: string[] }
+export interface GrupoFamosos { obra: string; tipo: FamosoVR["tipo"]; itens: { ficha: string; rotulo: string }[] }
+
+/** Uma prateleira por filme, jogo ou história, só com as fichas que podem aparecer (publicadas, com selo confirmado ou provável). */
+export function montarFamosos(itens: FamosoVR[], fichasOk: ReadonlySet<string>): GrupoFamosos[] {
+  const grupos = new Map<string, GrupoFamosos>();
+  for (const i of itens) {
+    if (!fichasOk.has(i.ficha)) continue;
+    if (!grupos.has(i.obra)) grupos.set(i.obra, { obra: i.obra, tipo: i.tipo, itens: [] });
+    const g = grupos.get(i.obra)!;
+    if (!g.itens.some((x) => x.ficha === i.ficha)) g.itens.push({ ficha: i.ficha, rotulo: i.rotulo });
+  }
+  return [...grupos.values()].sort((a, b) => b.itens.length - a.itens.length || a.obra.localeCompare(b.obra, "pt-BR"));
+}
+
+/** Procura pelo filme, pelo personagem ou pelo carro famoso. Todas as palavras têm de aparecer no nome da obra ou no rótulo. */
+export function buscarFamosos(grupos: GrupoFamosos[], q: string): { obra: string; ficha: string; rotulo: string }[] {
+  const termos = termosDe(q);
+  if (termos.length === 0) return [];
+  const out: { obra: string; ficha: string; rotulo: string }[] = [];
+  for (const g of grupos) for (const i of g.itens) {
+    const c = limpar(`${g.obra} ${i.rotulo}`), p = c.split(" ");
+    if (termos.every((t) => casa(c, p, t))) out.push({ obra: g.obra, ...i });
+  }
+  return out;
+}
+
 export const pluralVR = (n: number, um: string, varios: string) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
 
 export function resumoVR(grupos: GrupoVR[]) {

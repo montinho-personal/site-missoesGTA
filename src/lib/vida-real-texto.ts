@@ -1,5 +1,5 @@
 // Textos do tradutor de carros da vida real, montados só com o que os dados conferidos dizem (docs/27).
-import type { GrupoVR } from "./vida-real";
+import type { GrupoFamosos, GrupoVR } from "./vida-real";
 
 const lista = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} e ${xs[xs.length - 1]}`);
 
@@ -17,7 +17,7 @@ function respostaDaMarca(g: GrupoVR, jogo: string): string {
   return modelos.length ? `${marca} Exemplos conferidos em duas fontes: ${lista(modelos)}.` : `${marca} Ainda não temos um modelo específico conferido em duas fontes.`;
 }
 
-export function faqVR(grupos: GrupoVR[], jogo: string): { q: string; a: string }[] {
+export function faqVR(grupos: GrupoVR[], jogo: string, famosos: GrupoFamosos[] = []): { q: string; a: string }[] {
   const porMarca = new Map(grupos.map((g) => [g.marcaReal, g]));
   const total = grupos.reduce((s, g) => s + g.linhas.length, 0);
   const faq: { q: string; a: string }[] = [
@@ -27,6 +27,9 @@ export function faqVR(grupos: GrupoVR[], jogo: string): { q: string; a: string }
     const g = porMarca.get(m);
     if (g && (g.linhas.length > 0 || g.marcasDoJogo.length > 0) && faq.length < 6) faq.push({ q: `Tem ${m} no ${jogo}?`, a: respostaDaMarca(g, jogo) });
   }
+  for (const f of famosos.slice(0, 2)) faq.push({ q: `Tem carro de ${f.obra} no ${jogo}?`, a: `Tem ${f.itens.length === 1 ? "um carro que as fontes ligam" : `${f.itens.length} carros que as fontes ligam`} a ${f.obra}: ${lista(f.itens.map((i) => i.rotulo))}. Nenhum usa o nome do filme: são homenagens, e cada ficha conta onde achar.` });
+  const senna = porMarca.get("McLaren")?.linhas.filter((l) => l.modeloReal === "Senna") ?? [];
+  if (senna.length > 0) faq.push({ q: `Tem o carro do Senna no ${jogo}?`, a: `Do piloto Ayrton Senna, não achamos nenhum em fonte escrita. O que existe é o carro que leva o nome dele: o McLaren Senna, que as fontes dizem ser a inspiração do ${lista(senna.map((l) => l.nomeJogo))}.` });
   faq.push({ q: `Por que o ${jogo} não usa os nomes de verdade?`, a: "A série sempre criou as próprias marcas em vez de licenciar as montadoras. Por isso as semelhanças são apontadas por quem cobre carros e jogos, e muitos modelos misturam mais de um carro real." });
   faq.push({ q: "De onde vêm as equivalências?", a: "De matérias escritas da imprensa de carros e de jogos. Um carro só entra quando duas fontes dizem a mesma coisa. Vídeo, fórum e rede social não contam, e o que ninguém conferiu fica de fora." });
   return faq;

@@ -9,6 +9,13 @@ Endereço: `/gta-6/carros-da-vida-real/`. Pedido do Montinho em 22/12/2026 ("Pod
 - **Lista por marca de verdade:** uma seção por marca (`#lamborghini`, `#porsche`…), com a marca do jogo que as fontes ligam a ela e os modelos conferidos. Marca sem modelo conferido aparece só com a ligação de marca e as fichas dos carros dessa marca do jogo.
 - **Sem chute:** carro que não está na lista recebe "Ainda não temos esse carro conferido em duas fontes".
 
+## Carros de filmes, de jogos e de famosos (pedido do Montinho em 23/12)
+- Seção `#filmes-e-famosos` na mesma página, e a busca aceita o filme ou o personagem ("velozes e furiosos", "barbie", "toretto").
+- Dados em `content/vida-real/famosos.json`: ficha, obra, rótulo e `prova` (palavras que têm de estar no texto da ficha; o teste confere). Quem diz que o carro é homenagem é a **ficha**, com as fontes dela.
+- Só aparece ficha publicada com selo confirmado ou provável. A Moto do Franklin está na lista, mas fica escondida enquanto a ficha for "não verificado".
+- Hoje: Velozes e Furiosos (Charger e Chevelle do Dom, Eclipse e Skyline do Brian), Barbie, Os Caça-Fantasmas (Ecto-1), Scarface, Christine, Bonnie e Clyde e GTA Vice City (moto do Tommy e Cuban Hermes).
+- **Carro do Senna:** nenhuma fonte escrita liga um carro do jogo ao piloto. A página responde isso e aponta o McLaren Senna (Progen Emerus).
+
 ## A regra das fontes
 - A Rockstar nunca diz em que carro se inspirou. Toda equivalência é **semelhança apontada pela imprensa**: a tela escreve "lembra", nunca "é", e diz "não licença oficial".
 - Só entra o que **duas fontes escritas de origens independentes** dizem igual. Vídeo, fórum, rede social e wiki de fãs não contam (o teste barra os domínios).
