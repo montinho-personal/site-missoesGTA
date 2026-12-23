@@ -1337,4 +1337,9 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "128_retrato_app_a67d761",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha alvino-starfish: só o seed relê tip-videos.json.
+    id: "129_short_proprio_alvino_starfish",
+    sql: `select 1;`,
+  },
 ];

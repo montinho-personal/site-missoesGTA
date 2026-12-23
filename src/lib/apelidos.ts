@@ -1,5 +1,5 @@
 // Nomes populares que os jogadores digitam na busca, por ficha do app (app_ref).
-// Vêm da sessão do app (D-074, listas de 10/12, 11/12, 17/12, 19/12 e 20/12/2026; a de 11/12 saiu da pesquisa em docs/pesquisa/2026-12-11-piloto-fichas.md, conferida pelo app): título de vídeo do guia, reel indicado
+// Vêm da sessão do app (D-074, listas de 10/12, 11/12, 17/12, 19/12, 20/12 e 23/12/2026; a de 11/12 saiu da pesquisa em docs/pesquisa/2026-12-11-piloto-fichas.md, conferida pelo app): título de vídeo do guia, reel indicado
 // pelo Montinho ou referência que a própria ficha cita. O apelido só leva até a ficha:
 // não aparece no texto dela e nada diz que o jogo usa esse nome.
 export const APELIDOS: Record<string, string[]> = {
@@ -40,6 +40,23 @@ export const APELIDOS: Record<string, string[]> = {
   "cofre-mount-hailes": ["senha do cofre do clube de golfe", "código do cofre do golfe", "cofre do golfe", "senha cofre golfe"],
   "moto-franklin": ["moto do Franklin", "Franklin", "easter egg do Franklin", "moto do GTA 5"],
   "gato-fantasma-grayson": ["gato fantasma", "gato preto", "cemitério de animais", "cemitério maldito", "ressuscitar o gato"],
+  "low-point-nipper": ["arma da Lucia", "pistola da Lucia", "pistola do prólogo", "arma do prólogo"],
+  "driveshaft-devanity": ["carro da Christine", "Christine", "carro assassino", "Plymouth Fury"],
+  "martha-lyle": ["Bonnie e Clyde", "carro do Bonnie e Clyde", "armas do Bonnie e Clyde"],
+  "chapeu-arthur": ["chapéu do Arthur Morgan", "chapéu do Arthur", "Arthur Morgan", "Red Dead", "chapéu lendário"],
+  "casa-barbie": ["casa da Barbie", "carro da Barbie", "Cadillac da Barbie"],
+  "represa-kalaga": ["secar a represa", "esvaziar a represa", "secar o lago"],
+  "cottonmouth-carro": ["carro do pântano", "porta-malas que enche", "carro abandonado no pântano"],
+  "selkie-hole": ["caverna submersa", "caverna de mergulho", "faca do explorador", "meteoritos"],
+  "key-lento-destaques": ["carros raros de Key Lento", "carros de Key Lento", "carros raros"],
+  "caverna-stranger-things": ["Stranger Things", "caverna de Stranger Things", "Vecna", "Mundo Invertido"],
+  "caverna-cachoeira-kalaga": ["caverna atrás da cachoeira", "caverna da cachoeira", "caverna misteriosa", "festa na caverna"],
+  "jaqueta-andy": ["jaqueta do Andy", "jaqueta de couro", "jaqueta da Lucia", "Andy's jacket"],
+  "crawler-nancy": ["mistério da torre de celular", "torre de celular", "Nancy", "carro da Nancy"],
+  "rainy-day-fund": ["dinheiro escondido do Jason", "esconderijo do Jason", "casa queimada", "Rainy Day Fund"],
+  "cuban-hermes": ["Cuban Hermes", "carro dos cubanos", "Hermes do Vice City", "Hermes com chamas", "Albany Hermes"],
+  "alvino-starfish": ["moto roxa", "moto de Starfish Island", "Principe Alvino"],
+  "driveshaft-marshall": ["monster truck", "carro monstro", "caminhonete gigante", "Marshall"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
