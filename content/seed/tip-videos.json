@@ -1298,5 +1298,31 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-mamba-gt-wyman",
+  "platform": "youtube",
+  "video_id": "qR8M9m9mI0A",
+  "url": "https://www.youtube.com/watch?v=qR8M9m9mI0A",
+  "title": "Mamba GT no GTA 6: onde achar as 4 carcaças do Wyman",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-wendy-ronny",
+  "platform": "youtube",
+  "video_id": "t5Srj_q36-E",
+  "url": "https://www.youtube.com/watch?v=t5Srj_q36-E",
+  "title": "Ela pede socorro na estrada do GTA 6 (o que tem na casa dela?)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]

@@ -1357,4 +1357,19 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "132_retrato_app_f5cedef0_banco",
     sql: `select 1;`,
   },
+  {
+    // Terceiro retrato do app de 23/12/2026 (commit af3e10e): só o seed relê os arquivos.
+    id: "133_retrato_app_af3e10e",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha mamba-gt-wyman: só o seed relê tip-videos.json.
+    id: "134_short_proprio_mamba_gt_wyman",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha wendy-ronny: só o seed relê tip-videos.json.
+    id: "135_short_proprio_wendy_ronny",
+    sql: `select 1;`,
+  },
 ];

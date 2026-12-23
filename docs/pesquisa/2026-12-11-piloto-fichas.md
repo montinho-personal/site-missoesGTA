@@ -200,3 +200,9 @@ Três buscas (Google, Brasil). A ficha banco-sinfrontera ficou em espera (ensina
 |---|---|---|---|
 | mamba-gt-wyman | mamba gt gta 6 carcaças wyman onde achar | TechTudo "Carros de Wyman"; reels e vídeos "as 4 peças do Mamba GT 64"; relacionadas "Wyman GTA 6", "Mamba GT GTA 6 Randy" | Mamba GT, carros do Wyman, 4 peças do Mamba GT, carcaças do Mamba, Mamba GT 64 |
 | electric-fang-butterfly | tatuagem secreta gta 6 fliperama electric fang | Eklipse "Onde fica Electric Fang Tattoo"; reels "esse fliperama deixa o estúdio de tatuagem neon" | tatuagem secreta, fliperama secreto, Electric Fang, estúdio de tatuagem, Butterfly Lady |
+
+## Ficha nova do terceiro retrato de 23/12/2026 (af3e10e)
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| wendy-ronny | mulher de roupão pedindo ajuda estrada gta 6 | República DG "Vale a pena ajudar a se livrar de Ronny?"; reels "sempre pare quando te pedirem ajuda", "uma mulher de roupão vai parar seu carro implorando" | mulher de roupão, mulher pedindo ajuda na estrada, Ronny, Wendy, ajudar a mulher na estrada |
