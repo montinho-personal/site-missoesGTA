@@ -1347,4 +1347,14 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "130_retrato_app_3cc6354",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha driveshaft-marshall: só o seed relê tip-videos.json.
+    id: "131_short_proprio_driveshaft_marshall",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app f5cedef0 com a ficha banco-sinfrontera, liberada pelo dono em 23/12/2026 ("Quero que entre essa ficha"): só o seed relê os arquivos.
+    id: "132_retrato_app_f5cedef0_banco",
+    sql: `select 1;`,
+  },
 ];
