@@ -57,6 +57,8 @@ export const APELIDOS: Record<string, string[]> = {
   "cuban-hermes": ["Cuban Hermes", "carro dos cubanos", "Hermes do Vice City", "Hermes com chamas", "Albany Hermes"],
   "alvino-starfish": ["moto roxa", "moto de Starfish Island", "Principe Alvino"],
   "driveshaft-marshall": ["monster truck", "carro monstro", "caminhonete gigante", "Marshall"],
+  "mamba-gt-wyman": ["Mamba GT", "carros do Wyman", "carcaças do Mamba", "Mamba GT 64"],
+  "electric-fang-butterfly": ["tatuagem secreta", "fliperama secreto", "Electric Fang", "Butterfly Lady"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
