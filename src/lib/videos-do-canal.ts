@@ -8,8 +8,8 @@ const canal = dados as Record<string, { publicado?: string; segundos: number }>;
 /** Duração do vídeo do canal, em segundos, quando conhecida. */
 export const segundosDoVideo = (videoId: string): number | undefined => canal[videoId]?.segundos;
 
-const SIGLAS = new Set(["GTA", "US$", "SM-69", "J+L", "CPD", "PS", "PC", "OVNI"]);
-const NOMES = ["Homem-Aranha", "Jason", "Lucia", "Vanessa", "Capri", "Ferrari", "Porsche", "Leonida", "Vice City"];
+const SIGLAS = new Set(["GTA", "GT", "US$", "SM-69", "J+L", "CPD", "PS", "PC", "OVNI"]);
+const NOMES = ["GT-R", "SF90", "W-10", "SM-69", "RSX", "TMR", "SUV", "Scarface", "Homem-Aranha", "Jason", "Lucia", "Vanessa", "Capri", "Ferrari", "Porsche", "Leonida", "Vice City"];
 
 /** Tira os emojis e a caixa alta do título do YouTube ("CARRO DO HOMEM-ARANHA DE GRAÇA 🕷️" vira "Carro do Homem-Aranha de graça"). */
 export function tituloLimpo(t: string): string {
