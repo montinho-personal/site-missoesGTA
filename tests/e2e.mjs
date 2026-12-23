@@ -573,6 +573,25 @@ if (PW) {
   const sm = await (await fetch(BASE + "/sitemap.xml")).text();
   ok("sitemap e central apontam para os comparadores", sm.includes("/gta-6/comparar-veiculos/</loc>") && sm.includes("/gta-6/comparar-armas/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/comparar-armas/"));
   ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
+  {
+    // Carros da vida real (docs/27): semelhança apontada por duas fontes, nunca "é".
+    const R = "/gta-6/carros-da-vida-real/";
+    ok(`200 ${R}`, (await status(R)) === 200);
+    const h = await (await fetch(BASE + R)).text();
+    ok("vida real: um H1, canonical próprio, FAQ e aviso de não oficial", (h.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/carros-da-vida-real\/"/.test(h) && h.includes('"FAQPage"') && h.includes("sem ligação com a Rockstar Games"));
+    ok("vida real: mostra o Urus, a fonte e onde achar, e diz que é semelhança", h.includes("Lamborghini Urus") && h.includes("Toros") && h.includes("gtabase.com") && h.includes("/gta-6/veiculos/toros/") && h.includes("não licença oficial"));
+    ok("vida real: sitemap, central, llms.txt, comparador e carros raros apontam para ela", sm.includes("/gta-6/carros-da-vida-real/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes(R) && (await (await fetch(BASE + "/llms.txt")).text()).includes(R) && (await (await fetch(BASE + "/gta-6/comparar-veiculos/")).text()).includes(R) && (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes(R));
+    const pv = await newPage(390, 844);
+    await pv.goto(BASE + R, { waitUntil: "networkidle" });
+    ok("vida real: sem rolagem horizontal no celular", (await pv.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)) <= 1);
+    await pv.fill('input[type="search"]', "qual o nome da lamborguini no gta 6");
+    await pv.waitForTimeout(300);
+    ok("vida real: busca com erro de digitação acha o Toros e a marca Pegassi", await pv.evaluate(() => { const t = document.querySelector('[aria-live="polite"]')?.textContent ?? ""; return t.includes("Toros") && t.includes("Pegassi"); }));
+    await pv.fill('input[type="search"]', "fusca");
+    await pv.waitForTimeout(300);
+    ok("vida real: carro sem fonte não vira chute", await pv.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));
+    await pv.close();
+  }
   const page = await newPage(390, 844);
   await page.goto(BASE + "/gta-6/comparar-veiculos/", { waitUntil: "networkidle" });
   const lista = () => page.getByRole("listbox", { name: "Resultados" }).getByRole("option");

@@ -35,7 +35,7 @@ export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { ti
   const r = resumoDoComparador(itens);
   const faq = faqDoComparador(itens, tipo);
   const crumbs = [{ name: "Início", href: "/" }, { name: jogo, href: `/${game}/` }, { name: "Ferramentas", href: `/${game}/ferramentas/` }, { name: c.nome }];
-  const outras = ferramentas.filter((f) => f.id !== c.id && f.status === "disponivel" && (tipo === "veiculos" ? ["veiculos", "venda", "comparar-armas"] : ["armas", "comparar-veiculos", "cofres"]).includes(f.id));
+  const outras = ferramentas.filter((f) => f.id !== c.id && f.status === "disponivel" && (tipo === "veiculos" ? ["veiculos", "venda", "vida-real"] : ["armas", "comparar-veiculos", "cofres"]).includes(f.id));
   const topo = ranking(itens, tipo, "media", 10);
   const prontas = c.prontas.map((p) => p.join(","));
   return (
@@ -83,6 +83,7 @@ export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { ti
           {tipo === "veiculos" ? <>
             <li><Link className="link" href={`/${game}/carros-raros/`}>Localizador de carros raros</Link>: <span className="text-fg-muted">onde fica cada nave de destaque e o que precisa para levar.</span></li>
             <li><Link className="link" href={`/${game}/calculadora-de-venda-de-carros/`}>Calculadora de venda</Link>: <span className="text-fg-muted">quanto sobra se você vender em vez de guardar.</span></li>
+            <li><Link className="link" href={`/${game}/carros-da-vida-real/`}>Carros da vida real</Link>: <span className="text-fg-muted">o carro de verdade que cada um lembra, conferido em duas fontes.</span></li>
           </> : <>
             <li><Link className="link" href={`/${game}/armas-secretas/`}>Localizador de armas secretas</Link>: <span className="text-fg-muted">onde ficam as armas únicas e as que dá para perder.</span></li>
             <li><Link className="link" href={`/${game}/codigos-de-cofres/`}>Códigos de cofres</Link>: <span className="text-fg-muted">algumas armas ficam atrás de porta com senha.</span></li>

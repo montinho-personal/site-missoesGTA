@@ -1,0 +1,138 @@
+// Tradutor "carro real → nome no GTA 6" (docs/27).
+// O jogo não usa marca de verdade: cada equivalência é uma SEMELHANÇA apontada por fontes escritas, nunca licença oficial.
+// Só entra o que duas fontes independentes dizem igual (content/vida-real/veiculos.json). A tela escreve "lembra", nunca "é".
+// Módulo puro: sem tela, rede, relógio nem armazenamento.
+import { normalize } from "./search";
+import type { ItemComparavel } from "./comparador";
+import type { VeiculoBase } from "./veiculos-catalogo";
+
+export interface FonteVR { nome: string; url: string }
+/** A marca do jogo e a marca de verdade que as fontes dizem que ela lembra. */
+export interface MarcaVR { marcaJogo: string; marcaReal: string; fontes: FonteVR[] }
+/** Um veículo do jogo (id de content/estatisticas/veiculos.json) e o carro real que as fontes apontam. `modeloReal` null = as fontes só concordam na marca. */
+export interface ModeloVR { id: string; marcaReal: string; modeloReal: string | null; fontes: FonteVR[]; divergencia?: string | null;
+  /** Outros carros reais que uma das fontes também cita (o jogo costuma misturar modelos). */
+  tambem?: string | null;
+  /** Fichas conferidas à mão (onde achar). Quando falta, vale a regra de `fichasDoModelo`. */
+  fichas?: string[] }
+export interface DadosVR { marcas: MarcaVR[]; modelos: ModeloVR[] }
+
+export interface LinhaVR {
+  id: string;
+  nomeJogo: string;
+  classe: string;
+  marcaReal: string;
+  modeloReal: string | null;
+  /** "Ferrari SF90 Stradale", ou só "Ferrari" quando as fontes concordam só na marca. */
+  real: string;
+  divergencia: string | null;
+  tambem: string | null;
+  fontes: FonteVR[];
+  /** Fichas do arquivo com esse modelo ou uma versão dele (onde achar). */
+  fichas: string[];
+}
+export interface GrupoVR { marcaReal: string; ancora: string; marcasDoJogo: string[]; fontesDaMarca: FonteVR[]; linhas: LinhaVR[];
+  /** Fichas de outros carros da marca do jogo (a ligação é só de marca, não de modelo). */
+  fichasDaMarca: string[] }
+
+export const MIN_FONTES = 2;
+
+const limpar = (s: string) => normalize(s).replace(/['’`´]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+export const ancoraDaMarca = (marca: string) => limpar(marca).replace(/ /g, "-");
+
+/** Do jeito que o brasileiro chama: o termo digitado vira também o nome que a fonte usa. */
+const SINONIMOS: Record<string, string[]> = {
+  fusca: ["beetle"], kombi: ["type 2", "transporter", "bus"], vw: ["volkswagen"], volks: ["volkswagen"], chevy: ["chevrolet"], gm: ["chevrolet"],
+  merc: ["mercedes"], mercedes: ["mercedes benz"], bmw: ["bmw"], lambo: ["lamborghini"], lamborguini: ["lamborghini"], ferari: ["ferrari"], porshe: ["porsche"], porche: ["porsche"],
+  skyline: ["gt r", "gtr"], gtr: ["gt r", "skyline"], harley: ["harley davidson"], camaro: ["camaro"], mustang: ["mustang"], rolls: ["rolls royce"], land: ["land rover"],
+};
+
+/** Palavras do nome que não são o modelo: o fabricante e o ano ('70, 1965). */
+function palavrasDoModelo(nome: string, fabricante: string | null): string[] {
+  const fab = new Set(limpar(fabricante ?? "").split(" ").filter(Boolean));
+  return limpar(nome).split(" ").filter((w) => w && !fab.has(w) && !/^\d{2,4}$/.test(w));
+}
+
+/** Fichas do catálogo que têm esse modelo ou uma versão dele: todas as palavras do modelo aparecem no nome ou no "versão de". */
+export function fichasDoModelo(item: ItemComparavel, catalogo: VeiculoBase[]): string[] {
+  const fab = item.detalhes.find((d) => d.rotulo === "Fabricante")?.valor ?? null;
+  const modelo = palavrasDoModelo(item.nome, fab);
+  if (modelo.length === 0) return [];
+  const out: string[] = [];
+  for (const c of catalogo) {
+    if (c.semNome || c.incerto) continue;
+    const alvo = new Set(limpar(`${c.nome} ${c.versaoDe ?? ""}`).split(" "));
+    if (modelo.every((w) => alvo.has(w)) && !out.includes(c.ficha)) out.push(c.ficha);
+  }
+  return out;
+}
+
+/** Só o que tem veículo no comparador e fontes suficientes vira linha. Ordem: marca real, depois modelo real, depois nome no jogo. */
+export function montarLinhas(dados: DadosVR, itens: ItemComparavel[], catalogo: VeiculoBase[] = []): LinhaVR[] {
+  const porId = new Map(itens.map((i) => [i.id, i]));
+  const vistos = new Set<string>();
+  const linhas: LinhaVR[] = [];
+  for (const m of dados.modelos) {
+    const item = porId.get(m.id);
+    if (!item || vistos.has(m.id) || m.fontes.length < MIN_FONTES || !m.marcaReal.trim()) continue;
+    vistos.add(m.id);
+    const modeloReal = m.modeloReal?.trim() || null;
+    linhas.push({ id: m.id, nomeJogo: item.nome, classe: item.classe, marcaReal: m.marcaReal.trim(), modeloReal, real: modeloReal ? `${m.marcaReal.trim()} ${modeloReal}` : m.marcaReal.trim(),
+      divergencia: m.divergencia?.trim() || null, tambem: m.tambem?.trim() || null, fontes: m.fontes, fichas: m.fichas ? [...m.fichas] : fichasDoModelo(item, catalogo) });
+  }
+  const pt = (a: string, b: string) => a.localeCompare(b, "pt-BR");
+  return linhas.sort((a, b) => pt(a.marcaReal, b.marcaReal) || pt(a.modeloReal ?? "", b.modeloReal ?? "") || pt(a.nomeJogo, b.nomeJogo));
+}
+
+/** Uma prateleira por marca real, com as marcas do jogo que as fontes ligam a ela. Marca sem nenhum modelo conferido ainda aparece, só com a ligação de marca. */
+export function agrupar(dados: DadosVR, linhas: LinhaVR[], catalogo: VeiculoBase[] = []): GrupoVR[] {
+  const grupos = new Map<string, GrupoVR>();
+  const pegar = (marcaReal: string) => {
+    const k = ancoraDaMarca(marcaReal);
+    if (!grupos.has(k)) grupos.set(k, { marcaReal, ancora: k, marcasDoJogo: [], fontesDaMarca: [], linhas: [], fichasDaMarca: [] });
+    return grupos.get(k)!;
+  };
+  for (const l of linhas) pegar(l.marcaReal).linhas.push(l);
+  for (const m of dados.marcas) {
+    if (m.fontes.length < MIN_FONTES) continue;
+    const g = pegar(m.marcaReal);
+    if (!g.marcasDoJogo.includes(m.marcaJogo)) g.marcasDoJogo.push(m.marcaJogo);
+    for (const f of m.fontes) if (!g.fontesDaMarca.some((x) => x.url === f.url)) g.fontesDaMarca.push(f);
+  }
+  for (const g of grupos.values()) {
+    const jaTem = new Set(g.linhas.flatMap((l) => l.fichas));
+    for (const c of catalogo) if (c.fabricante && g.marcasDoJogo.includes(c.fabricante) && !c.incerto && !jaTem.has(c.ficha) && !g.fichasDaMarca.includes(c.ficha)) g.fichasDaMarca.push(c.ficha);
+  }
+  return [...grupos.values()].sort((a, b) => b.linhas.length - a.linhas.length || a.marcaReal.localeCompare(b.marcaReal, "pt-BR"));
+}
+
+const termosDe = (q: string) => limpar(q).split(" ").filter((t) => t && !["gta", "6", "vi", "no", "do", "da", "de", "o", "a", "qual", "nome", "carro", "moto", "tem"].includes(t));
+const casa = (chave: string, palavras: string[], t: string) => [t, ...(SINONIMOS[t] ?? [])].some((s) => (s.includes(" ") ? chave.includes(s) : palavras.some((w) => w.startsWith(s))));
+
+/** Procura pelo carro de verdade (marca ou modelo) ou pelo nome no jogo. Todas as palavras têm de aparecer; quem casa pelo nome real vem antes. */
+export function buscarVidaReal(linhas: LinhaVR[], q: string, limite = 30): LinhaVR[] {
+  const termos = termosDe(q);
+  if (termos.length === 0) return [];
+  const out: { l: LinhaVR; p: number }[] = [];
+  for (const l of linhas) {
+    const real = limpar(l.real), jogo = limpar(`${l.nomeJogo} ${l.classe}`);
+    const pr = real.split(" "), pj = jogo.split(" ");
+    if (!termos.every((t) => casa(real, pr, t) || casa(jogo, pj, t))) continue;
+    out.push({ l, p: termos.filter((t) => casa(real, pr, t)).length * 2 + (l.modeloReal ? 1 : 0) + (l.fichas.length ? 0.5 : 0) });
+  }
+  return out.sort((a, b) => b.p - a.p || a.l.real.localeCompare(b.l.real, "pt-BR") || a.l.nomeJogo.localeCompare(b.l.nomeJogo, "pt-BR")).slice(0, limite).map((x) => x.l);
+}
+
+/** As marcas (prateleiras) que casam com a busca, para responder "qual é a Ferrari do jogo" mesmo sem modelo conferido. */
+export function buscarMarcas(grupos: GrupoVR[], q: string): GrupoVR[] {
+  const termos = termosDe(q);
+  if (termos.length === 0) return [];
+  return grupos.filter((g) => { const c = limpar(`${g.marcaReal} ${g.marcasDoJogo.join(" ")}`), p = c.split(" "); return termos.some((t) => casa(c, p, t)); });
+}
+
+export const pluralVR = (n: number, um: string, varios: string) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
+
+export function resumoVR(grupos: GrupoVR[]) {
+  const linhas = grupos.flatMap((g) => g.linhas);
+  return { marcas: grupos.length, modelos: linhas.length, comModelo: linhas.filter((l) => l.modeloReal).length, comFicha: linhas.filter((l) => l.fichas.length > 0).length };
+}

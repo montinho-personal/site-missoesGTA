@@ -35,7 +35,9 @@ export type TrackEvent =
   | "mission_reward_goal_linked" | "mission_report_submitted"
   // Arsenal Escondido, o localizador de armas (docs/25). Só modo, filtro, lugar e id de ficha.
   | "weapon_search" | "weapon_search_no_results" | "weapon_filter_used" | "weapon_card_clicked" | "weapon_wishlisted" | "weapon_collected"
-  | "weapon_collection_undone" | "weapon_arsenal_viewed" | "weapon_report_clicked";
+  | "weapon_collection_undone" | "weapon_arsenal_viewed" | "weapon_report_clicked"
+  // Tradutor de carros da vida real (docs/27). Nada do que a pessoa digita sai do aparelho: só se achou, quantos e o id do veículo.
+  | "real_car_search" | "real_car_search_no_results" | "real_car_result_clicked";
 
 const KEY = "gs:consent";
 export const getConsent = (): "granted" | "denied" | null => {

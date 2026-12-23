@@ -1,0 +1,288 @@
+{
+ "coletado_em": "2026-12-23",
+ "marcas": [
+  {
+   "marcaJogo": "Grotti",
+   "marcaReal": "Ferrari",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Pegassi",
+   "marcaReal": "Lamborghini",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Vapid",
+   "marcaReal": "Ford",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Pfister",
+   "marcaReal": "Porsche",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Übermacht",
+   "marcaReal": "BMW",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+    }
+   ]
+  }
+ ],
+ "modelos": [
+  {
+   "id": "toros",
+   "marcaReal": "Lamborghini",
+   "modeloReal": "Urus",
+   "tambem": "Lamborghini Aventador e Audi Q8",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-la-perle-bairro-onde-fica/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/toros"
+    }
+   ],
+   "fichas": [
+    "gta6-toros",
+    "gta6-suv-la-perle",
+    "gta6-casanova"
+   ]
+  },
+  {
+   "id": "penumbra-paul-walker-tribute",
+   "marcaReal": "Mitsubishi",
+   "modeloReal": "Eclipse",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-e-registrar-o-carro-de-paul-walker/"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-eclipse-paul-walker/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute"
+    }
+   ],
+   "fichas": [
+    "gta6-penumbra"
+   ]
+  },
+  {
+   "id": "cypher",
+   "marcaReal": "BMW",
+   "modeloReal": "M2",
+   "tambem": "traços do BMW M6 e do BMW M8",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cypher"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "marcaReal": "BMW",
+   "modeloReal": "X5",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/rebla-gts"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "invetero-coquette",
+   "marcaReal": "Chevrolet",
+   "modeloReal": "Corvette",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/coquette"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "emperor-sultan",
+   "marcaReal": "Lexus",
+   "modeloReal": "IS",
+   "tambem": "Mitsubishi Lancer Evolution VI e Subaru Impreza",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-emperor-sultan-onde-encontrar/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sultan"
+    }
+   ],
+   "fichas": [
+    "gta6-sultan-moses"
+   ]
+  },
+  {
+   "id": "progen-emerus",
+   "marcaReal": "McLaren",
+   "modeloReal": "Senna",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/emerus"
+    }
+   ],
+   "fichas": [
+    "gta6-vespucci-mansao",
+    "gta6-emerus-honeycomb",
+    "gta6-emerus-seaspray",
+    "gta6-emerus-black-widow"
+   ]
+  },
+  {
+   "id": "pfister-growler",
+   "marcaReal": "Porsche",
+   "modeloReal": "718 Cayman",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/growler"
+    }
+   ],
+   "fichas": [
+    "gta6-growler"
+   ]
+  },
+  {
+   "id": "vanessas-growler",
+   "marcaReal": "Porsche",
+   "modeloReal": "718 Cayman",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/porsche-rosa-gta-6-como-conseguir/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-como-conseguir-o-growler-rosa-da-vanessa/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler"
+    }
+   ],
+   "fichas": [
+    "gta6-growler-vanessa"
+   ]
+  },
+  {
+   "id": "driveshaft-gauntlet",
+   "marcaReal": "Dodge",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "As fontes concordam na marca, não no modelo: uma diz Challenger de primeira geração, outra diz que é a homenagem ao Charger de Dom Toretto.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-guardar-o-carro-de-dom-toretto/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet"
+    }
+   ],
+   "fichas": [
+    "gta6-gauntlet-dom"
+   ]
+  }
+ ]
+}
