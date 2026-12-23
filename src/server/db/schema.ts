@@ -1342,4 +1342,9 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "129_short_proprio_alvino_starfish",
     sql: `select 1;`,
   },
+  {
+    // Segundo retrato do app de 23/12/2026 (commit 3cc6354): só o seed relê os arquivos.
+    id: "130_retrato_app_3cc6354",
+    sql: `select 1;`,
+  },
 ];

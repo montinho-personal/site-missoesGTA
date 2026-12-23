@@ -193,3 +193,10 @@ Três buscas (Google, Brasil). A ficha banco-sinfrontera ficou em espera (ensina
 | driveshaft-marshall | monster truck gta 6 onde achar | Antihype e GameRant com guia; relacionadas "monster truck location", "can you register a monster truck" | monster truck, carro monstro, caminhonete gigante, Marshall |
 
 "Moto mais rápida" é promessa dos vídeos, não fato da ficha: só entra como apelido se a ficha disser.
+
+## Fichas novas do segundo retrato de 23/12/2026 (3cc6354)
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| mamba-gt-wyman | mamba gt gta 6 carcaças wyman onde achar | TechTudo "Carros de Wyman"; reels e vídeos "as 4 peças do Mamba GT 64"; relacionadas "Wyman GTA 6", "Mamba GT GTA 6 Randy" | Mamba GT, carros do Wyman, 4 peças do Mamba GT, carcaças do Mamba, Mamba GT 64 |
+| electric-fang-butterfly | tatuagem secreta gta 6 fliperama electric fang | Eklipse "Onde fica Electric Fang Tattoo"; reels "esse fliperama deixa o estúdio de tatuagem neon" | tatuagem secreta, fliperama secreto, Electric Fang, estúdio de tatuagem, Butterfly Lady |
