@@ -1,6 +1,6 @@
 # Diretrizes permanentes das ferramentas
 
-Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros), docs/22 (calculadora de venda de carros), docs/23 (localizador de dinheiro escondido) e docs/24 (localizador de missões e eventos).
+Vale para toda ferramenta nova do site. Detalhes de cada uma: docs/19 (códigos de cofres), docs/20 (calculadora de dinheiro), docs/21 (localizador de carros raros), docs/22 (calculadora de venda de carros), docs/23 (localizador de dinheiro escondido), docs/24 (localizador de missões e eventos) e docs/27, docs/28 (carros da vida real).
 
 **TODAS AS FERRAMENTAS DO PROJETO DEVERÃO SER INTEGRADAS SEMANTICAMENTE AOS ARTIGOS RELEVANTES, POSSUIR CTAs ESTRATÉGICOS NO SITE E SER ORGANIZADAS DE MANEIRA INTELIGENTE, DIDÁTICA E VISUALMENTE LIMPA DENTRO DO APLICATIVO.**
 

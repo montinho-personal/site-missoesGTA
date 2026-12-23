@@ -173,3 +173,36 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `key-lento-destaques` | gta 6 carros raros key lento | buscas relacionadas: "carros raros GTA 6 localização", "carros raros sem rastreador" | carros raros de Key Lento, carros de Key Lento, carros raros |
 | `caverna-stranger-things` | gta 6 caverna stranger things | guias e Shorts em português | Stranger Things, caverna de Stranger Things, Vecna, Mundo Invertido |
 | `caverna-cachoeira-kalaga` | gta 6 caverna atrás da cachoeira festa | vídeos ("caverna misteriosa") | caverna atrás da cachoeira, caverna da cachoeira, caverna misteriosa, festa na caverna |
+
+## Fichas novas do retrato 224e8d7, 22/12 (3 buscas no SerpApi)
+
+| Ficha | Busca | Quem aparece | Termos do jogador |
+|---|---|---|---|
+| `jaqueta-andy` | gta 6 jaqueta do andy | guias em inglês (Viced.gg), Reddit, matéria em português sobre a missão "Home Sweet Home"; buscas relacionadas: "Andy's jacket GTA 6" | jaqueta do Andy, jaqueta de couro, jaqueta da Lucia, Andy's jacket |
+| `crawler-nancy` | gta 6 nancy torre de celular garagem | vídeos e guias em português ("mistério da torre de celular", "corpo de Nancy") | mistério da torre de celular, torre de celular, Nancy, carro da Nancy |
+| `rainy-day-fund` | gta 6 rainy day fund dinheiro | guias em português ("esconderijo de Jason em Key Lento", "você perde seu dinheiro após o Capítulo 1?"), Reddit | dinheiro escondido do Jason, esconderijo do Jason, casa queimada, Rainy Day Fund |
+
+## Fichas novas de 23/12/2026 (retrato a67d761)
+
+Três buscas (Google, Brasil). A ficha banco-sinfrontera ficou em espera (ensina um glitch) e não teve busca.
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| cuban-hermes | carro dos cubanos gta 6 hermes contêiner | GTABase e Critical Hits com guia; reels "o Cuban Hermes do Vice City"; relacionadas "Albany Hermes GTA 6 location" | Cuban Hermes, carro dos cubanos, Hermes do Vice City, Hermes com chamas, Albany Hermes |
+| alvino-starfish | moto roxa starfish island gta 6 | reels e TikTok "a moto mais rápida do GTA 6 de graça", "moto mais bonita"; gta6zoom "Principe Burnished Alvino" | moto roxa, moto de Starfish Island, Principe Alvino, moto mais rápida, moto de graça |
+| driveshaft-marshall | monster truck gta 6 onde achar | Antihype e GameRant com guia; relacionadas "monster truck location", "can you register a monster truck" | monster truck, carro monstro, caminhonete gigante, Marshall |
+
+"Moto mais rápida" é promessa dos vídeos, não fato da ficha: só entra como apelido se a ficha disser.
+
+## Fichas novas do segundo retrato de 23/12/2026 (3cc6354)
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| mamba-gt-wyman | mamba gt gta 6 carcaças wyman onde achar | TechTudo "Carros de Wyman"; reels e vídeos "as 4 peças do Mamba GT 64"; relacionadas "Wyman GTA 6", "Mamba GT GTA 6 Randy" | Mamba GT, carros do Wyman, 4 peças do Mamba GT, carcaças do Mamba, Mamba GT 64 |
+| electric-fang-butterfly | tatuagem secreta gta 6 fliperama electric fang | Eklipse "Onde fica Electric Fang Tattoo"; reels "esse fliperama deixa o estúdio de tatuagem neon" | tatuagem secreta, fliperama secreto, Electric Fang, estúdio de tatuagem, Butterfly Lady |
+
+## Ficha nova do terceiro retrato de 23/12/2026 (af3e10e)
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| wendy-ronny | mulher de roupão pedindo ajuda estrada gta 6 | República DG "Vale a pena ajudar a se livrar de Ronny?"; reels "sempre pare quando te pedirem ajuda", "uma mulher de roupão vai parar seu carro implorando" | mulher de roupão, mulher pedindo ajuda na estrada, Ronny, Wendy, ajudar a mulher na estrada |

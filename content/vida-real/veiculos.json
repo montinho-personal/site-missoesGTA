@@ -1,0 +1,1145 @@
+{
+ "coletado_em": "2026-12-23",
+ "marcas": [
+  {
+   "marcaJogo": "Grotti",
+   "marcaReal": "Ferrari",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Pegassi",
+   "marcaReal": "Lamborghini",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Vapid",
+   "marcaReal": "Ford",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Pfister",
+   "marcaReal": "Porsche",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Übermacht",
+   "marcaReal": "BMW",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    },
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Albany",
+   "marcaReal": "Cadillac",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Annis",
+   "marcaReal": "Nissan",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "BF",
+   "marcaReal": "Volkswagen",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Benefactor",
+   "marcaReal": "Mercedes-Benz",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Bravado",
+   "marcaReal": "Dodge",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Bravado",
+   "marcaReal": "Ram",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Coil",
+   "marcaReal": "Tesla",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Declasse",
+   "marcaReal": "Chevrolet",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-caliente-picador-hot-rod/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Dinka",
+   "marcaReal": "Honda",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Ocelot",
+   "marcaReal": "Jaguar",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Progen",
+   "marcaReal": "McLaren",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  },
+  {
+   "marcaJogo": "Truffade",
+   "marcaReal": "Bugatti",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/"
+    }
+   ]
+  }
+ ],
+ "modelos": [
+  {
+   "id": "toros",
+   "marcaReal": "Lamborghini",
+   "modeloReal": "Urus",
+   "tambem": "Lamborghini Aventador e Audi Q8",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-la-perle-bairro-onde-fica/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/toros"
+    }
+   ],
+   "fichas": [
+    "gta6-toros",
+    "gta6-suv-la-perle"
+   ]
+  },
+  {
+   "id": "penumbra-paul-walker-tribute",
+   "marcaReal": "Mitsubishi",
+   "modeloReal": "Eclipse",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-e-registrar-o-carro-de-paul-walker/"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-eclipse-paul-walker/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute"
+    }
+   ],
+   "fichas": [
+    "gta6-penumbra"
+   ]
+  },
+  {
+   "id": "cypher",
+   "marcaReal": "BMW",
+   "modeloReal": "M2",
+   "tambem": "traços do BMW M6 e do BMW M8",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cypher"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "marcaReal": "BMW",
+   "modeloReal": "X5",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/rebla-gts"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "invetero-coquette",
+   "marcaReal": "Chevrolet",
+   "modeloReal": "Corvette",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/coquette"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "emperor-sultan",
+   "marcaReal": "Lexus",
+   "modeloReal": "IS",
+   "tambem": "Mitsubishi Lancer Evolution VI e Subaru Impreza",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-emperor-sultan-onde-encontrar/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sultan"
+    }
+   ],
+   "fichas": [
+    "gta6-sultan-moses"
+   ]
+  },
+  {
+   "id": "progen-emerus",
+   "marcaReal": "McLaren",
+   "modeloReal": "Senna",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/emerus"
+    }
+   ],
+   "fichas": [
+    "gta6-vespucci-mansao",
+    "gta6-emerus-honeycomb",
+    "gta6-emerus-seaspray"
+   ]
+  },
+  {
+   "id": "pfister-growler",
+   "marcaReal": "Porsche",
+   "modeloReal": "718 Cayman",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/growler"
+    }
+   ],
+   "fichas": [
+    "gta6-growler"
+   ]
+  },
+  {
+   "id": "vanessas-growler",
+   "marcaReal": "Porsche",
+   "modeloReal": "718 Cayman",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/porsche-rosa-gta-6-como-conseguir/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-como-conseguir-o-growler-rosa-da-vanessa/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler"
+    }
+   ],
+   "fichas": [
+    "gta6-growler-vanessa"
+   ]
+  },
+  {
+   "id": "driveshaft-gauntlet",
+   "marcaReal": "Dodge",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "As fontes concordam na marca, não no modelo: uma diz Challenger de primeira geração, outra diz que é a homenagem ao Charger de Dom Toretto.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-guardar-o-carro-de-dom-toretto/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet"
+    }
+   ],
+   "fichas": [
+    "gta6-gauntlet-dom"
+   ]
+  },
+  {
+   "id": "obey-tailgater-s",
+   "marcaReal": "Audi",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "As fontes concordam na marca, não no modelo: uma diz RS3 Sedan, outra diz A6.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/tailgater-s"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "andrew-nodes-thrax",
+   "marcaReal": "Bugatti",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
+    }
+   ],
+   "fichas": [
+    "gta6-flusher"
+   ]
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "marcaReal": "Cadillac",
+   "modeloReal": "Escalade",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/cavalcade-xl"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "coquette-d10",
+   "marcaReal": "Chevrolet",
+   "modeloReal": "Corvette C8",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/coquette-d10"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "marcaReal": "Chevrolet",
+   "modeloReal": "Camaro",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/vigero-zx-convertible"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "pmp-700",
+   "marcaReal": "Chrysler",
+   "modeloReal": "300",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pmp-700"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "bravado-banshee",
+   "marcaReal": "Dodge",
+   "modeloReal": "Viper",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/banshee"
+    }
+   ],
+   "fichas": [
+    "gta6-banshee"
+   ]
+  },
+  {
+   "id": "gauntlet-hellfire",
+   "marcaReal": "Dodge",
+   "modeloReal": "Challenger",
+   "tambem": null,
+   "divergencia": "As fontes concordam no Challenger, não na versão: uma diz SRT Demon, outra diz SRT Hellcat.",
+   "fontes": [
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "marcaReal": "Ferrari",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/carbonizzare"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "marcaReal": "Ferrari",
+   "modeloReal": "SF90 Stradale",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/itali-rsx"
+    }
+   ],
+   "fichas": [
+    "gta6-rsx",
+    "gta6-status-rsx",
+    "gta6-dolce-vita-rsx"
+   ]
+  },
+  {
+   "id": "67-vapid-dominator-buggy",
+   "marcaReal": "Ford",
+   "modeloReal": "Mustang de 1967",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/dominator-buggy-67"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "70-vapid-ganado",
+   "marcaReal": "Ford",
+   "modeloReal": "Ranchero de 1970",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-first-hour-hits-every-flavor-of-car-nerd/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/ganado"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "caracara-4x4",
+   "marcaReal": "Ford",
+   "modeloReal": "F-150 Raptor",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "Autoranking",
+     "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/"
+    }
+   ],
+   "fichas": [
+    "gta6-june-warehouse"
+   ]
+  },
+  {
+   "id": "stanier-g2",
+   "marcaReal": "Ford",
+   "modeloReal": "Crown Victoria",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/stanier-g2"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "vapid-dominator",
+   "marcaReal": "Ford",
+   "modeloReal": "Mustang",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dominator"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "zorrusso",
+   "marcaReal": "Italdesign",
+   "modeloReal": "Zerouno",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/zorrusso"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "canis-kamacho",
+   "marcaReal": "Jeep",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/kamacho"
+    }
+   ],
+   "fichas": [
+    "gta6-carrier",
+    "gta6-watson-mansao"
+   ]
+  },
+  {
+   "id": "dantes-vitello",
+   "marcaReal": "Lamborghini",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "lustrous-toros",
+   "marcaReal": "Lamborghini",
+   "modeloReal": "Urus",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/"
+    },
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-encontrar-lamborghini-dourada/"
+    },
+    {
+     "nome": "O Vício",
+     "url": "https://ovicio.com.br/gta-vi-como-conseguir-uma-lamborghini-urus/"
+    }
+   ],
+   "fichas": [
+    "gta6-casanova"
+   ]
+  },
+  {
+   "id": "pegassi-tempesta",
+   "marcaReal": "Lamborghini",
+   "modeloReal": "Huracán",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/tempesta"
+    }
+   ],
+   "fichas": [
+    "gta6-tempesta",
+    "gta6-crimsonpalms"
+   ]
+  },
+  {
+   "id": "pegassi-vitello",
+   "marcaReal": "Lamborghini",
+   "modeloReal": "Aventador",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/"
+    }
+   ],
+   "fichas": [
+    "gta6-vitello"
+   ]
+  },
+  {
+   "id": "baller",
+   "marcaReal": "Land Rover",
+   "modeloReal": "Range Rover",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/baller"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "emperor-vectre",
+   "marcaReal": "Lexus",
+   "modeloReal": "RC F",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/vectre"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "black-widow-emerus",
+   "marcaReal": "McLaren",
+   "modeloReal": "Senna",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-mclaren-senna-nissan-skyline/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/"
+    }
+   ],
+   "fichas": [
+    "gta6-emerus-black-widow"
+   ]
+  },
+  {
+   "id": "benefactor-dubsta",
+   "marcaReal": "Mercedes-Benz",
+   "modeloReal": "Classe G",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dubsta"
+    }
+   ],
+   "fichas": [
+    "gta6-freddie"
+   ]
+  },
+  {
+   "id": "90-annis-elegy",
+   "marcaReal": "Nissan",
+   "modeloReal": "Skyline GT-R",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/elegy-retro-custom"
+    }
+   ],
+   "fichas": [
+    "gta6-elegy-drift",
+    "gta6-chameleon-elegy"
+   ]
+  },
+  {
+   "id": "pixel-elegy",
+   "marcaReal": "Nissan",
+   "modeloReal": "Skyline GT-R",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-mclaren-senna-nissan-skyline/"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-pixel-elegy/"
+    }
+   ],
+   "fichas": [
+    "gta6-pixel-elegy"
+   ]
+  },
+  {
+   "id": "astron",
+   "marcaReal": "Porsche",
+   "modeloReal": "Macan",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/astron"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "pfister-neon",
+   "marcaReal": "Porsche",
+   "modeloReal": "Taycan",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/neon"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "bravado-bison-1800",
+   "marcaReal": "Ram",
+   "modeloReal": "1500",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/bison-1800"
+    }
+   ],
+   "fichas": []
+  },
+  {
+   "id": "coil-raiden",
+   "marcaReal": "Tesla",
+   "modeloReal": "Model S",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/raiden"
+    }
+   ],
+   "fichas": []
+  }
+ ]
+}

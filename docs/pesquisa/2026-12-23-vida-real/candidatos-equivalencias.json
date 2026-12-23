@@ -1,0 +1,5141 @@
+{
+ "_leia": "Pesquisa de 23/12/2026. 'fontes_que_concordam' conta publicações diferentes que foram LIDAS e dizem o mesmo modelo (ou a mesma marca, quando modelo_real é null). 'grupos_de_origem_que_concordam' é a contagem depois de juntar ao GTABase as páginas que repetem a ficha dele ou o citam como fonte (fichas do Critical Hits, lista do allthings.how, alguns textos do Game Over Drive): quando vale 1, as duas fontes provavelmente NÃO são independentes. O campo diz traz o trecho da fonte, às vezes abreviado. Nada aqui vem de memória de GTA 5/Online.",
+ "marcas": [
+  {
+   "marca_jogo": "Grotti",
+   "marca_real": "Ferrari",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Grotti: based on real-life Ferrari cars",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "fabricantes fictícias inspiradas em montadoras verdadeiras, como Grotti no lugar da Ferrari",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "fontes_que_concordam": 2
+  },
+  {
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Pegassi: based on real-life Lamborghini cars, as well as Piaggio & Ducati bikes",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Pegassi no [lugar] da Lamborghini",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "fontes_que_concordam": 2
+  },
+  {
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Vapid: based on real-life Ford cars",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid no [lugar] da Ford",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "fontes_que_concordam": 2
+  },
+  {
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Pfister: based on real-life Porsche cars",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/",
+     "diz": "A Pfister é a marca fictícia que a Rockstar usa para os modelos inspirados na Porsche",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/porsche-rosa-gta-6-como-conseguir/",
+     "diz": "A Rockstar utiliza a marca fictícia Pfister em seus veículos inspirados na Porsche",
+     "grupo_de_origem": "Game Over Drive"
+    }
+   ],
+   "fontes_que_concordam": 2
+  },
+  {
+   "marca_jogo": "Übermacht",
+   "marca_real": "BMW",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Übermacht: based on real-life BMW cars",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "Grand Theft Auto 6 uses the fictional manufacturer Ubermacht in place of BMW.",
+     "grupo_de_origem": "games.gg"
+    }
+   ],
+   "fontes_que_concordam": 2
+  }
+ ],
+ "modelos": [
+  {
+   "id": "toros",
+   "nome_jogo": "Toros",
+   "classe": "SUV",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Urus",
+   "fontes_que_concordam": 4,
+   "grupos_de_origem_que_concordam": 4,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/",
+     "diz": "SUV de luxo inspirado no Lamborghini Urus",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-la-perle-bairro-onde-fica/",
+     "diz": "Pegassi Toros, SUV inspirado no Lamborghini Urus",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-car-locations-urus-drift-car-zorrusso/",
+     "diz": "the SUV players search for as the GTA 6 Urus is the Pegassi Toros",
+     "grupo_de_origem": "games.gg"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/toros",
+     "diz": "Based on (Real Life): Lamborghini Urus, Lamborghini Aventador, Audi Q8",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "penumbra-paul-walker-tribute",
+   "nome_jogo": "Penumbra (Paul Walker Tribute)",
+   "classe": "Cupê",
+   "marca_real": "Mitsubishi",
+   "modelo_real": "Eclipse",
+   "fontes_que_concordam": 4,
+   "grupos_de_origem_que_concordam": 4,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-penumbra-de-paul-walker/",
+     "diz": "Seu visual é baseado no Mitsubishi Eclipse de Velozes e Furiosos",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-e-registrar-o-carro-de-paul-walker/",
+     "diz": "referência ao Mitsubishi Eclipse verde dirigido por Brian O'Conner ... chamado de Maibatsu '97 Penumbra FF",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-eclipse-paul-walker/",
+     "diz": "O carro inspirado no Mitsubishi Eclipse de Paul Walker em GTA 6 é o Maibatsu Penumbra FF '97",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-carros-raros-gratis-localizacao/",
+     "diz": "Maibatsu '97 Penumbra FF, o Eclipse de Paul Walker ... remete ao Mitsubishi de Brian O'Conner",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "Brian's '97 Maibatsu Penumbra FF: a nod to Paul Walker's Mitsubishi Eclipse in The Fast and the Furious",
+     "grupo_de_origem": "allthings.how"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute",
+     "diz": "Based on (Real Life): Mitsubishi Eclipse (The Fast and the Furious)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cypher",
+   "nome_jogo": "Cypher",
+   "classe": "Cupê",
+   "marca_real": "BMW",
+   "modelo_real": "M2",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": "M2 (F87)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "a two-seat coupe modelled on the smaller BMW M2",
+     "grupo_de_origem": "games.gg"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Übermacht Cypher (baseado no BMW M2)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cypher",
+     "diz": "Based on (Real Life): BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "invetero-coquette",
+   "nome_jogo": "Invetero Coquette",
+   "classe": "Esportivo",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": "Corvette C7 (GTABase: \"Corvette C7, 2014 Corvette Stingray\"; o Critical Hits fala em C7 e C8 para o Coquette e o Coquette D10; o Game Over Drive só diz Chevrolet Corvette)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Invetero Coquette e sua variante Coquette D10 (inspirados no Corvette C7 e C8)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/",
+     "diz": "O Invetero Coquette, inspirado no Chevrolet Corvette",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/coquette",
+     "diz": "Based on (Real Life): Corvette C7, 2014 Corvette Stingray",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "emperor-sultan",
+   "nome_jogo": "Emperor Sultan",
+   "classe": "Esportivo",
+   "marca_real": "Lexus",
+   "modelo_real": "IS",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": "IS (+ Mitsubishi Lancer Evo VI, Subaru Impreza)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-obter-o-emperor-sultan/",
+     "diz": "inspirado no Lexus IS, no Mitsubishi Lancer Evo VI e no Subaru Impreza",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-emperor-sultan-onde-encontrar/",
+     "diz": "Mistura de Lexus IS (Altezza), Mitsubishi Lancer Evolution VI e Subaru Impreza",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sultan",
+     "diz": "Based on (Real Life): Lexus IS, Mitsubishi Lancer Evo VI, Subaru Impreza",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "progen-emerus",
+   "nome_jogo": "Progen Emerus",
+   "classe": "Superesportivo",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-e-como-conseguir-o-progen-emerus/",
+     "diz": "Baseado em: McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "visual inspirado no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "Baseada na McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/",
+     "diz": "Inspirado na McLaren Senna, o Progen Emerus",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/emerus",
+     "diz": "Based on (Real Life): McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "nome_jogo": "Übermacht Rebla GTS",
+   "classe": "SUV",
+   "marca_real": "BMW",
+   "modelo_real": "X5",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": "X5 (4ª geração)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "Rebla GTS: the X5-style SUV",
+     "grupo_de_origem": "games.gg"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/rebla-gts",
+     "diz": "Based on (Real Life): Fourth generation BMW X5",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pfister-growler",
+   "nome_jogo": "Pfister Growler",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "718 Cayman",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/",
+     "diz": "O Pfister Growler é a versão de GTA 6 do Porsche 718 Cayman",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/growler",
+     "diz": "Based on (Real Life): Porsche 718 Cayman",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vanessas-growler",
+   "nome_jogo": "Vanessa's Growler",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "718 Cayman",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/porsche-rosa-gta-6-como-conseguir/",
+     "diz": "Vanessa's Growler, um Pfister Growler inspirado no Porsche 718 Cayman",
+     "grupo_de_origem": "Game Over Drive"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-como-conseguir-o-growler-rosa-da-vanessa/",
+     "diz": "O veículo é um Pfister inspirado no Porsche Cayman",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "Vanessa's Growler (the pink Porsche)",
+     "grupo_de_origem": "allthings.how"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler",
+     "diz": "Based on (Real Life): Porsche 718 Cayman",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "67-vapid-dominator-buggy",
+   "nome_jogo": "'67 Vapid Dominator Buggy",
+   "classe": "Fora de estrada",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang (1ª geração)",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-dominator-buggy-67/",
+     "diz": "baseado em um Ford Mustang de primeira geração com suspensão elevada",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Dominator Buggy '67 (um Ford Mustang de primeira geração com suspensão elevada)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Dominator Buggy '67: First-gen Ford Mustang, lifted",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/dominator-buggy-67",
+     "diz": "Based on (Real Life): Ford Mustang (1st Gen), with lifted suspension",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "70-vapid-ganado",
+   "nome_jogo": "'70 Vapid Ganado",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Ranchero 1970",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": "Ranchero 1970 (+ Mercury Cougar 1969–70)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Ganado '70: 1970 Ford Ranchero, 1969–70 Mercury Cougar",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Ganado ... inspirado no Ford Ranchero de quinta geração e no Mercury Cougar de 1969-1970",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/ganado",
+     "diz": "Based on (Real Life): 1970 Ford Ranchero and 1969–1970 Mercury Cougar",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "72-dinka-enduro",
+   "nome_jogo": "'72 Dinka Enduro",
+   "classe": "Moto",
+   "marca_real": "Honda",
+   "modelo_real": "XL350 / XR500 / série CB",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-a-dinka-enduro-72/",
+     "diz": "Baseada em: Honda XL350, XR500 e modelos da série CB",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Dinka Enduro (moto inspirada nas Honda XL350 e XR500)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Dinka Enduro: Honda XL350, XR500, CB series",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/enduro",
+     "diz": "Based on (Real Life): Honda XL350, XR500 & CB Series",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "90-annis-elegy",
+   "nome_jogo": "'90 Annis Elegy",
+   "classe": "Cupê",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-elegy-onde-encontrar/",
+     "diz": "O '90 Annis Elegy é baseado no Skyline GT-R da geração R32",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-annis-drifter-elegy-preco-estatisticas-e-como-obter/",
+     "diz": "variante do Elegy '90, modelo de 1990 inspirado no Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/elegy-retro-custom",
+     "diz": "Based on (Real Life): Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "bravado-bison-1800",
+   "nome_jogo": "Bravado Bison 1800",
+   "classe": "Picape",
+   "marca_real": "Ram",
+   "modelo_real": "1500 (DT)",
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-registrar-o-bravado-bison-1800/",
+     "diz": "Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/bison-1800",
+     "diz": "Based on (Real Life): Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "obey-tailgater-s",
+   "nome_jogo": "Obey Tailgater S",
+   "classe": "Sedã",
+   "marca_real": "Audi",
+   "modelo_real": "RS3 Sedan",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-a-obey-tailgater-s/",
+     "diz": "Modelo de referência: Audi RS3 Sedan",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/tailgater-s",
+     "diz": "Based on (Real Life): Audi RS3 Sedan",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "benefactor-schafter-v12",
+   "nome_jogo": "Benefactor Schafter V12",
+   "classe": "Esportivo",
+   "marca_real": "Brabus",
+   "modelo_real": "E V12",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-registrar-a-benefactor-schafter-v12/",
+     "diz": "seu design é baseado no Brabus E V12",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/schafter-v12",
+     "diz": "Based on (Real Life): Brabus E V12",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "andrew-nodes-thrax",
+   "nome_jogo": "Andrew Node's Thrax",
+   "classe": "Superesportivo",
+   "marca_real": "Bugatti",
+   "modelo_real": "Divo",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": "Divo (+ Italdesign Zerouno)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-conseguir-o-andrew-nodes-thrax/",
+     "diz": "inspirado no Bugatti Divo e no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Bugatti Divo e no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/",
+     "diz": "This modified Bugatti-inspired vehicle",
+     "grupo_de_origem": "KeenGamer"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "diz": "Based on (Real Life): Bugatti Divo, Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "85-albany-emperor",
+   "nome_jogo": "'85 Albany Emperor",
+   "classe": "Sedã",
+   "marca_real": "Cadillac",
+   "modelo_real": null,
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": "as fontes concordam só na marca: Critical Hits diz Cadillac Fleetwood; GTABase diz Cadillac Sedan de Ville (1977–1980) / Brougham (1986–1990)",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Albany Emperor (inspirado no Cadillac Fleetwood)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/emperor",
+     "diz": "Based on (Real Life): 1977-1980 Cadillac Sedan de Ville (5th Gen) and 1986–1990 Cadillac Brougham",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "64-invetero-coquette",
+   "nome_jogo": "'64 Invetero Coquette",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette C2",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-carro-do-homem-aranha-spiderweb-coquette/",
+     "diz": "Invetero Coquette de 1964, inspirado no Chevrolet Corvette C2",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/coquette-classic",
+     "diz": "Based on (Real Life): Chevrolet Corvette C2",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "77-imponte-phoenix",
+   "nome_jogo": "'77 Imponte Phoenix",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Camaro / Pontiac Firebird",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Imponte Phoenix (que remete ao Chevy Camaro e ao Pontiac Firebird)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/phoenix",
+     "diz": "Based on (Real Life): Chevy Camaro, Pontiac Firebird (2nd generation)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "coquette-d10",
+   "nome_jogo": "Coquette D10",
+   "classe": "Esportivo",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette C8",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "visual baseado no Chevrolet Corvette C8, a Coquette D10",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Invetero Coquette e sua variante Coquette D10 (inspirados no Corvette C7 e C8)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/coquette-d10",
+     "diz": "Based on (Real Life): Chevrolet Corvette C8",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pmp-700",
+   "nome_jogo": "PMP 700",
+   "classe": "Sedã",
+   "marca_real": "Chrysler",
+   "modelo_real": "300 (2ª geração)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Schyster PMP 700: Second-gen Chrysler 300",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pmp-700",
+     "diz": "Based on (Real Life): Second-generation Chrysler 300 (LD)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "bravado-banshee",
+   "nome_jogo": "Bravado Banshee",
+   "classe": "Esportivo",
+   "marca_real": "Dodge",
+   "modelo_real": "Viper",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-bravado-banshee/",
+     "diz": "inspirado no Dodge Viper",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Bravado Banshee (baseado no Dodge Viper)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/banshee",
+     "diz": "Based on (Real Life): Dodge Viper",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "driveshaft-gauntlet",
+   "nome_jogo": "DriveShaft Gauntlet",
+   "classe": "Muscle car",
+   "marca_real": "Dodge",
+   "modelo_real": null,
+   "fontes_que_concordam": 3,
+   "grupos_de_origem_que_concordam": 3,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": "Todas dizem Dodge, mas não o mesmo modelo: a ficha do GTABase (e o Critical Hits que a repete) diz Dodge Challenger de 1ª geração; outro guia do Critical Hits e o allthings.how dizem que é a homenagem ao Dodge Charger (R/T 1970) de Dom Toretto em Velozes e Furiosos.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-driveshaft-gauntlet-e-como-obte-lo/",
+     "diz": "baseado no Dodge Challenger de primeira geração",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-guardar-o-carro-de-dom-toretto/",
+     "diz": "Bravado DriveShaft Gauntlet, uma referência ao Dodge Charger R/T de 1970, de Velozes e Furiosos",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "DriveShaft Gauntlet: It's the counterpart to Dom Toretto's Charger",
+     "grupo_de_origem": "allthings.how"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet",
+     "diz": "Based on (Real Life): First generation Dodge Challenger",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "gauntlet-hellfire",
+   "nome_jogo": "Gauntlet Hellfire",
+   "classe": "Muscle car",
+   "marca_real": "Dodge",
+   "modelo_real": "Challenger SRT Demon 2018",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": "Challenger SRT Demon 2018 (+ Chevrolet Camaro, Ford Mustang)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "referências ao Dodge Challenger Demon de 2018, ao Chevrolet Camaro e ao Ford Mustang",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire",
+     "diz": "Based on (Real Life): 2018 Dodge Challenger Demon, 5th Gen Chevrolet Camaro, 6th Gen Ford Mustang",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "nome_jogo": "Nagasaki Carbon RS",
+   "classe": "Moto",
+   "marca_real": "Ducati",
+   "modelo_real": "1199",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": "1199 (+ EBR 1190RS)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-5-melhores-motos-de-gta-6-para-fugir-da-policia/",
+     "diz": "Nagasaki Carbon RS ... Inspirada na Ducati 1199 e na EBR 1190RS",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/carbon-rs",
+     "diz": "Based on (Real Life): Ducati 1199, EBR 1190RS",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "principe-alvino-v1",
+   "nome_jogo": "Principe Alvino V1",
+   "classe": "Moto",
+   "marca_real": "Ducati",
+   "modelo_real": "Panigale V2",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Principe Alvino V1 (inspirado na Ducati Panigale V2)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-5-melhores-motos-de-gta-6-para-fugir-da-policia/",
+     "diz": "Principe Alvino V1 ... Inspirada na Ducati Panigale V2",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/alvino-v1",
+     "diz": "Based on (Real Life): Ducati Panigale V2 Sport Bike",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "nome_jogo": "Grotti Itali RSX",
+   "classe": "Superesportivo",
+   "marca_real": "Ferrari",
+   "modelo_real": "SF90 Stradale",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-grotti-itali-rsx-e-suas-variantes/",
+     "diz": "tem como referência a Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "proporções inspiradas na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "inspirada na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/itali-rsx",
+     "diz": "Based on (Real Life): Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "78-osprey-journey",
+   "nome_jogo": "'78 Osprey Journey",
+   "classe": "Van",
+   "marca_real": "Fleetwood",
+   "modelo_real": "Pace Arrow (1979–1981)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-osprey-journey-78/",
+     "diz": "Fleetwood Pace Arrow de 1979 a 1981",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/journey",
+     "diz": "Based on (Real Life): 1979–1981 Fleetwood Pace Arrow",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "98-vapid-stanier",
+   "nome_jogo": "'98 Vapid Stanier",
+   "classe": "Sedã",
+   "marca_real": "Ford",
+   "modelo_real": "Crown Victoria",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-stanier-onde-encontrar/",
+     "diz": "O Vapid Stanier, sedã de GTA 6 inspirado no Ford Crown Victoria (a frase fala da família Stanier)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/stanier",
+     "diz": "Based on (Real Life): Ford Crown Victoria",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "dominator-asp",
+   "nome_jogo": "Dominator ASP",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": "Mustang SVT Cobra R (New Edge)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Dominator e suas variantes ASP e GTX (baseados no Ford Mustang)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dominator-asp",
+     "diz": "Based on (Real Life): Ford Mustang SVT Cobra R (New Edge)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "stanier-g2",
+   "nome_jogo": "Stanier G2",
+   "classe": "Sedã",
+   "marca_real": "Ford",
+   "modelo_real": "Crown Victoria",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-stanier-onde-encontrar/",
+     "diz": "O Vapid Stanier, sedã de GTA 6 inspirado no Ford Crown Victoria (a frase fala da família Stanier)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/stanier-g2",
+     "diz": "Based on (Real Life): Ford Crown Victoria",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vapid-aleutian",
+   "nome_jogo": "Vapid Aleutian",
+   "classe": "SUV",
+   "marca_real": "Ford",
+   "modelo_real": "Expedition",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Aleutian (inspirado no Ford Expedition)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/aleutian",
+     "diz": "Based on (Real Life): Fourth generation Ford Expedition (U553)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vapid-dominator",
+   "nome_jogo": "Vapid Dominator",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Dominator e suas variantes ASP e GTX (baseados no Ford Mustang)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dominator",
+     "diz": "Based on (Real Life): Ford Mustang",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vapid-speedo",
+   "nome_jogo": "Vapid Speedo",
+   "classe": "Van",
+   "marca_real": "Ford",
+   "modelo_real": "E-Series (2008–2014)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-obter-o-vapid-speedo/",
+     "diz": "Inspiração em um veículo real: Ford E-Series (2008–2014)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/speedo",
+     "diz": "Based on (Real Life): Ford E-Series (2008–2014)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "wymans-dominator-buggy",
+   "nome_jogo": "Wyman's Dominator Buggy",
+   "classe": "Fora de estrada",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang (1ª geração)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-buggy-dominator-da-wyman/",
+     "diz": "inspirado em um Ford Mustang de primeira geração com suspensão elevada",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "changelog da página de veículos: Vapid Wyman's Dominator Buggy — Ford Mustang (1st Gen), with lifted suspension",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "western-zombie-bobber",
+   "nome_jogo": "Western Zombie Bobber",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Fat Bob Custom / Iron 883 (bobber)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-western-zombie-bobber/",
+     "diz": "variante bobber da Harley-Davidson Fat Bob Custom e da Iron 883",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/zombie-chopper",
+     "diz": "Based on (Real Life): Bobber variant of Harley Davidson Fat Bob Custom, Iron 883",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "zorrusso",
+   "nome_jogo": "Zorrusso",
+   "classe": "Superesportivo",
+   "marca_real": "Italdesign",
+   "modelo_real": "Zerouno",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "a Zorrusso toma como referência a Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "inspiração no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/zorrusso",
+     "diz": "Based on (Real Life): Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "maibatsu-manchez",
+   "nome_jogo": "Maibatsu Manchez",
+   "classe": "Moto",
+   "marca_real": "KTM",
+   "modelo_real": "500 cc",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-5-melhores-motos-de-gta-6-para-fugir-da-policia/",
+     "diz": "Maibatsu Manchez ... inspirada em uma KTM de 500 cilindradas",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/manchez",
+     "diz": "Based on (Real Life): 500cc KTM",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "charred-toros",
+   "nome_jogo": "Charred Toros",
+   "classe": "SUV",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Urus",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-guardar-o-charred-toros/",
+     "diz": "Seu design se inspira no Lamborghini Urus, no Lamborghini Aventador e no Audi Q8",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/charred-toros",
+     "diz": "Based on (Real Life): Lamborghini Urus, Lamborghini Aventador, Audi Q8",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "dantes-vitello",
+   "nome_jogo": "Dante's Vitello",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Aventador",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-vitello-de-dante/",
+     "diz": "Seu design é baseado no Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/",
+     "diz": "Dante's Vitello is a modified Lamborghini-inspired supercar",
+     "grupo_de_origem": "KeenGamer"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+     "diz": "Based on (Real Life): Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "lipgloss-vitello",
+   "nome_jogo": "Lipgloss Vitello",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Aventador",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "outra versão inspirada no Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/lipgloss-vitello",
+     "diz": "Based on (Real Life): Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pegassi-tempesta",
+   "nome_jogo": "Pegassi Tempesta",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Huracán / Centenario",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-a-pegassi-tempesta-e-suas-variantes/",
+     "diz": "inspirado na Lamborghini Huracán e na Lamborghini Centenario",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "Inspirada na Lamborghini Huracán",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Pegassi Tempesta, baseado no Lamborghini Huracán",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/tempesta",
+     "diz": "Based on (Real Life): Lamborghini Huracán/Centenario, proposed 2015 Lotus Esprit",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "benefactor-dubsta",
+   "nome_jogo": "Benefactor Dubsta",
+   "classe": "SUV",
+   "marca_real": "Mercedes-Benz",
+   "modelo_real": "Classe G",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Benefactor Dubsta (que remete ao Mercedes Classe G)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dubsta",
+     "diz": "Based on (Real Life): Mercedes-Benz G-Class",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "95-annis-hellion",
+   "nome_jogo": "'95 Annis Hellion",
+   "classe": "SUV",
+   "marca_real": "Nissan",
+   "modelo_real": "Patrol",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": "Patrol (+ Jeep Cherokee XJ)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Annis Hellion (inspirado no Nissan Patrol)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/hellion",
+     "diz": "Based on (Real Life): Nissan Patrol Safari Y6, Jeep Cherokee (XJ)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "drifter-elegy",
+   "nome_jogo": "Drifter Elegy",
+   "classe": "Cupê",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-annis-drifter-elegy-preco-estatisticas-e-como-obter/",
+     "diz": "Modelo real usado como referência: Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-drifter-elegy/",
+     "diz": "tem como referência real o Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "This is the drift Skyline",
+     "grupo_de_origem": "allthings.how"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "diz": "Based on (Real Life): Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "furia",
+   "nome_jogo": "Furia",
+   "classe": "Superesportivo",
+   "marca_real": "Pininfarina",
+   "modelo_real": "Battista",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "inspirado no Pininfarina Battista",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Pininfarina Battista",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/furia",
+     "diz": "Based on (Real Life): Pininfarina Battista",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "88-pfister-comet",
+   "nome_jogo": "'88 Pfister Comet",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "911 Turbo (930)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-pfister-comet-88/",
+     "diz": "Baseado em: Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/comet-retro-custom",
+     "diz": "Based on (Real Life): Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "astron",
+   "nome_jogo": "Astron",
+   "classe": "SUV",
+   "marca_real": "Porsche",
+   "modelo_real": "Macan",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Pfister Astron (baseado no Porsche Macan)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/astron",
+     "diz": "Based on (Real Life): Porsche Macan",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "class-act-comet",
+   "nome_jogo": "Class Act Comet",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "911 Turbo (930)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": "Critical Hits diz Porsche 911 (930) Rauh-Welt",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-class-act-comet/",
+     "diz": "Seu design é baseado no Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado em um Porsche 911 930 da Rauh-Welt",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/class-act-comet",
+     "diz": "Based on (Real Life): Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pfister-comet-s2",
+   "nome_jogo": "Pfister Comet S2",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "911 Turbo S Cabriolet",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Porsche 911 Turbo S Cabriolet",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/comet-s2-cabrio",
+     "diz": "Based on (Real Life): Porsche 911 Turbo S Cabriolet",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "jubilee",
+   "nome_jogo": "Jubilee",
+   "classe": "SUV",
+   "marca_real": "Rolls-Royce",
+   "modelo_real": "Cullinan",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-buckingham-jubilee-e-suas-variantes/",
+     "diz": "SUV de luxo inspirado no Rolls-Royce Cullinan",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Enus Jubilee (inspirado no Rolls-Royce Cullinan)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/jubilee",
+     "diz": "Based on (Real Life): Rolls-Royce Cullinan",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "coil-raiden",
+   "nome_jogo": "Coil Raiden",
+   "classe": "Sedã",
+   "marca_real": "Tesla",
+   "modelo_real": "Model S",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-coil-raiden/",
+     "diz": "Modelo de referência: Tesla Model S",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/raiden",
+     "diz": "Based on (Real Life): Tesla Model S",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "nagasaki-street-blazer",
+   "nome_jogo": "Nagasaki Street Blazer",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YFZ450",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-nagasaki-street-blazer/",
+     "diz": "Inspiração na vida real: Yamaha YFZ450",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/blazer",
+     "diz": "Based on (Real Life): Yamaha YFZ450",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  }
+ ],
+ "uma_fonte_so": [
+  {
+   "id": "obey-8f-drafter",
+   "nome_jogo": "Obey 8F Drafter",
+   "classe": "Cupê",
+   "marca_real": "Audi",
+   "modelo_real": "RS5 Coupé 2018",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/8f-drafter",
+     "diz": "Based on (Real Life): 2018 Audi RS5 Coupe",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "bareback-cypher",
+   "nome_jogo": "Bareback Cypher",
+   "classe": "Cupê",
+   "marca_real": "BMW",
+   "modelo_real": "M2 (F87)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-ubermacht-bareback-cypher-estatisticas-e-onde-encontrar/",
+     "diz": "Seu visual tem como base o BMW M2 (F87), com elementos de design do BMW M6 (F13) e do BMW M8 (F92)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "burning-cypher",
+   "nome_jogo": "Burning Cypher",
+   "classe": "Cupê",
+   "marca_real": "BMW",
+   "modelo_real": "M2 (F87)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "cupê inspirado no BMW M2 (F87), com elementos dos BMW M6 (F13) e M8 (F92)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "glitterbomb-apoc",
+   "nome_jogo": "Glitterbomb APOC",
+   "classe": "Cupê",
+   "marca_real": "BMW",
+   "modelo_real": "M6 (E63)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/glitterbomb-apoc",
+     "diz": "Based on (Real Life): BMW M6 E63",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "ubermacht-apoc",
+   "nome_jogo": "Übermacht Apoc",
+   "classe": "Cupê",
+   "marca_real": "BMW",
+   "modelo_real": "Série 6 (E64)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "Apoc: the convertible modelled on the BMW 6 Series E64",
+     "grupo_de_origem": "games.gg"
+    }
+   ],
+   "observacao": "A ficha do GTABase da variante Glitterbomb APOC diz BMW M6 E63 (mesma geração da Série 6, carroceria cupê); a ficha do Apoc comum não foi achada."
+  },
+  {
+   "id": "queen-bee-paragon",
+   "nome_jogo": "Queen Bee Paragon",
+   "classe": "Cupê",
+   "marca_real": "Bentley",
+   "modelo_real": "Continental GT 2018",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-queen-bee-paragon/",
+     "diz": "baseado no Bentley Continental GT de 2018",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "ghosts-exposed-parkland",
+   "nome_jogo": "Ghosts Exposed Parkland",
+   "classe": "Sedã",
+   "marca_real": "Buick",
+   "modelo_real": "Estate (1971–1976)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-ghosts-exposed-parkland/",
+     "diz": "baseado no Buick Estate de 1971 a 1976",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "teniente-manana",
+   "nome_jogo": "Teniente Manana",
+   "classe": "Muscle car",
+   "marca_real": "Buick",
+   "modelo_real": "LeSabre / Cadillac Eldorado",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-localizacao-do-teniente-manana-e-como-obte-lo/",
+     "diz": "referências reais o Buick LeSabre e o Cadillac Eldorado",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "thirsty-grouse",
+   "nome_jogo": "Thirsty Grouse",
+   "classe": "Sedã",
+   "marca_real": "Buick",
+   "modelo_real": "Skylark (6ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-willard-thirsty-grouse/",
+     "diz": "versão única do Grouse '92, inspirada no Buick Skylark de sexta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "nome_jogo": "Albany Cavalcade XL",
+   "classe": "SUV",
+   "marca_real": "Cadillac",
+   "modelo_real": "Escalade-V 2023",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/cavalcade-xl",
+     "diz": "Based on (Real Life): 2023 Cadillac Escalade-V",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "booty-bang-cavalcade",
+   "nome_jogo": "Booty Bang Cavalcade",
+   "classe": "SUV",
+   "marca_real": "Cadillac",
+   "modelo_real": "Escalade-V 2023",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-booty-bang-cavalcade/",
+     "diz": "baseado no Cadillac Escalade-V 2023",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "driveshaft-devanity",
+   "nome_jogo": "DriveShaft Devanity",
+   "classe": "Muscle car",
+   "marca_real": "Cadillac",
+   "modelo_real": "Eldorado 1959",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-tera-muscle-car-albany-driveshaft-devanity-inspirado-em-cadillac/",
+     "diz": "visual baseado no Cadillac Eldorado de 1959",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "sunrise-emperor",
+   "nome_jogo": "Sunrise Emperor",
+   "classe": "Sedã",
+   "marca_real": "Cadillac",
+   "modelo_real": "Sedan de Ville (1977–1980) / Brougham (1986–1990)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-obter-o-albany-sunrise-emperor/",
+     "diz": "inspirado no Cadillac Sedan de Ville de 1977 a 1980 e no Cadillac Brougham de 1986 a 1990",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "84-declasse-bobcat-xl",
+   "nome_jogo": "'84 Declasse Bobcat XL",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "C/K (3ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-declasse-bobcat-xl-84/",
+     "diz": "baseado na terceira geração da Chevrolet C/K",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "battler-picador",
+   "nome_jogo": "Battler Picador",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "El Camino",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-o-battler-picador-e-conhecer-suas-caracteristicas/",
+     "diz": "Seu visual é inspirado no Chevrolet El Camino",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "beach-candy-bobcat",
+   "nome_jogo": "Beach Candy Bobcat",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "C/K (3ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-guardar-a-beach-candy-bobcat/",
+     "diz": "baseado na terceira geração da Chevrolet C/K",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "beer-nuts-yosemite",
+   "nome_jogo": "Beer Nuts Yosemite",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Silverado (1ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-beer-nuts-yosemite/",
+     "diz": "modelo-base é o Yosemite 1500, design inspirado na Chevrolet Silverado de primeira geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "bloodbath-phoenix",
+   "nome_jogo": "Bloodbath Phoenix",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Camaro / Pontiac Firebird",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-bloodbath-phoenix-e-como-obte-lo/",
+     "diz": "baseado no Chevy Camaro e no Pontiac Firebird de segunda geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cousin-carlos-akane",
+   "nome_jogo": "Cousin Carlo's Akane",
+   "classe": "Cupê",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Sonic",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-akane-do-primo-carlo/",
+     "diz": "O design da Akane é baseado no Chevrolet Sonic",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "nome_jogo": "Declasse Vigero ZX Convertible",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Camaro (6ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/vigero-zx-convertible",
+     "diz": "Based on (Real Life): Chevrolet Camaro Gen VI",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "enforcer-coquette",
+   "nome_jogo": "Enforcer Coquette",
+   "classe": "Esportivo",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette C8",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-enforcer-coquette/",
+     "diz": "Veículo da vida real usado como base: Chevrolet Corvette C8",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "flamingo-bobcat",
+   "nome_jogo": "Flamingo Bobcat",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "C/K (3ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-flamingo-bobcat/",
+     "diz": "baseado na terceira geração da Chevrolet C/K",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "flower-powered-rancher",
+   "nome_jogo": "Flower Powered Rancher",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "K5 Blazer",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-flower-powered-rancher/",
+     "diz": "baseado no Chevrolet K5 Blazer, modelo produzido entre 1973 e 1991",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "fruit-outlet-walton",
+   "nome_jogo": "Fruit Outlet Walton",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "S-10 (1991–1993)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-fruit-outlet-walton-e-como-obte-lo/",
+     "diz": "inspirado na Chevrolet S-10 de 1991 a 1993",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "gravekeeper-walton",
+   "nome_jogo": "Gravekeeper Walton",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "S-10 (1991–1993)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-onde-encontrar-a-picape-gravekeeper-walton/",
+     "diz": "tem como referência uma Chevrolet S-10 de 1991 a 1993",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "mountain-yosemite",
+   "nome_jogo": "Mountain Yosemite",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "C10",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-e-como-conseguir-a-declasse-mountain-yosemite/",
+     "diz": "Seu design é baseado na Chevrolet C10",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "red-apple-orchard-rancher",
+   "nome_jogo": "Red Apple Orchard Rancher",
+   "classe": "Picape",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Suburban",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-localizacao-do-red-apple-orchard-rancher-e-como-obte-lo/",
+     "diz": "modelo-base é o Rancher '86, e o design tem como referência o Chevy Suburban",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "spiderweb-coquette",
+   "nome_jogo": "Spiderweb Coquette",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette C2",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-carro-do-homem-aranha-spiderweb-coquette/",
+     "diz": "variante personalizada do Invetero Coquette de 1964, inspirado no Chevrolet Corvette C2",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "truther-burrito",
+   "nome_jogo": "Truther Burrito",
+   "classe": "Van",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Express (1996–2002)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-burrito-da-verdade-em-millport/",
+     "diz": "Inspiração real: Chevrolet Express de 1996 a 2002",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "twinstripe-vigero",
+   "nome_jogo": "Twinstripe Vigero",
+   "classe": "Muscle car",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Camaro (6ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-twinstripe-vigero/",
+     "diz": "Modelo da vida real: Chevrolet Camaro Gen VI",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-e-como-pegar-o-twinstripe-vigero/",
+     "diz": "visual baseado no Chevrolet Camaro de sexta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vapid-rumpo",
+   "nome_jogo": "Vapid Rumpo",
+   "classe": "Van",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Express / GMC Savana",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-conseguir-o-vapid-rumpo/",
+     "diz": "baseado na Chevrolet Express / GMC Savana com a atualização de 2003",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vice-vinyl-coquette",
+   "nome_jogo": "Vice Vinyl Coquette",
+   "classe": "Esportivo",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette C8",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "esportivo baseado no Chevrolet Corvette C8",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "95-bravado-bison-900",
+   "nome_jogo": "'95 Bravado Bison 900",
+   "classe": "Picape",
+   "marca_real": "Dodge",
+   "modelo_real": "Ram (2ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Bravado Bison 1800 / Bison 900 '95: Ram 1500 (DT), second-gen Dodge Ram",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "observacao": "O allthings.how junta Bison 1800 e Bison 900 '95 na mesma linha; a 2ª geração da Dodge Ram é a parte que cabe ao '95."
+  },
+  {
+   "id": "bravado-bison",
+   "nome_jogo": "Bravado Bison",
+   "classe": "Picape",
+   "marca_real": "Dodge",
+   "modelo_real": "Ram",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Bravado Bison (baseado no Dodge Ram)",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "observacao": "Texto de julho de 2026 (antes do lançamento), genérico."
+  },
+  {
+   "id": "copperheads-gauntlet",
+   "nome_jogo": "Copperheads Gauntlet",
+   "classe": "Muscle car",
+   "marca_real": "Dodge",
+   "modelo_real": "Challenger SRT Demon 2018 (+ Chevrolet Camaro, Ford Mustang)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "referências ao Dodge Challenger Demon de 2018, ao Chevrolet Camaro e ao Ford Mustang",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "devils-rope-gauntlet",
+   "nome_jogo": "Devil's Rope Gauntlet",
+   "classe": "Muscle car",
+   "marca_real": "Dodge",
+   "modelo_real": "Challenger SRT Demon 2018 (+ Chevrolet Camaro, Ford Mustang)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "referências ao Dodge Challenger Demon de 2018, ao Chevrolet Camaro e ao Ford Mustang",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "tropic-dawn-youga",
+   "nome_jogo": "Tropic Dawn Youga",
+   "classe": "Van",
+   "marca_real": "Dodge",
+   "modelo_real": "Ram Van (2ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-tropic-dawn-youga/",
+     "diz": "A ficha identifica o modelo real como uma Dodge Ram Van (2nd Gen)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "burnished-alvino",
+   "nome_jogo": "Burnished Alvino",
+   "classe": "Moto",
+   "marca_real": "Ducati",
+   "modelo_real": "Panigale V2",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-principe-burnished-alvino/",
+     "diz": "modelo-base é a Alvino V1, design inspirado na Ducati Panigale V2",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "dolce-vita-rsx",
+   "nome_jogo": "Dolce Vita RSX",
+   "classe": "Superesportivo",
+   "marca_real": "Ferrari",
+   "modelo_real": "SF90 Stradale",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-grotti-dolce-vita-rsx-e-ver-suas-estatisticas/",
+     "diz": "inspirado na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "baseado na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "nome_jogo": "Grotti Carbonizzare",
+   "classe": "Esportivo",
+   "marca_real": "Ferrari",
+   "modelo_real": "458 Italia / 612 Scaglietti (+ Nissan GT-R, traseira do V12 Zagato)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/carbonizzare",
+     "diz": "Based on (Real Life): V12 Zagato rear, Nissan GT-R, Ferrari 458 Italia, Ferrari 612 Scagliëtti",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "preziosa-cheetah",
+   "nome_jogo": "Preziosa Cheetah",
+   "classe": "Superesportivo",
+   "marca_real": "Ferrari",
+   "modelo_real": "Testarossa / 512 BB",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-preziosa-cheetah-e-obte-la/",
+     "diz": "inspirado na Ferrari Testarossa e na Ferrari 512 BB",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "status-rsx",
+   "nome_jogo": "Status RSX",
+   "classe": "Superesportivo",
+   "marca_real": "Ferrari",
+   "modelo_real": "SF90 Stradale",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "baseado na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "driveshaft-journey",
+   "nome_jogo": "DriveShaft Journey",
+   "classe": "Van",
+   "marca_real": "Fleetwood",
+   "modelo_real": "Pace Arrow (1979–1981)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-driveshaft-journey-e-como-conseguir/",
+     "diz": "Fleetwood Pace Arrow de 1979 a 1981",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "erotic-journey",
+   "nome_jogo": "Erotic Journey",
+   "classe": "Van",
+   "marca_real": "Fleetwood",
+   "modelo_real": "Pace Arrow (1979–1981)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-erotic-journey-em-watson-bay/",
+     "diz": "Fleetwood Pace Arrow de 1979 a 1981",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "audacity-sandking",
+   "nome_jogo": "AudaCity Sandking",
+   "classe": "Picape",
+   "marca_real": "Ford",
+   "modelo_real": "Super Duty (3ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-vapid-audacity-sandking/",
+     "diz": "Inspiração: Ford Super Duty de terceira geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "beer-monster-marshall",
+   "nome_jogo": "Beer Monster Marshall",
+   "classe": "Fora de estrada",
+   "marca_real": "Ford",
+   "modelo_real": "Super Duty (4ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-beer-monster-marshall/",
+     "diz": "Ford Super Duty de quarta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "citrus-ganado",
+   "nome_jogo": "Citrus Ganado",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Ranchero 1970 (+ Mercury Cougar 1969–70)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-citrus-ganado-perto-de-capri/",
+     "diz": "inspira no Ford Ranchero de 1970 e no Mercury Cougar de 1969 a 1970",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "darkling-dominator",
+   "nome_jogo": "Darkling Dominator",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang SVT Cobra R (New Edge)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-localizacao-do-darkling-dominator-e-como-obte-lo/",
+     "diz": "baseado no Ford Mustang SVT Cobra R (New Edge)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "finns-reclaimer",
+   "nome_jogo": "Finns Reclaimer",
+   "classe": "Picape",
+   "marca_real": "Ford",
+   "modelo_real": "F-Series (6ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-finns-reclaimer-em-millport/",
+     "diz": "Inspiração em um veículo real: Ford F-Series de sexta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "gradys-slamvan",
+   "nome_jogo": "Grady's Slamvan",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "F-Series (1950–1956)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-conseguir-o-gradys-slamvan/",
+     "diz": "inspirado em uma Ford F-Series de 1950 a 1956, picape estilo rat rod",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "interdimensional-youga",
+   "nome_jogo": "Interdimensional Youga",
+   "classe": "Van",
+   "marca_real": "Ford",
+   "modelo_real": "Econoline (2ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-interdimensional-youga/",
+     "diz": "baseado na Ford Econoline de segunda geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "kinetic-dominator",
+   "nome_jogo": "Kinetic Dominator",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang SVT Cobra R (New Edge)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-o-kinetic-dominator/",
+     "diz": "baseado no Ford Mustang SVT Cobra R (New Edge)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "king-of-swing-youga",
+   "nome_jogo": "King of Swing Youga",
+   "classe": "Van",
+   "marca_real": "Ford",
+   "modelo_real": "Econoline (2ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-king-of-swing-youga/",
+     "diz": "baseado na Ford Econoline de segunda geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "love-fist-youga",
+   "nome_jogo": "Love Fist Youga",
+   "classe": "Van",
+   "marca_real": "Ford",
+   "modelo_real": "Econoline (2ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-love-fist-youga/",
+     "diz": "baseado na Ford Econoline de segunda geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "murica-dominator",
+   "nome_jogo": "Murica Dominator",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang SVT Cobra R (New Edge)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-murica-dominator/",
+     "diz": "baseado no Ford Mustang SVT Cobra R (New Edge)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "old-glory-caracara",
+   "nome_jogo": "Old Glory Caracara",
+   "classe": "Picape",
+   "marca_real": "Ford",
+   "modelo_real": "F-150 Raptor (2ª geração, P552)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-old-glory-caracara/",
+     "diz": "baseado na segunda geração da Ford F-150 Raptor (P552)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "rocket-slamvan",
+   "nome_jogo": "Rocket Slamvan",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "F-Series (1950–1956)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-rocket-slamvan-em-watson-bay/",
+     "diz": "inspirado em uma Ford F-Series de 1950 a 1956, picape estilo rat rod",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "shrimp-and-save-shifter",
+   "nome_jogo": "Shrimp and Save Shifter",
+   "classe": "Van",
+   "marca_real": "Ford",
+   "modelo_real": "Transit (4ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-shrimp-and-save-shifter/",
+     "diz": "baseada no Ford Transit Cargo de quarta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "smuggler-caracara",
+   "nome_jogo": "Smuggler Caracara",
+   "classe": "Picape",
+   "marca_real": "Ford",
+   "modelo_real": "F-150 Raptor (2ª geração, P552)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-caracara-contrabandista/",
+     "diz": "baseado na segunda geração da Ford F-150 Raptor (P552)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "smush-ganado",
+   "nome_jogo": "Smush! Ganado",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Ranchero 1970 (+ Mercury Cougar 1969–70)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-o-vapid-smush-ganado/",
+     "diz": "baseado no Ford Ranchero 1970 e no Mercury Cougar 1969–1970",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "survivor-riata",
+   "nome_jogo": "Survivor Riata",
+   "classe": "SUV",
+   "marca_real": "Ford",
+   "modelo_real": "Bronco (1ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-o-survivor-riata/",
+     "diz": "baseado no Ford Bronco de primeira geração",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-desbloquear-o-survivor-riata/",
+     "diz": "SUV da Vapid inspirado no Ford Bronco de primeira geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "truth-and-justice-caracara",
+   "nome_jogo": "Truth & Justice Caracara",
+   "classe": "Outros",
+   "marca_real": "Ford",
+   "modelo_real": "F-150 Raptor (2ª geração, P552)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-truth-justice-caracara/",
+     "diz": "baseado na segunda geração da Ford F-150 Raptor (P552)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vapid-dominator-gt",
+   "nome_jogo": "Vapid Dominator GT",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang conversível (2018–2023)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/dominator-gt",
+     "diz": "Based on (Real Life): 2018-2023 Ford Mustang Convertible",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "vapid-shuttle",
+   "nome_jogo": "Vapid Shuttle",
+   "classe": "Van",
+   "marca_real": "Ford",
+   "modelo_real": "Transit (4ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-conseguir-a-vapid-shuttle-em-gta-6/",
+     "diz": "baseado na Ford Transit de quarta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "venomous-marshall",
+   "nome_jogo": "Venomous Marshall",
+   "classe": "Fora de estrada",
+   "marca_real": "Ford",
+   "modelo_real": "Super Duty (4ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-venomous-marshall/",
+     "diz": "Ford Super Duty de quarta geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "verdant-buccaneer",
+   "nome_jogo": "Verdant Buccaneer",
+   "classe": "Muscle car",
+   "marca_real": "Ford",
+   "modelo_real": "Fairlane / Buick Riviera",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-verdant-buccaneer/",
+     "diz": "aponta o Ford Fairlane e o Buick Riviera como inspirações reais",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cartright-hauler",
+   "nome_jogo": "Cartright Hauler",
+   "classe": "Caminhão",
+   "marca_real": "Freightliner",
+   "modelo_real": "(+ Kenworth)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-cartright-hauler/",
+     "diz": "Baseado em veículos reais: Freightliner e Kenworth",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "boxville",
+   "nome_jogo": "Boxville",
+   "classe": "Van",
+   "marca_real": "GMC",
+   "modelo_real": "Step Van",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-brute-boxville/",
+     "diz": "Baseado em: GMC Step Van",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cherry-popper-boxville",
+   "nome_jogo": "Cherry Popper Boxville",
+   "classe": "Van",
+   "marca_real": "GMC",
+   "modelo_real": "Step Van",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-vi-como-encontrar-e-conseguir-a-cherry-popper-boxville/",
+     "diz": "Baseado em: GMC Step Van",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "72-western-cliffhanger",
+   "nome_jogo": "'72 Western Cliffhanger",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "XR-750",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/cliffhanger",
+     "diz": "Based on (Real Life): Harley Davidson XR-750",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cultist-nightblade",
+   "nome_jogo": "Cultist Nightblade",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Night Rod Special / Dyna Street Bob",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-cultist-nightblade/",
+     "diz": "baseado na Harley-Davidson Night Rod Special e na Harley-Davidson Dyna Street Bob",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "driveshaft-sovereign",
+   "nome_jogo": "DriveShaft Sovereign",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Road King",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-western-driveshaft-sovereign/",
+     "diz": "Harley-Davidson Road King",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "emerald-zombie-bobber",
+   "nome_jogo": "Emerald Zombie Bobber",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Fat Bob Custom / Iron 883 (bobber)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-emerald-zombie-bobber/",
+     "diz": "variante bobber da Harley-Davidson Fat Bob Custom e da Iron 883",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "malibu-zombie-bobber",
+   "nome_jogo": "Malibu Zombie Bobber",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Fat Bob Custom / Iron 883 (bobber)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-malibu-zombie-bobber/",
+     "diz": "variante bobber da Harley-Davidson Fat Bob Custom e da Iron 883",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "obsidian-sovereign",
+   "nome_jogo": "Obsidian Sovereign",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Road King",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-a-obsidian-sovereign/",
+     "diz": "Harley-Davidson Road King",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "western-nightblade",
+   "nome_jogo": "Western Nightblade",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Night Rod Special / Dyna Street Bob",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/nightblade",
+     "diz": "Based on (Real Life): Harley Davidson Night Rod Special / Harley Davidson Dyna Street Bob",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "western-sovereign-107",
+   "nome_jogo": "Western Sovereign 107",
+   "classe": "Moto",
+   "marca_real": "Harley-Davidson",
+   "modelo_real": "Road King",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/sovereign-107",
+     "diz": "Based on (Real Life): Harley-Davidson Road King FLHP",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "observacao": "A ficha do GTABase neste endereço se chama \"Western Police Sovereign 107\" (Harley-Davidson Road King FLHP): conferir se é o mesmo veículo do site."
+  },
+  {
+   "id": "85-dinka-blista",
+   "nome_jogo": "'85 Dinka Blista",
+   "classe": "Cupê",
+   "marca_real": "Honda",
+   "modelo_real": "CRX (1ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/blista-compact",
+     "diz": "Based on (Real Life): Honda CRX 1st Gen",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "crushed-velvet-double-t",
+   "nome_jogo": "Crushed Velvet Double-T",
+   "classe": "Moto",
+   "marca_real": "Honda",
+   "modelo_real": "CBR",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-localizacao-da-crushed-velvet-double-t/",
+     "diz": "superbike da Dinka, inspirada na Honda CBR",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "dinka-sugoi",
+   "nome_jogo": "Dinka Sugoi",
+   "classe": "Sedã",
+   "marca_real": "Honda",
+   "modelo_real": "Civic Type R (FK8)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/sugoi",
+     "diz": "Based on (Real Life): Honda Civic Type R FK8",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "fathom-fr36",
+   "nome_jogo": "Fathom FR36",
+   "classe": "Cupê",
+   "marca_real": "Infiniti",
+   "modelo_real": "G35 (V35)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/fr36",
+     "diz": "Based on (Real Life): Infiniti G35 (V35)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "karin-intruder",
+   "nome_jogo": "Karin Intruder",
+   "classe": "Sedã",
+   "marca_real": "Infiniti",
+   "modelo_real": "Q45 / I30",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-obter-o-karin-intruder/",
+     "diz": "inspirado nos modelos Infiniti Q45/I30",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "tsunami-zorrusso",
+   "nome_jogo": "Tsunami Zorrusso",
+   "classe": "Superesportivo",
+   "marca_real": "Italdesign",
+   "modelo_real": "Zerouno",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-granforma-tsunami-zorrusso/",
+     "diz": "Baseada em: Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "black-moth-kamacho",
+   "nome_jogo": "Black Moth Kamacho",
+   "classe": "SUV",
+   "marca_real": "Jeep",
+   "modelo_real": "Crew Chief 715 (conceito)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-black-moth-kamacho/",
+     "diz": "conceito Jeep Crew Chief 715",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "canis-kamacho",
+   "nome_jogo": "Canis Kamacho",
+   "classe": "SUV",
+   "marca_real": "Jeep",
+   "modelo_real": "Crew Chief 715 (conceito)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/kamacho",
+     "diz": "Based on (Real Life): Jeep Crew Chief 715 concept",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "canis-mesa",
+   "nome_jogo": "Canis Mesa",
+   "classe": "SUV",
+   "marca_real": "Jeep",
+   "modelo_real": "Wrangler",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/mesa",
+     "diz": "Based on (Real Life): Jeep Wrangler",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "gunrunner-kamacho",
+   "nome_jogo": "Gunrunner Kamacho",
+   "classe": "SUV",
+   "marca_real": "Jeep",
+   "modelo_real": "Crew Chief 715 (conceito)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-obter-o-gunrunner-kamacho/",
+     "diz": "conceito Jeep Crew Chief 715",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "nancys-crawler",
+   "nome_jogo": "Nancy's Crawler",
+   "classe": "SUV",
+   "marca_real": "Jeep",
+   "modelo_real": "Wrangler",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-os-veiculos-de-jurassic-park/",
+     "diz": "O Canis Crawler faz referência ao Jeep Wrangler da série (Jurassic Park)",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "observacao": "Referência de filme (o jipe de Jurassic Park), não a inspiração de desenho do Canis Crawler."
+  },
+  {
+   "id": "tropical-manchez",
+   "nome_jogo": "Tropical Manchez",
+   "classe": "Moto",
+   "marca_real": "KTM",
+   "modelo_real": "500 cc",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-a-tropical-manchez/",
+     "diz": "Baseada em: KTM de 500 cc",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "revival-kit-car",
+   "nome_jogo": "Revival Kit Car",
+   "classe": "Esportivo",
+   "marca_real": "Kellison",
+   "modelo_real": "J4",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-o-revival-kit-car/",
+     "diz": "Seu visual é inspirado no Kellison J4",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cartright-biff",
+   "nome_jogo": "Cartright Biff",
+   "classe": "Caminhão",
+   "marca_real": "Kenworth",
+   "modelo_real": "T800",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-caminhao-cartright-biff/",
+     "diz": "Inspiração: Kenworth T800",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "gold-rope-infernus",
+   "nome_jogo": "Gold Rope Infernus",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Diablo (+ Cizeta V16T, Ferrari Testarossa)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Lamborghini Diablo, no Cizeta V16T e na Ferrari Testarossa",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "lustrous-toros",
+   "nome_jogo": "Lustrous Toros",
+   "classe": "SUV",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Urus",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/",
+     "diz": "O Toros Lustroso, também conhecido como Lamborghini Urus dourado",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ]
+  },
+  {
+   "id": "mojito-tempesta",
+   "nome_jogo": "Mojito Tempesta",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Huracán / Centenario",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-pegassi-mojito-tempesta-e-suas-estatisticas/",
+     "diz": "baseado no Lamborghini Huracán/Centenario e em uma proposta de Lotus Esprit de 2015",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pegassi-vitello",
+   "nome_jogo": "Pegassi Vitello",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Aventador",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "A carroceria da Vitello remete à Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "Pegassi Vitello: baseado no Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "rauls-tempesta",
+   "nome_jogo": "Raul's Tempesta",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Huracán / Centenario",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-a-tempesta-do-raul/",
+     "diz": "referências a Lamborghini Huracán e a Lamborghini Centenario, além de uma proposta de Lotus Esprit de 2015",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-o-tempesta-de-raul/",
+     "diz": "Lamborghini Huracán/Centenario e projeto de Lotus Esprit de 2015",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "splattered-vitello",
+   "nome_jogo": "Splattered Vitello",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Aventador",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "valiant-tempesta",
+   "nome_jogo": "Valiant Tempesta",
+   "classe": "Superesportivo",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Huracán / Centenario",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-a-pegassi-valiant-tempesta-policial-e-ver-suas-estatisticas/",
+     "diz": "inspirado na Lamborghini Huracán, na Centenario e em uma proposta de Lotus Esprit de 2015",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "baller",
+   "nome_jogo": "Baller",
+   "classe": "SUV",
+   "marca_real": "Land Rover",
+   "modelo_real": "Range Rover (L405)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/baller",
+     "diz": "Based on (Real Life): Range Rover (L405)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "gallivanter-baller-st-d",
+   "nome_jogo": "Gallivanter Baller ST-D",
+   "classe": "SUV",
+   "marca_real": "Land Rover",
+   "modelo_real": "Range Rover (L460)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/baller-st-d",
+     "diz": "Based on (Real Life): Fifth-generation Range Rover (L460)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pink-sunset-baller",
+   "nome_jogo": "Pink Sunset Baller",
+   "classe": "SUV",
+   "marca_real": "Land Rover",
+   "modelo_real": "Range Rover (L405)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-pink-sunset-baller/",
+     "diz": "Modelo de referência: Range Rover (L405)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "emperor-vectre",
+   "nome_jogo": "Emperor Vectre",
+   "classe": "Cupê",
+   "marca_real": "Lexus",
+   "modelo_real": "RC F",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/vectre",
+     "diz": "Based on (Real Life): Lexus RC F",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "moses-sultan",
+   "nome_jogo": "Moses' Sultan",
+   "classe": "Esportivo",
+   "marca_real": "Lexus",
+   "modelo_real": "IS (+ Mitsubishi Lancer Evo VI, Subaru Impreza)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-moses-sultan/",
+     "diz": "referências do Lexus IS, Mitsubishi Lancer Evo VI e Subaru Impreza",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-o-sultan-de-moises/",
+     "diz": "referências ao Lexus IS, ao Mitsubishi Lancer Evo VI e ao Subaru Impreza",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "beast-chino",
+   "nome_jogo": "Beast Chino",
+   "classe": "Muscle car",
+   "marca_real": "Lincoln",
+   "modelo_real": "Continental 1965 (+ Chrysler Imperial 1965, Ford Thunderbird anos 1970)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-o-dundreary-beast-chino/",
+     "diz": "Lincoln Continental 1965, Chrysler Imperial 1965 e Ford Thunderbird dos anos 1970",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "sals-chino",
+   "nome_jogo": "Sal's Chino",
+   "classe": "Muscle car",
+   "marca_real": "Lincoln",
+   "modelo_real": "Continental 1965 (+ Chrysler Imperial 1965, Ford Thunderbird anos 1970)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-chino-do-sal/",
+     "diz": "Lincoln Continental 1965, Chrysler Imperial 1965 e Ford Thunderbird dos anos 1970",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "black-widow-emerus",
+   "nome_jogo": "Black Widow Emerus",
+   "classe": "Superesportivo",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "variante do Emerus baseada no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "honeycomb-emerus",
+   "nome_jogo": "Honeycomb Emerus",
+   "classe": "Superesportivo",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "superesportivo inspirado no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "purple-drank-emerus",
+   "nome_jogo": "Purple Drank Emerus",
+   "classe": "Superesportivo",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-progen-purple-drank-emerus-e-ver-suas-estatisticas/",
+     "diz": "inspirado no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "variante do Emerus baseada no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "royal-ruby-emerus",
+   "nome_jogo": "Royal Ruby Emerus",
+   "classe": "Superesportivo",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-royal-ruby-emerus/",
+     "diz": "O modelo é baseado no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "versão do Emerus inspirada no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "seaspray-emerus",
+   "nome_jogo": "Seaspray Emerus",
+   "classe": "Superesportivo",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "outra versão do Emerus, também inspirada no McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "freddies-dubsta",
+   "nome_jogo": "Freddie's Dubsta",
+   "classe": "SUV",
+   "marca_real": "Mercedes-Benz",
+   "modelo_real": "Classe G",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-freddies-dubsta/",
+     "diz": "Seu visual é baseado no Mercedes-Benz Classe G",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "nightlight-schafter",
+   "nome_jogo": "Nightlight Schafter",
+   "classe": "Sedã",
+   "marca_real": "Mercedes-Benz",
+   "modelo_real": "Classe C (W205)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-vi-como-obter-o-benefactor-nightlight-schafter/",
+     "diz": "baseado no Mercedes-Benz Classe C (W205)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "dwnplys-schutzen",
+   "nome_jogo": "DWNPLY's Schutzen",
+   "classe": "Cupê",
+   "marca_real": "Mercedes-Maybach",
+   "modelo_real": "Vision Mercedes-Maybach 6 Cabriolet",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-schutzen-da-dwnply/",
+     "diz": "baseado no Vision Mercedes-Maybach 6 Cabriolet",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "schutzen",
+   "nome_jogo": "Schutzen",
+   "classe": "Cupê",
+   "marca_real": "Mercedes-Maybach",
+   "modelo_real": "Vision Mercedes-Maybach 6 Cabriolet",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/schutzen",
+     "diz": "Based on (Real Life): Vision Mercedes-Maybach 6 Cabriolet",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "blue-drake-penumbra",
+   "nome_jogo": "Blue Drake Penumbra",
+   "classe": "Cupê",
+   "marca_real": "Mitsubishi",
+   "modelo_real": "Eclipse (2ª geração) (+ Eagle Talon 2ª geração)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-blue-drake-penumbra/",
+     "diz": "inspirado no Mitsubishi Eclipse de segunda geração e no Eagle Talon de segunda geração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "maibatsu-penumbra",
+   "nome_jogo": "Maibatsu Penumbra",
+   "classe": "Cupê",
+   "marca_real": "Mitsubishi",
+   "modelo_real": "Eclipse (+ Audi TT)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra",
+     "diz": "Based on (Real Life): Mitsubishi Eclipse, Audi TT",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "chameleon-elegy",
+   "nome_jogo": "Chameleon Elegy",
+   "classe": "Cupê",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-a-chameleon-elegy/",
+     "diz": "variante da Elegy '90, com design baseado no Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pixel-elegy",
+   "nome_jogo": "Pixel Elegy",
+   "classe": "Cupê",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-pixel-elegy/",
+     "diz": "Inspiração no mundo real: Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-pixel-elegy-2/",
+     "diz": "Modelo da vida real: Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "yagos-elegy",
+   "nome_jogo": "Yago's Elegy",
+   "classe": "Cupê",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-a-elegy-de-yago/",
+     "diz": "variante da Elegy '90 ... inspirada no Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-a-elegy-de-yago-2/",
+     "diz": "O modelo é baseado no Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "bravado-swamp-blaster",
+   "nome_jogo": "Bravado Swamp Blaster",
+   "classe": "Fora de estrada",
+   "marca_real": "Palm Beach",
+   "modelo_real": "Swamp Buggy",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-bravado-swamp-blaster/",
+     "diz": "Inspirado em: Palm Beach Swamp Buggy",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "big-cat-furia",
+   "nome_jogo": "Big Cat Furia",
+   "classe": "Superesportivo",
+   "marca_real": "Pininfarina",
+   "modelo_real": "Battista",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Pininfarina Battista",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "dragon-gate-furia",
+   "nome_jogo": "Dragon Gate Furia",
+   "classe": "Superesportivo",
+   "marca_real": "Pininfarina",
+   "modelo_real": "Battista",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Pininfarina Battista",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "mer-can-blast",
+   "nome_jogo": "Mer-Can Blast",
+   "classe": "Fora de estrada",
+   "marca_real": "Polaris",
+   "modelo_real": "Ranger",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-o-mer-can-blast-polaris-ranger/",
+     "diz": "Veículo real usado como base: Polaris Ranger",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "turbo-ruiner",
+   "nome_jogo": "Turbo Ruiner",
+   "classe": "Cupê",
+   "marca_real": "Pontiac",
+   "modelo_real": "Trans Am / Chevrolet Camaro",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-turbo-ruiner/",
+     "diz": "Inspiração: Pontiac Trans Am/Chevrolet Camaro",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "buttermilk-comet-retro",
+   "nome_jogo": "Buttermilk Comet Retro",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "911 (930) Rauh-Welt",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": "Critical Hits diz Porsche 911 (930) Rauh-Welt; Critical Hits diz Porsche 911 Turbo (930)",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-buttermilk-comet-retro/",
+     "diz": "baseado no Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-buttermilk-comet-retro/",
+     "diz": "aponta o Rauh-Welt Porsche 911 930 como inspiração",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pfister-neon",
+   "nome_jogo": "Pfister Neon",
+   "classe": "Esportivo",
+   "marca_real": "Porsche",
+   "modelo_real": "Taycan (+ 918 Spyder, Panamera, 911)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/neon",
+     "diz": "Based on (Real Life): Porsche Taycan, Porsche 918 Spyder, second generation Porsche Panamera and the 991.2 Porsche 911",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "nugget-boomazoom",
+   "nome_jogo": "Nugget Boomazoom",
+   "classe": "Moto",
+   "marca_real": "Pride",
+   "modelo_real": "Maxima 3 (scooter de mobilidade)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-nugget-boomazoom-dourada/",
+     "diz": "baseado na scooter de mobilidade Pride Maxima 3",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "alpha-bison",
+   "nome_jogo": "Alpha Bison",
+   "classe": "Picape",
+   "marca_real": "Ram",
+   "modelo_real": "1500 (DT)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-alpha-bison/",
+     "diz": "Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-localizacao-do-alpha-bison-e-como-obte-lo/",
+     "diz": "Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "bravado-bison-3800",
+   "nome_jogo": "Bravado Bison 3800",
+   "classe": "Picape",
+   "marca_real": "Ram",
+   "modelo_real": "3500",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-bravado-bison-3800/",
+     "diz": "picape da Bravado inspirada na RAM 3500",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "95-willard-trotter",
+   "nome_jogo": "'95 Willard Trotter",
+   "classe": "Van",
+   "marca_real": "Rexhall",
+   "modelo_real": "Rose Air",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-a-willard-trotter-95-rexhall-rose-air/",
+     "diz": "Inspiração na vida real: Rexhall Rose Air",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "endurance-mamba-gt",
+   "nome_jogo": "Endurance Mamba GT",
+   "classe": "Esportivo",
+   "marca_real": "Shelby",
+   "modelo_real": "Daytona Coupe",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-desbloquear-a-endurance-mamba-gt/",
+     "diz": "inspirado no Shelby Daytona Coupe",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-o-declasse-endurance-mamba-gt/",
+     "diz": "Inspirado em: Shelby Daytona Coupe",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "84-karin-rebel",
+   "nome_jogo": "'84 Karin Rebel",
+   "classe": "Picape",
+   "marca_real": "Toyota",
+   "modelo_real": "Hilux",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/rebel",
+     "diz": "Based on (Real Life): Toyota Hilux",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "85-karin-futo",
+   "nome_jogo": "'85 Karin Futo",
+   "classe": "Cupê",
+   "marca_real": "Toyota",
+   "modelo_real": "AE86 (Corolla Levin)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/futo",
+     "diz": "Based on (Real Life): Toyota AE86 Levin",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "brets-rebel",
+   "nome_jogo": "Bret's Rebel",
+   "classe": "Picape",
+   "marca_real": "Toyota",
+   "modelo_real": "Hilux",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-a-rebel-de-bret/",
+     "diz": "baseado na Toyota Hilux",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-brets-rebel/",
+     "diz": "baseado na Toyota Hilux",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "cheshire-rebel",
+   "nome_jogo": "Cheshire Rebel",
+   "classe": "Picape",
+   "marca_real": "Toyota",
+   "modelo_real": "Hilux",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-karin-cheshire-rebel-em-port-gellhorn/",
+     "diz": "baseado na Toyota Hilux",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "trash-rebel",
+   "nome_jogo": "Trash Rebel",
+   "classe": "Picape",
+   "marca_real": "Toyota",
+   "modelo_real": "Hilux",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-trash-rebel-em-gta-6/",
+     "diz": "baseado na Toyota Hilux",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "audacity-sanchez",
+   "nome_jogo": "AudaCity Sanchez",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YZ450F (2006–2009) (+ Kawasaki KX450F 2007, Honda CRF450X)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-a-audacity-sanchez/",
+     "diz": "Yamaha YZ450F de 2006 a 2009, Kawasaki KX450F de 2007 e Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-a-maibatsu-audacity-sanchez/",
+     "diz": "Yamaha YZ450F de 2006 a 2009, Kawasaki KX450F de 2007 e Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "berserker-sanchez",
+   "nome_jogo": "Berserker Sanchez",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YZ450F (2006–2009) (+ Kawasaki KX450F 2007, Honda CRF450X)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-obter-a-berserker-sanchez/",
+     "diz": "Yamaha YZ450F de 2006 a 2009, Kawasaki KX450F de 2007 e Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "nome_jogo": "Maibatsu Sanchez",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YZ450F (2006–2009) (+ Kawasaki KX450F 2007, Honda CRF450X)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sanchez",
+     "diz": "Based on (Real Life): 2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "memorial-sanchez",
+   "nome_jogo": "Memorial Sanchez",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YZ450F (2006–2009) (+ Kawasaki KX450F 2007, Honda CRF450X)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-memorial-sanchez/",
+     "diz": "Yamaha YZ450F de 2006 a 2009, Kawasaki KX450F de 2007 e Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "pharaoh-sanchez",
+   "nome_jogo": "Pharaoh Sanchez",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YZ450F (2006–2009) (+ Kawasaki KX450F 2007, Honda CRF450X)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-pharaoh-sanchez/",
+     "diz": "Yamaha YZ450F de 2006 a 2009, Kawasaki KX450F de 2007 e Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "id": "royal-sanchez",
+   "nome_jogo": "Royal Sanchez",
+   "classe": "Moto",
+   "marca_real": "Yamaha",
+   "modelo_real": "YZ450F (2006–2009) (+ Kawasaki KX450F 2007, Honda CRF450X)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-royal-sanchez/",
+     "diz": "Yamaha YZ450F de 2006 a 2009, Kawasaki KX450F de 2007 e Honda CRF450X",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  }
+ ],
+ "fora_da_lista": [
+  {
+   "nome_jogo": "Grotti Cheetah '95",
+   "marca_real": "Ferrari",
+   "modelo_real": "Testarossa / 512 BB",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-registrar-o-grotti-cheetah-95/",
+     "diz": "Base na vida real: Ferrari Testarossa e 512 BB",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Grotti Cheetah '95 (inspirado na Ferrari Testarossa)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/carro-de-gta-6-inspirado-em-ferrari-custa-us-13-milhao/",
+     "diz": "carro de GTA 6 inspirado na Ferrari Testarossa ... Grotti Cheetah",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Ferrari Testarossa, 512 BB",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/every-gta-6-vehicle-confirmed-and-leaked-so-far-cars-bikes-boats-planes/",
+     "diz": "the Cheetah leans on a Ferrari Testarossa",
+     "grupo_de_origem": "allthings.how"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Übermacht '85 Sentinel",
+   "marca_real": "BMW",
+   "modelo_real": "Série 3 (E30) conversível",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "Ubermacht '85 Sentinel, modelled on the E30 3 Series convertible",
+     "grupo_de_origem": "games.gg"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-conseguir-o-ubermacht-sentinel-85/",
+     "diz": "Seu design é baseado no BMW 3 Series (E30) Cabriolet",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Vapid Riata '70",
+   "marca_real": "Ford",
+   "modelo_real": "Bronco (1ª geração)",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-vapid-riata-70/",
+     "diz": "O Riata '70 ... design baseado no Ford Bronco de primeira geração",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Riata Classic (inspirado no Ford Bronco de primeira geração)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Riata Classic: First-gen Ford Bronco",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Vapid Stanier '55",
+   "marca_real": "Ford",
+   "modelo_real": "Fairlane Club Sedan 1956",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": "Critical Hits diz Oldsmobile 88 (1955)",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-vapid-stanier-55/",
+     "diz": "baseado no Ford Fairlane Club Sedan de 1956 (a versão amarela e branca é inspirada no Oldsmobile 88 de 1955)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Stanier '55: 1956 Ford Fairlane Club Sedan",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Stanier '55, um sedan inspirado no Oldsmobile 88 de 1955",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Schyster Deviant '72",
+   "marca_real": "AMC",
+   "modelo_real": "Javelin 1972",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-schyster-deviant-72/",
+     "diz": "inspirado no AMC Javelin de 1972",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Schyster Deviant: 1972 AMC Javelin",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Sirius Transgressor '67",
+   "marca_real": "Mercury",
+   "modelo_real": "Cougar 1970",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-sirius-transgressor-67/",
+     "diz": "baseado no Mercury Cougar 1970",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Sirius: 1970 Mercury Cougar",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Truffade Thrax",
+   "marca_real": "Bugatti",
+   "modelo_real": "Divo",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 2,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Video Games Chronicle",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+     "diz": "The community believes that the Thrax is modelled on the Bugatti Divo",
+     "grupo_de_origem": "Video Games Chronicle"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "Inspirada no Bugatti Divo, a Thrax",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-a-truffade-thrax/",
+     "diz": "O carro, inspirado em um Bugatti da vida real",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Declasse Mamba GT",
+   "marca_real": "Shelby",
+   "modelo_real": "Daytona Coupe",
+   "fontes_que_concordam": 2,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Declasse Mamba GT: Shelby Daytona Coupe",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Declasse Mamba GT (baseado no Shelby Daytona Coupe)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Grotti Itali GTO",
+   "marca_real": "Ferrari",
+   "modelo_real": "812 Superfast",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "Inspirada na Ferrari 812 Superfast",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Pegassi Infernus '96",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Diablo (+ Cizeta V16T, Ferrari Testarossa)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-pegassi-infernus-96/",
+     "diz": "inspirado no Lamborghini Diablo, no Cizeta V16T e na Ferrari Testarossa",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Übermacht FCR 1000",
+   "marca_real": "BMW",
+   "modelo_real": "R nineT",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "FCR 1000: a sports bike styled after the BMW R nineT",
+     "grupo_de_origem": "games.gg"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Obey Tailgater",
+   "marca_real": "Audi",
+   "modelo_real": "A6",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Obey Tailgater (baseado no Audi A6)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Albany Devanity '59",
+   "marca_real": "Cadillac",
+   "modelo_real": "Coupe de Ville 1959",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-guardar-o-albany-devanity-59/",
+     "diz": "Inspiração no mundo real: Cadillac Coupe de Ville de 1959",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Albany Manana '77",
+   "marca_real": "Buick",
+   "modelo_real": "LeSabre / Cadillac Eldorado",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-albany-77-manana-e-suas-variantes/",
+     "diz": "Inspiração em carros reais: Buick LeSabre e Cadillac Eldorado",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Reynolds Kit Car",
+   "marca_real": "Kellison",
+   "modelo_real": "J4",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-reynolds-kit-car/",
+     "diz": "Modelo da vida real: Kellison J4",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Sirius Sungrazer",
+   "marca_real": "Mercury",
+   "modelo_real": "Comet (1960–1961)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-traz-sirius-sungrazer-inspirado-no-mercury-comet/",
+     "diz": "visual inspirado no Mercury Comet de 1960 e 1961",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Bravado Buffalo STX",
+   "marca_real": "Dodge",
+   "modelo_real": "Charger (2015–2023)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "Inspirada no Dodge Charger produzido entre 2015 e 2023",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Bravado Buffalo Pursuit '19",
+   "marca_real": "Dodge",
+   "modelo_real": "Charger 2015",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-tera-o-buffalo-pursuit-19-como-viatura-inedita/",
+     "diz": "variante policial do Buffalo '19, visual inspirado no Dodge Charger 2015",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Jobuilt 1776 Phantom",
+   "marca_real": "GMC",
+   "modelo_real": "General 1984",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-jobuilt-1776-phantom/",
+     "diz": "inspirado em um GMC General 1984 com cabine-leito aerodinâmica",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Dinka Double-T",
+   "marca_real": "Honda",
+   "modelo_real": "CBR",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-5-melhores-motos-de-gta-6-para-fugir-da-policia/",
+     "diz": "Inspirada na Honda CBR, a Dinka Double-T",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Nagasaki Blazer",
+   "marca_real": "Yamaha",
+   "modelo_real": "YFZ450",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Nagasaki Blazer (um quadriciclo baseado na Yamaha YFZ450)",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Nagasaki SFB 1000",
+   "marca_real": "Suzuki",
+   "modelo_real": "GSX-R1000 (+ Ducati Panigale V2)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-nagasaki-sfb-1000/",
+     "diz": "Suzuki GSX-R1000 na dianteira e Ducati Panigale V2 na traseira",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  },
+  {
+   "nome_jogo": "Principe Lectro",
+   "marca_real": "Ducati",
+   "modelo_real": "Streetfighter S (+ MV Agusta Brutale S)",
+   "fontes_que_concordam": 1,
+   "grupos_de_origem_que_concordam": 1,
+   "detalhe_de_alguma_fonte": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-principe-lectro/",
+     "diz": "Inspiração em modelos reais: Ducati Streetfighter S e MV Agusta Brutale S",
+     "grupo_de_origem": "GTABase"
+    }
+   ]
+  }
+ ],
+ "marcas_uma_fonte_so": [
+  {
+   "marca_jogo": "Albany",
+   "marca_real": "Cadillac",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Albany: based on real-life Cadillac cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Annis",
+   "marca_real": "Nissan",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Annis: based on real-life Nissan cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Benefactor",
+   "marca_real": "Mercedes-Benz",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Benefactor: based on real-life Mercedes cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "BF",
+   "marca_real": "Volkswagen",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "BF: based on real-life Volkswagen",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Coil",
+   "marca_real": "Tesla (e Rimac)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Coil: based on real-life Tesla and Rimac cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Declasse",
+   "marca_real": "Chevrolet",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Declasse: based on real-life Chevrolet cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Dewbauchee",
+   "marca_real": "Aston Martin",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Dewbauchee: based on real-life Aston Martin cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Dinka",
+   "marca_real": "Honda",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Dinka: based on real-life Honda cars and bikes",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Lampadati",
+   "marca_real": "Maserati (e Alfa Romeo)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Lampadati: based on real-life Maserati cars, as well as Alfa Romeo",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Obey",
+   "marca_real": "Audi",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Obey: based on real-life Audi cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Ocelot",
+   "marca_real": "Jaguar (e Lotus)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Ocelot: based on real-life Jaguar & Lotus cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Progen",
+   "marca_real": "McLaren",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Progen: based on real-life McLaren cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  },
+  {
+   "marca_jogo": "Truffade",
+   "marca_real": "Bugatti",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Truffade: based on real-life Bugatti cars",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "fontes_que_concordam": 1
+  }
+ ]
+}

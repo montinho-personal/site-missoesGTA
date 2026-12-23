@@ -1300,4 +1300,76 @@ where id = 'gta6-emerus-os-cinco';
     id: "121_short_proprio_lovers_lookout",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app 224e8d7 (22/12): jaqueta-andy, crawler-nancy e rainy-day-fund, 11 revistas; o seed relê entries.json.
+    id: "122_retrato_app_22_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha black-eagle-armazem (fuzil e códigos), na frente do anterior: só o seed relê tip-videos.json.
+    id: "123_short_proprio_black_eagle_armazem",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha comet-buttermilk: só o seed relê tip-videos.json.
+    id: "124_short_proprio_comet_buttermilk",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha roda-gigante: só o seed relê tip-videos.json.
+    id: "125_short_proprio_roda_gigante",
+    sql: `select 1;`,
+  },
+  {
+    // Títulos finais dos artigos de Cheats e de GTA 6 Online ("Pode trocar!" do dono em 22/12/2026). A prévia do ramo tinha gravado
+    // a primeira versão, mais longa, e o seed não sobrescreve linha que já existe. Só troca se o título ainda for o antigo.
+    id: "126_titulos_cheats_e_online",
+    sql: `update entries set title = 'Cheats de GTA 6: os 21 códigos confirmados e como usar', seo_title = 'GTA 6 cheats: os 21 códigos confirmados e como usar', seo_description = 'Cheats de GTA 6 para PS5 e Xbox: os 21 códigos confirmados, como digitar no celular, o que bloqueia troféus e save e por que os códigos do GTA 5 não valem.' where id = 'gta6-cheats-e-codigos' and title = 'Cheats e códigos de GTA 6: os 21 confirmados e como usar no PS5 e no Xbox';
+update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é boato', seo_title = 'GTA 6 Online: quando sai, se vai ser pago e o que é boato', seo_description = 'GTA 6 tem online? Ainda não. Veja o que a Rockstar disse, o que a imprensa apurou sobre 2027 e o que é boato: preço, crossplay e progresso do GTA Online.' where id = 'gta6-online' and title = 'GTA 6 Online: o que já se sabe (data, preço, crossplay e boatos)';`,
+  },
+  {
+    // Short do próprio canal na ficha armazem-bluegrass: só o seed relê tip-videos.json.
+    id: "127_short_proprio_armazem_bluegrass",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app de 23/12/2026 (commit a67d761): só o seed relê os arquivos.
+    id: "128_retrato_app_a67d761",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha alvino-starfish: só o seed relê tip-videos.json.
+    id: "129_short_proprio_alvino_starfish",
+    sql: `select 1;`,
+  },
+  {
+    // Segundo retrato do app de 23/12/2026 (commit 3cc6354): só o seed relê os arquivos.
+    id: "130_retrato_app_3cc6354",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha driveshaft-marshall: só o seed relê tip-videos.json.
+    id: "131_short_proprio_driveshaft_marshall",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app f5cedef0 com a ficha banco-sinfrontera, liberada pelo dono em 23/12/2026 ("Quero que entre essa ficha"): só o seed relê os arquivos.
+    id: "132_retrato_app_f5cedef0_banco",
+    sql: `select 1;`,
+  },
+  {
+    // Terceiro retrato do app de 23/12/2026 (commit af3e10e): só o seed relê os arquivos.
+    id: "133_retrato_app_af3e10e",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha mamba-gt-wyman: só o seed relê tip-videos.json.
+    id: "134_short_proprio_mamba_gt_wyman",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha wendy-ronny: só o seed relê tip-videos.json.
+    id: "135_short_proprio_wendy_ronny",
+    sql: `select 1;`,
+  },
 ];

@@ -1,0 +1,2120 @@
+{
+ "gerado_em": "2026-12-23",
+ "regra": "modelos = 2+ grupos de origem independentes, lidos em texto, dizendo igual. Beebom conta como GTABase no campo 'Based on'. Entradas do Gun Digest sem nome do jogo não contam.",
+ "modelos": [
+  {
+   "modelo_jogo": "K17",
+   "fabricante_jogo": "Klose",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "caminos-signature-k17",
+    "dwnplys-k17",
+    "ejs-k17",
+    "klose-k17",
+    "nite-raptor-k17",
+    "ptt-youngin-k17",
+    "san4san-k17"
+   ],
+   "marca_real": "Glock",
+   "modelo_real": "17",
+   "nome_real_completo": "Glock 17",
+   "tambem": "SIG Sauer P320 (só o Garand Thumb: 'Some details also resemble the SIG Sauer P320')",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "This Klose 17 pistol, GTA VI’s version of the Glock 17, has been modified with a switch and some gold accents.",
+     "grupo_de_origem": "Gun Digest"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "Lucia’s Klose K17 is primarily GTA 6’s version of the Glock 17.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/",
+     "diz": "Klose K17 – a arma de estimação de Lucia, baseada na Glock 17",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Critical Hits",
+    "Garand Thumb",
+    "Gun Digest"
+   ],
+   "imfdb": "Página não abriu (403). Só o trecho do resultado de busca, não conferido na página: '... Glock 17/19. Bersa Thunder ...'"
+  },
+  {
+   "modelo_jogo": "ES9",
+   "fabricante_jogo": "Girardi",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "duval-signature-es9",
+    "girardi-es9",
+    "quarter-mile-es9",
+    "sand-storm-es9"
+   ],
+   "marca_real": "Beretta",
+   "modelo_real": "92FS",
+   "nome_real_completo": "Beretta 92FS",
+   "tambem": null,
+   "divergencia": "Gun Digest diz só 'Beretta 92'; as outras três dizem 92FS. A ficha da GTABase lida é a da variante Sand Storm ES9 (a ficha do modelo base não foi achada).",
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "The Girardi ES9, GTA VI’s Beretta 92, is seen at different times with its safety both engaged and disengaged.",
+     "grupo_de_origem": "Gun Digest"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "Jason’s Girardi ES9 is based heavily on the Beretta 92FS family.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/",
+     "diz": "Girardi ES9 – a pistola predileta de Jason, vista repetidas vezes nas divulgações e claramente inspirada na Beretta 92FS.",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sand-storm-es9",
+     "diz": "The design of the Sand Storm ES9 in GTA 6 is based on a real life Beretta 92FS .",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "Critical Hits",
+    "GTABase",
+    "Garand Thumb",
+    "Gun Digest"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "1922",
+   "fabricante_jogo": "Duke",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "brainwasher-1922",
+    "brians-1922",
+    "deadringer-1922",
+    "duke-1922",
+    "marthas-1922",
+    "money-bag-1922",
+    "montys-1922",
+    "rauls-1922",
+    "russos-1922",
+    "the-silver-1922"
+   ],
+   "marca_real": null,
+   "modelo_real": "M1911",
+   "nome_real_completo": "M1911 (a 'Colt 1911')",
+   "tambem": null,
+   "divergencia": "Nenhuma fonte escreve a marca 'Colt' para a 1922; todas dizem M1911. A ficha da GTABase lida é a da variante The Silver 1922. O Gun Digest lista '1911' sem dar o nome do jogo (não contado).",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Duke 1922 is Rockstar’s tribute to the M1911.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-5-melhores-armas-de-gta-6-para-comprar/",
+     "diz": "Baseada na pistola M1911, a Duke Arms 1922 é uma opção acessível para o início da jornada",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/the-silver-1922",
+     "diz": "The design of the The Silver 1922 in GTA 6 is based on a real life M1911 variant .",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Critical Hits",
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Kalinga .50",
+   "fabricante_jogo": "Fairview",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "black-eagle-import-kalinga",
+    "convict-kalinga-50",
+    "fairview-kalinga-50",
+    "gils-kalinga-50"
+   ],
+   "marca_real": null,
+   "modelo_real": "Desert Eagle",
+   "nome_real_completo": "Desert Eagle",
+   "tambem": "FK BRNO (só a GTABase: híbrido FK BRNO / Desert Eagle)",
+   "divergencia": "A GTABase chama de híbrido FK BRNO / Desert Eagle; Garand Thumb e Pizza Fria dizem só Desert Eagle. A marca real (Magnum Research/IMI) NÃO está escrita em nenhuma fonte: use só 'Desert Eagle'.",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Kalinga .50 fills the oversized magnum-semiautomatic role and draws heavily from the Desert Eagle family.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/listas/gta-vi-tier-list-11-melhores-armas/",
+     "diz": "Inspirada na Desert Eagle, a Fairview Kalinga .50 é uma das armas curtas mais poderosas disponíveis em Leonida.",
+     "grupo_de_origem": "Pizza Fria"
+    },
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-tunel-desert-eagle-carro-raro/",
+     "diz": "A arma é a Fairview Convict Kalinga .50 , variante da pistola inspirada na Desert Eagle.",
+     "grupo_de_origem": "Pizza Fria"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kalinga-50",
+     "diz": "The design of the Kalinga .50 in GTA 6 is based on a real life FK BRNO / Desert Eagle hybrid .",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapon : FK BRNO / Desert Eagle hybrid",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb",
+    "Pizza Fria"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "H&L .38 (Hawk & Little .38)",
+   "fabricante_jogo": "Hawk & Little",
+   "classe": "Revólver",
+   "ids_do_site": [
+    "cargo-h-and-l-38",
+    "donnies-h-and-l-38",
+    "hawk-and-little-38",
+    "jack-sheepe-h-and-l-38",
+    "lyles-h-and-l-38",
+    "ride-free-h-and-l-38"
+   ],
+   "marca_real": "Smith & Wesson",
+   "modelo_real": "Model 10",
+   "nome_real_completo": "Smith & Wesson Model 10",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Hawk & Little .38 resembles a traditional fixed-sight Smith & Wesson service revolver, particularly the Model 10 family.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/38",
+     "diz": "Based on (Real Life) Smith & Wesson Model 10",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Morgan",
+   "fabricante_jogo": "Hawk & Little",
+   "classe": "Revólver",
+   "ids_do_site": [
+    "hawk-and-little-morgan"
+   ],
+   "marca_real": "Smith & Wesson",
+   "modelo_real": "Model 629 (inox) / Model 29 (oxidado)",
+   "nome_real_completo": "Smith & Wesson Model 29/629 (.44 Magnum)",
+   "tambem": null,
+   "divergencia": "Gun Digest cita os dois (29 e 629); Garand Thumb e Critical Hits só o 629.",
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "The Hawk & Little Morgan revolvers, the game’s version of Smith & Wesson’s .44 Magnum Model 29 (blued, bottom) and 629 (stainless, top).",
+     "grupo_de_origem": "Gun Digest"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Morgan appears inspired by the stainless Smith & Wesson Model 629.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/",
+     "diz": "Revólveres Hawk & Little Morgan – o par de revólveres “dele e dela”, inspirado no Smith & Wesson 629 e reservado à Edição Definitiva.",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Critical Hits",
+    "Garand Thumb",
+    "Gun Digest"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Mustang .357",
+   "fabricante_jogo": "Duke",
+   "classe": "Revólver",
+   "ids_do_site": [
+    "couch-potato-mustang-357",
+    "duke-mustang-357",
+    "honky-tonk-mustang-357"
+   ],
+   "marca_real": "Colt",
+   "modelo_real": "Python",
+   "nome_real_completo": "Colt Python",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "Mustang .357 | Colt Python",
+     "grupo_de_origem": "Gun Digest"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Mustang .357 resembles a Colt Python, complete with the ventilated rib and full barrel underlug.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/",
+     "diz": "Mustang .357 – um revólver de alto calibre inspirado na Colt Python, exibido nas mãos de um motoqueiro da região de Ambrosia.",
+     "grupo_de_origem": "Critical Hits"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Critical Hits",
+    "Garand Thumb",
+    "Gun Digest"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "556",
+   "fabricante_jogo": "Duke",
+   "classe": "Fuzil de assalto",
+   "ids_do_site": [
+    "clunker-556",
+    "cockroach-xtreme-556",
+    "cold-war-556",
+    "duke-556",
+    "grx-556",
+    "kolt-and-associates-556",
+    "rauls-cqb-556",
+    "rauls-heist-556",
+    "star-spangled-556"
+   ],
+   "marca_real": null,
+   "modelo_real": "AR-15 / M4",
+   "nome_real_completo": "AR-15 / carabina M4",
+   "tambem": "Colt (Garand Thumb: 'commercial Colt AR'; Beebom: 'Colt AR-15')",
+   "divergencia": "AR-15 e M4 são a mesma família; as fontes alternam os dois nomes. O Gun Digest (antes do lançamento) chama a arma de 'Duke Carbine', não '556'. A frase do Beebom vem do campo que copia a GTABase (a ficha base da GTABase não foi achada).",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Duke 556 is GTA 6’s basic AR-15-style rifle. It resembles an M4-pattern carbine or commercial Colt AR and is one of the game’s most useful general-purpose weapons.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-7-melhores-armas-silenciadas-de-gta-6-para-assaltos/",
+     "diz": "Inspirada no design da M4, a Cockroach Xtreme 556 é outra opção de rifle de assalto silenciado.",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapon : M4A1 Carbine / Colt AR-15",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "Duke Carbine | AR-15",
+     "grupo_de_origem": "Gun Digest"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "Critical Hits",
+    "GTABase",
+    "Garand Thumb",
+    "Gun Digest"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "KZ-59",
+   "fabricante_jogo": "Kozlov",
+   "classe": "Fuzil de assalto",
+   "ids_do_site": [
+    "drug-mule-kz-59",
+    "kozlov-kz-59",
+    "la-polilla-negra-kz-59",
+    "marabunta-grande-kz-59",
+    "nightmare-kz-59",
+    "petes-kz-59",
+    "san4san-kz-59"
+   ],
+   "marca_real": "Kalashnikov",
+   "modelo_real": "AKM",
+   "nome_real_completo": "AKM (família AK-47)",
+   "tambem": null,
+   "divergencia": "Garand Thumb e GTABase dizem AKM (a versão modernizada da AK-47); Pizza Fria e Beebom dizem AK-47. Para o público: 'AK-47 (tecnicamente AKM)'.",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The KZ-59 fills the Kalashnikov role. Its stamped-receiver profile, curved magazine and general layout resemble the AKM and related AK-pattern rifles.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/assault-rifle",
+     "diz": "Based on (Real Life) AKM",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Pizza Fria",
+     "url": "https://pizzafria.ig.com.br/listas/gta-vi-12-lugares-dinheiro-armas-gratis/",
+     "diz": "Sobre essa bancada está uma maleta contendo a Marabunta Grande KZ-59, uma variante personalizada do rifle inspirado na tradicional AK-47.",
+     "grupo_de_origem": "Pizza Fria"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-secret-golden-ak-47-location-safe-code/",
+     "diz": "The La Polilla Negra KZ-59 is GTA 6’s secret Golden AK-47 assault rifle, a gold-engraved unique variant of the Kozlov KZ-59 AR .",
+     "grupo_de_origem": "Beebom"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "Beebom",
+    "GTABase",
+    "Garand Thumb",
+    "Pizza Fria"
+   ],
+   "imfdb": "Página não abriu (403). Só o trecho do resultado de busca, não conferido na página: 'The AKMN appears as the \"Kozlov KZ-59\"'"
+  },
+  {
+   "modelo_jogo": "VF5",
+   "fabricante_jogo": "Vom Feuer",
+   "classe": "Submetralhadora",
+   "ids_do_site": [
+    "crabshack-vf5",
+    "guardia-brothers-vf5",
+    "midlife-crisis-vf5",
+    "vom-feuer-vf5"
+   ],
+   "marca_real": "Heckler & Koch",
+   "modelo_real": "MP5",
+   "nome_real_completo": "Heckler & Koch MP5",
+   "tambem": null,
+   "divergencia": "A segunda origem é o Beebom, cujo campo 'Based on' copia a GTABase (ficha base da VF5 na GTABase não foi achada). A Critical Hits diz o mesmo da variante VF5C (ver VF5C).",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The VF5 is Rockstar’s legally distinct MP5. Its receiver, curved magazine and compact profile clearly resemble Heckler & Koch’s roller-delayed submachine gun.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapons : Heckler & Koch MP5",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "Página não abriu (403). Só o trecho do resultado de busca, não conferido na página: 'A Heckler & Koch HK94A3 chopped and converted to resemble an MP5A3 appears as the \"Vom Feuer VF5\"'"
+  },
+  {
+   "modelo_jogo": "Vatra",
+   "fabricante_jogo": "BZI",
+   "classe": "Submetralhadora",
+   "ids_do_site": [
+    "bzi-vatra",
+    "chronic-vatra",
+    "double-cross-vatra",
+    "kolt-and-associates-vatra",
+    "spangled-vatra"
+   ],
+   "marca_real": "IMI",
+   "modelo_real": "Uzi",
+   "nome_real_completo": "Uzi (IMI Uzi)",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Vatra is based on the Uzi family.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/micro-smg",
+     "diz": "The design of the Vatra in GTA 6 is based on a real life IMI Uzi .",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "Página não abriu (403). Trecho do resultado de busca cita 'the real Uzi's top-mounted handle', sem o nome do jogo no trecho."
+  },
+  {
+   "modelo_jogo": "PD-90",
+   "fabricante_jogo": "ADB",
+   "classe": "Submetralhadora",
+   "ids_do_site": [
+    "adb-pd-90"
+   ],
+   "marca_real": "FN",
+   "modelo_real": "P90",
+   "nome_real_completo": "FN P90",
+   "tambem": null,
+   "divergencia": "A GTABase especifica a versão 'P90 TR'.",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The PD-90 is GTA 6’s FN P90 analogue, retaining its compact bullpup layout, top-mounted magazine and futuristic appearance.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/pd-90",
+     "diz": "Based on (Real Life) FN P90 TR",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on IRL Weapons : FN P90",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Moreland 850",
+   "fabricante_jogo": "Fortune & Son",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "cpd-moreland-850",
+    "fortune-and-son-moreland-850",
+    "gutterball-moreland-850",
+    "watcher-pro-moreland-850"
+   ],
+   "marca_real": "Remington",
+   "modelo_real": "870",
+   "nome_real_completo": "Remington 870",
+   "tambem": null,
+   "divergencia": "A GTABase diz 'Remington 870 (short barrel)' para outro modelo, a Gorse 425 (ver lista de uma origem).",
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "Moreland 850 | Remington 870",
+     "grupo_de_origem": "Gun Digest"
+    },
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Moreland 850 closely resembles the Remington 870.",
+     "grupo_de_origem": "Garand Thumb"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "Garand Thumb",
+    "Gun Digest"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "KVGA-12",
+   "fabricante_jogo": "Kozlov",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "final-chapter-kvga-12",
+    "kozlov-kvga-12"
+   ],
+   "marca_real": null,
+   "modelo_real": "Saiga-12",
+   "nome_real_completo": "Saiga-12",
+   "tambem": null,
+   "divergencia": "A GTABase especifica 'Saiga 12K'. O nome do fabricante real não está escrito nas fontes: use só 'Saiga-12'.",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The KVGA-12 is patterned after Kalashnikov-action semiautomatic shotguns such as the Saiga-12.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/kvga-12",
+     "diz": "Based on (Real Life) Saiga 12K",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Laird 350",
+   "fabricante_jogo": "Fortune & Son",
+   "classe": "Rifle de precisão",
+   "ids_do_site": [
+    "fincredible-laird-350",
+    "fortune-and-son-laird-350",
+    "hunters-laird-350",
+    "kingfishers-laird-350",
+    "mister-mangrove-laird-350",
+    "twins-laird-350"
+   ],
+   "marca_real": "Remington",
+   "modelo_real": "700",
+   "nome_real_completo": "Remington 700",
+   "tambem": null,
+   "divergencia": "A GTABase especifica 'Remington 700 BDL'.",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The Laird 350 resembles a Remington 700-style bolt-action hunting rifle.",
+     "grupo_de_origem": "Garand Thumb"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/bolt-action-sniper",
+     "diz": "Based on (Real Life) Remington 700 BDL",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Garand Thumb"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  }
+ ],
+ "uma_origem_so": [
+  {
+   "modelo_jogo": "K17 MCD",
+   "fabricante_jogo": "Klose",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "dumpster-k17-mcd",
+    "klose-k17-mcd",
+    "stoner-k17-mcd"
+   ],
+   "marca_real": "Glock",
+   "modelo_real": "17 (convertida para automática)",
+   "nome_real_completo": "Glock 17 com conversão para rajada",
+   "tambem": null,
+   "divergencia": "É a K17 (Glock 17, 3 grupos) em versão automática; para a MCD em si só a GTABase fala.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/k17-mcd",
+     "diz": "Based on (Real Life) Glock 17 (full-auto conversion)",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "ES18",
+   "fabricante_jogo": "Girardi",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "girardi-es18",
+    "the-guardian-es18"
+   ],
+   "marca_real": "Beretta",
+   "modelo_real": "92FS modificada como 93R",
+   "nome_real_completo": "Beretta 92FS (modificada como Beretta 93R)",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/es18",
+     "diz": "Based on (Real Life) Beretta 92FS (modified as a Beretta 93R)",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Nipper .38",
+   "fabricante_jogo": "Scorpio",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "assassin-nipper-38",
+    "low-point-nipper-38",
+    "mahi-nipper-38",
+    "scorpio-nipper-38",
+    "turnt-nipper-38",
+    "zodiac-nipper-38"
+   ],
+   "marca_real": "Bersa",
+   "modelo_real": "Thunder 380",
+   "nome_real_completo": "Bersa Thunder 380",
+   "tambem": "Taurus (só como palpite de fãs, registrado pela Game Over Drive; ver campo 'brasil')",
+   "divergencia": "Só o Gun Digest (antes do lançamento). A Bersa é argentina; a inscrição na arte é 'Made in Brazil'. Não publicar como certo.",
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6",
+     "diz": "Nipper .38 | Bersa Thunder 380",
+     "grupo_de_origem": "Gun Digest"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "Gun Digest"
+   ],
+   "imfdb": "Página não abriu (403). Só o trecho do resultado de busca, não conferido na página: '... Glock 17/19. Bersa Thunder ...'"
+  },
+  {
+   "modelo_jogo": "Akulus",
+   "fabricante_jogo": "Scorpio",
+   "classe": "Revólver",
+   "ids_do_site": [
+    "kingfishers-akulus",
+    "scorpio-akulus",
+    "swamp-bait-akulus"
+   ],
+   "marca_real": "Taurus",
+   "modelo_real": "Raging Hunter",
+   "nome_real_completo": "Taurus Raging Hunter",
+   "tambem": null,
+   "divergencia": "GTABase e Beebom (que copia a GTABase): uma origem só. É a única menção escrita a Taurus como arma real de um modelo.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/akulus",
+     "diz": "Based on (Real Life) Taurus Raging Hunter",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on IRL Weapon : Taurus Raging Hunter",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "WCR1",
+   "fabricante_jogo": "Wortham",
+   "classe": "Revólver",
+   "ids_do_site": [
+    "iron-and-oak-wcr-1",
+    "wortham-wcr1"
+   ],
+   "marca_real": "Smith & Wesson",
+   "modelo_real": "Model 642",
+   "nome_real_completo": "Smith & Wesson Model 642",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz. O Gun Digest fala de um '.38 snub-nose' sem nome de jogo, 'possibly inspired by the Colt Detective Special' (não contado).",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/wcr1",
+     "diz": "Based on (Real Life) Smith & Wesson Model 642",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "DRX",
+   "fabricante_jogo": "Schlamm",
+   "classe": "Pistola",
+   "ids_do_site": [
+    "rogue-alpha-drx",
+    "schlamm-drx",
+    "the-patriarch-drx"
+   ],
+   "marca_real": "Smith & Wesson",
+   "modelo_real": "M&P 2.0",
+   "nome_real_completo": "Smith & Wesson M&P 2.0",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/drx",
+     "diz": "Based on (Real Life) Smith & Wesson M&P 2.0",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Hind",
+   "fabricante_jogo": "Kozlov",
+   "classe": "Fuzil de assalto",
+   "ids_do_site": [
+    "kozlov-hind",
+    "little-cuba-hind"
+   ],
+   "marca_real": null,
+   "modelo_real": "Micro Draco",
+   "nome_real_completo": "Micro Draco (AK curta)",
+   "tambem": null,
+   "divergencia": "Só a GTABase, e na ficha da variante Little Cuba Hind. O Gun Digest fala de uma AK 'turned into a gold-plated Micro Draco' sem nome de jogo.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/little-cuba-hind",
+     "diz": "The design of the Little Cuba Hind in GTA 6 is based on a real life Micro Draco .",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Heathen",
+   "fabricante_jogo": "Hillinger",
+   "classe": "Fuzil de assalto",
+   "ids_do_site": [
+    "hillinger-heathen",
+    "kingpin-heathen",
+    "vice-city-heathen"
+   ],
+   "marca_real": "Springfield Armory",
+   "modelo_real": "Hellion",
+   "nome_real_completo": "Springfield Armory Hellion",
+   "tambem": null,
+   "divergencia": "Só a GTABase. O Garand Thumb diz apenas 'combines features from several modern bullpup rifles'.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/heathen",
+     "diz": "Based on (Real Life) Springfield Armory Hellion",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "M306",
+   "fabricante_jogo": "Hillinger",
+   "classe": "Fuzil tático",
+   "ids_do_site": [
+    "hillinger-m306"
+   ],
+   "marca_real": null,
+   "modelo_real": "M14 / M1A",
+   "nome_real_completo": "M14 / Springfield M1A",
+   "tambem": null,
+   "divergencia": "Só o Garand Thumb para a M306 base. A GTABase diz M14 para a versão M306 TMR (entrada seguinte): as duas origens batem na família M14, mas cada uma fala de uma versão. O Gun Digest lista 'Springfield Armory M1A' sem nome de jogo.",
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+     "diz": "The M306 borrows from the M14 and commercial M1A family.",
+     "grupo_de_origem": "Garand Thumb"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "Garand Thumb"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "M306 TMR",
+   "fabricante_jogo": "Hillinger",
+   "classe": "Fuzil tático",
+   "ids_do_site": [
+    "black-eagle-import-m306-tmr",
+    "hillinger-m306-tmr"
+   ],
+   "marca_real": null,
+   "modelo_real": "M14 em chassi Sage EBR",
+   "nome_real_completo": "M14 em chassi Sage EBR",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz. Ver M306.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/m306-tmr",
+     "diz": "Based on (Real Life) M14 in a Sage EBR chassis",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "FRA",
+   "fabricante_jogo": "ADB",
+   "classe": "Fuzil de assalto",
+   "ids_do_site": [
+    "adb-fra",
+    "guardia-brothers-fra"
+   ],
+   "marca_real": "FN",
+   "modelo_real": "FAL",
+   "nome_real_completo": "FN FAL",
+   "tambem": null,
+   "divergencia": "GTABase e Beebom (cópia): uma origem só.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/fra",
+     "diz": "Based on (Real Life) FN FAL",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on IRL Weapon : FN FAL",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "VF-G1",
+   "fabricante_jogo": "Vom Feuer",
+   "classe": "Fuzil de assalto",
+   "ids_do_site": [
+    "la-polilla-negra-vf-g1",
+    "vom-feuer-vf-g1"
+   ],
+   "marca_real": "Heckler & Koch",
+   "modelo_real": "HK433",
+   "nome_real_completo": "Heckler & Koch HK433",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz. O Gun Digest lista 'Heckler & Koch HK433' sem nome de jogo.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vf-g1",
+     "diz": "Based on (Real Life) Heckler & Koch HK433",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "VF5C",
+   "fabricante_jogo": "Vom Feuer",
+   "classe": "Submetralhadora",
+   "ids_do_site": [
+    "scrapper-vf5c",
+    "vom-feuer-vf5c"
+   ],
+   "marca_real": "Heckler & Koch",
+   "modelo_real": "MP5 (compacta)",
+   "nome_real_completo": "MP5 compacta",
+   "tambem": "Century Arms AP5-M (GTABase)",
+   "divergencia": "As duas origens NÃO dizem igual: Critical Hits diz MP5; GTABase diz Century Arms AP5-M.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/as-7-melhores-armas-silenciadas-de-gta-6-para-assaltos/",
+     "diz": "Com visual inspirado na MP5, a Scrapper VF5C é uma submetralhadora silenciada para quem precisa de disparos automáticos.",
+     "grupo_de_origem": "Critical Hits"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vf5c",
+     "diz": "Based on (Real Life) Century Arms AP5-M",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "Critical Hits",
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Type 9",
+   "fabricante_jogo": "Zhang Wu",
+   "classe": "Submetralhadora",
+   "ids_do_site": [
+    "conspiracist-type-9",
+    "marabunta-grande-type-9",
+    "neon-sunset-type-9",
+    "zhang-wu-type-9"
+   ],
+   "marca_real": "Intratec",
+   "modelo_real": "TEC-DC9",
+   "nome_real_completo": "Intratec TEC-DC9 (TEC-9)",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz. O Gun Digest lista 'Intratec TEC-9' sem nome de jogo.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/type-9",
+     "diz": "Based on (Real Life) Intratec TEC-DC9",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Gorse 425",
+   "fabricante_jogo": "Fortune & Son",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "basher-gorse-425",
+    "fortune-and-son-gorse-425",
+    "san4san-gorse-425",
+    "smuggler-gorse-425"
+   ],
+   "marca_real": "Remington",
+   "modelo_real": "870 (cano curto)",
+   "nome_real_completo": "Remington 870 de cano curto",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/gorse-425",
+     "diz": "Based on (Real Life) Remington 870 (short barrel)",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Super400",
+   "fabricante_jogo": "Girardi",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "bruiser-super400",
+    "girardi-super400",
+    "hostile-super400"
+   ],
+   "marca_real": "Benelli",
+   "modelo_real": "M4 Super 90",
+   "nome_real_completo": "Benelli M4 Super 90",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/super400",
+     "diz": "Based on (Real Life) Benelli M4 Super 90",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "AZ1200",
+   "fabricante_jogo": "Girardi",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "girardi-az1200",
+    "nitepower-az1200"
+   ],
+   "marca_real": "Beretta",
+   "modelo_real": "A391 Xtrema 2",
+   "nome_real_completo": "Beretta A391 Xtrema 2",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/az1200",
+     "diz": "Based on (Real Life) Beretta A391 Xtrema 2",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Verro",
+   "fabricante_jogo": "Girardi",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "girardi-verro",
+    "throttler-verro"
+   ],
+   "marca_real": "Beretta",
+   "modelo_real": "A391 (cano curto, sem coronha)",
+   "nome_real_completo": "Beretta A391 de cano curto e sem coronha",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/verro",
+     "diz": "Based on (Real Life) Beretta A391 (short barrel, no stock)",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Comshot 12",
+   "fabricante_jogo": "Goodwin",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "goodwin-comshot-12",
+    "hellspawn-comshot-12",
+    "unpacked-comshot-12"
+   ],
+   "marca_real": "Franchi",
+   "modelo_real": "SPAS-12",
+   "nome_real_completo": "Franchi SPAS-12",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/comshot-12",
+     "diz": "Based on (Real Life) Franchi SPAS-12",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Longshot",
+   "fabricante_jogo": "Mason & Keen",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "mason-and-keen-longshot",
+    "woodhatch-longshot"
+   ],
+   "marca_real": "Beretta",
+   "modelo_real": "DT11",
+   "nome_real_completo": "Beretta DT11",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/longshot",
+     "diz": "Based on (Real Life) Beretta DT11",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Shortstraw",
+   "fabricante_jogo": "Mason & Keen",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "final-chapter-shortstraw",
+    "mason-and-keen-shortstraw"
+   ],
+   "marca_real": "Beretta",
+   "modelo_real": "DT11 (cano serrado)",
+   "nome_real_completo": "Beretta DT11 de cano serrado",
+   "tambem": "Browning Citori de cano serrado (Beebom)",
+   "divergencia": "GTABase diz Beretta DT11; Beebom diz Browning Citori. Não publicar.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/shortstraw",
+     "diz": "Based on (Real Life) Beretta DT11 (sawed-off)",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on IRL Weapon : Sawed-off Browning Citori",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Drifter",
+   "fabricante_jogo": "Shrewsbury",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "darknite-drifter",
+    "dirty-drifter",
+    "shrewsbury-drifter"
+   ],
+   "marca_real": "Stevens",
+   "modelo_real": "Model 311",
+   "nome_real_completo": "Stevens Model 311",
+   "tambem": null,
+   "divergencia": "Só o Beebom (campo que copia a GTABase). O Garand Thumb diz apenas 'traditional side-by-side shotgun'.",
+   "fontes": [
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapon : Stevens Model 311",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Hobo",
+   "fabricante_jogo": "Shrewsbury",
+   "classe": "Escopeta",
+   "ids_do_site": [
+    "backdoor-hobo",
+    "marabunta-grande-hobo",
+    "shrewsbury-hobo"
+   ],
+   "marca_real": null,
+   "modelo_real": null,
+   "nome_real_completo": "Espingarda de dois canos lado a lado, serrada (sem modelo real)",
+   "tambem": null,
+   "divergencia": "A GTABase não dá marca nem modelo real.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/hobo",
+     "diz": "The design of the Hobo in GTA 6 is based on a real life Side-by-side double-barreled shotgun (sawed-off) .",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "SM-69",
+   "fabricante_jogo": "Shrewsbury",
+   "classe": "Rifle de precisão",
+   "ids_do_site": [
+    "cruel-huntsmans-sm-69",
+    "fib-sm-69",
+    "firebreak-sm-69",
+    "killtelligence-sm-69",
+    "shrewsbury-sm-69"
+   ],
+   "marca_real": "Remington",
+   "modelo_real": "700PSS",
+   "nome_real_completo": "Remington 700PSS",
+   "tambem": null,
+   "divergencia": "GTABase e Beebom (cópia): uma origem só.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sm-69",
+     "diz": "Based on (Real Life) Remington 700PSS",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on IRL Weapon : Remington 700PSS",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "SMS-01",
+   "fabricante_jogo": "Shrewsbury",
+   "classe": "Rifle de precisão",
+   "ids_do_site": [
+    "gun-nut-sms-01",
+    "iaa-sms-01",
+    "shrewsbury-sms-01"
+   ],
+   "marca_real": "Remington",
+   "modelo_real": "700 AICS",
+   "nome_real_completo": "Remington 700 em chassi AICS",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sms-01",
+     "diz": "Based on (Real Life) Remington 700 AICS",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "FF-SR",
+   "fabricante_jogo": "Fairview",
+   "classe": "Rifle de precisão",
+   "ids_do_site": [
+    "fairview-ff-sr",
+    "internal-affairs-ff-sr"
+   ],
+   "marca_real": "Remington",
+   "modelo_real": "MSR",
+   "nome_real_completo": "Remington MSR",
+   "tambem": null,
+   "divergencia": "GTABase e Beebom (cópia): uma origem só.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ff-sr",
+     "diz": "Based on (Real Life) Remington MSR",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapon : Remington MSR",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "FF-50",
+   "fabricante_jogo": "Fairview",
+   "classe": "Rifle de precisão",
+   "ids_do_site": [
+    "fairview-ff-50",
+    "island-poacher-ff-50"
+   ],
+   "marca_real": "Gepard",
+   "modelo_real": "GM6 Lynx",
+   "nome_real_completo": "Gepard GM6 Lynx",
+   "tambem": null,
+   "divergencia": "GTABase e Beebom (cópia): uma origem só. O Gun Digest lista 'GM6 Lynx' sem nome de jogo e com dúvida ('probably inspired by the GM6 Lynx, but it’s hard to be sure'). NÃO é Barrett.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ff-50",
+     "diz": "Based on (Real Life) Gepard GM6 Lynx",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapon : Gepard GM6 Lynx",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Mediator",
+   "fabricante_jogo": "Hawk & Little",
+   "classe": "Fuzil tático",
+   "ids_do_site": [
+    "hawk-and-little-mediator",
+    "mossy-mediator"
+   ],
+   "marca_real": "Ruger",
+   "modelo_real": "PC Carbine",
+   "nome_real_completo": "Ruger PC Carbine",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz. No tsv do site o 'Mossy Mediator' está com fabricante Wortham e o 'Hawk & Little Mediator' com Hawk & Little.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mediator",
+     "diz": "Based on (Real Life) Ruger PC Carbine",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "W-14",
+   "fabricante_jogo": "Wortham",
+   "classe": "Fuzil tático",
+   "ids_do_site": [
+    "copperheads-w-14",
+    "shack-attack-w-14",
+    "wortham-w-14"
+   ],
+   "marca_real": "Ruger",
+   "modelo_real": "Mini-14 GB-F",
+   "nome_real_completo": "Ruger Mini-14 GB-F",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/w-14",
+     "diz": "Based on (Real Life) Ruger Mini-14 GB-F",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "Boomer",
+   "fabricante_jogo": "Hillinger",
+   "classe": "Lançador",
+   "ids_do_site": [
+    "hillinger-boomer"
+   ],
+   "marca_real": null,
+   "modelo_real": "M79",
+   "nome_real_completo": "Lança-granadas M79",
+   "tambem": null,
+   "divergencia": "Só a GTABase diz.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/boomer",
+     "diz": "Based on (Real Life) M79 Grenade Launcher",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "H-AT",
+   "fabricante_jogo": "Hauners",
+   "classe": "Lançador",
+   "ids_do_site": [
+    "hauners-h-at"
+   ],
+   "marca_real": null,
+   "modelo_real": "RPG-7",
+   "nome_real_completo": "RPG-7",
+   "tambem": null,
+   "divergencia": "Só o Beebom (campo que copia a GTABase; a ficha da GTABase lida não tem o campo). O calibre do jogo é '66mm Rocket'.",
+   "fontes": [
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on Real Life Weapons : RPG-7",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  },
+  {
+   "modelo_jogo": "GLR40",
+   "fabricante_jogo": "Deever Tech",
+   "classe": "Lançador",
+   "ids_do_site": [
+    "deever-tech-glr40"
+   ],
+   "marca_real": "Milkor",
+   "modelo_real": "MGL",
+   "nome_real_completo": "Milkor MGL",
+   "tambem": null,
+   "divergencia": "Só o Beebom (campo que copia a GTABase).",
+   "fontes": [
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/",
+     "diz": "Based on IRL Weapons : Milkor MGL",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 1,
+   "grupos": [
+    "GTABase"
+   ],
+   "imfdb": "A página da IMFDB não abriu (bloqueio Cloudflare, HTTP 403); nada lido."
+  }
+ ],
+ "sem_fonte": [
+  {
+   "modelo_jogo": "W-10",
+   "ids_do_site": [
+    "bae-luxes-w-10",
+    "chromium-w-10",
+    "little-friend-w-10",
+    "moneymaker-w-10",
+    "roxys-w-10",
+    "tyrones-w-10",
+    "wortham-w-10"
+   ],
+   "obs": "Gun Digest lista 'MAC-10' sem nome de jogo."
+  },
+  {
+   "modelo_jogo": "DW-9",
+   "ids_do_site": [
+    "dazzler-dw-9",
+    "furry-dw-9",
+    "schlamm-dw-9"
+   ],
+   "obs": "Gun Digest lista 'B&T APC9' sem nome de jogo."
+  },
+  {
+   "modelo_jogo": "DSG",
+   "ids_do_site": [
+    "deever-tech-dsg",
+    "eris-fresh-dsg",
+    "pocketblast-dsg"
+   ],
+   "obs": null
+  },
+  {
+   "modelo_jogo": "LMG 6",
+   "ids_do_site": [
+    "franciscos-lmg-6",
+    "goodwin-lmg-6",
+    "mercenary-lmg-6"
+   ],
+   "obs": "Ficha da GTABase sem o campo. Gun Digest lista 'FN M249' sem nome de jogo."
+  },
+  {
+   "modelo_jogo": "M350",
+   "ids_do_site": [
+    "adb-m350"
+   ],
+   "obs": "Sem ficha na GTABase. Gun Digest lista 'FN M249' sem nome de jogo."
+  },
+  {
+   "modelo_jogo": "W-22",
+   "ids_do_site": [
+    "kingfishers-w-22",
+    "redneck-w-22"
+   ],
+   "obs": null
+  }
+ ],
+ "fabricantes": [],
+ "fabricantes_uma_origem": [],
+ "fabricantes_obs": "Nenhuma fonte escrita lida afirma 'fabricante do jogo X = marca real Y'. Só há equivalências por modelo.",
+ "brasil": {
+  "resumo": "Duas origens escritas independentes (Critical Hits e Game Over Drive) dizem que a pistola na mão da Lucia, na arte oficial/capa, traz a inscrição 'Made in Brazil'. A Game Over Drive identifica a pistola como a Nipper .38 e registra que a Taurus é só a 'inspiração mais citada pelos fãs' (a Rockstar não comentou) e que NÃO confirmou a gravação dentro do jogo. Nenhuma fonte escrita lida afirma que a Nipper .38 é uma Taurus: o Gun Digest diz Bersa Thunder 380 (argentina). Sobre revólver: a única menção escrita a Taurus como arma real é da GTABase (repetida pelo Beebom), para o revólver Scorpio Akulus = Taurus Raging Hunter (uma origem só). Nenhuma fonte escrita lida fala de revólver com inscrição 'Made in Brazil'; isso só apareceu em título de Reddit/Instagram/Facebook nos resultados de busca (não contam).",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "url": "https://criticalhits.com.br/games/novas-artes-de-gta-6-divulgadas-mostram-uma-conexao-inesperada-com-o-brasil-atraves-da-lucia/",
+    "diz": "Lucia aparece segurando uma pistola com uma gravação em destaque dizendo “made in Brazil” (fabricado no Brasil).",
+    "grupo_de_origem": "Critical Hits"
+   },
+   {
+    "nome": "Game Over Drive",
+    "url": "https://gameoverdrive.com.br/gta-6-referencias-brasil/",
+    "diz": "Na arte da capa, revelada em 18 de junho, Lucia segura uma pistola da marca fictícia Nipper .38 com a inscrição “Made in Brazil”.",
+    "grupo_de_origem": "Game Over Drive"
+   },
+   {
+    "nome": "Game Over Drive",
+    "url": "https://gameoverdrive.com.br/gta-6-referencias-brasil/",
+    "diz": "A inspiração mais citada pelos fãs é a Taurus, fabricante de armas de São Leopoldo (RS).",
+    "grupo_de_origem": "Game Over Drive"
+   },
+   {
+    "nome": "Game Over Drive",
+    "url": "https://gameoverdrive.com.br/gta-6-referencias-brasil/",
+    "diz": "Ainda não confirmamos se a gravação “Made in Brazil” aparece no modelo dentro de GTA 6.",
+    "grupo_de_origem": "Game Over Drive"
+   },
+   {
+    "nome": "Gun Digest",
+    "url": "https://gundigest.com/article/guns-of-gta-6",
+    "diz": "Nipper .38 | Bersa Thunder 380",
+    "grupo_de_origem": "Gun Digest"
+   },
+   {
+    "nome": "GTABase",
+    "url": "https://www.gtabase.com/gta-6/weapons/akulus",
+    "diz": "Based on (Real Life) Taurus Raging Hunter",
+    "grupo_de_origem": "GTABase"
+   }
+  ],
+  "nao_lidas": [
+   "https://www.estadao.com.br/tecmundo/voxel/504625-percebeu-capa-de-gta-6-traz-referencia-ao-brasil/ (host bloqueado)",
+   "https://insider-gaming.com/br/gta-6-traz-referencia-ao-brasil-em-nova-imagem-oficial/ (403)",
+   "https://tekimobile.com/dicas/arma-brasileira-gta-6/ (host bloqueado)"
+  ]
+ },
+ "paginas": [
+  {
+   "nome": "arma-gundigest",
+   "url": "https://gundigest.com/article/guns-of-gta-6",
+   "site": "Gun Digest",
+   "grupo_de_origem": "Gun Digest",
+   "por_que": "Revista de armas dos EUA; matéria de 18/11/2026 (véspera do lançamento), feita com trailers e imagens oficiais",
+   "afirmacoes": 8,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gundigest.txt"
+  },
+  {
+   "nome": "arma-garandthumb",
+   "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/",
+   "site": "Garand Thumb Blog",
+   "grupo_de_origem": "Garand Thumb",
+   "por_que": "Blog de tiro; lista de 30/11/2026 com os nomes do jogo e a arma real de cada um",
+   "afirmacoes": 16,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-garandthumb.txt"
+  },
+  {
+   "nome": "arma-ch-1",
+   "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/",
+   "site": "Critical Hits",
+   "grupo_de_origem": "Critical Hits",
+   "por_que": "Matéria de 01/07/2026 (antes do lançamento) com as armas confirmadas",
+   "afirmacoes": 4,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-ch-1.txt"
+  },
+  {
+   "nome": "arma-gb-sand-storm-es9",
+   "url": "https://www.gtabase.com/gta-6/weapons/sand-storm-es9",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-sand-storm-es9.txt"
+  },
+  {
+   "nome": "arma-ch-3",
+   "url": "https://criticalhits.com.br/games/as-5-melhores-armas-de-gta-6-para-comprar/",
+   "site": "Critical Hits",
+   "grupo_de_origem": "Critical Hits",
+   "por_que": "Lista das melhores armas para comprar",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-ch-3.txt"
+  },
+  {
+   "nome": "arma-gb-the-silver-1922",
+   "url": "https://www.gtabase.com/gta-6/weapons/the-silver-1922",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-the-silver-1922.txt"
+  },
+  {
+   "nome": "arma-pf-tier",
+   "url": "https://pizzafria.ig.com.br/listas/gta-vi-tier-list-11-melhores-armas/",
+   "site": "Pizza Fria",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "Tier list das 11 melhores armas",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-pf-tier.txt"
+  },
+  {
+   "nome": "arma-pf-tunel",
+   "url": "https://pizzafria.ig.com.br/artigos/gta-vi-tunel-desert-eagle-carro-raro/",
+   "site": "Pizza Fria",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "Guia do túnel com a Convict Kalinga .50",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-pf-tunel.txt"
+  },
+  {
+   "nome": "arma-gb-kalinga-50",
+   "url": "https://www.gtabase.com/gta-6/weapons/kalinga-50",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-kalinga-50.txt"
+  },
+  {
+   "nome": "arma-beebom-best",
+   "url": "https://beebom.com/gta-6-best-weapons/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Melhores armas; o campo \"Based on Real Life Weapon\" repete a GTABase (várias frases idênticas), por isso conta como GTABase",
+   "afirmacoes": 13,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-beebom-best.txt"
+  },
+  {
+   "nome": "arma-gb-38",
+   "url": "https://www.gtabase.com/gta-6/weapons/38",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-38.txt"
+  },
+  {
+   "nome": "arma-ch-5",
+   "url": "https://criticalhits.com.br/games/as-7-melhores-armas-silenciadas-de-gta-6-para-assaltos/",
+   "site": "Critical Hits",
+   "grupo_de_origem": "Critical Hits",
+   "por_que": "Lista de armas silenciadas, de 24/11/2026",
+   "afirmacoes": 2,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-ch-5.txt"
+  },
+  {
+   "nome": "arma-gb-assault-rifle",
+   "url": "https://www.gtabase.com/gta-6/weapons/assault-rifle",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-assault-rifle.txt"
+  },
+  {
+   "nome": "arma-pf-12",
+   "url": "https://pizzafria.ig.com.br/listas/gta-vi-12-lugares-dinheiro-armas-gratis/",
+   "site": "Pizza Fria",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "Lista de 20/12/2026 de lugares com armas grátis",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-pf-12.txt"
+  },
+  {
+   "nome": "n16",
+   "url": "https://beebom.com/gta-6-secret-golden-ak-47-location-safe-code/",
+   "site": "Beebom",
+   "grupo_de_origem": "Beebom",
+   "por_que": "Guia da KZ-59 dourada; chama de AK-47 em texto próprio",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/n16.txt"
+  },
+  {
+   "nome": "arma-gb-micro-smg",
+   "url": "https://www.gtabase.com/gta-6/weapons/micro-smg",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-micro-smg.txt"
+  },
+  {
+   "nome": "arma-gb-pd-90",
+   "url": "https://www.gtabase.com/gta-6/weapons/pd-90",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-pd-90.txt"
+  },
+  {
+   "nome": "arma-gb-kvga-12",
+   "url": "https://www.gtabase.com/gta-6/weapons/kvga-12",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-kvga-12.txt"
+  },
+  {
+   "nome": "arma-gb-bolt-action-sniper",
+   "url": "https://www.gtabase.com/gta-6/weapons/bolt-action-sniper",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-bolt-action-sniper.txt"
+  },
+  {
+   "nome": "arma-gb-k17-mcd",
+   "url": "https://www.gtabase.com/gta-6/weapons/k17-mcd",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-k17-mcd.txt"
+  },
+  {
+   "nome": "arma-gb-es18",
+   "url": "https://www.gtabase.com/gta-6/weapons/es18",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-es18.txt"
+  },
+  {
+   "nome": "arma-gb-akulus",
+   "url": "https://www.gtabase.com/gta-6/weapons/akulus",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 2,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-akulus.txt"
+  },
+  {
+   "nome": "arma-gb-wcr1",
+   "url": "https://www.gtabase.com/gta-6/weapons/wcr1",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-wcr1.txt"
+  },
+  {
+   "nome": "arma-gb-drx",
+   "url": "https://www.gtabase.com/gta-6/weapons/drx",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-drx.txt"
+  },
+  {
+   "nome": "arma-gb-little-cuba-hind",
+   "url": "https://www.gtabase.com/gta-6/weapons/little-cuba-hind",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-little-cuba-hind.txt"
+  },
+  {
+   "nome": "arma-gb-heathen",
+   "url": "https://www.gtabase.com/gta-6/weapons/heathen",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-heathen.txt"
+  },
+  {
+   "nome": "arma-gb-m306-tmr",
+   "url": "https://www.gtabase.com/gta-6/weapons/m306-tmr",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-m306-tmr.txt"
+  },
+  {
+   "nome": "arma-gb-fra",
+   "url": "https://www.gtabase.com/gta-6/weapons/fra",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-fra.txt"
+  },
+  {
+   "nome": "arma-gb-vf-g1",
+   "url": "https://www.gtabase.com/gta-6/weapons/vf-g1",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-vf-g1.txt"
+  },
+  {
+   "nome": "arma-gb-vf5c",
+   "url": "https://www.gtabase.com/gta-6/weapons/vf5c",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-vf5c.txt"
+  },
+  {
+   "nome": "arma-gb-type-9",
+   "url": "https://www.gtabase.com/gta-6/weapons/type-9",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-type-9.txt"
+  },
+  {
+   "nome": "arma-gb-gorse-425",
+   "url": "https://www.gtabase.com/gta-6/weapons/gorse-425",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-gorse-425.txt"
+  },
+  {
+   "nome": "arma-gb-super400",
+   "url": "https://www.gtabase.com/gta-6/weapons/super400",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-super400.txt"
+  },
+  {
+   "nome": "arma-gb-az1200",
+   "url": "https://www.gtabase.com/gta-6/weapons/az1200",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-az1200.txt"
+  },
+  {
+   "nome": "arma-gb-verro",
+   "url": "https://www.gtabase.com/gta-6/weapons/verro",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-verro.txt"
+  },
+  {
+   "nome": "arma-gb-comshot-12",
+   "url": "https://www.gtabase.com/gta-6/weapons/comshot-12",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-comshot-12.txt"
+  },
+  {
+   "nome": "arma-gb-longshot",
+   "url": "https://www.gtabase.com/gta-6/weapons/longshot",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-longshot.txt"
+  },
+  {
+   "nome": "arma-gb-shortstraw",
+   "url": "https://www.gtabase.com/gta-6/weapons/shortstraw",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-shortstraw.txt"
+  },
+  {
+   "nome": "arma-gb-hobo",
+   "url": "https://www.gtabase.com/gta-6/weapons/hobo",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-hobo.txt"
+  },
+  {
+   "nome": "arma-gb-sm-69",
+   "url": "https://www.gtabase.com/gta-6/weapons/sm-69",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-sm-69.txt"
+  },
+  {
+   "nome": "arma-gb-sms-01",
+   "url": "https://www.gtabase.com/gta-6/weapons/sms-01",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-sms-01.txt"
+  },
+  {
+   "nome": "arma-gb-ff-sr",
+   "url": "https://www.gtabase.com/gta-6/weapons/ff-sr",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-ff-sr.txt"
+  },
+  {
+   "nome": "arma-gb-ff-50",
+   "url": "https://www.gtabase.com/gta-6/weapons/ff-50",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-ff-50.txt"
+  },
+  {
+   "nome": "arma-gb-mediator",
+   "url": "https://www.gtabase.com/gta-6/weapons/mediator",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-mediator.txt"
+  },
+  {
+   "nome": "arma-gb-w-14",
+   "url": "https://www.gtabase.com/gta-6/weapons/w-14",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-w-14.txt"
+  },
+  {
+   "nome": "arma-gb-boomer",
+   "url": "https://www.gtabase.com/gta-6/weapons/boomer",
+   "site": "GTABase",
+   "grupo_de_origem": "GTABase",
+   "por_que": "Ficha da arma com o campo \"Based on (Real Life)\"",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-gb-boomer.txt"
+  },
+  {
+   "nome": "arma-ch-brasil",
+   "url": "https://criticalhits.com.br/games/novas-artes-de-gta-6-divulgadas-mostram-uma-conexao-inesperada-com-o-brasil-atraves-da-lucia/",
+   "site": "Critical Hits",
+   "grupo_de_origem": "Critical Hits",
+   "por_que": "Notícia de 18/06/2026 sobre o \"made in Brazil\" na arte da Lucia",
+   "afirmacoes": 1,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/arma-ch-brasil.txt"
+  },
+  {
+   "nome": "god-gta-6-referencias-brasil",
+   "url": "https://gameoverdrive.com.br/gta-6-referencias-brasil/",
+   "site": "Game Over Drive",
+   "grupo_de_origem": "Game Over Drive",
+   "por_que": "Matéria de 18/11/2026 sobre referências ao Brasil",
+   "afirmacoes": 3,
+   "arquivo": "/tmp/claude-0/-home-user/6bd5e639-dd59-578a-9355-1e21bbe4243b/scratchpad/vidareal/paginas/god-gta-6-referencias-brasil.txt"
+  }
+ ]
+}

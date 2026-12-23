@@ -109,6 +109,24 @@ export const ferramentas: Ferramenta[] = [
     convite: { titulo: "Qual é melhor?", texto: "Ponha até três veículos lado a lado e veja velocidade, aceleração e resistência.", botao: "Abrir o comparador de veículos" },
   },
   {
+    id: "vida-real", nome: "Carros da vida real", finalidade: "veiculos",
+    descricao: "O jogo não tem Ferrari, Lamborghini nem Skyline com esse nome. Digite o carro de verdade e veja como ele se chama no GTA 6, as notas e onde achar. Só entra o que duas fontes confirmam.",
+    rota: "/carros-da-vida-real/", icone: "car", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["carros do gta 6 na vida real", "ferrari no gta 6", "qual o nome da lamborghini no gta 6", "skyline gta 6", "porsche gta 6", "carros reais gta 6", "gta 6 cars real life counterparts"],
+    entidades: { tags: [], categorias: [] }, // as equivalências não vêm das fichas: o convite fica nas páginas de carros, não por tag
+    noSite: true, noApp: "pendente", acesso: "gratis", // o app ainda não busca pelo nome real: sugestão enviada à sessão do app (docs/27)
+    convite: { titulo: "Qual é a Ferrari do jogo?", texto: "Digite o carro de verdade e veja o nome dele no GTA 6 e onde achar.", botao: "Abrir os carros da vida real" },
+  },
+  {
+    id: "vida-real-armas", nome: "Armas da vida real", finalidade: "armas",
+    descricao: "O jogo não usa o nome de verdade de nenhuma arma. Digite a arma real e veja como ela se chama no GTA 6, as versões e as notas. Só entra o que duas fontes confirmam.",
+    rota: "/armas-da-vida-real/", icone: "target", status: "disponivel", tipo: "ferramenta",
+    palavrasChave: ["armas do gta 6 na vida real", "ak 47 gta 6", "glock gta 6", "qual o nome da desert eagle no gta 6", "armas reais gta 6", "gta 6 guns in real life"],
+    entidades: { tags: [], categorias: [] }, // as equivalências não vêm das fichas
+    noSite: true, noApp: "pendente", acesso: "gratis",
+    convite: { titulo: "Qual é a AK-47 do jogo?", texto: "Digite a arma de verdade e veja o nome dela no GTA 6.", botao: "Abrir as armas da vida real" },
+  },
+  {
     id: "comparar-armas", nome: "Comparador de armas", finalidade: "armas",
     descricao: "Digite o nome de até três armas e veja lado a lado dano, precisão, manejo e alcance, com a conferência de duas fontes.",
     rota: "/comparar-armas/", icone: "target", status: "disponivel", tipo: "ferramenta",

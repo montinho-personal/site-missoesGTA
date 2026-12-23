@@ -1,0 +1,4946 @@
+{
+ "_leia": "Segunda rodada, 23/12/2026. 'diz' é trecho literal do texto baixado (aspas tipográficas trocadas por retas; células de tabela unidas por ' | '; ' […] ' separa dois trechos da mesma página). Fontes com 'da_pesquisa_anterior' vêm de equivalencias.json. Fonte com 'conta': false aparece só para registro e NÃO entra em grupos_que_concordam. Grupo 'GTABase' reúne o GTABase e quem repete a ficha dele (Critical Hits em parte, allthings.how em parte, Beebom, listas de carros da The Tab, tabela de marcas do GameRant). PakWheels e ArabWheels contam como um grupo só. Nada vem de memória de GTA 5/Online.",
+ "novos_modelos": [
+  {
+   "id": "obey-tailgater-s",
+   "nome_jogo": "Obey Tailgater S",
+   "marca_jogo": "Obey",
+   "marca_real": "Audi",
+   "modelo_real": null,
+   "tambem": null,
+   "divergencia": "Só a marca bate. GTABase e The Tab: Audi RS3 Sedan; MotorBiscuit: Audi A6.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-a-obey-tailgater-s/",
+     "diz": "Modelo de referência: Audi RS3 Sedan",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/tailgater-s",
+     "diz": "Based on (Real Life): Audi RS3 Sedan",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Obey Tailgater S: Modeled on the Audi A6",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Obey Tailgater S (Audi RS3)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "andrew-nodes-thrax",
+   "nome_jogo": "Andrew Node's Thrax",
+   "marca_jogo": "Truffade",
+   "marca_real": "Bugatti",
+   "modelo_real": null,
+   "tambem": "Divo (GTABase e quem o repete); Italdesign Zerouno (GTABase)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-conseguir-o-andrew-nodes-thrax/",
+     "diz": "inspirado no Bugatti Divo e no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Bugatti Divo e no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/",
+     "diz": "This modified Bugatti-inspired vehicle",
+     "grupo_de_origem": "KeenGamer",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
+     "diz": "Based on (Real Life): Bugatti Divo, Italdesign Zerouno",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "the Truffade Andrew Node's Thrax is a unique blue-and-black hypercar […] The design appears to mix influences from the Bugatti Divo and the Italdesign Zerouno",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/27/a-definitive-rundown-of-the-best-cars-there-are-in-gta-6",
+     "diz": "specifically Andrew Node's Truffade Thrax […] It's based on a real-life Bugatti Divo",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "KeenGamer"
+   ],
+   "segunda_origem_unica": "KeenGamer",
+   "observacao": "Só a marca tem 2 origens (GTABase + KeenGamer, que já estavam na pesquisa anterior); o modelo Divo para ESTA variante só vem do GTABase e de quem o repete (Critical Hits, The Tab, HotCars). Nenhuma origem independente nova."
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "nome_jogo": "Albany Cavalcade XL",
+   "marca_jogo": "Albany",
+   "marca_real": "Cadillac",
+   "modelo_real": "Escalade",
+   "tambem": "GTABase e The Tab: Escalade-V 2023",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/cavalcade-xl",
+     "diz": "Based on (Real Life): 2023 Cadillac Escalade-V",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "5. Albany Cavalcade XL – Cadillac Escalade",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Albany Cavalcade XL (Cadillac Escalade-V)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "PakWheels/ArabWheels"
+   ],
+   "segunda_origem_unica": "PakWheels/ArabWheels"
+  },
+  {
+   "id": "coquette-d10",
+   "nome_jogo": "Coquette D10",
+   "marca_jogo": "Invetero",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette C8",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "visual baseado no Chevrolet Corvette C8, a Coquette D10",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Invetero Coquette e sua variante Coquette D10 (inspirados no Corvette C7 e C8)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/coquette-d10",
+     "diz": "Based on (Real Life): Chevrolet Corvette C8",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Invetero Coquette D10 | Invetero (Chevrolet Corvette) | Chevrolet Corvette C8",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+     "diz": "GTA 6's Invetero Coquette D10 shares several styling cues with the Chevrolet Corvette C8",
+     "grupo_de_origem": "PakWheels/ArabWheels"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "2. Invetero Coquette D10 – Chevrolet Corvette C8",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/",
+     "diz": "the Invetero Coquette D10 is heavily inspired by the 2020 Chevrolet Corvette Stingray",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-vehicles-list/",
+     "diz": "The D10 is the more exotic-looking member of the Coquette family that takes inspiration from the Chevrolet Corvette C8",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Invetero Coquette D10 (Chevrolet Corvette C8)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "HotCars",
+    "PakWheels/ArabWheels"
+   ]
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "nome_jogo": "Declasse Vigero ZX Convertible",
+   "marca_jogo": "Declasse",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Camaro",
+   "tambem": "GTABase: 6ª geração; MotorBiscuit: Camaro conversível atual",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/vigero-zx-convertible",
+     "diz": "Based on (Real Life): Chevrolet Camaro Gen VI",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Declasse Vigero ZX Convertible: Modeled on the current Chevrolet Camaro convertible",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Declasse Vigero ZX Convertible (Chevrolet Camaro ZL1/Camaro 6th generation)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "pmp-700",
+   "nome_jogo": "PMP 700",
+   "marca_jogo": "Schyster",
+   "marca_real": "Chrysler",
+   "modelo_real": "300",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Schyster PMP 700: Second-gen Chrysler 300",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/pmp-700",
+     "diz": "Based on (Real Life): Second-generation Chrysler 300 (LD)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Schyster PMP 700: Modeled on the Chrysler 300",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Schyster PMP 700 (Chrysler 300)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "bravado-banshee",
+   "nome_jogo": "Bravado Banshee",
+   "marca_jogo": "Bravado",
+   "marca_real": "Dodge",
+   "modelo_real": "Viper",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-bravado-banshee/",
+     "diz": "inspirado no Dodge Viper",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Bravado Banshee (baseado no Dodge Viper)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/banshee",
+     "diz": "Based on (Real Life): Dodge Viper",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Bravado Banshee | Bravado (Dodge) | Dodge Viper",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado Banshee: Based on the Dodge Viper",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-vehicles-list/",
+     "diz": "It takes inspiration from the Dodge Viper",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Bravado Banshee (Dodge Viper)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "gauntlet-hellfire",
+   "nome_jogo": "Gauntlet Hellfire",
+   "marca_jogo": "Bravado",
+   "marca_real": "Dodge",
+   "modelo_real": "Challenger SRT Demon",
+   "tambem": "Chevrolet Camaro 5ª geração, Ford Mustang 6ª geração (só GTABase)",
+   "divergencia": "MotorBiscuit diz Challenger SRT Hellcat (mesmo carro, outra versão); Demon tem GTABase + PakWheels.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "referências ao Dodge Challenger Demon de 2018, ao Chevrolet Camaro e ao Ford Mustang",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/gauntlet-hellfire",
+     "diz": "Based on (Real Life): 2018 Dodge Challenger Demon, 5th Gen Chevrolet Camaro, 6th Gen Ford Mustang",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "10. Bravado Gauntlet Hellfire – Dodge Challenger SRT Demon",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado Gauntlet Hellfire: Based on the Challenger SRT Hellcat",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "Its design looks like a mix of the 2018 Dodge Challenger SRT Demon and fifth-generation Chevrolet Camaro",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Bravado Gauntlet Hellfire (Dodge Challenger SRT Demon)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "PakWheels/ArabWheels"
+   ],
+   "segunda_origem_unica": "PakWheels/ArabWheels"
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "nome_jogo": "Grotti Carbonizzare",
+   "marca_jogo": "Grotti",
+   "marca_real": "Ferrari",
+   "modelo_real": null,
+   "tambem": null,
+   "divergencia": "Só a marca bate. GTABase: Ferrari 458 Italia / 612 Scaglietti (+ Nissan GT-R, traseira V12 Zagato); PakWheels: Ferrari California / Portofino; The Tab: Ferrari California.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/carbonizzare",
+     "diz": "Based on (Real Life): V12 Zagato rear, Nissan GT-R, Ferrari 458 Italia, Ferrari 612 Scagliëtti",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "3. Grotti Carbonizzare – Ferrari California and Portofino",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Grotti Carbonizzare (Ferrari California)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "PakWheels/ArabWheels"
+   ],
+   "segunda_origem_unica": "PakWheels/ArabWheels"
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "nome_jogo": "Grotti Itali RSX",
+   "marca_jogo": "Grotti",
+   "marca_real": "Ferrari",
+   "modelo_real": "SF90 Stradale",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-grotti-itali-rsx-e-suas-variantes/",
+     "diz": "tem como referência a Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "proporções inspiradas na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "inspirada na Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/itali-rsx",
+     "diz": "Based on (Real Life): Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Grotti Itali RSX | Grotti (Ferrari) | Ferrari SF90 Stradale",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-grotti-itali-rsx/",
+     "diz": "The Grotti Itali RSX is a fast supercar in GTA 6 based on the Ferrari SF90 Stradale",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Grotti Itali RSX (Ferrari SF90 Stradale)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "segunda_origem_unica": "ANTI/HYPE",
+   "observacao": "segunda origem é só o ANTI/HYPE (compilação que cita Jalopnik, Supercar Blondie, Yanko Design e GTA Wiki)"
+  },
+  {
+   "id": "67-vapid-dominator-buggy",
+   "nome_jogo": "'67 Vapid Dominator Buggy",
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang (1ª geração, 1967)",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-dominator-buggy-67/",
+     "diz": "baseado em um Ford Mustang de primeira geração com suspensão elevada",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Dominator Buggy '67 (um Ford Mustang de primeira geração com suspensão elevada)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Dominator Buggy '67: First-gen Ford Mustang, lifted",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/dominator-buggy-67",
+     "diz": "Based on (Real Life): Ford Mustang (1st Gen), with lifted suspension",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+     "diz": "Rockstar's '67 Vapid Dominator Buggy resembles a classic Mustang modified for off-road driving",
+     "grupo_de_origem": "PakWheels/ArabWheels"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "14. '67 Vapid Dominator Buggy – Modified Ford Mustang",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Dominator Buggy: A lifted, off-road first-generation Mustang",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome sem o ano"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "The '67 Vapid Dominator Buggy is an Ultimate Edition exclusive […] Its styling draws heavily from the first-generation Ford Mustang",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Vapid Dominator Buggy '67 (1967 Ford Mustang converted into a dune buggy)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "GTABase",
+    "HotCars",
+    "PakWheels/ArabWheels"
+   ]
+  },
+  {
+   "id": "70-vapid-ganado",
+   "nome_jogo": "'70 Vapid Ganado",
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "modelo_real": "Ranchero 1970",
+   "tambem": "Mercury Cougar 1969–70 (só GTABase); HotCars nota motor e emblema \"455\" de estilo GM e que o El Camino 1970 tem o mesmo contorno",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Ganado '70: 1970 Ford Ranchero, 1969–70 Mercury Cougar",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Ganado ... inspirado no Ford Ranchero de quinta geração e no Mercury Cougar de 1969-1970",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/ganado",
+     "diz": "Based on (Real Life): 1970 Ford Ranchero and 1969–1970 Mercury Cougar",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "ele dirige um Ford Ranchero 1970, rebatizado em GTA VI como Vapid Ganado",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Ganado: Based on the early-1970s Ford Ranchero car-pickup",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome sem o ano"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-first-hour-hits-every-flavor-of-car-nerd/",
+     "diz": "by way of the '70 Ganado […] that front end is a Ford Ranchero",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-first-car-american-muscle-car/",
+     "diz": "The first vehicle we drive is Jason's 1970 Vapid Ganado […] it looks almost identical to a 1970 Ford Ranchero",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-gives-fords-forgotten-muscle-truck-the-love-it-deserves/",
+     "diz": "The 1970 Ford Ranchero is the real-world lookalike for Jason's battered Vapid Ganado",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Autoesporte",
+    "GTABase",
+    "HotCars"
+   ]
+  },
+  {
+   "id": "caracara-4x4",
+   "nome_jogo": "Caracara 4x4",
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "modelo_real": "F-150 Raptor",
+   "tambem": "HotCars especifica 2ª geração (2017–2020) e cita também a Ram 1500 TRX",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Vapid Caracara 4x4 | Vapid (Ford) | Ford F-150 Raptor",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Autoranking",
+     "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/",
+     "diz": "o Vapid Caracara 4×4 é um dos veículos que merecem atenção. O modelo tem inspiração na Ford F-150 Raptor",
+     "grupo_de_origem": "Autoranking",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Caracara 4×4: Modeled on the Ford F-150 Raptor",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/",
+     "diz": "Brian Heder's Vapid Caracara 4x4 […] It appears to be based on the second-generation Ford F-150 Raptor",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Vapid Caracara 4×4 (Ford F-150 Raptor)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoranking",
+    "GTABase",
+    "HotCars",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "stanier-g2",
+   "nome_jogo": "Stanier G2",
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "modelo_real": "Crown Victoria",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-stanier-onde-encontrar/",
+     "diz": "O Vapid Stanier, sedã de GTA 6 inspirado no Ford Crown Victoria (a frase fala da família Stanier)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/stanier-g2",
+     "diz": "Based on (Real Life): Ford Crown Victoria",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Stanier G2: Based on the Ford Crown Victoria, and it's the yellow taxi too",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "vapid-dominator",
+   "nome_jogo": "Vapid Dominator",
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "modelo_real": "Mustang",
+   "tambem": "MotorBiscuit: Mustang moderno",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Dominator e suas variantes ASP e GTX (baseados no Ford Mustang)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dominator",
+     "diz": "Based on (Real Life): Ford Mustang",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "a versão mais extrema do Ford Mustang, ou melhor, Vapid Dominator",
+     "grupo_de_origem": "Autoesporte",
+     "conta": false,
+     "nota": "fala da \"versão mais extrema\" (a de lama); não contada para o Dominator comum"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Vapid Dominator | Vapid (Ford) | Ford Mustang",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Dominator: Modeled on the modern Ford Mustang",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Vapid Dominator (Ford Mustang)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "zorrusso",
+   "nome_jogo": "Zorrusso",
+   "marca_jogo": "Granforma",
+   "marca_real": "Italdesign",
+   "modelo_real": "Zerouno",
+   "tambem": null,
+   "divergencia": "O ANTI/HYPE registra que uma lista de antes do lançamento (RetroGems) aponta o Pagani Huayra.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "a Zorrusso toma como referência a Italdesign Zerouno",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "inspiração no Italdesign Zerouno",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/zorrusso",
+     "diz": "Based on (Real Life): Italdesign Zerouno",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Granforma Zorrusso | Marca italiana fictícia | Italdesign Zerouno (uma lista aponta o Pagani Huayra)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "9. GranForma Zorrusso – Italdesign Zerouno",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "PakWheels/ArabWheels"
+   ]
+  },
+  {
+   "id": "canis-kamacho",
+   "nome_jogo": "Canis Kamacho",
+   "marca_jogo": "Canis",
+   "marca_real": "Jeep",
+   "modelo_real": null,
+   "tambem": null,
+   "divergencia": "Só a marca bate. GTABase e The Tab: Jeep Crew Chief 715 (conceito); HotCars: Jeep Gladiator.",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/kamacho",
+     "diz": "Based on (Real Life): Jeep Crew Chief 715 concept",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/",
+     "diz": "a Canis Kamacho, which looks like a Jeep Gladiator",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Canis Kamacho (Jeep Crew Chief 715)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "HotCars"
+   ],
+   "segunda_origem_unica": "HotCars"
+  },
+  {
+   "id": "dantes-vitello",
+   "nome_jogo": "Dante's Vitello",
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "modelo_real": null,
+   "tambem": "Aventador (GTABase)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-vitello-de-dante/",
+     "diz": "Seu design é baseado no Lamborghini Aventador",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/",
+     "diz": "Dante's Vitello is a modified Lamborghini-inspired supercar",
+     "grupo_de_origem": "KeenGamer",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dantes-vitello",
+     "diz": "Based on (Real Life): Lamborghini Aventador",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "KeenGamer"
+   ],
+   "segunda_origem_unica": "KeenGamer",
+   "observacao": "Só a marca tem 2 origens (GTABase + KeenGamer, já na pesquisa anterior). Nenhuma origem independente nova."
+  },
+  {
+   "id": "lustrous-toros",
+   "nome_jogo": "Lustrous Toros",
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Urus",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/",
+     "diz": "O Toros Lustroso, também conhecido como Lamborghini Urus dourado",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Pizza Fria (iG)",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-encontrar-lamborghini-dourada/",
+     "diz": "O segundo veículo é o Pegassi Lustrous Toros , baseado principalmente na Lamborghini Urus",
+     "grupo_de_origem": "Pizza Fria"
+    },
+    {
+     "nome": "O Vício",
+     "url": "https://ovicio.com.br/gta-vi-como-conseguir-uma-lamborghini-urus/",
+     "diz": "a Lustrous Toros tem um tom dourado com acabamento cromado […] Aqui temos a Lamborghini Urus dourada, uma versão com acabamento cromado e com a placa CASHTLKS",
+     "grupo_de_origem": "O Vício"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Critical Hits",
+    "O Vício",
+    "Pizza Fria"
+   ]
+  },
+  {
+   "id": "pegassi-tempesta",
+   "nome_jogo": "Pegassi Tempesta",
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Huracán",
+   "tambem": "Lamborghini Centenario; Lotus Esprit 2015 (só GTABase)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-a-pegassi-tempesta-e-suas-variantes/",
+     "diz": "inspirado na Lamborghini Huracán e na Lamborghini Centenario",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "Inspirada na Lamborghini Huracán",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Pegassi Tempesta, baseado no Lamborghini Huracán",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/tempesta",
+     "diz": "Based on (Real Life): Lamborghini Huracán/Centenario, proposed 2015 Lotus Esprit",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pegassi Tempesta | Pegassi (Lamborghini) | Lamborghini Huracán",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Pegassi Tempesta: Modeled on the Lamborghini Huracán",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-pegassi-tempesta/",
+     "diz": "The Pegassi Tempesta is a returning supercar in GTA 6 inspired by the Lamborghini Huracán",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Pegassi Tempesta (Lamborghini Huracán)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "pegassi-vitello",
+   "nome_jogo": "Pegassi Vitello",
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Aventador",
+   "tambem": "ANTI/HYPE especifica Aventador SV",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "A carroceria da Vitello remete à Lamborghini Aventador",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "Pegassi Vitello: baseado no Lamborghini Aventador",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pegassi Vitello | Pegassi (Lamborghini) | Lamborghini Aventador SV",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-pegassi-vitello/",
+     "diz": "The Pegassi Vitello is one of the fastest supercars you can get in GTA 6, featuring a design inspired by the Lamborghini Aventador",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "segunda_origem_unica": "ANTI/HYPE",
+   "observacao": "segunda origem é só o ANTI/HYPE (compilação que cita Jalopnik, Supercar Blondie, Yanko Design e GTA Wiki)"
+  },
+  {
+   "id": "baller",
+   "nome_jogo": "Baller",
+   "marca_jogo": "Gallivanter",
+   "marca_real": "Land Rover",
+   "modelo_real": "Range Rover",
+   "tambem": "GTABase: geração L405",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/baller",
+     "diz": "Based on (Real Life): Range Rover (L405)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Gallivanter Baller: Based on the Range Rover",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Gallivanter Baller (Range Rover)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "emperor-vectre",
+   "nome_jogo": "Emperor Vectre",
+   "marca_jogo": "Emperor",
+   "marca_real": "Lexus",
+   "modelo_real": "RC F",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/vectre",
+     "diz": "Based on (Real Life): Lexus RC F",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Emperor Vectre: Modeled on the Lexus RC F",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-vehicles-list/",
+     "diz": "The Emperor Vectre draws inspiration from the Lexus RC F",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Emperor Vectre (Lexus RC F)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "black-widow-emerus",
+   "nome_jogo": "Black Widow Emerus",
+   "marca_jogo": "Progen",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "variante do Emerus baseada no McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Pizza Fria (iG)",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-mclaren-senna-nissan-skyline/",
+     "diz": "O Black Widow Emerus apresenta uma carroceria escura, acabamento que remete à fibra de carbono e detalhes esportivos que reforçam sua inspiração no McLaren Senna",
+     "grupo_de_origem": "Pizza Fria"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Pizza Fria"
+   ],
+   "segunda_origem_unica": "Pizza Fria"
+  },
+  {
+   "id": "benefactor-dubsta",
+   "nome_jogo": "Benefactor Dubsta",
+   "marca_jogo": "Benefactor",
+   "marca_real": "Mercedes-Benz",
+   "modelo_real": "Classe G",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Benefactor Dubsta (que remete ao Mercedes Classe G)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/dubsta",
+     "diz": "Based on (Real Life): Mercedes-Benz G-Class",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Benefactor Dubsta | Benefactor (Mercedes-Benz) | Mercedes-Benz Classe G",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Benefactor Dubsta: Modeled on the Mercedes-Benz G-Class",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Benefactor Dubsta (Mercedes-Benz G-Class)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "90-annis-elegy",
+   "nome_jogo": "'90 Annis Elegy",
+   "marca_jogo": "Annis",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "tambem": "ANTI/HYPE e The Tab especificam R32",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-elegy-onde-encontrar/",
+     "diz": "O '90 Annis Elegy é baseado no Skyline GT-R da geração R32",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-annis-drifter-elegy-preco-estatisticas-e-como-obter/",
+     "diz": "variante do Elegy '90, modelo de 1990 inspirado no Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/elegy-retro-custom",
+     "diz": "Based on (Real Life): Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'90 Annis Elegy | Annis (Nissan) | Nissan Skyline GT-R R32",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Annis Elegy '90 (Nissan Skyline GT-R R32)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "segunda_origem_unica": "ANTI/HYPE",
+   "observacao": "segunda origem é só o ANTI/HYPE (compilação que cita Jalopnik, Supercar Blondie, Yanko Design e GTA Wiki)"
+  },
+  {
+   "id": "pixel-elegy",
+   "nome_jogo": "Pixel Elegy",
+   "marca_jogo": "Annis",
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-pixel-elegy/",
+     "diz": "Inspiração no mundo real: Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-pixel-elegy-2/",
+     "diz": "Modelo da vida real: Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Pizza Fria (iG)",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-mclaren-senna-nissan-skyline/",
+     "diz": "um Nissan Skyline GT-R personalizado com uma pintura temática de Vice City […] Identificados no jogo como Progen Black Widow Emerus e Annis Pixel Elegy",
+     "grupo_de_origem": "Pizza Fria"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Pizza Fria"
+   ],
+   "segunda_origem_unica": "Pizza Fria"
+  },
+  {
+   "id": "astron",
+   "nome_jogo": "Astron",
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "modelo_real": "Macan",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Pfister Astron (baseado no Porsche Macan)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/astron",
+     "diz": "Based on (Real Life): Porsche Macan",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Pfister Astron: Modeled on the Porsche Macan",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Pfister Astron (Porsche Macan)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "pfister-comet-s2",
+   "nome_jogo": "Pfister Comet S2",
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "modelo_real": "911 Cabriolet (992)",
+   "tambem": "GTABase e The Tab: 911 Turbo S Cabriolet",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Porsche 911 Turbo S Cabriolet",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/comet-s2-cabrio",
+     "diz": "Based on (Real Life): Porsche 911 Turbo S Cabriolet",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoranking",
+     "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/",
+     "diz": "O Pfister Comet S2 Cabrio tem como referência o Porsche 911 Cabriolet , especialmente a geração 992",
+     "grupo_de_origem": "Autoranking",
+     "pre_lancamento": true,
+     "nota": "a matéria escreve \"Comet S2 Cabrio\""
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Pfister Comet S2 Cabrio: Modeled on the current 992-generation 911 Cabriolet",
+     "grupo_de_origem": "MotorBiscuit",
+     "nota": "a matéria escreve \"Comet S2 Cabrio\""
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/",
+     "diz": "the Pfister Comet S2 Cabrio is one of the finest options […] It's based on the eighth-generation Porsche 911 Cabriolet (992) that launched in 2020",
+     "grupo_de_origem": "HotCars",
+     "nota": "a matéria escreve \"Comet S2 Cabrio\""
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-first-hour-hits-every-flavor-of-car-nerd/",
+     "diz": "we spotted three Porsche-based in-game models (Pfister Comet S2 Cabriolets.)",
+     "grupo_de_origem": "HotCars",
+     "nota": "a matéria escreve \"Comet S2 Cabriolets\""
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Pfister Comet S2 Cabrio (Porsche 911 Turbo S Cabriolet 992)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "Autoranking",
+    "GTABase",
+    "HotCars",
+    "MotorBiscuit"
+   ],
+   "observacao": "todas as matérias escrevem \"Comet S2 Cabrio\"; o site lista \"Pfister Comet S2\" e a ficha do GTABase usada para esse id é a /comet-s2-cabrio. Conferir se o do site é o conversível"
+  },
+  {
+   "id": "pfister-neon",
+   "nome_jogo": "Pfister Neon",
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "modelo_real": "Taycan",
+   "tambem": "Porsche 918 Spyder, Panamera, 911 (só GTABase)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/neon",
+     "diz": "Based on (Real Life): Porsche Taycan, Porsche 918 Spyder, second generation Porsche Panamera and the 991.2 Porsche 911",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pfister Neon | Pfister (Porsche) | Porsche Taycan",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Pfister Neon (Porsche Taycan)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "segunda_origem_unica": "ANTI/HYPE",
+   "observacao": "segunda origem é só o ANTI/HYPE (compilação que cita Jalopnik, Supercar Blondie, Yanko Design e GTA Wiki)"
+  },
+  {
+   "id": "bravado-bison-1800",
+   "nome_jogo": "Bravado Bison 1800",
+   "marca_jogo": "Bravado",
+   "marca_real": "Ram",
+   "modelo_real": "1500",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-registrar-o-bravado-bison-1800/",
+     "diz": "Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/bison-1800",
+     "diz": "Based on (Real Life): Ram 1500 (DT)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado Bison 1800: Modeled on the current Ram 1500",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "segunda_origem_unica": "MotorBiscuit"
+  },
+  {
+   "id": "jubilee",
+   "nome_jogo": "Jubilee",
+   "marca_jogo": "Buckingham",
+   "marca_real": "Rolls-Royce",
+   "modelo_real": "Cullinan",
+   "tambem": null,
+   "divergencia": "O ANTI/HYPE registra que uma lista de antes do lançamento (RetroGems) aponta o Bentley Bentayga.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-buckingham-jubilee-e-suas-variantes/",
+     "diz": "SUV de luxo inspirado no Rolls-Royce Cullinan",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Enus Jubilee (inspirado no Rolls-Royce Cullinan)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/jubilee",
+     "diz": "Based on (Real Life): Rolls-Royce Cullinan",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Buckingham Jubilee | Buckingham (britânicas de luxo) | Rolls-Royce Cullinan (uma lista aponta o Bentley Bentayga)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Enus Jubilee: Modeled on the Rolls-Royce Cullinan",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "escreve \"Enus Jubilee\"; no jogo e no site a marca é Buckingham"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-buckingham-jubilee/",
+     "diz": "The Buckingham Jubilee is a luxury SUV in GTA 6 inspired by the Rolls-Royce Cullinan",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Enus Jubilee (Rolls-Royce Cullinan)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "segunda_origem_unica": "ANTI/HYPE"
+  },
+  {
+   "id": "coil-raiden",
+   "nome_jogo": "Coil Raiden",
+   "marca_jogo": "Coil",
+   "marca_real": "Tesla",
+   "modelo_real": "Model S",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-o-coil-raiden/",
+     "diz": "Modelo de referência: Tesla Model S",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/raiden",
+     "diz": "Based on (Real Life): Tesla Model S",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Coil Raiden | Coil (Tesla) | Tesla Model S",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Coil Raiden (Tesla Model S)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "segunda_origem_unica": "ANTI/HYPE",
+   "observacao": "segunda origem é só o ANTI/HYPE (compilação que cita Jalopnik, Supercar Blondie, Yanko Design e GTA Wiki)"
+  }
+ ],
+ "reforcos": [
+  {
+   "id": "toros",
+   "nome_jogo": "Toros",
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Urus",
+   "tambem": "Lamborghini Aventador, Audi Q8 (só GTABase)",
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-roubar-o-pegassi-toros/",
+     "diz": "SUV de luxo inspirado no Lamborghini Urus",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-la-perle-bairro-onde-fica/",
+     "diz": "Pegassi Toros, SUV inspirado no Lamborghini Urus",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-car-locations-urus-drift-car-zorrusso/",
+     "diz": "the SUV players search for as the GTA 6 Urus is the Pegassi Toros",
+     "grupo_de_origem": "games.gg",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/toros",
+     "diz": "Based on (Real Life): Lamborghini Urus, Lamborghini Aventador, Audi Q8",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pegassi Toros | Pegassi (Lamborghini) | Lamborghini Urus",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "O Vício",
+     "url": "https://ovicio.com.br/gta-vi-como-conseguir-uma-lamborghini-urus/",
+     "diz": "a Pegassi Toros é um carro de luxo baseado na Lamborghini Urus",
+     "grupo_de_origem": "O Vício"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "6. Pegassi Toros – Lamborghini Urus",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Pegassi Toros: Based on the Lamborghini Urus",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Pegassi Toros (Lamborghini Urus)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 8,
+   "grupos": [
+    "ANTI/HYPE",
+    "Critical Hits",
+    "GTABase",
+    "Game Over Drive",
+    "MotorBiscuit",
+    "O Vício",
+    "PakWheels/ArabWheels",
+    "games.gg"
+   ]
+  },
+  {
+   "id": "penumbra-paul-walker-tribute",
+   "nome_jogo": "Penumbra (Paul Walker Tribute)",
+   "marca_jogo": "Maibatsu",
+   "marca_real": "Mitsubishi",
+   "modelo_real": "Eclipse (2ª geração, 1995)",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-penumbra-de-paul-walker/",
+     "diz": "Seu visual é baseado no Mitsubishi Eclipse de Velozes e Furiosos",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-e-registrar-o-carro-de-paul-walker/",
+     "diz": "referência ao Mitsubishi Eclipse verde dirigido por Brian O'Conner ... chamado de Maibatsu '97 Penumbra FF",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-eclipse-paul-walker/",
+     "diz": "O carro inspirado no Mitsubishi Eclipse de Paul Walker em GTA 6 é o Maibatsu Penumbra FF '97",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-carros-raros-gratis-localizacao/",
+     "diz": "Maibatsu '97 Penumbra FF, o Eclipse de Paul Walker ... remete ao Mitsubishi de Brian O'Conner",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "Brian's '97 Maibatsu Penumbra FF: a nod to Paul Walker's Mitsubishi Eclipse in The Fast and the Furious",
+     "grupo_de_origem": "allthings.how",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/penumbra-paul-walker-tribute",
+     "diz": "Based on (Real Life): Mitsubishi Eclipse (The Fast and the Furious)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Maibatsu Penumbra FF, a versão da Rockstar para o Mitsubishi Eclipse 1995 usado por Paul Walker",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'97 Maibatsu Penumbra FF | Maibatsu (Mitsubishi) | Mitsubishi Eclipse do Brian, de Velozes e Furiosos",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "The Maibatsu '97 Penumbra FF is a tribute to Brian O'Conner's iconic green Eclipse from The Fast and the Furious […] The real-life inspiration is the second-generation 1995 Mitsubishi Eclipse",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 7,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "Critical Hits",
+    "GTABase",
+    "Game Over Drive",
+    "HotCars",
+    "allthings.how"
+   ],
+   "observacao": "as matérias chamam o carro de \"Maibatsu Penumbra FF\" / \"'97 Penumbra FF\""
+  },
+  {
+   "id": "progen-emerus",
+   "nome_jogo": "Progen Emerus",
+   "marca_jogo": "Progen",
+   "marca_real": "McLaren",
+   "modelo_real": "Senna",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-e-como-conseguir-o-progen-emerus/",
+     "diz": "Baseado em: McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "visual inspirado no McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "Baseada na McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/",
+     "diz": "Inspirado na McLaren Senna, o Progen Emerus",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/emerus",
+     "diz": "Based on (Real Life): McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Progen Emerus | Progen (McLaren) | McLaren Senna",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Progen Emerus: Based on the McLaren Senna",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-progen-emerus/",
+     "diz": "Real-Life Counterpart | McLaren Senna",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Progen Emerus (McLaren Senna)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "Game Over Drive",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "pfister-growler",
+   "nome_jogo": "Pfister Growler",
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "modelo_real": "718 Cayman",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/",
+     "diz": "O Pfister Growler é a versão de GTA 6 do Porsche 718 Cayman",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/growler",
+     "diz": "Based on (Real Life): Porsche 718 Cayman",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pfister Growler | Pfister (Porsche) | Porsche 718 Cayman",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Pfister Growler: Based on the Porsche 718 Cayman",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-vehicles-list/",
+     "diz": "The Pfister Growler is inspired by the Porsche 718 Cayman",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Pfister Growler (Porsche 718 Cayman)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "Game Over Drive",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "id": "vanessas-growler",
+   "nome_jogo": "Vanessa's Growler",
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "modelo_real": "718 Cayman",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/porsche-rosa-gta-6-como-conseguir/",
+     "diz": "Vanessa's Growler, um Pfister Growler inspirado no Porsche 718 Cayman",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-como-conseguir-o-growler-rosa-da-vanessa/",
+     "diz": "O veículo é um Pfister inspirado no Porsche Cayman",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "Vanessa's Growler (the pink Porsche)",
+     "grupo_de_origem": "allthings.how",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/vanessas-growler",
+     "diz": "Based on (Real Life): Porsche 718 Cayman",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Pizza Fria (iG)",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-carro-rosa-garagem-capitulo-3/",
+     "diz": "um Pfister Growler rosa gratuito […] O esportivo, que lembra os modelos da Porsche e pertenceu a Vanessa",
+     "grupo_de_origem": "Pizza Fria"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/27/a-definitive-rundown-of-the-best-cars-there-are-in-gta-6",
+     "diz": "It's called Pfister Vanessa's Growler, and is basically the equivalent of a Porsche Cayman",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "Critical Hits",
+    "GTABase",
+    "Game Over Drive",
+    "Pizza Fria",
+    "allthings.how"
+   ],
+   "observacao": "fonte nova independente (Pizza Fria) só diz a marca Porsche; The Tab diz Cayman mas repete o GTABase"
+  },
+  {
+   "id": "emperor-sultan",
+   "nome_jogo": "Emperor Sultan",
+   "marca_jogo": "Emperor",
+   "marca_real": "Lexus",
+   "modelo_real": "IS",
+   "tambem": "Mitsubishi Lancer Evo VI, Subaru Impreza (GTABase, Game Over Drive)",
+   "divergencia": "Divergência nova: o ANTI/HYPE diz que a GTA Wiki aponta só o Lexus IS de 1ª geração e que o canal Auto Centric e a lista RetroGems apontam o Subaru Impreza WRX. A The Tab lista um \"Karin Sultan (Mitsubishi Lancer Evolution/Subaru Impreza)\", com a marca antiga.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-obter-o-emperor-sultan/",
+     "diz": "inspirado no Lexus IS, no Mitsubishi Lancer Evo VI e no Subaru Impreza",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-emperor-sultan-onde-encontrar/",
+     "diz": "Mistura de Lexus IS (Altezza), Mitsubishi Lancer Evolution VI e Subaru Impreza",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/sultan",
+     "diz": "Based on (Real Life): Lexus IS, Mitsubishi Lancer Evo VI, Subaru Impreza",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Emperor Sultan | Emperor (Lexus) | Lexus IS da 1ª geração (uma leitura aponta o Subaru Impreza WRX)",
+     "grupo_de_origem": "ANTI/HYPE"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "Game Over Drive"
+   ]
+  },
+  {
+   "id": "invetero-coquette",
+   "nome_jogo": "Invetero Coquette",
+   "marca_jogo": "Invetero",
+   "marca_real": "Chevrolet",
+   "modelo_real": "Corvette",
+   "tambem": "C7 (GTABase, The Tab, Beebom)",
+   "divergencia": "Divergência nova: o MotorBiscuit escreve \"Invetero Coquette: Modeled on the mid-engine C8 Corvette\", sem dizer se é o comum ou o D10; GTABase, The Tab e Beebom dão C7 ao Coquette comum e C8 ao D10. Manter só \"Corvette\" sem geração.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Invetero Coquette e sua variante Coquette D10 (inspirados no Corvette C7 e C8)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-fotos-carros-tunados-vice-city-miami/",
+     "diz": "O Invetero Coquette, inspirado no Chevrolet Corvette",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/coquette",
+     "diz": "Based on (Real Life): Corvette C7, 2014 Corvette Stingray",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Invetero Coquette: Modeled on the mid-engine C8 Corvette",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "não diz se é o Coquette comum ou o D10"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-vehicles-list/",
+     "diz": "The standard Coquette draws inspiration from the Chevrolet Corvette C7",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Invetero Coquette (Chevrolet Corvette C7)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "Game Over Drive"
+   ],
+   "segunda_origem_unica": "Game Over Drive"
+  },
+  {
+   "id": "cypher",
+   "nome_jogo": "Cypher",
+   "marca_jogo": "Übermacht",
+   "marca_real": "BMW",
+   "modelo_real": "M2",
+   "tambem": null,
+   "divergencia": null,
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "a two-seat coupe modelled on the smaller BMW M2",
+     "grupo_de_origem": "games.gg",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Übermacht Cypher (baseado no BMW M2)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/cypher",
+     "diz": "Based on (Real Life): BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Übermacht Cypher (BMW M2 F87)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "games.gg"
+   ],
+   "segunda_origem_unica": "games.gg",
+   "observacao": "única fonte nova (The Tab) repete o GTABase; nenhum grupo novo"
+  }
+ ],
+ "novas_marcas": [
+  {
+   "marca_jogo": "Albany",
+   "marca_real": "Cadillac",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Albany: based on real-life Cadillac cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Cadillac | Albany",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Albany (Cadillac)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Albany | Cadillac",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Autoesporte",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Annis",
+   "marca_real": "Nissan",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Annis: based on real-life Nissan cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Annis (Nissan)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Annis (Nissan)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Annis | Nissan",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "BF",
+   "marca_real": "Volkswagen",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "BF: based on real-life Volkswagen",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Volkswagen | BF",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Bürgerfahrzeug/BF (Volkswagen)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "BF (Burgerfahrzeug) | Volkswagen",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Autoesporte",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Benefactor",
+   "marca_real": "Mercedes-Benz",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Benefactor: based on real-life Mercedes cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Mercedes-Benz | Benefactor",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Benefactor (Mercedes-Benz)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Benefactor (Mercedes-Benz)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Benefactor | Mercedes-Benz",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Bravado",
+   "marca_real": "Dodge",
+   "tambem": "Ram, para as picapes (entrada própria abaixo)",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Ram/Dodge | Bravado",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Bravado é Dodge",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Bravado (Dodge)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Bravado | Dodge / RAM ( Pickup Trucks )",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado, its Dodge and Ram double",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "GTABase",
+    "MotorBiscuit",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Bravado",
+   "marca_real": "Ram",
+   "tambem": "Dodge (entrada própria acima)",
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Ram/Dodge | Bravado",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Bravado | Dodge / RAM ( Pickup Trucks )",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado, its Dodge and Ram double",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "Autoesporte",
+    "GTABase",
+    "MotorBiscuit"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Coil",
+   "marca_real": "Tesla",
+   "tambem": "Rimac (só GTABase)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Coil: based on real-life Tesla and Rimac cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Coil é a Tesla da série",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Coil (Tesla)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Coil | Tesla",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Declasse",
+   "marca_real": "Chevrolet",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Declasse: based on real-life Chevrolet cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Chevrolet | Declasse",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Declasse (Chevrolet)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Declasse (Chevrolet)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Declasse | Chevrolet",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-caliente-picador-hot-rod/",
+     "diz": "Declasse is GTA's version of Chevrolet",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "GTABase",
+    "HotCars",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Dinka",
+   "marca_real": "Honda",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Dinka: based on real-life Honda cars and bikes",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Honda | Dinka",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Dinka | Honda",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "Autoesporte",
+    "GTABase"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Ocelot",
+   "marca_real": "Jaguar",
+   "tambem": "Lotus (só GTABase)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Ocelot: based on real-life Jaguar & Lotus cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Ocelot (Jaguar)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Ocelot (Jaguar)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Ocelot | Jaguar",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Progen",
+   "marca_real": "McLaren",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Progen: based on real-life McLaren cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Progen (McLaren)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Progen (McLaren)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Progen | McLaren",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  },
+  {
+   "marca_jogo": "Truffade",
+   "marca_real": "Bugatti",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Truffade: based on real-life Bugatti cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Truffade (Bugatti)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Truffade (Bugatti)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Truffade | Bugatti",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true
+  }
+ ],
+ "ainda_uma_origem": 163,
+ "fora_da_lista": [
+  {
+   "nome_jogo": "Grotti Cheetah '95",
+   "marca_real": "Ferrari",
+   "modelo_real": "Testarossa",
+   "divergencia": null,
+   "variantes_no_site": [
+    "preziosa-cheetah"
+   ],
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-registrar-o-grotti-cheetah-95/",
+     "diz": "Base na vida real: Ferrari Testarossa e 512 BB",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Grotti Cheetah '95 (inspirado na Ferrari Testarossa)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/carro-de-gta-6-inspirado-em-ferrari-custa-us-13-milhao/",
+     "diz": "carro de GTA 6 inspirado na Ferrari Testarossa ... Grotti Cheetah",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Ferrari Testarossa, 512 BB",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/every-gta-6-vehicle-confirmed-and-leaked-so-far-cars-bikes-boats-planes/",
+     "diz": "the Cheetah leans on a Ferrari Testarossa",
+     "grupo_de_origem": "allthings.how",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "No GTA VI, Ferrari virou Grotti, e a Testarossa é Cheetah",
+     "grupo_de_origem": "Autoesporte",
+     "nota": "escreve só \"Cheetah\""
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'95 Grotti Cheetah | Grotti (Ferrari) | Ferrari Testarossa",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Autoranking",
+     "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/",
+     "diz": "Grotti Cheetah '95 , inspirado na Ferrari Testarossa",
+     "grupo_de_origem": "Autoranking",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "12. '95 Grotti Cheetah – Ferrari Testarossa and 512 BB",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Grotti Cheetah: Based on the Ferrari Testarossa",
+     "grupo_de_origem": "MotorBiscuit",
+     "nota": "sem o ano"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "'95 Grotti Cheetah is another Ultimate Edition exclusive […] Its styling points toward Ferrari's Testarossa family",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 9,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "Autoranking",
+    "Critical Hits",
+    "GTABase",
+    "HotCars",
+    "MotorBiscuit",
+    "PakWheels/ArabWheels",
+    "allthings.how"
+   ],
+   "observacao": "GTABase e PakWheels acrescentam a 512 BB; o HotCars discute F512 M e 512 TR"
+  },
+  {
+   "nome_jogo": "Übermacht '85 Sentinel",
+   "marca_real": "BMW",
+   "modelo_real": "Série 3 E30 conversível",
+   "divergencia": null,
+   "variantes_no_site": [],
+   "fontes": [
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "Ubermacht '85 Sentinel, modelled on the E30 3 Series convertible",
+     "grupo_de_origem": "games.gg",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-conseguir-o-ubermacht-sentinel-85/",
+     "diz": "Seu design é baseado no BMW 3 Series (E30) Cabriolet",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Übermacht '85 Sentinel | Übermacht (BMW) | BMW Série 3 E30 conversível",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Autoranking",
+     "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/",
+     "diz": "Übermacht Sentinel , modelo fictício inspirado no BMW Série 3 E30",
+     "grupo_de_origem": "Autoranking",
+     "pre_lancamento": true,
+     "nota": "escreve \"Übermacht Sentinel\", sem o ano"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Übermacht Sentinel Classic: Modeled on the E30 BMW 3 Series convertible",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome de GTA Online (\"Sentinel Classic\")"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoranking",
+    "GTABase",
+    "games.gg"
+   ]
+  },
+  {
+   "nome_jogo": "Truffade Thrax",
+   "marca_real": "Bugatti",
+   "modelo_real": "Divo",
+   "divergencia": null,
+   "variantes_no_site": [
+    "andrew-nodes-thrax"
+   ],
+   "fontes": [
+    {
+     "nome": "Video Games Chronicle",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+     "diz": "The community believes that the Thrax is modelled on the Bugatti Divo",
+     "grupo_de_origem": "Video Games Chronicle",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "Inspirada no Bugatti Divo, a Thrax",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-a-truffade-thrax/",
+     "diz": "O carro, inspirado em um Bugatti da vida real",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Truffade Thrax | Truffade (Bugatti) | Bugatti Divo",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-truffade-thrax/",
+     "diz": "The Truffade Thrax is the fastest GTA 6 car you can drive around Leonida, which resembles the real-life Bugatti Divo",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "Critical Hits",
+    "GTABase",
+    "Video Games Chronicle"
+   ]
+  },
+  {
+   "nome_jogo": "'55 Vapid Stanier",
+   "marca_real": "Ford",
+   "modelo_real": "Fairlane (1955–1956)",
+   "divergencia": "Critical Hits (pesquisa anterior): a versão amarela e branca lembra o Oldsmobile 88 de 1955; PakWheels diz o mesmo do Oldsmobile do Avalon Hotel. ANTI/HYPE, MotorBiscuit e HotCars dizem Crown Victoria 1955 (a Fairlane Crown Victoria).",
+   "variantes_no_site": [
+    "peppermint-stanier"
+   ],
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-vapid-stanier-55/",
+     "diz": "baseado no Ford Fairlane Club Sedan de 1956 (a versão amarela e branca é inspirada no Oldsmobile 88 de 1955)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Vapid Stanier '55: 1956 Ford Fairlane Club Sedan",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid Stanier '55, um sedan inspirado no Oldsmobile 88 de 1955",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'55 Vapid Stanier | Vapid (Ford) | Ford Crown Victoria 1955",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+     "diz": "The '55 Vapid Stanier brings 1950s American styling to Vice City […] The fictional car closely resembles the 1956 Ford Fairlane",
+     "grupo_de_origem": "PakWheels/ArabWheels"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "11. '55 Vapid Stanier – Ford Fairlane",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Stanier '55: Based on the mid-1950s Ford Fairlane and Crown Victoria",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "The Stanier resembles the 1955 Ford Fairlane Crown Victoria",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "HotCars",
+    "MotorBiscuit",
+    "PakWheels/ArabWheels"
+   ]
+  },
+  {
+   "nome_jogo": "'72 Schyster Deviant",
+   "marca_real": "AMC",
+   "modelo_real": "Javelin",
+   "divergencia": null,
+   "variantes_no_site": [
+    "born-free-deviant"
+   ],
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-schyster-deviant-72/",
+     "diz": "inspirado no AMC Javelin de 1972",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Schyster Deviant: 1972 AMC Javelin",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'72 Schyster Deviant | Schyster (fabricantes americanas) | AMC Javelin",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "15. Deviant – AMC Javelin",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true,
+     "nota": "escreve só \"Deviant\""
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Schyster Deviant: Modeled on the AMC Javelin",
+     "grupo_de_origem": "MotorBiscuit",
+     "nota": "sem o ano"
+    }
+   ],
+   "grupos_que_concordam": 4,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "MotorBiscuit",
+    "PakWheels/ArabWheels"
+   ]
+  },
+  {
+   "nome_jogo": "'64 Declasse Mamba GT",
+   "marca_real": "Shelby",
+   "modelo_real": "Daytona Coupe",
+   "divergencia": null,
+   "variantes_no_site": [
+    "endurance-mamba-gt"
+   ],
+   "fontes": [
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Declasse Mamba GT: Shelby Daytona Coupe",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Declasse Mamba GT (baseado no Shelby Daytona Coupe)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'64 Declasse Mamba GT | Declasse (Chevrolet) | Shelby Daytona Coupe",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Declasse Mamba GT: Based on the Shelby Cobra Daytona Coupe",
+     "grupo_de_origem": "MotorBiscuit",
+     "nota": "sem o ano"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "MotorBiscuit"
+   ]
+  },
+  {
+   "nome_jogo": "'96 Pegassi Infernus",
+   "marca_real": "Lamborghini",
+   "modelo_real": "Diablo",
+   "divergencia": "O ANTI/HYPE registra que a lista RetroGems aponta o Countach; GTABase/Beebom somam Cizeta V16T e Ferrari Testarossa.",
+   "variantes_no_site": [
+    "gold-rope-infernus"
+   ],
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-pegassi-infernus-96/",
+     "diz": "inspirado no Lamborghini Diablo, no Cizeta V16T e na Ferrari Testarossa",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'96 Pegassi Infernus | Pegassi (Lamborghini) | Lamborghini Diablo (uma lista aponta o Countach)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-pegassi-96-infernus/",
+     "diz": "The Pegassi '96 Infernus is a returning luxury supercar in GTA 6 inspired by the Lamborghini Diablo",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ]
+  },
+  {
+   "nome_jogo": "Bravado Buffalo STX",
+   "marca_real": "Dodge",
+   "modelo_real": "Charger",
+   "divergencia": null,
+   "variantes_no_site": [],
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/",
+     "diz": "Inspirada no Dodge Charger produzido entre 2015 e 2023",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado Buffalo STX: Based on the later Charger sedan",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "MotorBiscuit"
+   ]
+  }
+ ],
+ "ambiguos": [
+  {
+   "caso": "Benefactor Schafter",
+   "ids_possiveis": [
+    "benefactor-schafter-s",
+    "benefactor-schafter-v12",
+    "lagoon-schafter",
+    "nightlight-schafter"
+   ],
+   "por_que": "Autoranking (pré) e ArabWheels dizem \"Benefactor Schafter\" = Mercedes-Benz Classe E (W212), mas o site tem Schafter S, Schafter V12, Lagoon Schafter e Nightlight Schafter; não dá para escolher. (GTABase dá Brabus E V12 ao V12 e Classe C W205 ao Nightlight.)",
+   "fontes": [
+    {
+     "nome": "Autoranking",
+     "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/",
+     "diz": "O sedã preto tem como principal referência o Mercedes-Benz Classe E da geração W212",
+     "grupo_de_origem": "Autoranking",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+     "diz": "The Benefactor Schafter shares several styling cues with the Mercedes-Benz E-Class",
+     "grupo_de_origem": "PakWheels/ArabWheels"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-registrar-a-benefactor-schafter-v12/",
+     "diz": "seu design é baseado no Brabus E V12",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/schafter-v12",
+     "diz": "Based on (Real Life): Brabus E V12",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-vi-como-obter-o-benefactor-nightlight-schafter/",
+     "diz": "baseado no Mercedes-Benz Classe C (W205)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Mercedes-Benz",
+   "modelo_real": "Classe E (W212)"
+  },
+  {
+   "caso": "família Vapid Dominator",
+   "ids_possiveis": [],
+   "por_que": "ArabWheels fala da \"família\" Dominator = Ford Mustang, sem modelo; o site tem 10+ Dominators",
+   "fontes": [
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+     "diz": "The Ford Mustang shares several styling cues with GTA's fictional Vapid Dominator family",
+     "grupo_de_origem": "PakWheels/ArabWheels"
+    }
+   ],
+   "marca_real": "Ford",
+   "modelo_real": "Mustang"
+  },
+  {
+   "caso": "família Gallivanter Baller",
+   "ids_possiveis": [],
+   "por_que": "ArabWheels compara a \"família\" Baller ao Range Rover Sport usando foto de GTA Online",
+   "fontes": [
+    {
+     "nome": "ArabWheels",
+     "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+     "diz": "familiar styling cues on GTA's fictional Gallivanter Baller family",
+     "grupo_de_origem": "PakWheels/ArabWheels"
+    }
+   ],
+   "marca_real": "Land Rover",
+   "modelo_real": "Range Rover Sport"
+  },
+  {
+   "caso": "Annis Elegy Retro Custom",
+   "ids_possiveis": [
+    "90-annis-elegy",
+    "drifter-elegy"
+   ],
+   "por_que": "MotorBiscuit e HotCars usam o nome de GTA Online \"Elegy Retro Custom\" (Skyline GT-R R32); o HotCars mistura com o \"Annis Drifter Elegy\". O site tem '90 Annis Elegy, Drifter Elegy e outras; não atribuído. O Drifter Elegy já tinha GTABase + allthings.how (\"This is the drift Skyline\"), sem dizer GT-R.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Annis Elegy Retro Custom: Based on the Nissan Skyline GT-R",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/",
+     "diz": "The Nissan Skyline GT-R (R32) makes an appearance as an Annis Elegy Retro Custom model",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-elegy-onde-encontrar/",
+     "diz": "O '90 Annis Elegy é baseado no Skyline GT-R da geração R32",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-annis-drifter-elegy-preco-estatisticas-e-como-obter/",
+     "diz": "variante do Elegy '90, modelo de 1990 inspirado no Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/elegy-retro-custom",
+     "diz": "Based on (Real Life): Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "'90 Annis Elegy | Annis (Nissan) | Nissan Skyline GT-R R32",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Annis Elegy '90 (Nissan Skyline GT-R R32)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-annis-drifter-elegy-preco-estatisticas-e-como-obter/",
+     "diz": "Modelo real usado como referência: Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-drifter-elegy/",
+     "diz": "tem como referência real o Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-secret-easter-egg-cars/",
+     "diz": "This is the drift Skyline",
+     "grupo_de_origem": "allthings.how",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "diz": "Based on (Real Life): Nissan Skyline GT-R",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Nissan",
+   "modelo_real": "Skyline GT-R (R32)"
+  },
+  {
+   "caso": "Pfister Comet Retro Custom",
+   "ids_possiveis": [
+    "88-pfister-comet"
+   ],
+   "por_que": "nome de GTA Online; o site tem '88 Pfister Comet e variantes \"Comet Retro\" (Buttermilk, Class Act, Gentrifier)",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Pfister Comet Retro Custom: Based on a 1980s Porsche 911",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-pfister-comet-88/",
+     "diz": "Baseado em: Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/comet-retro-custom",
+     "diz": "Based on (Real Life): Porsche 911 Turbo (930)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Porsche",
+   "modelo_real": "911 anos 1980"
+  },
+  {
+   "caso": "Bravado Gauntlet Classic Custom",
+   "ids_possiveis": [],
+   "por_que": "nome de GTA Online; sem id claro no site",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado Gauntlet Classic Custom: Modeled on the first-generation Dodge Challenger",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "marca_real": "Dodge",
+   "modelo_real": "Challenger (1ª geração)"
+  },
+  {
+   "caso": "Bravado Buffalo",
+   "ids_possiveis": [
+    "buffalo-19"
+   ],
+   "por_que": "MotorBiscuit: Dodge Charger 2006-2010; o site só tem \"Buffalo '19\"",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Bravado Buffalo: Modeled on the 2006-2010 Dodge Charger",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "marca_real": "Dodge",
+   "modelo_real": "Charger"
+  },
+  {
+   "caso": "Declasse Impaler LX",
+   "ids_possiveis": [
+    "95-declasse-impaler-sz"
+   ],
+   "por_que": "o site só tem \"'95 Declasse Impaler SZ\"",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Declasse Impaler LX: Modeled on the box-body Chevrolet Caprice",
+     "grupo_de_origem": "MotorBiscuit"
+    }
+   ],
+   "marca_real": "Chevrolet",
+   "modelo_real": "Caprice"
+  },
+  {
+   "caso": "85-karin-futo",
+   "ids_possiveis": [
+    "85-karin-futo"
+   ],
+   "por_que": "GTABase (Toyota AE86 Levin) + MotorBiscuit (\"Karin Futo: AE86 Toyota Corolla\") dariam 2 origens, mas o MotorBiscuit escreve o nome sem o ano (nome de GTA Online). Provável, não confirmado.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Karin Futo: Modeled on the AE86 Toyota Corolla",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome sem o ano"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/futo",
+     "diz": "Based on (Real Life): Toyota AE86 Levin",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Toyota",
+   "modelo_real": "Corolla AE86"
+  },
+  {
+   "caso": "84-karin-rebel",
+   "ids_possiveis": [
+    "84-karin-rebel"
+   ],
+   "por_que": "GTABase (Toyota Hilux) + MotorBiscuit (\"Karin Rebel: Toyota Hilux\"), nome sem o ano.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Karin Rebel: Based on the Toyota Hilux",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome sem o ano"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/rebel",
+     "diz": "Based on (Real Life): Toyota Hilux",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Toyota",
+   "modelo_real": "Hilux"
+  },
+  {
+   "caso": "77-imponte-phoenix",
+   "ids_possiveis": [
+    "77-imponte-phoenix"
+   ],
+   "por_que": "GTABase (Chevy Camaro, Pontiac Firebird 2ª geração) + MotorBiscuit (\"Imponte Phoenix: late-1970s Pontiac Firebird Trans Am\"), nome sem o ano.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Imponte Phoenix: Based on the late-1970s Pontiac Firebird Trans Am",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome sem o ano"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Imponte Phoenix (que remete ao Chevy Camaro e ao Pontiac Firebird)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/phoenix",
+     "diz": "Based on (Real Life): Chevy Camaro, Pontiac Firebird (2nd generation)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Pontiac",
+   "modelo_real": "Firebird"
+  },
+  {
+   "caso": "72-declasse-tulip",
+   "ids_possiveis": [
+    "72-declasse-tulip"
+   ],
+   "por_que": "MotorBiscuit (\"Declasse Tulip\": Chevelle Malibu) sem o ano; a outra origem seria só a lista da The Tab.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Declasse Tulip: Based on the early-1970s Chevrolet Chevelle Malibu",
+     "grupo_de_origem": "MotorBiscuit",
+     "conta": false,
+     "nota": "nome sem o ano"
+    }
+   ],
+   "marca_real": "Chevrolet",
+   "modelo_real": "Chevelle Malibu"
+  },
+  {
+   "caso": "riata",
+   "ids_possiveis": [
+    "riata"
+   ],
+   "por_que": "MotorBiscuit diz Ford Bronco de 1ª geração; PakWheels marca como \"Possible Match\"; o GTABase (pesquisa anterior) chama o veículo de \"Riata '70\"/\"Riata Classic\" e ficou fora da lista. Falta confirmar que o \"Riata\" do site é esse.",
+   "fontes": [
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "16. Riata – Classic Ford Bronco […] a fuller view is needed to establish its closest real-life inspiration",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true,
+     "conta": false,
+     "nota": "marcado como \"Possible Match\""
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid Riata: Based on the first-generation Ford Bronco",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Vapid Riata (First-generation Ford Bronco)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "marca_real": "Ford",
+   "modelo_real": "Bronco (1ª geração)"
+  },
+  {
+   "caso": "furia",
+   "ids_possiveis": [
+    "furia"
+   ],
+   "por_que": "GTABase (Pininfarina Battista) + PakWheels, mas o PakWheels diz que a Battista é só \"one possible design influence rather than an exact real-life equivalent\" e que o par Testarossa/512 BB dele é igual ao do GTABase.",
+   "fontes": [
+    {
+     "nome": "PakWheels",
+     "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+     "diz": "1. Piccio Furia – Pininfarina Battista […] The Battista is therefore one possible design influence rather than an exact real-life equivalent",
+     "grupo_de_origem": "PakWheels/ArabWheels",
+     "pre_lancamento": true,
+     "nota": "a própria matéria diz que é só \"uma influência possível\"; escreve \"Piccio\""
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-7-melhores-supercarros-de-gta-6-do-pior-ao-melhor/",
+     "diz": "inspirado no Pininfarina Battista",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Pininfarina Battista",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/furia",
+     "diz": "Based on (Real Life): Pininfarina Battista",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Pininfarina",
+   "modelo_real": "Battista"
+  },
+  {
+   "caso": "albany-v-str",
+   "ids_possiveis": [
+    "albany-v-str"
+   ],
+   "por_que": "MotorBiscuit (Cadillac CTS) + lista da The Tab (CTS-V). Sem ficha do GTABase lida; a The Tab usa nomes de GTA 5.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Albany V-STR: Based on the Cadillac CTS",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Albany V-STR (Cadillac CTS-V)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "marca_real": "Cadillac",
+   "modelo_real": "CTS"
+  },
+  {
+   "caso": "granger-3600lx",
+   "ids_possiveis": [
+    "granger-3600lx"
+   ],
+   "por_que": "MotorBiscuit (Chevrolet Suburban) + lista da The Tab (Suburban). Mesmo caso do V-STR.",
+   "fontes": [
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Declasse Granger 3600LX: Based on the Chevrolet Suburban",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Declasse Granger 3600LX (Chevrolet Suburban)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "marca_real": "Chevrolet",
+   "modelo_real": "Suburban"
+  },
+  {
+   "caso": "jugular",
+   "ids_possiveis": [
+    "jugular"
+   ],
+   "por_que": "ANTI/HYPE (atribui à GTA Wiki) + lista da The Tab, as duas com \"Jaguar XE SV Project 8\"; podem vir da mesma wiki. ANTI/HYPE registra que a RetroGems aponta o F-Type.",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Ocelot Jugular | Ocelot (Jaguar) | Jaguar XE SV Project 8 (uma lista aponta o F-Type)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+     "diz": "Ocelot Jugular (Jaguar XE SV Project 8)",
+     "grupo_de_origem": "GTABase",
+     "pre_lancamento": true
+    }
+   ],
+   "marca_real": "Jaguar",
+   "modelo_real": "XE SV Project 8"
+  },
+  {
+   "caso": "purple-drank-emerus",
+   "ids_possiveis": [
+    "purple-drank-emerus"
+   ],
+   "por_que": "GTABase + HotCars (\"The Emerus appears to draw on the McLaren Senna\" sob o título Progen Purple Drank Emerus); a mesma matéria do HotCars repete a ficha do GTABase em outras duas entradas.",
+   "fontes": [
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "Progen Purple Drank Emerus […] The Emerus appears to draw on the McLaren Senna",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-progen-purple-drank-emerus-e-ver-suas-estatisticas/",
+     "diz": "inspirado no McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "variante do Emerus baseada no McLaren Senna",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "McLaren",
+   "modelo_real": "Senna"
+  },
+  {
+   "caso": "gold-rope-infernus",
+   "ids_possiveis": [
+    "gold-rope-infernus"
+   ],
+   "por_que": "GTABase (Diablo + Cizeta V16T + Testarossa) + HotCars (\"Most players associate the Infernus with the Lamborghini Diablo\"); mesma ressalva da matéria do HotCars.",
+   "fontes": [
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+     "diz": "The '96 Pegassi Infernus Gold Rope is sitting casually in an open garage in Ambrosia […] Most players associate the Infernus with the Lamborghini Diablo",
+     "grupo_de_origem": "HotCars"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/",
+     "diz": "inspirado no Lamborghini Diablo, no Cizeta V16T e na Ferrari Testarossa",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Lamborghini",
+   "modelo_real": "Diablo"
+  },
+  {
+   "caso": "gold-rush-tempesta",
+   "ids_possiveis": [
+    "gold-rush-tempesta"
+   ],
+   "por_que": "Pizza Fria diz Huracán com o nome exato; a outra origem (Beebom/GTABase) só o lista como variante do Tempesta. Uma origem para o nome exato.",
+   "fontes": [
+    {
+     "nome": "Pizza Fria (iG)",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-encontrar-lamborghini-dourada/",
+     "diz": "O carro inspirado na Lamborghini Huracán é chamado dentro do jogo de Pegassi Gold Rush Tempesta",
+     "grupo_de_origem": "Pizza Fria"
+    }
+   ],
+   "marca_real": "Lamborghini",
+   "modelo_real": "Huracán"
+  },
+  {
+   "caso": "charred-toros",
+   "ids_possiveis": [
+    "charred-toros"
+   ],
+   "por_que": "GTABase (Urus) + O Vício, que só diz que é variante do Toros.",
+   "fontes": [
+    {
+     "nome": "O Vício",
+     "url": "https://ovicio.com.br/gta-vi-como-conseguir-uma-lamborghini-urus/",
+     "diz": "a Pegassi Toros é um carro de luxo baseado na Lamborghini Urus […] A Charred Toros é a mais rápida",
+     "grupo_de_origem": "O Vício",
+     "conta": false,
+     "nota": "só diz que é variante do Toros"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-guardar-o-charred-toros/",
+     "diz": "Seu design se inspira no Lamborghini Urus, no Lamborghini Aventador e no Audi Q8",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/charred-toros",
+     "diz": "Based on (Real Life): Lamborghini Urus, Lamborghini Aventador, Audi Q8",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Lamborghini",
+   "modelo_real": "Urus"
+  },
+  {
+   "caso": "driveshaft-gauntlet",
+   "ids_possiveis": [],
+   "por_que": "HotCars (carro tem forma de Dodge Challenger de 1ª geração, não de Charger) e O Vício (é o Dodge Charger R/T 1970 do Toretto) falam do \"carro do Toretto\" em Grayson sem dizer o nome do jogo. Reforçam a divergência já registrada (Challenger x Charger), mas não foram contados.",
+   "fontes": [
+    {
+     "nome": "O Vício",
+     "url": "https://ovicio.com.br/gta-vi-como-encontrar-o-carro-de-toretto-de-velozes-furiosos/",
+     "diz": "a presença do Dodge Charger R/T 1970 de Dominic Toretto",
+     "grupo_de_origem": "O Vício"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-doms-charger-is-actually-a-dodge-challenger/",
+     "diz": "the car in GTA 6 has the shape of a first-generation, E-body Dodge Challenger",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "marca_real": "Dodge",
+   "modelo_real": null
+  },
+  {
+   "caso": "72-dinka-enduro",
+   "ids_possiveis": [
+    "72-dinka-enduro"
+   ],
+   "por_que": "HotCars liga a Enduro às Honda XL250S/XL350, mas a frase é sobre a versão de GTA Online.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-a-dinka-enduro-72/",
+     "diz": "Baseada em: Honda XL350, XR500 e modelos da série CB",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Dinka Enduro (moto inspirada nas Honda XL350 e XR500)",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "allthings.how",
+     "url": "https://allthings.how/gta-6-vehicle-list-every-car-bike-and-boat-confirmed-for-leonida/",
+     "diz": "Dinka Enduro: Honda XL350, XR500, CB series",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/vehicles/gta-6/enduro",
+     "diz": "Based on (Real Life): Honda XL350, XR500 & CB Series",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    }
+   ],
+   "marca_real": "Honda",
+   "modelo_real": "XL350"
+  }
+ ],
+ "marcas_em_duvida": [
+  {
+   "marca_jogo": "Buckingham",
+   "marca_real": "Rolls-Royce",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Buckingham (Rolls-Royce)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Buckingham | Rolls-Royce",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: nenhuma"
+  },
+  {
+   "marca_jogo": "Dewbauchee",
+   "marca_real": "Aston Martin",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Dewbauchee: based on real-life Aston Martin cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Dewbauchee (Aston Martin)",
+     "grupo_de_origem": "The Tab"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": false,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: GTABase"
+  },
+  {
+   "marca_jogo": "Emperor",
+   "marca_real": "Lexus",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Emperor é Lexus",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Emperor (Lexus)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Emperor | Lexus",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: ANTI/HYPE"
+  },
+  {
+   "marca_jogo": "Gallivanter",
+   "marca_real": "Land Rover",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Gallivanter (Land Rover)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Gallivanter | Range Rover",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: nenhuma"
+  },
+  {
+   "marca_jogo": "Invetero",
+   "marca_real": "Chevrolet",
+   "tambem": "as duas fontes dizem \"Chevrolet Corvette\" (a marca do jogo só faz Corvettes)",
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Invetero (Chevrolet Corvette)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Invetero | Chevrolet Corvette",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: ANTI/HYPE"
+  },
+  {
+   "marca_jogo": "Karin",
+   "marca_real": "Toyota",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Toyota | Karin",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Karin | Toyota",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "Autoesporte",
+    "GTABase"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: Autoesporte"
+  },
+  {
+   "marca_jogo": "Lampadati",
+   "marca_real": "Maserati",
+   "tambem": "Alfa Romeo (só GTABase)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Lampadati: based on real-life Maserati cars, as well as Alfa Romeo",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Lampadati (Maserati)",
+     "grupo_de_origem": "The Tab"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": false,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: GTABase"
+  },
+  {
+   "marca_jogo": "Maibatsu",
+   "marca_real": "Mitsubishi",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Maibatsu (Mitsubishi)",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Maibatsu (Mitsubishi)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Maibatsu | Mitsubishi",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 3,
+   "grupos": [
+    "ANTI/HYPE",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: ANTI/HYPE"
+  },
+  {
+   "marca_jogo": "Obey",
+   "marca_real": "Audi",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Obey: based on real-life Audi cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Obey (Audi)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Obey | Audi",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: GTABase"
+  },
+  {
+   "marca_jogo": "Schyster",
+   "marca_real": "Chrysler",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Schyster (Chrysler)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Schyster | Chrysler",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: nenhuma"
+  },
+  {
+   "marca_jogo": "Willard",
+   "marca_real": "Buick",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Willard (Buick)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Willard | Buick",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 2,
+   "grupos": [
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "por_que_duvida": "uma das duas origens é a tabela do GameRant (classificada como GTABase) ou a lista da The Tab (autor diz que usou o Google; mistura marcas de GTA 5); origens sólidas: nenhuma"
+  }
+ ],
+ "reforcos_marcas_ja_publicadas": [
+  {
+   "marca_jogo": "Grotti",
+   "marca_real": "Ferrari",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Grotti: based on real-life Ferrari cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "fabricantes fictícias inspiradas em montadoras verdadeiras, como Grotti no lugar da Ferrari",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Ferrari | Grotti",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Grotti é Ferrari",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Grotti (Ferrari)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Grotti | Ferrari",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "Critical Hits",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "grupos_novos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "The Tab"
+   ]
+  },
+  {
+   "marca_jogo": "Pegassi",
+   "marca_real": "Lamborghini",
+   "tambem": "Piaggio (só GTABase)",
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Pegassi: based on real-life Lamborghini cars, as well as Piaggio & Ducati bikes",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Pegassi no [lugar] da Lamborghini",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Lamborghini | Pegassi",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pegassi é Lamborghini",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Pegassi (Lamborghini)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Pegassi | Lamborghini",
+     "grupo_de_origem": "GTABase"
+    }
+   ],
+   "grupos_que_concordam": 5,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "Critical Hits",
+    "GTABase",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "grupos_novos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "The Tab"
+   ]
+  },
+  {
+   "marca_jogo": "Pfister",
+   "marca_real": "Porsche",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Pfister: based on real-life Porsche cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/gta-6-pfister-growler-onde-encontrar/",
+     "diz": "A Pfister é a marca fictícia que a Rockstar usa para os modelos inspirados na Porsche",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Game Over Drive",
+     "url": "https://gameoverdrive.com.br/porsche-rosa-gta-6-como-conseguir/",
+     "diz": "A Rockstar utiliza a marca fictícia Pfister em seus veículos inspirados na Porsche",
+     "grupo_de_origem": "Game Over Drive",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Porsche | Pfister",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Pfister é Porsche",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Pfister (Porsche)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Pfister | Porsche",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "Pizza Fria (iG)",
+     "url": "https://pizzafria.ig.com.br/artigos/gta-vi-carro-rosa-garagem-capitulo-3/",
+     "diz": "A Pfister é justamente uma das fabricantes fictícias de Grand Theft Auto tradicionalmente inspiradas na Porsche",
+     "grupo_de_origem": "Pizza Fria"
+    }
+   ],
+   "grupos_que_concordam": 6,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "GTABase",
+    "Game Over Drive",
+    "Pizza Fria",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "grupos_novos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "Pizza Fria",
+    "The Tab"
+   ]
+  },
+  {
+   "marca_jogo": "Vapid",
+   "marca_real": "Ford",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Vapid: based on real-life Ford cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/",
+     "diz": "Vapid no [lugar] da Ford",
+     "grupo_de_origem": "Critical Hits",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "Ford | Vapid",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Vapid é Ford",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Vapid (Ford)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Vapid | Ford",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "MotorBiscuit (via Yahoo Autos)",
+     "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+     "diz": "Vapid, the game's stand-in for Ford",
+     "grupo_de_origem": "MotorBiscuit"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6-first-car-american-muscle-car/",
+     "diz": "Ford becomes Vapid, while the Ranchero becomes the Ganado",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 7,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "Critical Hits",
+    "GTABase",
+    "HotCars",
+    "MotorBiscuit",
+    "The Tab"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "grupos_novos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "HotCars",
+    "MotorBiscuit",
+    "The Tab"
+   ]
+  },
+  {
+   "marca_jogo": "Übermacht",
+   "marca_real": "BMW",
+   "tambem": null,
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/vehicles/",
+     "diz": "Übermacht: based on real-life BMW cars",
+     "grupo_de_origem": "GTABase",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "games.gg",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/",
+     "diz": "Grand Theft Auto 6 uses the fictional manufacturer Ubermacht in place of BMW.",
+     "grupo_de_origem": "games.gg",
+     "da_pesquisa_anterior": true
+    },
+    {
+     "nome": "Autoesporte",
+     "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+     "diz": "BMW | Übermacht",
+     "grupo_de_origem": "Autoesporte"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+     "diz": "Übermacht é BMW",
+     "grupo_de_origem": "ANTI/HYPE"
+    },
+    {
+     "nome": "The Tab",
+     "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+     "diz": "Übermacht (BMW)",
+     "grupo_de_origem": "The Tab"
+    },
+    {
+     "nome": "GameRant",
+     "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+     "diz": "Ubermacht | BMW",
+     "grupo_de_origem": "GTABase"
+    },
+    {
+     "nome": "HotCars",
+     "url": "https://www.hotcars.com/gta-6s-returning-motorcycles-and-whats-changed-since-gta-5/",
+     "diz": "Übermacht usually supplies GTA's BMW-inspired cars",
+     "grupo_de_origem": "HotCars"
+    }
+   ],
+   "grupos_que_concordam": 6,
+   "grupos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "GTABase",
+    "HotCars",
+    "The Tab",
+    "games.gg"
+   ],
+   "marca_aparece_na_lista_do_site": true,
+   "grupos_novos": [
+    "ANTI/HYPE",
+    "Autoesporte",
+    "HotCars",
+    "The Tab"
+   ]
+  }
+ ],
+ "ainda_uma_origem_ids": [
+  "32-vapid-hustler",
+  "64-invetero-coquette",
+  "72-declasse-tulip",
+  "72-dinka-enduro",
+  "72-western-cliffhanger",
+  "74-declasse-vamos",
+  "77-imponte-phoenix",
+  "78-osprey-journey",
+  "84-declasse-bobcat-xl",
+  "84-karin-rebel",
+  "85-albany-emperor",
+  "85-dinka-blista",
+  "85-karin-futo",
+  "88-pfister-comet",
+  "95-annis-hellion",
+  "95-bravado-bison-900",
+  "95-willard-trotter",
+  "98-vapid-stanier",
+  "albany-v-str",
+  "alpha-bison",
+  "audacity-sanchez",
+  "audacity-sandking",
+  "bareback-cypher",
+  "battler-picador",
+  "beach-candy-bobcat",
+  "beast-chino",
+  "beer-monster-marshall",
+  "beer-nuts-yosemite",
+  "benefactor-schafter-v12",
+  "berserker-sanchez",
+  "big-cat-furia",
+  "black-moth-kamacho",
+  "bloodbath-phoenix",
+  "blue-drake-penumbra",
+  "booty-bang-cavalcade",
+  "boxville",
+  "bravado-bison",
+  "bravado-bison-3800",
+  "bravado-swamp-blaster",
+  "brets-rebel",
+  "burning-cypher",
+  "burnished-alvino",
+  "buttermilk-comet-retro",
+  "caliente-picador",
+  "canis-mesa",
+  "cartright-biff",
+  "cartright-hauler",
+  "chameleon-elegy",
+  "charred-toros",
+  "cherry-popper-boxville",
+  "cheshire-rebel",
+  "citrus-ganado",
+  "class-act-comet",
+  "copperheads-gauntlet",
+  "cousin-carlos-akane",
+  "crushed-velvet-double-t",
+  "cultist-nightblade",
+  "darkling-dominator",
+  "devils-rope-gauntlet",
+  "dinka-sugoi",
+  "dolce-vita-rsx",
+  "dominator-asp",
+  "dragon-gate-furia",
+  "drifter-elegy",
+  "driveshaft-devanity",
+  "driveshaft-journey",
+  "driveshaft-sovereign",
+  "dwnplys-schutzen",
+  "emerald-zombie-bobber",
+  "endurance-mamba-gt",
+  "enforcer-coquette",
+  "erotic-journey",
+  "fathom-fr36",
+  "finns-reclaimer",
+  "flamingo-bobcat",
+  "flower-powered-rancher",
+  "freddies-dubsta",
+  "fruit-outlet-walton",
+  "furia",
+  "gallivanter-baller-st-d",
+  "ghosts-exposed-parkland",
+  "glitterbomb-apoc",
+  "gold-rope-infernus",
+  "gold-rush-tempesta",
+  "gradys-slamvan",
+  "granger-3600lx",
+  "gravekeeper-walton",
+  "gunrunner-kamacho",
+  "honeycomb-emerus",
+  "interdimensional-youga",
+  "jugular",
+  "karin-intruder",
+  "kinetic-dominator",
+  "king-of-swing-youga",
+  "lipgloss-vitello",
+  "love-fist-youga",
+  "maibatsu-manchez",
+  "maibatsu-penumbra",
+  "maibatsu-sanchez",
+  "malibu-zombie-bobber",
+  "memorial-sanchez",
+  "mer-can-blast",
+  "mojito-tempesta",
+  "moses-sultan",
+  "mountain-yosemite",
+  "murica-dominator",
+  "nagasaki-carbon-rs",
+  "nagasaki-street-blazer",
+  "nancys-crawler",
+  "nightlight-schafter",
+  "nugget-boomazoom",
+  "obey-8f-drafter",
+  "obsidian-sovereign",
+  "old-glory-caracara",
+  "pharaoh-sanchez",
+  "pink-sunset-baller",
+  "preziosa-cheetah",
+  "principe-alvino-v1",
+  "purple-drank-emerus",
+  "queen-bee-paragon",
+  "rauls-tempesta",
+  "red-apple-orchard-rancher",
+  "revival-kit-car",
+  "riata",
+  "rocket-slamvan",
+  "royal-ruby-emerus",
+  "royal-sanchez",
+  "sals-chino",
+  "schutzen",
+  "seaspray-emerus",
+  "shrimp-and-save-shifter",
+  "smuggler-caracara",
+  "smush-ganado",
+  "spiderweb-coquette",
+  "splattered-vitello",
+  "status-rsx",
+  "sunrise-emperor",
+  "survivor-riata",
+  "teniente-manana",
+  "thirsty-grouse",
+  "trash-rebel",
+  "tropic-dawn-youga",
+  "tropical-manchez",
+  "truth-and-justice-caracara",
+  "truther-burrito",
+  "tsunami-zorrusso",
+  "turbo-ruiner",
+  "twinstripe-vigero",
+  "ubermacht-apoc",
+  "valiant-tempesta",
+  "vapid-aleutian",
+  "vapid-dominator-gt",
+  "vapid-rumpo",
+  "vapid-shuttle",
+  "vapid-speedo",
+  "venomous-marshall",
+  "verdant-buccaneer",
+  "vice-vinyl-coquette",
+  "western-nightblade",
+  "western-sovereign-107",
+  "western-zombie-bobber",
+  "wymans-dominator-buggy",
+  "yagos-elegy"
+ ],
+ "paginas": [
+  {
+   "nome": "n1",
+   "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml",
+   "site": "Autoesporte",
+   "grupo_de_origem": "Autoesporte",
+   "por_que": "redação automotiva (Editora Globo), texto próprio, pós-lançamento; não cita GTABase",
+   "afirmacoes": 16,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n3",
+   "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/",
+   "site": "ANTI/HYPE",
+   "grupo_de_origem": "ANTI/HYPE",
+   "por_que": "texto próprio; diz que confere cada linha em 2 fontes (Jalopnik, Yanko Design, Supercar Blondie, GTA Wiki, vídeos); não cita GTABase; redação usa IA como apoio",
+   "afirmacoes": 42,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n4",
+   "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/",
+   "site": "Autoranking",
+   "grupo_de_origem": "Autoranking",
+   "por_que": "redação automotiva, texto próprio; publicado em 18/11/2026, véspera do lançamento, a partir de trailers",
+   "afirmacoes": 5,
+   "pre_lancamento": true
+  },
+  {
+   "nome": "n5",
+   "url": "https://pizzafria.ig.com.br/artigos/gta-vi-encontrar-ferrari-rosa-garagem/",
+   "site": "Pizza Fria (iG)",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "guia de jogo com texto próprio; não cita GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n6",
+   "url": "https://trocadecarro.com.br/noticias/ferrari-entra-no-gta-vi-marca-italiana-tera-modelo-no-novo-jogo-da-rockstar",
+   "site": "TROKDCARRO",
+   "grupo_de_origem": "TROKDCARRO",
+   "por_que": "FORA: nota de junho/2026 gerada de resumo do UOL Carros, diz que há uma Ferrari \"real\" no jogo e não liga nenhum veículo do jogo a carro real",
+   "afirmacoes": 0,
+   "pre_lancamento": true
+  },
+  {
+   "nome": "n7",
+   "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/",
+   "site": "ArabWheels",
+   "grupo_de_origem": "PakWheels/ArabWheels",
+   "por_que": "blog automotivo irmão do PakWheels (mesma empresa e modelo de página, repete \"1962 Mercury Comet\" e \"1956 Ford Fairlane\"); baseado em imagens oficiais; quase tudo sem o nome do veículo do jogo",
+   "afirmacoes": 12,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n8",
+   "url": "https://thetab.com/2026/11/30/gta-6s-car-brands-decoded-real-life-counterparts-and-the-genius-meanings-behind-the-names",
+   "site": "The Tab",
+   "grupo_de_origem": "The Tab",
+   "por_que": "lista de marcas com comentário próprio; o autor diz que não entende de carros e usou o Google; inclui marcas de GTA 5 que podem não estar no GTA 6",
+   "afirmacoes": 32,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n9",
+   "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/",
+   "site": "PakWheels",
+   "grupo_de_origem": "PakWheels/ArabWheels",
+   "por_que": "blog automotivo, texto próprio sobre a galeria oficial da Rockstar no dia do lançamento; várias identificações \"provisional\"; o par \"Testarossa / 512 BB\" é igual ao do GTABase",
+   "afirmacoes": 18,
+   "pre_lancamento": true
+  },
+  {
+   "nome": "n10",
+   "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html",
+   "site": "MotorBiscuit (via Yahoo Autos)",
+   "grupo_de_origem": "MotorBiscuit",
+   "por_que": "redação automotiva, lista própria pós-lançamento (\"matches that car spotters agree on\"); vários nomes são os de GTA Online (sem o ano), por isso só contam os que batem com a lista do site",
+   "afirmacoes": 44,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n11",
+   "url": "https://www.hotcars.com/gta-6-cars-vs-real-life/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "redação automotiva, texto próprio; fontes citadas: Tracker.GG e Supercar Nostalgia",
+   "afirmacoes": 5,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n12",
+   "url": "https://gamerant.com/gta-6-every-car-brand-real-life-equivalent-manufacturer/",
+   "site": "GameRant",
+   "grupo_de_origem": "GTABase",
+   "por_que": "tabela de 36 marcas sem texto; as ligações raras (Reynolds→Kellison, Piccia→Pininfarina, Fathom→Infiniti, Granforma→Italdesign, Sirius→Mercury, Ascot→Bentley) são exatamente as das fichas do GTABase",
+   "afirmacoes": 36,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n13",
+   "url": "https://pizzafria.ig.com.br/artigos/gta-vi-mclaren-senna-nissan-skyline/",
+   "site": "Pizza Fria (iG)",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "guia de jogo com texto próprio (cita Insider Gaming, PC Gamer, Rare Thief); não cita GTABase",
+   "afirmacoes": 2,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n14",
+   "url": "https://pizzafria.ig.com.br/artigos/gta-vi-encontrar-lamborghini-dourada/",
+   "site": "Pizza Fria (iG)",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "guia de jogo com texto próprio, reescreve outra publicação não nomeada; não cita GTABase",
+   "afirmacoes": 2,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n15",
+   "url": "https://ovicio.com.br/gta-vi-como-conseguir-uma-lamborghini-urus/",
+   "site": "O Vício",
+   "grupo_de_origem": "O Vício",
+   "por_que": "guia de jogo em português, provável tradução de guia em inglês; não cita GTABase",
+   "afirmacoes": 3,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "n16",
+   "url": "https://beebom.com/gta-6-secret-golden-ak-47-location-safe-code/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "guia da arma dourada: nenhuma equivalência no texto, só títulos de outros guias",
+   "afirmacoes": 0,
+   "pre_lancamento": false
+  },
+  {
+   "nome": "x1",
+   "url": "https://thetab.com/2026/11/19/every-single-car-in-gta-6-and-their-real-life-equivalents-from-supercars-to-classics",
+   "site": "The Tab",
+   "grupo_de_origem": "GTABase",
+   "por_que": "lista do dia do lançamento com o vocabulário do GTABase (\"Mitsubishi Eclipse/Audi TT\", \"Ford Ranchero/Mercury Cougar\", \"Cadillac Escalade-V\", \"Jeep Crew Chief 715\") e nomes de GTA 5 (Karin Sultan, Enus Jubilee); só registrei as linhas de veículos que entram no resultado",
+   "afirmacoes": 153,
+   "pre_lancamento": true,
+   "afirmacoes_registradas": 33,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x2",
+   "url": "https://thetab.com/2026/11/27/a-definitive-rundown-of-the-best-cars-there-are-in-gta-6",
+   "site": "The Tab",
+   "grupo_de_origem": "GTABase",
+   "por_que": "repete a ficha do GTABase palavra por palavra (\"Lamborghini Huracán/Centenario, proposed 2015 Lotus Esprit\")",
+   "afirmacoes": 4,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x3",
+   "url": "https://beebom.com/gta-6-western-nightblade/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x4",
+   "url": "https://beebom.com/gta-6-pegassi-96-infernus/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase (\"Lamborghini Diablo, Cizeta V16T, Ferrari Testarossa\")",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x5",
+   "url": "https://beebom.com/gta-6-buckingham-jubilee/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x6",
+   "url": "https://beebom.com/best-gta-6-standout-vehicles/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "lista de veículos de destaque; sem equivalência por modelo (só \"Blue Bugatti\" em legenda)",
+   "afirmacoes": 0,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x7",
+   "url": "https://www.hotcars.com/gta-6s-doms-charger-is-actually-a-dodge-challenger/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio; não diz o nome do carro no jogo",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x8",
+   "url": "https://www.hotcars.com/gta-6s-5-rarest-cars-how-to-get-them/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio, mas duas entradas (Gauntlet Hellfire e Thrax) repetem a ficha do GTABase; essas duas contam como GTABase",
+   "afirmacoes": 9,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x9",
+   "url": "https://www.hotcars.com/gta-6-caliente-picador-hot-rod/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio",
+   "afirmacoes": 2,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x10",
+   "url": "https://ovicio.com.br/gta-vi-como-encontrar-o-carro-de-toretto-de-velozes-furiosos/",
+   "site": "O Vício",
+   "grupo_de_origem": "O Vício",
+   "por_que": "guia de jogo; não diz o nome do carro no jogo",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x11",
+   "url": "https://pizzafria.ig.com.br/artigos/gta-vi-carro-rosa-garagem-capitulo-3/",
+   "site": "Pizza Fria (iG)",
+   "grupo_de_origem": "Pizza Fria",
+   "por_que": "guia de jogo com texto próprio",
+   "afirmacoes": 2,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x12",
+   "url": "https://gamerant.com/gta-6-best-pickup-trucks/",
+   "site": "GameRant",
+   "grupo_de_origem": "GameRant",
+   "por_que": "melhores picapes: nenhuma equivalência com carro real",
+   "afirmacoes": 0,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x13",
+   "url": "https://beebom.com/gta-6-pegassi-tempesta/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase (\"Lamborghini Huracán/Centenario\")",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x14",
+   "url": "https://beebom.com/gta-6-pegassi-vitello/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x15",
+   "url": "https://beebom.com/gta-6-declasse-74-vamos/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "mesma série de guias com o campo do GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x16",
+   "url": "https://beebom.com/gta-6-grotti-itali-rsx/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x17",
+   "url": "https://beebom.com/gta-6-progen-emerus/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x18",
+   "url": "https://beebom.com/gta-6-truffade-thrax/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase (\"Bugatti Divo, Italdesign Zerouno\")",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x19",
+   "url": "https://beebom.com/gta-6-dundreary-65-chino/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "campo \"Real-Life Counterpart\" igual ao do GTABase (\"1965 Lincoln Continental, 1965 Chrysler Imperial & 1970s Ford Thunderbird\")",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x20",
+   "url": "https://beebom.com/gta-6-vehicles-list/",
+   "site": "Beebom",
+   "grupo_de_origem": "GTABase",
+   "por_que": "lista de antes do lançamento com as mesmas equivalências do GTABase (\"2018 Audi RS5 Coupe\"); só registrei as linhas de veículos que entram no resultado",
+   "afirmacoes": 5,
+   "pre_lancamento": true,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x21",
+   "url": "https://www.hotcars.com/gta-6-first-hour-hits-every-flavor-of-car-nerd/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio, escrito na véspera a partir de transmissões de quem já jogava",
+   "afirmacoes": 3,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x22",
+   "url": "https://www.hotcars.com/gta-6-first-car-american-muscle-car/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio, redação jogou",
+   "afirmacoes": 2,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x23",
+   "url": "https://www.hotcars.com/gta-6-gives-fords-forgotten-muscle-truck-the-love-it-deserves/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "x24",
+   "url": "https://www.hotcars.com/gta-6s-returning-motorcycles-and-whats-changed-since-gta-5/",
+   "site": "HotCars",
+   "grupo_de_origem": "HotCars",
+   "por_que": "texto próprio sobre motos; as semelhanças com modelos reais são ditas das versões de GTA Online",
+   "afirmacoes": 1,
+   "pre_lancamento": false,
+   "pagina_extra_baixada_por_mim": true
+  },
+  {
+   "nome": "n2",
+   "url": "https://grandepremio.com/br/carros/gta-6-quais-carros-reais-inspiraram-os-veiculos-do-novo-jogo-da-rockstar/",
+   "site": "Grande Prêmio",
+   "grupo_de_origem": null,
+   "por_que": "HTTP 429 de novo depois de esperar 60 s; ficou de fora",
+   "afirmacoes": 0,
+   "pre_lancamento": null
+  }
+ ]
+}

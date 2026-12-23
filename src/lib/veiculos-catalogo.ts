@@ -46,7 +46,6 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("bravado-banshee", "gta6-banshee", "Bravado Banshee", "Bravado", "carro", { estilo: "esportivo", registro: um(24500, { umaFonte: true }), venda: um(6650, { umaFonte: true }), alarme: true, rastreador: "sim" }),
   v("elegy-de-drift", "gta6-elegy-drift", "Elegy de drift", null, "carro", { marcas: ["preparado para drift"], alarme: true, rastreador: "sim" }),
   v("emperor-sultan", "gta6-sultan-moses", "Emperor Sultan", "Emperor", "carro", { registro: um(1600) }),
-  v("muscle-car-do-trailer", "gta6-charger-rv", "Muscle car preto do trailer trancado", null, "carro", { semNome: true, estilo: "muscle", cores: ["preto"], lembra: "o Charger de Velozes e Furiosos" }),
   v("lcc-monarch-avarus", "gta6-motoqueiros", "LCC Monarch Avarus", "LCC", "moto", { cores: ["roxo"], marcas: ["chopper"] }),
   v("pegassi-vitello", "gta6-vitello", "Pegassi Vitello", "Pegassi", "carro", { venda: um(17150, { para: "Randy" }), rastreador: "avancado" }),
   v("hauners-ridgway", "gta6-russo", "Hauners Ridgway", "Hauners", "militar", { marcas: ["blindado"] }),
