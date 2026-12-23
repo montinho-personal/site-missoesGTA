@@ -214,3 +214,7 @@ Três buscas (Google, Brasil). A ficha banco-sinfrontera ficou em espera (ensina
 | mascaras-onde-pegar | onde comprar máscara gta 6 | Eurogamer, Critical Hits, Solo Jugadores; relacionadas "onde comprar balaclava", "ski mask", "hockey mask", "todas as máscaras" | onde comprar máscara, todas as máscaras, balaclava, loja de máscaras, máscara de hóquei |
 | mascara-cirurgica | máscara cirúrgica gta 6 onde achar | Só vídeos e redes ("como pegar a máscara cirúrgica", "máscaras escondidas") | máscara cirúrgica, máscara grátis, máscara escondida, Surgical Mask |
 | mascara-senador | máscara de senador gta 6 | GamerGeek "todas as máscaras"; vídeos "senator mask random event jewelry store heist" | máscara do senador, Senator Mask, assalto à joalheria, máscara de político |
+
+## 23/12/2026: bloco 3 de artigos
+
+8 buscas (4 por artigo), listadas em `docs/seo/pauta-de-artigos.md`, seção "Bloco 3". Total de buscas no SerpApi no dia: 21.

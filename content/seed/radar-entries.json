@@ -3285,5 +3285,445 @@
   ],
   "seo_title": "GTA 6 Online: quando sai, se vai ser pago e o que é boato",
   "seo_description": "GTA 6 tem online? Ainda não. Veja o que a Rockstar disse, o que a imprensa apurou sobre 2027 e o que é boato: preço, crossplay e progresso do GTA Online."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-grassrivers",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia; em geral, só quem termina ganha o aumento",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "Dois segredos saem no Capítulo 1; os outros dois, no Capítulo 2",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada aumento vale uma vez por personagem",
+  "missable": "Nenhuma fonte diz que se perdem",
+  "common_mistakes": [
+   "Contar a Fonte da Juventude de Capri como aumento permanente: ela enche as barras acima do normal só por um tempo.",
+   "Ir com o parceiro: na casa do Inferno a garagem fica fechada, e o Dr. Merle só aparece para quem vai sozinho.",
+   "Procurar o Dr. Merle de dia: o ícone do encontro aparece com cadeado. Volte à noite.",
+   "Achar que o código do laboratório do alien é fixo: quatro fontes dizem que muda de jogador para jogador."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-23",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Qual missão de GTA 6 aumenta mais atributos?",
+    "a": "O resgate do alien. Quando a nave leva o alien, aparecem os avisos de vida, fôlego e foco máximos aumentados, os três de uma vez. A Rare Thief mediu barras de 6% a 8% maiores."
+   },
+   {
+    "q": "O aumento vale para o Jason e para a Lucia?",
+    "a": "Em geral, não: só o personagem que termina ganha. A KeenGamer diz isso do alien, e a droga da Mill Station vale só para quem toma. Na The Final Flush, uma fonte diz o mesmo e outra diz que não está confirmado."
+   },
+   {
+    "q": "Dá para aumentar atributo já no Capítulo 1?",
+    "a": "Dá. A The Final Flush (fôlego) e a droga experimental da Mill Station Radar Base (vida) aparecem nas fontes como liberadas no Capítulo 1."
+   },
+   {
+    "q": "A Fonte da Juventude aumenta a vida para sempre?",
+    "a": "Não. Ela enche vida, fôlego e foco acima do normal por um tempo. Um vídeo diz que é permanente, mas nenhuma fonte escrita sustenta isso."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-23T12:00:00Z",
+  "created_at": "2026-12-23T12:00:00Z",
+  "updated_at": "2026-12-23T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 23/12/2026 a partir das fichas do app (alien, final-flush, circulos-inferno, mill-station, fonte-juventude) e de 4 buscas no SerpApi.",
+  "id": "gta6-missoes-que-aumentam-atributos",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "missoes-que-aumentam-atributos",
+  "title": "GTA 6: missões que aumentam vida, fôlego e foco para sempre",
+  "direct_answer": "Quatro segredos do nosso guia aumentam um atributo para sempre em GTA 6. O resgate do alien aumenta vida, fôlego e foco máximos de uma vez (Capítulo 2). A missão The Final Flush aumenta o fôlego (Capítulo 1). A luta contra Satã, em Port Gellhorn, aumenta a vida, segundo os guias (Capítulo 2). A droga experimental da Mill Station Radar Base aumenta a vida máxima de quem toma (Capítulo 1). A Fonte da Juventude de Capri não entra na lista: o efeito dela passa.",
+  "location_text": "Grassrivers, Leonida Keys, Port Gellhorn e o norte de Watson Bay",
+  "steps": [
+   "Capítulo 1: faça The Final Flush. Escaneie o cartaz \"Stop! Don't Flush\" de um banheiro público (o de Corsair Key é o mais citado), responda TRUTH e encontre o Dr. Merle no Frank's Waffles, à noite.",
+   "Capítulo 1: entre na Mill Station Radar Base, ao norte de Watson Bay, e tome a droga experimental da mesa ao lado da cadeira de paciente.",
+   "Capítulo 2: depois da abdução por OVNI, resolva a nave e o laboratório subterrâneo do Southpoint Airfield e leve o alien para fora.",
+   "Capítulo 2: de madrugada e sozinho, vá à casa amarela do norte de Port Gellhorn, siga os metaleiros e vença Satã.",
+   "Troque de personagem e repita o que der: na maioria, só quem termina ganha o aumento."
+  ],
+  "reward": "Aumento permanente de vida, fôlego ou foco máximos",
+  "reward_type": "item",
+  "body_md": "## Os quatro segredos, lado a lado\n\n| Segredo | O que aumenta | A partir de | Grau de certeza |\n|---|---|---|---|\n| Resgate do alien | Vida, fôlego e foco | Capítulo 2 | Confirmado |\n| The Final Flush | Fôlego | Capítulo 1 | Provável |\n| Luta contra Satã (Circles of Hell) | Vida, segundo os guias | Capítulo 2 | Missão confirmada; o aumento, não |\n| Droga experimental da Mill Station | Vida | Capítulo 1 | Confirmado |\n\n## Resgate do alien: vida, fôlego e foco\n\n- **Onde:** começa na nave, depois da abdução por OVNI, e termina no laboratório subterrâneo sob a torre de rádio abandonada, a leste da pista do Southpoint Airfield.\n- **O que precisa:** Capítulo 2. Dentro da nave, alinhe as luzes do painel e ponha a garrafa de leite na máquina: o código do laboratório aparece. Ele muda de jogador para jogador.\n- **O que ganha:** quatro avisos na tela, com foco reforçado na hora e vida, fôlego e foco máximos maiores. Só para o personagem que termina.\n- **Ficha completa:** [Resgate do alien](/gta-6/lugares-secretos/alien/).\n\n## The Final Flush: fôlego\n\n- **Onde:** começa num cartaz \"Stop! Don't Flush\" com QR code em banheiro público. O mais citado é o de Corsair Key. Termina na estação de esgoto de Gloriana Key.\n- **O que precisa:** Capítulo 1. Escaneie o cartaz com o WAiNK, responda TRUTH e vá sozinho, à noite, ao Frank's Waffles, em Tequesta. Salve antes.\n- **O que ganha:** você acorda em casa com o fôlego máximo maior. A GTABase diz que a missão conta para os 100%.\n- **Ficha completa:** [The Final Flush](/gta-6/easter-eggs/final-flush/).\n\n## Luta contra Satã: vida\n\n- **Onde:** casa amarela de esquina na Gellhorn Ave, no norte de Port Gellhorn, com \"Welcome to the Hell hole\" na parede.\n- **O que precisa:** Capítulo 2, que é quando Port Gellhorn abre. Vá sozinho, de madrugada: duas fontes citam de 0h a 4h.\n- **O que ganha:** a escopeta Hellspawn Comshot 12, a camiseta Circles of Hell e tatuagens. O aumento permanente de vida aparece em vários guias, mas uma fonte avisa que ninguém conferiu de forma independente.\n- **Ficha completa:** [Circles of Hell](/gta-6/easter-eggs/circulos-inferno/).\n\n## Droga experimental da Mill Station: vida\n\n- **Onde:** Mill Station Radar Base, um complexo cercado logo ao norte de Watson Bay, depois da ponte, no lado oeste da estrada.\n- **O que precisa:** o Hold to Reset diz que abre no modo livre do Capítulo 1. É uma Operação Ilegal, com guardas de colete.\n- **O que ganha:** a droga fica numa mesa da sala do canto, ao lado da cadeira de paciente, e aumenta a vida máxima de quem toma. O lugar ainda guarda a escopeta única Hostile Super400 e um cofre que abre sem código.\n- **Ficha completa:** [Mill Station Radar Base](/gta-6/armas-e-itens/mill-station/).\n\n## O que não é permanente\n\nA [Fonte da Juventude de Capri](/gta-6/easter-eggs/fonte-juventude/) enche vida, fôlego e foco de uma vez, acima do normal, mas o efeito passa. Vale como reforço antes de uma missão difícil, não como melhoria.\n\n## O que outros guias listam e ainda não temos em ficha\n\nA GTABase lista mais três missões e duas atividades. Ainda não conferimos nenhuma delas em outras fontes, por isso ficam aqui só como aviso:\n\n- Um percurso de obstáculos depois de comer um pacote num contêiner laranja, à beira do Lake Tallaloko (fôlego).\n- Um morango gigante do fazendeiro Kyle McKittrick, em Kelly County, no Capítulo 2 (fôlego).\n- O Project Rumba, no fim do mistério dos bunkers, no Capítulo 3 (foco).\n- Os pontos de meditação e as medalhas de ouro nos estandes de tiro (foco).\n\nQuando cada uma tiver ficha com fonte conferida, ela entra na tabela.\n\n## Grau de certeza\n\n- Alien: três fontes descrevem os mesmos quatro avisos, e a ficha tem o selo confirmado.\n- The Final Flush: cinco fontes descrevem o mesmo começo e o mesmo prêmio. O lugar do fim está em conflito: três dizem Gloriana Key e uma diz Hamlet.\n- Satã: a missão e a escopeta estão confirmadas. O aumento de vida, não.\n- Mill Station: seis fontes descrevem o lugar. Nenhuma diz em quanto a vida aumenta.\n\n## Mais missões secretas\n\nVeja o [localizador de missões e eventos](/gta-6/missoes-e-eventos/) e a categoria de [missões secretas](/gta-6/missoes-secretas/).\n\n## Risco\n\nVaria: a Mill Station tem guardas armados, e depois do alien aparecem agentes armados do lado de fora do laboratório.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: missões de aumento permanente de atributos",
+    "url": "https://www.gtabase.com/pt/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Red Bull: easter eggs",
+    "url": "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6MissionPassed: mapa de loot",
+    "url": "https://gta6missionpassed.com/pages/loot",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "AOEAH: mais de 30 easter eggs",
+    "url": "https://www.aoeah.com/news/4948--top-30-gta-6-best-easter-eggs--secrets-location--loot",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Base: The Final Flush",
+    "url": "https://www.gtabase.com/gta-6/strangers/the-final-flush",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Boss: The Final Flush",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-final-flush",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "AltChar: fôlego permanente",
+    "url": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-permanently-boost-your-stamina-a4PE82k6cfLs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA BOOM: Satã e a escopeta Hellspawn (jogado pelo autor)",
+    "url": "https://www.gtaboom.com/how-to-find-and-beat-satan-in-gta-6-for-the-hellspawn-shotgun-98d3",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GAMINGbible: a missão secreta do Inferno",
+    "url": "https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "ShowGamer: Satã e a Hellspawn Comshot 12",
+    "url": "https://showgamer.com/en/guides/8163-gta-6-gde-nayti-satanu-pobedit-bossa-i-poluchit-drobovik-hellspawn",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Hold to Reset: Mill Station Radar Base",
+    "url": "https://holdtoreset.com/how-to-find-the-mill-station-radar-base-and-get-the-experimental-drug-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Item Level: Mill Station Radar Base",
+    "url": "https://itemlevel.net/gta-6-how-to-clear-mill-station-radar-base-all-key-valuables-locations-safe-code/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Operações Ilegais",
+    "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA BOOM: Fonte da Juventude",
+    "url": "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "The Click: Fonte da Juventude",
+    "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "IGGM (sobre o clipe da IGN): Fonte da Juventude",
+    "url": "https://www.iggm.com/news/gta-6-fountain-of-youth-capri-stat-buffs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "GTA 6: missões que aumentam vida, fôlego e foco",
+  "seo_description": "Os segredos de GTA 6 que aumentam vida, fôlego e foco para sempre: o alien, The Final Flush, a luta contra Satã e a Mill Station. Onde fica e o que precisa."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-city",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "Capítulo 3, depois da missão Clonin' Keys, Makin' Gs",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada carro da lista é entregue uma vez",
+  "missable": "Nenhuma fonte diz que se perde",
+  "common_mistakes": [
+   "Entregar um carro raro sem querer: o Toros dourado de Casanova Island vale como Toros comum e não rende mais por isso.",
+   "Parar no caminho com um carro de rastreador avançado: o rastreador do Paragon só morre perto da loja do Randy.",
+   "Entregar amassado: na GTA Boom, um Vitello batido rendeu US$ 15.880 em vez de US$ 17.150.",
+   "Tentar registrar um carro de rastreador avançado antes da hora: o Pay 'n' Spray só aceita depois da entrega do Mamba GT ao Randy."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-23",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Como liberar a lista de desejos do Randy?",
+    "a": "Termine a missão Clonin' Keys, Makin' Gs, no Capítulo 3. Ela dá o clonador de chaves, e o Randy passa a pedir os carros."
+   },
+   {
+    "q": "Quantos carros tem a lista do Randy?",
+    "a": "A GTABase conta 15. Ela avisa que outros guias incluem mais carros, como o Coquette D10, que vem de outro trabalho do Randy."
+   },
+   {
+    "q": "Onde entregar os carros do Randy?",
+    "a": "Na Leonida Auto World, em Balsero. Há um posto em frente à oficina para consertar o carro antes da entrega."
+   },
+   {
+    "q": "Como registrar carro com rastreador avançado?",
+    "a": "Depois de algumas entregas, o Randy pede um Declasse Mamba GT '64, que fica em Leaf Links. Vários guias dizem que só depois dessa entrega o Pay 'n' Spray aceita carro com rastreador avançado."
+   },
+   {
+    "q": "Carro raro vale para a lista do Randy?",
+    "a": "Alguns valem. As fontes dizem que o Toros dourado conta como Toros, o Red Queen Dubsta como Dubsta e o Big Shot Baller como Baller ST-D. Se quiser ficar com a versão rara, entregue uma comum."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-23T12:00:00Z",
+  "created_at": "2026-12-23T12:00:00Z",
+  "updated_at": "2026-12-23T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 23/12/2026 a partir das fichas do app (vitello, infernus, paragon, furia, tempesta, banshee, rsx, toros, dubsta-red-queen, baller-big-shot, casanova, leaf-links, m7-junkyard) e de 4 buscas no SerpApi.",
+  "id": "gta6-lista-de-desejos-do-randy",
+  "category_id": "gta6-veiculos",
+  "slug": "lista-de-desejos-do-randy",
+  "title": "Lista de desejos do Randy em GTA 6: onde achar cada carro",
+  "direct_answer": "A lista de desejos do Randy abre no Capítulo 3, depois da missão Clonin' Keys, Makin' Gs, que dá o clonador de chaves. A GTABase conta 15 carros de luxo, roubados em qualquer ordem e entregues na Leonida Auto World, em Balsero. Nosso guia tem ficha de dez deles: Vitello, Infernus, Paragon, Furia, Tempesta, Banshee, Itali RSX, Toros, Dubsta e Baller ST-D. Quase todos têm rastreador avançado: não pare na fuga e conserte o carro antes de entregar.",
+  "location_text": "Vice City, Vice Beach, Capri, Waning Sands e Hamlet; a entrega é na Leonida Auto World, em Balsero",
+  "steps": [
+   "Termine a missão Clonin' Keys, Makin' Gs, no Capítulo 3: ela dá o clonador de chaves e libera a lista.",
+   "Escolha um carro da lista. Alguns só aparecem depois que o Randy manda a dica: se o pedido estiver como \"Unknown\", peça outra dica pelos Lembretes.",
+   "Clone a chave e saia sem reduzir a velocidade: é andar devagar que faz o rastreador avançado chamar a polícia.",
+   "Antes de entregar, conserte o carro no posto em frente à oficina do Randy. Carro inteiro rende bônus; dano baixa o pagamento.",
+   "Entregue na Leonida Auto World, em Balsero, e fale com o Randy para ver se há dica nova."
+  ],
+  "reward": "Pagamento por carro entregue e, depois da entrega do Mamba GT, o registro de carros com rastreador avançado",
+  "reward_type": "dinheiro",
+  "body_md": "## Como a lista funciona\n\n- **Quando abre:** no Capítulo 3, depois da missão Clonin' Keys, Makin' Gs. Ela dá o clonador de chaves, que os carros da lista pedem.\n- **Onde entregar:** na Leonida Auto World, em Balsero.\n- **Dois tipos de carro:** segundo a GTABase, parte dos carros só aparece depois que o Randy manda uma dica, e o resto já está pelo mapa. O jogo acompanha o progresso em Mapa, Roubos.\n- **Rastreador:** os carros da lista têm rastreador avançado. Andar devagar faz o rastreador apitar e chama a polícia.\n- **Pagamento:** dano baixa o valor, e carro inteiro rende bônus. O valor do bônus muda de guia para guia: US$ 5.000, US$ 7.500 ou US$ 10.000.\n\n## Os carros que já têm ficha no guia\n\n| Carro | Onde fica | Pagamento citado | Ficha |\n|---|---|---|---|\n| Pegassi Vitello | Vila de frente para o mar na Flamingo Parkway, em Waning Sands | US$ 17.150 (cartão do jogo) | [Vitello](/gta-6/veiculos/vitello/) |\n| Pegassi Infernus | 7º andar da garagem da delegacia de Crosstown | US$ 15.600 (PowerPyx) | [Infernus](/gta-6/veiculos/infernus/) |\n| Ascot Paragon | Garagem ao lado da casa da pista de pouso, no Chateau Cellerica | De US$ 15.050 a US$ 16.555, conforme o guia | [Paragon](/gta-6/veiculos/paragon/) |\n| Piccia Furia | Vila com portão na Palladia Lane, em Peacock Estates | Cerca de US$ 20.200 (GTABase) | [Furia](/gta-6/veiculos/furia/) |\n| Pegassi Tempesta | Briga do guincho na NE 3rd Street, em Downtown, por volta das 13h | Cerca de US$ 16.300 (GTABase) | [Tempesta](/gta-6/missoes-secretas/tempesta/) |\n| Bravado Banshee | Vagas em frente ao Sweetbay Inn, em Capri, por volta das 3h | Cerca de US$ 3.150 (GTABase) | [Banshee](/gta-6/veiculos/banshee/) |\n| Grotti Itali RSX | Garagem de uma mansão branca na ponta norte de Vespucci Island | US$ 16.600 (PowerPyx) | [Itali RSX](/gta-6/veiculos/rsx/) |\n| Pegassi Toros | Vagas em frente ao Pegassi Residences, em Tequesta Retreat, por volta das 18h30 | US$ 14.575 (PC Gamer) | [Toros](/gta-6/veiculos/toros/) |\n| Benefactor Dubsta | O Red Queen Dubsta, numa mansão de Leaf Links, vale para a lista | US$ 2.535 pelo Red Queen (games.gg) | [Red Queen Dubsta](/gta-6/veiculos/dubsta-red-queen/) |\n| Gallivanter Baller ST-D | O Big Shot Baller, em Washington Beach, vale para a lista | Cerca de US$ 20.200 (GTABase) | [Big Shot Baller](/gta-6/veiculos/baller-big-shot/) |\n\nOs valores são os que cada guia anotou. Eles mudam com o estado do carro.\n\n## Os outros carros da lista\n\nEstes aparecem na lista da GTABase e ainda não têm ficha conferida no nosso guia. Os lugares abaixo vêm de uma fonte só:\n\n- **Bravado Gauntlet Hellfire:** lado sul do ferro-velho Nova Auto, em Hamlet, base da gangue M7. A [ficha do ferro-velho](/gta-6/veiculos/m7-junkyard/) cita o carro nos fundos, quando o pedido do Randy está ativo.\n- **Pfister Growler:** showroom da Marlin Motors, no nordeste de Southside. Nossa [ficha do Growler](/gta-6/veiculos/growler/) ainda está como não verificada.\n- **Buckingham Diamond Jubilee:** atrás da recepção da Status Auto Imports, em Bayside. A [ficha de Leaf Links](/gta-6/veiculos/leaf-links/) cita um nas mansões da ilha.\n- **Buckingham Windsor Drop:** casas das encostas de Tallaloko e a frente do Y Hotel, em Washington Beach.\n- **Ocelot Jugular:** encontro de carros no estacionamento ao sul de Gloriana Key.\n\n## Versão rara vale para a lista?\n\n- **Toros dourado de Casanova Island:** vale como Pegassi Toros, e não rende mais por ser dourado. Para ficar com ele, entregue um Toros comum. [Ficha do Toros dourado](/gta-6/veiculos/casanova/).\n- **Red Queen Dubsta:** vale como Benefactor Dubsta, segundo o Xboxplay.\n- **Big Shot Baller:** vale como Baller ST-D, segundo o Xboxplay.\n- **Vitello pintado da casa de Capri:** a Leonida Hub não sabe se o Randy aceita. [Ficha da casa pintada](/gta-6/easter-eggs/casa-pintada-capri/).\n\n## O Mamba GT e o rastreador avançado\n\nDepois de algumas entregas, o Randy pede um Declasse Mamba GT '64, que fica em Leaf Links (US$ 12.110 na entrega). Vários guias dizem que só depois desse trabalho o Pay 'n' Spray aceita registrar carro com rastreador avançado. As fontes divergem sobre o momento: uma fala no Capítulo 4.\n\nNão confunda com o [Mamba GT do Wyman](/gta-6/veiculos/mamba-gt-wyman/), que é outro carro e outra missão.\n\nSegundo a GTABase, a sequência do Randy termina com um Truffade Thrax, depois dos 15 carros, e com a entrega dos carros no porto. Se quiser um Thrax antes disso, veja a ficha do [Thrax do Boone Speedway](/gta-6/veiculos/boone-hipercarro/).\n\n## Entregar ou ficar com o carro\n\nPara comparar o que o Randy paga com o custo do registro, use a [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/). O artigo [Como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/) explica o registro e a garagem.\n\n## Grau de certeza\n\n- O lugar de cada carro da tabela vem da ficha dele. Vitello, Infernus, Paragon, Furia, Tempesta, Itali RSX e Red Queen Dubsta têm o selo confirmado; Banshee, Toros e Big Shot Baller, o selo provável.\n- O total de 15 carros e os lugares dos cinco carros sem ficha vêm de uma fonte só (GTABase).\n- Os pagamentos mudam de guia para guia. O do Paragon está em conflito entre PC Gamer, VULKK e GIGA.\n\n## Mais carros raros\n\nVeja o [localizador de carros raros](/gta-6/carros-raros/), os [cinco Emerus](/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/) e os [carros de GTA 6 na vida real](/gta-6/carros-da-vida-real/).\n\n## Risco\n\nMédio a alto: rastreador avançado em quase todos, guardas armados em algumas mansões e a garagem da polícia no caso do Infernus.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: Lista de desejos do Randy",
+    "url": "https://www.gtabase.com/pt/gta-6/strangers/randys-wish-list",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Boom: Pegassi Vitello do Randy",
+    "url": "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-vitello-location-and-payout-4c81",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GamesRadar: Pegassi Vitello",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-vitello/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA-Xtreme: carros raros",
+    "url": "https://www.gta-xtreme.com/gta-6/locations/hidden-cars",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6Pat: carros secretos",
+    "url": "https://gta6pat.com/secrets/hidden-cars/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Ascot Paragon",
+    "url": "https://insider-gaming.com/where-to-find-the-ascot-paragon-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: Ascot Paragon",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-ascot-paragon-car-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Detonated: carros raros",
+    "url": "https://detonated.com/gta-6-best-car-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "LibertyCity: mapa do Furia",
+    "url": "https://libertycity.net/map/gta6/3381-randy-vehicle-furia.html",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTAScoop: encontros aleatórios",
+    "url": "https://gtascoop.com/guides/gta-6-random-encounters/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Pegassi Tempesta",
+    "url": "https://insider-gaming.com/gta-6-where-to-find-the-pegassi-tempesta-supercar",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: Bravado Banshee",
+    "url": "https://beebom.com/gta-6-bravado-banshee/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Bravado Banshee",
+    "url": "https://insider-gaming.com/where-to-find-the-bravado-banshee-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Grotti Itali RSX",
+    "url": "https://insider-gaming.com/where-to-find-the-grotti-iitali-rsx-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Gfinity: como roubar o Grotti Itali RSX",
+    "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-steal-the-grotti-itali-rsx-randys-wishlist",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Pegassi Toros",
+    "url": "https://insider-gaming.com/where-to-find-the-pegassi-toros-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GamesRadar: Pegassi Toros",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: carros raros e de destaque",
+    "url": "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "TheClick: os 15 carros Blinged Up",
+    "url": "https://www.theclick.gg/gta-6-blinged-up-vehicle-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PowerPyx: carros Blinged Up",
+    "url": "https://powerpyx.com/gta-6-blinged-up-standout-vehicle-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: ficha do Big Shot Baller-STD",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/blinged-up/big-shot-baller-std/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "VicePulse: locais escondidos",
+    "url": "https://vicepulse.org/gta-6/secrets/hidden-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: os três Pegassi Toros",
+    "url": "https://beebom.com/gta-6-pegassi-toros/amp/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6MissionPassed: mapa de loot",
+    "url": "https://gta6missionpassed.com/pages/loot",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Lista de desejos do Randy em GTA 6: onde achar cada carro",
+  "seo_description": "Os carros da lista de desejos do Randy em GTA 6: onde fica cada um, o que precisa, quanto ele paga e quais versões raras também valem para a entrega."
  }
 ]

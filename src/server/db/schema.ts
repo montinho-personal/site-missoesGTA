@@ -1388,4 +1388,19 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "138_tira_do_ar_short_indisponivel",
     sql: `update tip_videos set status = 'rascunho', note = 'Vídeo indisponível no YouTube em 23/12/2026. Tirado do ar; religar quando houver vídeo novo.' where platform = 'youtube' and video_id = 't5Srj_q36-E';`,
   },
+  {
+    // Short do próprio canal na ficha mascaras-onde-pegar: só o seed relê tip-videos.json.
+    id: "139_short_proprio_mascaras_onde_pegar",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha crimsonpalms: só o seed relê tip-videos.json.
+    id: "140_short_proprio_crimsonpalms",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos do bloco 3 (23/12): missões que aumentam atributos e a lista de desejos do Randy. Só faz o seed rodar.
+    id: "141_artigos_bloco_3",
+    sql: `select 1;`,
+  },
 ];
