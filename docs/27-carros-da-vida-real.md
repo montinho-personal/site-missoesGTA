@@ -19,10 +19,13 @@ Endereço: `/gta-6/carros-da-vida-real/`. Pedido do Montinho em 22/12/2026 ("Pod
 
 ## Dados
 - `content/vida-real/veiculos.json`: `marcas` (marca do jogo → marca real) e `modelos` (id de `content/estatisticas/veiculos.json` → marca e modelo reais, fontes, `fichas` conferidas à mão).
-- Hoje: 10 modelos (Lamborghini Urus, Mitsubishi Eclipse, BMW M2 e X5, Chevrolet Corvette, Lexus IS, McLaren Senna, Porsche 718 Cayman duas vezes, Dodge) e 5 ligações de marca (Ferrari, Lamborghini, Ford, Porsche, BMW).
-- As citações literais das fontes foram conferidas em 23/12/2026.
-- **Candidatos guardados, fora do site:** 44 veículos com duas publicações de uma origem só e 142 com uma publicação. Só entram quando aparecer uma segunda origem independente.
-- **Sites que a rede da sessão bloqueou** (podem trazer a segunda origem): GameRant, Yahoo Autos, HotCars, The Tab, PakWheels, ArabWheels, Grande Prêmio, Antihype, Autoranking, Autoesporte.
+- Hoje: 41 modelos e 17 ligações de marca (Ferrari, Lamborghini, Porsche, BMW, Ford, Chevrolet, Dodge, Ram, Mercedes-Benz, Cadillac, Honda, Volkswagen, Nissan, Tesla, McLaren, Bugatti e Jaguar).
+- **Primeira rodada (23/12):** 10 modelos. **Segunda rodada (23/12, com os sites liberados pelo Montinho):** mais 31 modelos e 12 marcas, lidos em Autoesporte, ANTI/HYPE, Autoranking, MotorBiscuit (Yahoo Autos), HotCars, PakWheels/ArabWheels, Pizza Fria e O Vício. As frases literais estão em `docs/pesquisa/2026-12-23-vida-real/candidatos-equivalencias-2.json`.
+- **Origens que contam como GTABase** (repetem a ficha dela): as fichas de veículo do Critical Hits, allthings.how, Beebom, as listas de carros da The Tab e a tabela de marcas do GameRant. PakWheels e ArabWheels são um grupo só.
+- **Ficaram de fora por dúvida:** Pfister Comet S2 (as fontes falam do "Comet S2 Cabrio"), Jubilee (uma lista aponta outro carro), e os nomes ambíguos entre vários veículos (Schafter, Futo '85, Phoenix '77).
+- **Sem fonte suficiente ainda:** Toyota Supra e Corolla, Honda Civic, Fusca e Kombi, Harley-Davidson, Ferrari Testarossa (o Cheetah '95 não está no comparador).
+- **Candidatos guardados, fora do site:** 163 veículos com uma origem só.
+- O Grande Prêmio respondeu 429 duas vezes e não foi lido. O Rock Paper Shotgun não pôde ser liberado.
 - A GTABase proíbe copiar parte substancial do banco dela. O site cita ficha por ficha, com link, e não republica a lista inteira.
 
 ## Código

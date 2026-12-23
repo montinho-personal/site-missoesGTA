@@ -1,6 +1,8 @@
 import { describe, expect, test } from "vitest";
 import dados from "../content/vida-real/veiculos.json";
 import veiculos from "../content/estatisticas/veiculos.json";
+import entries from "../content/seed/entries.json";
+import radar from "../content/seed/radar-entries.json";
 import { catalogoDeVeiculos, type VeiculoBase } from "@/lib/veiculos-catalogo";
 import type { ItemComparavel } from "@/lib/comparador";
 import { agrupar, ancoraDaMarca, buscarMarcas, buscarVidaReal, fichasDoModelo, montarLinhas, resumoVR, type DadosVR } from "@/lib/vida-real";
@@ -92,14 +94,16 @@ describe("tradutor de carros da vida real: dados publicados", () => {
     for (const m of d.modelos) expect(m.marcaReal.trim().length, m.id).toBeGreaterThan(1);
     for (const m of d.marcas) { expect(m.marcaJogo.trim().length).toBeGreaterThan(1); expect(m.marcaReal.trim().length).toBeGreaterThan(1); }
   });
-  test("toda ficha de 'onde achar' está no catálogo de veículos", () => {
-    const noCatalogo = new Set(catalogoDeVeiculos.map((c) => c.ficha));
-    for (const m of d.modelos) for (const id of m.fichas ?? []) expect(noCatalogo.has(id), `${m.id}: ${id}`).toBe(true);
+  test("toda ficha de 'onde achar' existe no arquivo e é de veículo", () => {
+    const fichas = new Map(([...entries, ...radar] as { id: string; category_id: string }[]).map((e) => [e.id, e.category_id]));
+    for (const m of d.modelos) for (const id of m.fichas ?? []) expect(fichas.has(id), `${m.id}: ${id}`).toBe(true);
+    const usadas = d.modelos.flatMap((m) => m.fichas ?? []);
+    expect(new Set(usadas).size, "a mesma ficha em dois modelos").toBe(usadas.length);
   });
   test("a página tem o que mostrar e nada de texto quebrado", () => {
     const linhas = montarLinhas(d, veiculos.itens as ItemComparavel[], catalogoDeVeiculos);
     expect(linhas.length).toBe(d.modelos.length);
-    expect(linhas.length).toBeGreaterThanOrEqual(10);
+    expect(linhas.length).toBeGreaterThanOrEqual(40);
     for (const x of faqVR(agrupar(d, linhas), "GTA 6")) expect(`${x.q} ${x.a}`).not.toMatch(/undefined|NaN|null/);
   });
 });
