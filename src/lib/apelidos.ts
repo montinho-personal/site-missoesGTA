@@ -59,6 +59,10 @@ export const APELIDOS: Record<string, string[]> = {
   "driveshaft-marshall": ["monster truck", "carro monstro", "caminhonete gigante", "Marshall"],
   "mamba-gt-wyman": ["Mamba GT", "carros do Wyman", "carcaças do Mamba", "Mamba GT 64"],
   "electric-fang-butterfly": ["tatuagem secreta", "fliperama secreto", "Electric Fang", "Butterfly Lady"],
+  "wendy-ronny": ["mulher de roupão", "mulher pedindo ajuda na estrada", "Ronny", "Wendy", "ajudar a mulher na estrada"],
+  "mascaras-onde-pegar": ["onde comprar máscara", "todas as máscaras", "balaclava", "loja de máscaras", "máscara de hóquei"],
+  "mascara-cirurgica": ["máscara cirúrgica", "máscara grátis", "máscara escondida", "Surgical Mask"],
+  "mascara-senador": ["máscara do senador", "Senator Mask", "assalto à joalheria", "máscara de político"],
 };
 
 export const apelidosDe = (appRef: string | null | undefined): string[] => (appRef ? APELIDOS[appRef] ?? [] : []);
