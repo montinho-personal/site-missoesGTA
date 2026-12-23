@@ -1332,4 +1332,9 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "127_short_proprio_armazem_bluegrass",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 23/12/2026 (commit a67d761): só o seed relê os arquivos.
+    id: "128_retrato_app_a67d761",
+    sql: `select 1;`,
+  },
 ];

@@ -181,3 +181,15 @@ Uma busca por ficha, do jeito que o jogador fala (Google, gl=br, hl=pt-br). O si
 | `jaqueta-andy` | gta 6 jaqueta do andy | guias em inglês (Viced.gg), Reddit, matéria em português sobre a missão "Home Sweet Home"; buscas relacionadas: "Andy's jacket GTA 6" | jaqueta do Andy, jaqueta de couro, jaqueta da Lucia, Andy's jacket |
 | `crawler-nancy` | gta 6 nancy torre de celular garagem | vídeos e guias em português ("mistério da torre de celular", "corpo de Nancy") | mistério da torre de celular, torre de celular, Nancy, carro da Nancy |
 | `rainy-day-fund` | gta 6 rainy day fund dinheiro | guias em português ("esconderijo de Jason em Key Lento", "você perde seu dinheiro após o Capítulo 1?"), Reddit | dinheiro escondido do Jason, esconderijo do Jason, casa queimada, Rainy Day Fund |
+
+## Fichas novas de 23/12/2026 (retrato a67d761)
+
+Três buscas (Google, Brasil). A ficha banco-sinfrontera ficou em espera (ensina um glitch) e não teve busca.
+
+| Ficha | Busca | O que apareceu | Termos do jogador |
+|---|---|---|---|
+| cuban-hermes | carro dos cubanos gta 6 hermes contêiner | GTABase e Critical Hits com guia; reels "o Cuban Hermes do Vice City"; relacionadas "Albany Hermes GTA 6 location" | Cuban Hermes, carro dos cubanos, Hermes do Vice City, Hermes com chamas, Albany Hermes |
+| alvino-starfish | moto roxa starfish island gta 6 | reels e TikTok "a moto mais rápida do GTA 6 de graça", "moto mais bonita"; gta6zoom "Principe Burnished Alvino" | moto roxa, moto de Starfish Island, Principe Alvino, moto mais rápida, moto de graça |
+| driveshaft-marshall | monster truck gta 6 onde achar | Antihype e GameRant com guia; relacionadas "monster truck location", "can you register a monster truck" | monster truck, carro monstro, caminhonete gigante, Marshall |
+
+"Moto mais rápida" é promessa dos vídeos, não fato da ficha: só entra como apelido se a ficha disser.

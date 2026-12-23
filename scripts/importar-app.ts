@@ -35,6 +35,7 @@ const JA_NO_SITE: Record<string, string> = {
 // Fichas que o app ainda vai corrigir: ficam fora do site até o retrato seguinte (o motivo vai ao lado).
 const ESPERAR: Record<string, string> = {
   "tsunami-zorrusso": "fonte é Reel de conta que anuncia app concorrente; o app vai tirar (10/12/2026)",
+  "banco-sinfrontera": "a ficha ensina o passo a passo de um glitch (atravessar a porta do banco); o site não ensina glitch sem o ok do Montinho (23/12/2026)",
 };
 const todas: Ficha[] = ler("segredos.json");
 for (const [id, motivo] of Object.entries(ESPERAR)) if (todas.some((f) => f.id === id)) console.warn(`Esperando: ${id} (${motivo}).`);
