@@ -1382,4 +1382,10 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "137_retrato_app_70b61132",
     sql: `select 1;`,
   },
+  {
+    // O Short t5Srj_q36-E (ficha wendy-ronny) saiu do ar no YouTube (vídeo e capa em 404 em 23/12/2026): a capa quebrada sai da página.
+    // Não apaga: volta a "Para revisar" no painel, e o dono religa quando houver vídeo novo.
+    id: "138_tira_do_ar_short_indisponivel",
+    sql: `update tip_videos set status = 'rascunho', note = 'Vídeo indisponível no YouTube em 23/12/2026. Tirado do ar; religar quando houver vídeo novo.' where platform = 'youtube' and video_id = 't5Srj_q36-E';`,
+  },
 ];

@@ -4,6 +4,8 @@ import { updateTipVideo } from "@/server/admin-actions";
 import { AddTipVideoForm } from "@/components/AdminTipForm";
 import { TIP_THEMES, platformName, thumbUrl, type Platform } from "@/lib/video-url";
 import type { TipVideo } from "@/server/tips";
+import { getCentralDeVideos } from "@/server/central-de-videos";
+import { MOTIVOS } from "@/lib/central-de-videos";
 
 export const metadata = { title: "Vídeos de dica" };
 const LABEL = { rascunho: "Para revisar", aprovado: "No ar", rejeitado: "Recusados" } as const;
@@ -17,6 +19,8 @@ export default async function TipVideos({ searchParams }: { searchParams: Promis
     q<{ status: string; n: number }>(`select status, count(*)::int as n from tip_videos group by status`),
   ]);
   const n = Object.fromEntries(counts.map((c) => [c.status, c.n]));
+  const central = await getCentralDeVideos();
+  const foraDoCanal = central.fora.filter((f) => f.motivo !== "nao-e-do-canal");
   const dicaName = new Map(dicas.map((d) => [d.id, d]));
   return (
     <div className="flex flex-col gap-6">
@@ -24,6 +28,23 @@ export default async function TipVideos({ searchParams }: { searchParams: Promis
         <h1 className="text-3xl font-black">Vídeos de dica (Treino de Leonida)</h1>
         <p className="mt-2 text-fg-muted max-w-3xl">Vídeos de terceiros, sempre com crédito: o site só incorpora o player, nunca copia o vídeo. Nada aparece no site antes de você aprovar. Para aprovar, ligue o vídeo a uma dica (a página do site onde ele aparece). A dica em si se escreve em <Link className="link" href="/admin/entradas/">Descobertas e guias</Link>, na categoria Dicas, com a etiqueta <code>tema:mira</code> (ou comandos, assaltos, dinheiro, direcao, combate).</p>
       </div>
+      <section className="card p-5" aria-labelledby="h-central" data-admin-central>
+        <h2 id="h-central" className="font-display text-xl font-bold">Central de vídeos do site</h2>
+        <p className="mt-2 text-fg-muted max-w-3xl">Vídeo do nosso canal, aprovado, ligado a uma página publicada e com a data do YouTube ganha página própria em <a className="link" href="/videos/" target="_blank">/videos/</a> e entra no <a className="link" href="/video-sitemap.xml" target="_blank">sitemap de vídeos</a> sozinho.</p>
+        <ul className="mt-3 grid gap-1 text-[0.97rem]">
+          <li><strong>{central.dentro.length}</strong> com página publicada e no sitemap de vídeos.</li>
+          <li><strong>{foraDoCanal.length}</strong> do nosso canal fora da central.</li>
+          <li>Indexação no Google: <strong>desconhecida</strong>. Estar no sitemap não quer dizer estar no Google; isso só aparece no Search Console, em “Indexação de vídeos”.</li>
+        </ul>
+        {foraDoCanal.length > 0 && (
+          <details className="mt-3"><summary className="cursor-pointer link">Ver os que ficaram de fora e o motivo</summary>
+            <ul className="mt-2 grid gap-1 text-sm">{foraDoCanal.map((f, i) => <li key={`${f.video.video_id}-${i}`}>{f.video.title} · <span className="text-fg-muted">{MOTIVOS[f.motivo]}</span></li>)}</ul>
+          </details>
+        )}
+        <details className="mt-3"><summary className="cursor-pointer link">Ver as {central.dentro.length} páginas de vídeo</summary>
+          <ul className="mt-2 grid gap-1 text-sm">{central.dentro.map((v) => <li key={v.videoId}><a className="link" href={`/videos/${v.slug}/`} target="_blank">{v.titulo}</a> · <span className="text-fg-muted">guia: {v.pagina.title}</span></li>)}</ul>
+        </details>
+      </section>
       <AddTipVideoForm dicas={dicas.map((d) => ({ id: d.id, title: `${d.title}${d.workflow_status === "publicado" ? "" : " (rascunho)"}` }))} />
       {sp.erro === "sem-dica" && <p role="alert" className="card border-red/60 p-4 text-red">Para aprovar, escolha a dica onde o vídeo vai aparecer.</p>}
       <nav className="flex flex-wrap gap-2">{Object.entries(LABEL).map(([k, v]) => <a key={k} href={`/admin/videos/?status=${k}`} className="chip" aria-current={st === k ? "page" : undefined}>{v} ({n[k] ?? 0})</a>)}</nav>
