@@ -121,7 +121,7 @@ export function BuyForm({ priceLabel, priceCents }: { priceLabel: string; priceC
   const aviso = !codigo.trim() ? null : valendo ?? (cupom && !cupom.ok ? cupom : null);
   // Confere só o cupom, sem enviar o formulário: e-mail, senha e aceite continuam preenchidos.
   const aplicar = () => { if (!codigo.trim()) return; const fd = new FormData(); fd.set("cupom", codigo); startTransition(() => conferir(fd)); };
-  // De onde a pessoa veio vai junto com o pedido (só existe se ela aceitou a medição).
+  // De onde a pessoa veio vai junto com o pedido: o que ela aceitou guardar ou, sem aceite, só a campanha desta visita.
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     const f = e.currentTarget.elements.namedItem("origem"); if (f instanceof HTMLInputElement) f.value = readOrigin();
     track("begin_checkout", ecommerce(valendo?.cents ?? priceCents, { payment_type: "pix", placement: "app_landing", ...(valendo && { coupon: valendo.code }) }));

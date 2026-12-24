@@ -77,3 +77,7 @@ Antes de publicar, sempre:
 
 Quem chega com `utm_source=instagram&utm_medium=stories` vê os trechos com spoiler já abertos na página de chegada (`chegouPelosStories`, em `src/lib/visitas.ts`; a marca `data-stories` no `<html>` é posta antes da pintura em `src/app/layout.tsx`, o CSS do véu a respeita e o `Consent`, no `Chrome.tsx`, tira a marca ao sair da página de chegada). Não muda a preferência salva nem vale para bio, Reels ou outras origens: o dono escolheu só os Stories.
 
+## Origem da compra sem o aceite (decisão do dono em 24/12/2026)
+
+Quem chega por link de campanha (UTM ou clique de anúncio) e compra na mesma visita tem a campanha e a página de entrada gravadas junto do pedido (`orders.attribution`), mesmo sem tocar em "Aceitar". Fica só na memória da página (`lembrarOrigemDaVisita`, em `src/lib/attribution.ts`): sem cookie e sem `localStorage`. A política de privacidade diz isso; se a regra mudar, o texto muda junto.
+

@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { origemDoEndereco } from "@/lib/attribution";
 import { caminhoPorOrigem, chegouPelosStories, chaveDaVisita, rotuloDaOrigem, visitaDoEndereco, visitaSchema } from "@/lib/visitas";
 
 describe("visitas por link rastreável", () => {
@@ -46,5 +47,14 @@ describe("visitas por link rastreável", () => {
     expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=reels"))).toBe(false);
     expect(chegouPelosStories(new URLSearchParams("utm_source=youtube&utm_medium=stories"))).toBe(false);
     expect(chegouPelosStories(new URLSearchParams(""))).toBe(false);
+  });
+
+  it("tira a origem da compra só do endereço, e só quando é link de campanha", () => {
+    expect(origemDoEndereco(new URLSearchParams("utm_source=instagram&utm_medium=bio&utm_campaign=perfil"), "/app/", "2026-12-24T23:10:00.000Z"))
+      .toEqual({ utm_source: "instagram", utm_medium: "bio", utm_campaign: "perfil", landing: "/app/", at: "2026-12-24" });
+    expect(origemDoEndereco(new URLSearchParams("fbclid=abc"), "/app/", "2026-12-24")).toMatchObject({ fbclid: "abc" });
+    expect(origemDoEndereco(new URLSearchParams(""), "/app/", "2026-12-24")).toBeNull();
+    expect(origemDoEndereco(new URLSearchParams("aba=sessao"), "/app/", "2026-12-24")).toBeNull();
+    expect(origemDoEndereco(new URLSearchParams("utm_source=" + "x".repeat(300)), "/app/", "2026-12-24")?.utm_source).toHaveLength(120);
   });
 });
