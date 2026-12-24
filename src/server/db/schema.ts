@@ -1461,4 +1461,10 @@ update entries set body_md = replace(body_md, '## Coleções que contam só de e
 
 ## Coleções que contam só de escanear') where id = 'gta6-waink' and body_md not like '%## Ferramentas%';`,
   },
+  {
+    // Artigos de garagens e do Scooter Bros (24/12): o seed relê os arquivos; o artigo pilar ganha os dois links.
+    id: "146_artigos_garagens_e_scooter_bros",
+    sql: `update entries set body_md = replace(body_md, 'Só vale para carro seu.', 'Só vale para carro seu. Preços e a conta do Premium estão no [guia do Scooter Bros](/gta-6/veiculos/scooter-bros/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%er Bros](/gta-6/veiculos/scooter-bros/%';
+update entries set body_md = replace(body_md, 'as garagens têm 20% de desconto, segundo a games.gg.', 'as garagens têm 20% de desconto, segundo a games.gg. A lista com preços está em [garagens do GTA 6](/gta-6/veiculos/garagens/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%ns do GTA 6](/gta-6/veiculos/garagens/%';`,
+  },
 ];

@@ -308,6 +308,20 @@ Fontes lidas: Beebom, Game Overdrive, All Things How (BuckMe, WAiNK e Scooter Br
 Ideias que apareceram: artigo próprio do Scooter Bros (preços e Premium), garagens e o Vice City Real Estate, metas da Family Savings ("Save for the Future"), RydeMe e viagem rápida, o app Fitness (sono e cansaço).
 
 
+### Garagens e Scooter Bros (24/12/2026)
+
+Segundo par do cluster dos aplicativos, com o ok do Montinho em 24/12 ("Pode fazer os artigos do Scooter Bros e garagens"). Cota do SerpApi zerada: comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/veiculos/garagens/` | GTABase (pt), Critical Hits (2 páginas), PlayNews, All Things How | Preço cheio e com desconto lado a lado, as grátis, as de segredo ligadas às nossas fichas e onde as fontes divergem (como o desconto chega; 14 ou 15 garagens) |
+| `/gta-6/veiculos/scooter-bros/` | All Things How (inglês). Nada em português na primeira página | Os três serviços com preços de exemplo, a conta do Premium e os bloqueios do app |
+
+Fontes lidas: KeenGamer, All Things How (garagens e Scooter Bros) e Critical Hits (2 páginas). Não abriram: Red Bull, GTABase (403), PlayNews, All GTA World, gta.guide e LibertyCity. Os preços do Scooter Bros vêm de uma fonte só e o artigo diz isso.
+
+Pautas do documento do dono agrupadas aqui: "Scooter Bros: como funciona" com "Premium vale a pena?"; "Vice City Real Estate: como comprar garagens" com "Melhores garagens". Ideias que apareceram: troféu Little Boxes, moradias da campanha, o que fazer com carro apreendido.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
