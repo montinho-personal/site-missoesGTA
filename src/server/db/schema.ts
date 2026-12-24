@@ -1408,4 +1408,9 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "142_artigos_de_natal",
     sql: `select 1;`,
   },
+  {
+    // Artigos dos aplicativos do celular (24/12): guia geral, BuckMe e WAiNK. Só faz o seed rodar.
+    id: "143_artigos_aplicativos_do_celular",
+    sql: `select 1;`,
+  },
 ];

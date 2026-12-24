@@ -291,6 +291,23 @@ Fontes lidas: games.gg (duas páginas), Dexerto, VGC e Critical Hits. Não abrir
 Ideias que apareceram: desafio Pro Angler (as 35 espécies de peixe) e os desafios de pesca do Cal; revista Off the Hook; as 35 Curiosidades do WAiNK. Enviadas ao app como candidatos.
 
 
+### Artigos dos aplicativos do celular (24/12/2026)
+
+Pedido do Montinho em 24/12 (chegou pelo app e ele confirmou aqui): artigos sobre os aplicativos do celular do jogo. Antes, conferência: nenhuma página do site tinha um aplicativo no título; só citações em fichas.
+
+Cota do SerpApi zerada: com o ok do Montinho, comparação pela busca comum (4 consultas), sem a posição exata no Google brasileiro.
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/aplicativos-do-celular/` | Beebom (inglês); em português, o Game Overdrive | Liga cada app às fichas que o usam (Rita, murais 1010, quatro cavaleiros, meteorito), traz os preços do Scooter Bros e diz onde as listas não batem |
+| `/gta-6/dinheiro/buckme/` | games.gg, All Things How, GamerBlurb (inglês). Nada em português na primeira página | Tabela do que some em cada situação, o aviso do fim do Capítulo 1, os níveis da conta e os pagamentos de encontros que caem no app |
+| `/gta-6/dicas/waink/` | All Things How, Nerds Chalk, Beat Cop (inglês) | Atalho, o que o scan mostra, coleções que contam só de escanear, QR code e quando vale a Câmera |
+
+Fontes lidas: Beebom, Game Overdrive, All Things How (BuckMe, WAiNK e Scooter Bros) e games.gg. Não abriram nesta sessão: GameLeap, eGamers, GamerBlurb, Gamer Guides e Nerds Chalk. Uma página da All Things How de agosto, de antes do lançamento, não foi usada.
+
+Ideias que apareceram: artigo próprio do Scooter Bros (preços e Premium), garagens e o Vice City Real Estate, metas da Family Savings ("Save for the Future"), RydeMe e viagem rápida, o app Fitness (sono e cansaço).
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
