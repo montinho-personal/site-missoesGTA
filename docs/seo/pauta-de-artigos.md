@@ -277,6 +277,8 @@ Não deu para ler a PowerPyx (o endereço não está liberado na rede desta sess
 
 ### Artigos de Natal (24/12/2026)
 
+**Atualização de 24/12, à tarde:** o app publicou as fichas `casa-natal` e `isca-candy-cane`. Para não ter duas páginas com a mesma busca, o Montinho mandou juntar: os dois artigos foram arquivados e os endereços redirecionam para as fichas (migração 148).
+
 Pedido do Montinho em 24/12, fora dos blocos de 2. Antes, conferência do que o app já tinha: 3 vídeos curtos, 1 vídeo completo e 1 carrossel sobre a casa de Natal de Key Lento, sem ficha própria (pista F7cj do app).
 
 A cota do SerpApi estava zerada. Com o ok do Montinho, a comparação foi feita com a busca comum (4 consultas), que não mostra a posição exata no Google brasileiro.

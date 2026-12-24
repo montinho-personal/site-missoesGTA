@@ -1482,4 +1482,17 @@ O ponto exato da casa e do lago está na ficha [Isca Candy Cane e o Peixe-Doce](
 
 ## Grau de certeza') where id = 'gta6-candy-cane-lure' and body_md not like '%Ficha com o pino%';`,
   },
+  {
+    // Decisão do dono em 24/12: os dois artigos de Natal se juntam às fichas novas do app (mesmo assunto, uma página só).
+    // Os artigos ficam arquivados (não apagados) e o endereço antigo leva à ficha.
+    id: "148_artigos_de_natal_viram_redirecionamento",
+    sql: `
+update entries set workflow_status = 'arquivado', updated_at = now() where id in ('gta6-casa-de-natal', 'gta6-candy-cane-lure') and workflow_status = 'publicado';
+update entries set body_md = replace(body_md, '/gta-6/easter-eggs/casa-de-natal/', '/gta-6/easter-eggs/casa-natal/') where id = 'gta6-waink';
+insert into redirects (from_path, to_path, code) values
+  ('/gta-6/easter-eggs/casa-de-natal/', '/gta-6/easter-eggs/casa-natal/', 301),
+  ('/gta-6/armas-e-itens/candy-cane-lure/', '/gta-6/easter-eggs/isca-candy-cane/', 301)
+  on conflict (from_path) do update set to_path = excluded.to_path;
+`,
+  },
 ];
