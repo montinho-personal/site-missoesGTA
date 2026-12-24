@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Icon } from "./Icon";
 import { captureOrigin, contarChegada } from "@/lib/attribution";
+import { chegouPelosStories } from "@/lib/visitas";
 import { hookFor } from "@/lib/app-story";
 import { SearchDialog, SearchTrigger } from "./Search";
 import { SpoilerToggle } from "./client";
@@ -109,6 +110,11 @@ export function Consent() {
   const [reopened, setReopened] = useState(false);
   // Chegada por link de campanha: contagem anônima, com ou sem aceite (ver contarChegada).
   useEffect(() => { contarChegada(); }, []);
+  // Chegada pelos Stories do Instagram: abre os trechos com spoiler só nesta página, sem mexer na preferência salva.
+  useEffect(() => {
+    if (!chegouPelosStories(new URLSearchParams(window.location.search))) return;
+    document.querySelectorAll("[data-spoiler]").forEach((el) => el.setAttribute("data-revealed", ""));
+  }, []);
   useEffect(() => {
     if (consent === "granted") loadGtm();
     const reopen = () => setReopened(true);

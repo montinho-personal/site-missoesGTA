@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { caminhoPorOrigem, chaveDaVisita, rotuloDaOrigem, visitaDoEndereco, visitaSchema } from "@/lib/visitas";
+import { caminhoPorOrigem, chegouPelosStories, chaveDaVisita, rotuloDaOrigem, visitaDoEndereco, visitaSchema } from "@/lib/visitas";
 
 describe("visitas por link rastreável", () => {
   it("lê o link do YouTube da descrição do vídeo", () => {
@@ -37,5 +37,14 @@ describe("visitas por link rastreável", () => {
     expect(caminhoPorOrigem("https://missoessecretasgta.com.br", "/app/")).toBe("/app/");
     expect(caminhoPorOrigem("https://outro.site", "/app/")).toBe("/app/");
     expect(caminhoPorOrigem(null, "/")).toBe("/");
+  });
+
+  it("abre o spoiler só para quem chega pelos Stories do Instagram", () => {
+    expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=stories&utm_campaign=alvan-west"))).toBe(true);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=Instagram&utm_medium=Stories"))).toBe(true);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=bio"))).toBe(false);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=reels"))).toBe(false);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=youtube&utm_medium=stories"))).toBe(false);
+    expect(chegouPelosStories(new URLSearchParams(""))).toBe(false);
   });
 });

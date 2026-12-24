@@ -72,3 +72,8 @@ Antes de publicar, sempre:
 - No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.
 - Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento.
 - Se a Rockstar ou a Take-Two reclamar, tirar a imagem e o bloco da página na hora e avisar o app.
+
+## Spoiler aberto para quem vem dos Stories (decisão do dono em 24/12/2026)
+
+Quem chega com `utm_source=instagram&utm_medium=stories` vê os trechos com spoiler já abertos na página de chegada (`chegouPelosStories`, em `src/lib/visitas.ts`; o efeito fica em `Consent`, no `Chrome.tsx`). Não muda a preferência salva nem vale para bio, Reels ou outras origens: o dono escolheu só os Stories.
+
