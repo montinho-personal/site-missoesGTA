@@ -110,11 +110,14 @@ export function Consent() {
   const [reopened, setReopened] = useState(false);
   // Chegada por link de campanha: contagem anônima, com ou sem aceite (ver contarChegada).
   useEffect(() => { contarChegada(); }, []);
-  // Chegada pelos Stories do Instagram: abre os trechos com spoiler só nesta página, sem mexer na preferência salva.
+  // Chegada pelos Stories do Instagram: a marca posta antes da pintura (layout.tsx) só vale na página de chegada.
+  // Ao navegar para outra página, o endereço perde o utm e a proteção volta. A preferência salva não muda.
+  const caminho = usePathname();
   useEffect(() => {
-    if (!chegouPelosStories(new URLSearchParams(window.location.search))) return;
-    document.querySelectorAll("[data-spoiler]").forEach((el) => el.setAttribute("data-revealed", ""));
-  }, []);
+    const el = document.documentElement;
+    if (chegouPelosStories(new URLSearchParams(window.location.search))) el.dataset.stories = "1";
+    else delete el.dataset.stories;
+  }, [caminho]);
   useEffect(() => {
     if (consent === "granted") loadGtm();
     const reopen = () => setReopened(true);

@@ -26,11 +26,14 @@ export const viewport: Viewport = { themeColor: "#07060f", colorScheme: "dark", 
 
 // Aplica a preferência de spoilers antes da primeira pintura (sem piscar).
 const boot = `try{document.documentElement.dataset.spoilers=localStorage.getItem("gs:spoilers")==="off"?"off":"on"}catch(e){document.documentElement.dataset.spoilers="on"}`;
+// Chegada pelos Stories do Instagram: marca a página antes da pintura para o aviso de spoiler não cobrir o conteúdo
+// (mesma regra de chegouPelosStories, em src/lib/visitas.ts; o Chrome tira a marca ao sair da página de chegada).
+const bootStories = `try{var q=new URLSearchParams(location.search),s=(q.get("utm_source")||"").trim().toLowerCase(),m=(q.get("utm_medium")||"").trim().toLowerCase();if(s==="instagram"&&m==="stories")document.documentElement.dataset.stories="1"}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR" data-spoilers="on" className={`${archivo.variable} ${inter.variable} antialiased`} suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: boot }} /></head>
+      <head><script dangerouslySetInnerHTML={{ __html: boot + ";" + bootStories }} /></head>
       <body className="min-h-dvh flex flex-col">{children}</body>
     </html>
   );

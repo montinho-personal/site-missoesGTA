@@ -134,9 +134,11 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
     const pg = await newPage(390, 844);
     const uh = `${BASE}/gta-6/${fh.category_id.replace("gta6-", "")}/${fh.slug}/`;
     await pg.goto(uh + "?utm_source=instagram&utm_medium=bio", { waitUntil: "networkidle" });
-    ok("spoiler de história segue coberto para quem vem da bio do Instagram", await pg.locator("article[data-spoiler='historia']:not([data-revealed])").count() === 1);
-    await pg.goto(uh + "?utm_source=instagram&utm_medium=stories&utm_campaign=" + fh.slug, { waitUntil: "networkidle" });
-    ok("spoiler de história já abre para quem chega pelos Stories do Instagram", await pg.locator("article[data-spoiler='historia'][data-revealed]").count() === 1 && await pg.locator("article[data-spoiler='historia'] .spoiler-veil").first().isHidden());
+    const veuH = pg.locator("article[data-spoiler='historia'] .spoiler-veil").first();
+    ok("spoiler de história segue coberto para quem vem da bio do Instagram", await veuH.isVisible());
+    await pg.goto(uh + "?utm_source=instagram&utm_medium=stories&utm_campaign=" + fh.slug, { waitUntil: "load" });
+    ok("spoiler de história já abre para quem chega pelos Stories do Instagram", await veuH.isHidden() && (await pg.evaluate(() => getComputedStyle(document.querySelector("article[data-spoiler='historia'] .spoiler-content")).filter)) === "none");
+    ok("chegada pelos Stories não muda a preferência de spoilers", (await pg.evaluate(() => document.documentElement.dataset.spoilers)) === "on" && (await pg.evaluate(() => localStorage.getItem("gs:spoilers"))) === null);
     await pg.context().close();
   }
 }

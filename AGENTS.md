@@ -75,5 +75,5 @@ Antes de publicar, sempre:
 
 ## Spoiler aberto para quem vem dos Stories (decisão do dono em 24/12/2026)
 
-Quem chega com `utm_source=instagram&utm_medium=stories` vê os trechos com spoiler já abertos na página de chegada (`chegouPelosStories`, em `src/lib/visitas.ts`; o efeito fica em `Consent`, no `Chrome.tsx`). Não muda a preferência salva nem vale para bio, Reels ou outras origens: o dono escolheu só os Stories.
+Quem chega com `utm_source=instagram&utm_medium=stories` vê os trechos com spoiler já abertos na página de chegada (`chegouPelosStories`, em `src/lib/visitas.ts`; a marca `data-stories` no `<html>` é posta antes da pintura em `src/app/layout.tsx`, o CSS do véu a respeita e o `Consent`, no `Chrome.tsx`, tira a marca ao sair da página de chegada). Não muda a preferência salva nem vale para bio, Reels ou outras origens: o dono escolheu só os Stories.
 

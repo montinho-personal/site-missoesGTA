@@ -200,9 +200,9 @@
 /* ---------- Controle de spoilers ----------
    html[data-spoilers="on"] é o padrão (definido antes da pintura).
    O conteúdo continua no HTML; só fica coberto até o jogador pedir. */
-html[data-spoilers="on"] [data-spoiler="historia"]:not([data-revealed]) .spoiler-content { filter: blur(9px); pointer-events: none; user-select: none; }
-html[data-spoilers="on"] [data-spoiler="historia"]:not([data-revealed]) .spoiler-veil { display: flex; }
-html[data-spoilers="on"] [data-spoiler="historia"]:not([data-revealed]) .spoiler-hide { visibility: hidden; }
+html[data-spoilers="on"]:not([data-stories]) [data-spoiler="historia"]:not([data-revealed]) .spoiler-content { filter: blur(9px); pointer-events: none; user-select: none; }
+html[data-spoilers="on"]:not([data-stories]) [data-spoiler="historia"]:not([data-revealed]) .spoiler-veil { display: flex; }
+html[data-spoilers="on"]:not([data-stories]) [data-spoiler="historia"]:not([data-revealed]) .spoiler-hide { visibility: hidden; }
 .spoiler-veil { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .spoiler-content { transition: filter 0.2s; }
