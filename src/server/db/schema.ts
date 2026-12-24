@@ -1432,4 +1432,33 @@ Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas q
 
 ## Risco') where id = 'gta6-waink' and body_md not like '%app/aplicativos%';`,
   },
+  {
+    // Liga os três artigos dos aplicativos às ferramentas que já existem (24/12). Só acrescenta um bloco ao texto.
+    id: "145_artigos_dos_aplicativos_ligam_ferramentas",
+    sql: `update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Ferramentas do site para cada aplicativo
+
+- **WAiNK:** [comparador de veículos](/gta-6/comparar-veiculos/), [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) e [localizador de carros raros](/gta-6/carros-raros/).
+- **BuckMe:** [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) e [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/).
+- **Fitness:** as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).
+- **Câmera:** os [segredos por região](/gta-6/mapa/), para achar o que fotografar.
+
+Todas ficam na [central de ferramentas](/gta-6/ferramentas/).
+
+## O que ainda não se sabe') where id = 'gta6-aplicativos-do-celular' and body_md not like '%## Ferramentas%';
+update entries set body_md = replace(body_md, '## O que não vira dinheiro na conta', '## Ferramentas para planejar o dinheiro
+
+- A [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) mostra quanto falta para a sua meta e o que rende mais.
+- O [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/) lista o que dá para pegar na região onde você está.
+
+O controle é seu: o que você anota nas ferramentas fica só no seu aparelho, sem ligação com o jogo.
+
+## O que não vira dinheiro na conta') where id = 'gta6-buckme' and body_md not like '%## Ferramentas%';
+update entries set body_md = replace(body_md, '## Coleções que contam só de escanear', '## Ferramentas para usar junto com o scan
+
+- O scan mostrou o valor e o rastreador? A [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) diz quanto sobra depois dos custos.
+- Em dúvida entre dois carros? Use o [comparador de veículos](/gta-6/comparar-veiculos/).
+- Para saber onde aparecem os modelos difíceis, abra o [localizador de carros raros](/gta-6/carros-raros/).
+
+## Coleções que contam só de escanear') where id = 'gta6-waink' and body_md not like '%## Ferramentas%';`,
+  },
 ];

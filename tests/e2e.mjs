@@ -129,6 +129,18 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
 
 // 5. Jornada do jogador no celular
 {
+  if (SPOILER_HISTORIA.length) {
+    const fh = SPOILER_HISTORIA[0];
+    const pg = await newPage(390, 844);
+    const uh = `${BASE}/gta-6/${fh.category_id.replace("gta6-", "")}/${fh.slug}/`;
+    await pg.goto(uh + "?utm_source=instagram&utm_medium=bio", { waitUntil: "networkidle" });
+    ok("spoiler de história segue coberto para quem vem da bio do Instagram", await pg.locator("article[data-spoiler='historia']:not([data-revealed])").count() === 1);
+    await pg.goto(uh + "?utm_source=instagram&utm_medium=stories&utm_campaign=" + fh.slug, { waitUntil: "networkidle" });
+    ok("spoiler de história já abre para quem chega pelos Stories do Instagram", await pg.locator("article[data-spoiler='historia'][data-revealed]").count() === 1 && await pg.locator("article[data-spoiler='historia'] .spoiler-veil").first().isHidden());
+    await pg.context().close();
+  }
+}
+{
   const page = await newPage(390, 844);
   await page.goto(BASE + "/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: /O que você quer descobrir/ }).click();
@@ -156,14 +168,6 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
 
   // spoilers
   ok("proteção contra spoilers ligada por padrão", (await page.evaluate(() => document.documentElement.dataset.spoilers)) === "on");
-  if (SPOILER_HISTORIA.length) {
-    const fh = SPOILER_HISTORIA[0];
-    const uh = `${BASE}/gta-6/${fh.category_id.replace("gta6-", "")}/${fh.slug}/`;
-    await page.goto(uh + "?utm_source=instagram&utm_medium=bio", { waitUntil: "networkidle" });
-    ok("spoiler de história segue coberto para quem vem da bio do Instagram", await page.locator("article[data-spoiler='historia']:not([data-revealed])").count() === 1);
-    await page.goto(uh + "?utm_source=instagram&utm_medium=stories&utm_campaign=" + fh.slug, { waitUntil: "networkidle" });
-    ok("spoiler de história já abre para quem chega pelos Stories do Instagram", await page.locator("article[data-spoiler='historia'][data-revealed]").count() === 1 && await page.locator("article[data-spoiler='historia'] .spoiler-veil").first().isHidden());
-  }
   await page.goto(BASE + "/ajuda/", { waitUntil: "networkidle" });
   await page.getByRole("switch").first().click();
   await page.reload({ waitUntil: "networkidle" });
