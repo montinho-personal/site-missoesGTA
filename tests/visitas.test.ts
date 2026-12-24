@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { chaveDaVisita, rotuloDaOrigem, visitaDoEndereco, visitaSchema } from "@/lib/visitas";
+import { caminhoPorOrigem, chegouPelosStories, chaveDaVisita, rotuloDaOrigem, visitaDoEndereco, visitaSchema } from "@/lib/visitas";
 
 describe("visitas por link rastreável", () => {
   it("lê o link do YouTube da descrição do vídeo", () => {
@@ -31,5 +31,20 @@ describe("visitas por link rastreável", () => {
     expect(chaveDaVisita(v)).toBe("gs:visita:youtube|video|caranguejo|/gta-6/dinheiro/caranguejo/");
     expect(rotuloDaOrigem(v)).toBe("youtube / video");
     expect(rotuloDaOrigem({ utm_source: "instagram", utm_medium: "" })).toBe("instagram");
+  });
+  it("chegada no app ganha a marca app: e a de qualquer outro lugar fica como veio", () => {
+    expect(caminhoPorOrigem("https://app.missoessecretasgta.com.br", "/s/murais-1010")).toBe("app:/s/murais-1010");
+    expect(caminhoPorOrigem("https://missoessecretasgta.com.br", "/app/")).toBe("/app/");
+    expect(caminhoPorOrigem("https://outro.site", "/app/")).toBe("/app/");
+    expect(caminhoPorOrigem(null, "/")).toBe("/");
+  });
+
+  it("abre o spoiler só para quem chega pelos Stories do Instagram", () => {
+    expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=stories&utm_campaign=alvan-west"))).toBe(true);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=Instagram&utm_medium=Stories"))).toBe(true);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=bio"))).toBe(false);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=instagram&utm_medium=reels"))).toBe(false);
+    expect(chegouPelosStories(new URLSearchParams("utm_source=youtube&utm_medium=stories"))).toBe(false);
+    expect(chegouPelosStories(new URLSearchParams(""))).toBe(false);
   });
 });

@@ -30,3 +30,16 @@ export const chaveDaVisita = (v: Visita) => `gs:visita:${v.utm_source}|${v.utm_m
 
 /** Rótulo curto para o painel: "youtube / video". */
 export const rotuloDaOrigem = (v: { utm_source: string; utm_medium: string }) => [v.utm_source, v.utm_medium].filter(Boolean).join(" / ");
+
+/** O app fica em outro endereço e manda as chegadas dele para cá: o caminho ganha "app:" na frente, para o painel separar site e app. */
+export const ORIGEM_DO_APP = "https://app.missoessecretasgta.com.br";
+export const caminhoPorOrigem = (origem: string | null, caminho: string) => (origem === ORIGEM_DO_APP ? `app:${caminho}` : caminho);
+
+/**
+ * Quem toca num Story do Instagram já viu o segredo no vídeo: na página de chegada, o aviso de spoiler
+ * não precisa cobrir o conteúdo (decisão do dono em 24/12/2026). Só vale para utm_source=instagram
+ * com utm_medium=stories; bio, Reels, Google e o resto seguem com a proteção.
+ */
+export function chegouPelosStories(p: URLSearchParams): boolean {
+  return (p.get("utm_source") ?? "").trim().toLowerCase() === "instagram" && (p.get("utm_medium") ?? "").trim().toLowerCase() === "stories";
+}

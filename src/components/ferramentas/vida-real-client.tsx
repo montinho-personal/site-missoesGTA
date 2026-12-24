@@ -30,7 +30,7 @@ function Linha({ l, game, fichas, origem, tipo }: { l: LinhaVR; game: string; fi
       )}
       <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
         <Link className="link" href={`/${game}/${t.comparar}/?c=${(l.comparar ?? [l.id]).join(",")}`}>Ver as notas</Link>
-        <span className="text-fg-subtle">Fontes: {l.fontes.map((f, i) => <span key={f.url}>{i > 0 && ", "}<a className="underline" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a></span>)}</span>
+        <span className="text-fg-subtle">Fontes: {l.fontes.map((f, i) => <span key={f.url}>{i > 0 && ", "}{f.semLink ? f.nome : <a className="underline" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a>}</span>)}</span>
       </p>
     </li>
   );

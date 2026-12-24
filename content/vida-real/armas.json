@@ -31,6 +31,11 @@
     {
      "nome": "Critical Hits",
      "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -66,6 +71,11 @@
     {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/weapons/sand-storm-es9"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -87,7 +97,7 @@
    "marcaReal": "M1911",
    "modeloReal": null,
    "tambem": null,
-   "divergencia": "As fontes dizem M1911, a pistola conhecida como \"Colt 1911\". Nenhuma escreve a marca.",
+   "divergencia": "As fontes dizem M1911, a pistola conhecida como \"Colt 1911\". Só uma escreve a marca Colt.",
    "busca": [
     "colt 1911",
     "colt 45",
@@ -105,6 +115,11 @@
     {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/weapons/the-silver-1922"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -120,7 +135,7 @@
    "marcaReal": "Desert Eagle",
    "modeloReal": null,
    "tambem": null,
-   "divergencia": "Uma das fontes fala em mistura de Desert Eagle com FK BRNO.",
+   "divergencia": "Duas das fontes falam em mistura de Desert Eagle com FK BRNO.",
    "busca": [
     "deagle"
    ],
@@ -140,6 +155,11 @@
     {
      "nome": "Beebom",
      "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -171,6 +191,11 @@
     {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/weapons/38"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -181,9 +206,9 @@
     "hawk-and-little-morgan"
    ],
    "marcaReal": "Smith & Wesson",
-   "modeloReal": "Model 629",
-   "tambem": "Model 29, a versão escura do mesmo revólver .44 Magnum",
-   "divergencia": null,
+   "modeloReal": "Model 29 / 629",
+   "tambem": null,
+   "divergencia": "O Model 629 é a versão em aço inox do Model 29: as fontes citam um, outro ou os dois.",
    "busca": [
     "44 magnum",
     "revolver 44"
@@ -200,6 +225,11 @@
     {
      "nome": "Critical Hits",
      "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -231,6 +261,11 @@
     {
      "nome": "Critical Hits",
      "url": "https://criticalhits.com.br/games/gta-6-todas-as-armas-confirmadas-ate-agora/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -275,6 +310,11 @@
     {
      "nome": "Gun Digest",
      "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -293,7 +333,7 @@
    "marcaReal": "AK-47",
    "modeloReal": null,
    "tambem": null,
-   "divergencia": "Duas fontes dizem AK-47 e duas dizem AKM, a versão modernizada da AK-47.",
+   "divergencia": "Três fontes dizem AKM, a versão modernizada da AK-47, e duas dizem AK-47.",
    "busca": [
     "ak 47",
     "akm",
@@ -315,6 +355,11 @@
     {
      "nome": "Beebom",
      "url": "https://beebom.com/gta-6-secret-golden-ak-47-location-safe-code/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -342,6 +387,11 @@
     {
      "nome": "Beebom",
      "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -371,6 +421,11 @@
     {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/weapons/micro-smg"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -399,6 +454,11 @@
     {
      "nome": "Beebom",
      "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -428,6 +488,11 @@
     {
      "nome": "Garand Thumb Blog",
      "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -455,6 +520,11 @@
     {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/weapons/kvga-12"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   },
@@ -485,12 +555,838 @@
     {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/weapons/bolt-action-sniper"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "K17 MCD",
+   "classe": "Pistola",
+   "ids": [
+    "dumpster-k17-mcd",
+    "klose-k17-mcd",
+    "stoner-k17-mcd"
+   ],
+   "marcaReal": "Glock",
+   "modeloReal": "17 convertida para automática",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "glock automatica",
+    "glock de rajada"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/k17-mcd"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "ES18",
+   "classe": "Pistola",
+   "ids": [
+    "girardi-es18",
+    "the-guardian-es18"
+   ],
+   "marcaReal": "Beretta",
+   "modeloReal": "93R",
+   "tambem": null,
+   "divergencia": "As fontes descrevem uma Beretta 92 de rajada, no estilo da 93R.",
+   "busca": [
+    "beretta de rajada"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/es18"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Nipper .38",
+   "classe": "Pistola",
+   "ids": [
+    "assassin-nipper-38",
+    "low-point-nipper-38",
+    "mahi-nipper-38",
+    "scorpio-nipper-38",
+    "turnt-nipper-38",
+    "zodiac-nipper-38"
+   ],
+   "marcaReal": "Bersa",
+   "modeloReal": "Thunder 380",
+   "tambem": null,
+   "divergencia": "Uma das fontes conta que alguns jogadores veem nela uma Taurus pequena. Nenhuma confirma.",
+   "busca": [
+    "pistola 380"
+   ],
+   "fontes": [
+    {
+     "nome": "Gun Digest",
+     "url": "https://gundigest.com/article/guns-of-gta-6"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Akulus",
+   "classe": "Revólver",
+   "ids": [
+    "kingfishers-akulus",
+    "scorpio-akulus",
+    "swamp-bait-akulus"
+   ],
+   "marcaReal": "Taurus",
+   "modeloReal": "Raging Hunter",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "revolver taurus"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/akulus"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "WCR1",
+   "classe": "Revólver",
+   "ids": [
+    "iron-and-oak-wcr-1",
+    "wortham-wcr1"
+   ],
+   "marcaReal": "Smith & Wesson",
+   "modeloReal": "Model 642",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "revolver 38",
+    "cano curto"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/wcr1"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "DRX",
+   "classe": "Pistola",
+   "ids": [
+    "rogue-alpha-drx",
+    "schlamm-drx",
+    "the-patriarch-drx"
+   ],
+   "marcaReal": "Smith & Wesson",
+   "modeloReal": "M&P",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "m p",
+    "mp9"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/drx"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Hind",
+   "classe": "Fuzil de assalto",
+   "ids": [
+    "kozlov-hind",
+    "little-cuba-hind"
+   ],
+   "marcaReal": "Micro Draco",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "As fontes falam numa AK curta, no molde da Micro Draco.",
+   "busca": [
+    "ak curta",
+    "draco",
+    "ak 47 curta"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/little-cuba-hind"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Heathen",
+   "classe": "Fuzil de assalto",
+   "ids": [
+    "hillinger-heathen",
+    "kingpin-heathen",
+    "vice-city-heathen"
+   ],
+   "marcaReal": "Springfield Armory",
+   "modeloReal": "Hellion",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "bullpup"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/heathen"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "M306",
+   "classe": "Fuzil tático",
+   "ids": [
+    "hillinger-m306",
+    "black-eagle-import-m306-tmr",
+    "hillinger-m306-tmr"
+   ],
+   "marcaReal": "M14 / M1A",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "A versão TMR é dada por uma fonte como um M14 em chassi moderno.",
+   "busca": [
+    "m14",
+    "springfield m1a"
+   ],
+   "fontes": [
+    {
+     "nome": "Garand Thumb Blog",
+     "url": "https://garandthumb.com/gta-6-guns-in-real-life-weapons-list-map-locations-story-unlocks-and-cheat-codes/"
+    },
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/m306-tmr"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "FRA",
+   "classe": "Fuzil de assalto",
+   "ids": [
+    "adb-fra",
+    "guardia-brothers-fra"
+   ],
+   "marcaReal": "FN",
+   "modeloReal": "FAL",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "fal",
+    "fuzil fal"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/fra"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "VF-G1",
+   "classe": "Fuzil de assalto",
+   "ids": [
+    "la-polilla-negra-vf-g1",
+    "vom-feuer-vf-g1"
+   ],
+   "marcaReal": "Heckler & Koch",
+   "modeloReal": "HK433",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "hk 433"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vf-g1"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "VF5C",
+   "classe": "Submetralhadora",
+   "ids": [
+    "scrapper-vf5c",
+    "vom-feuer-vf5c"
+   ],
+   "marcaReal": "Century Arms",
+   "modeloReal": "AP5-M",
+   "tambem": null,
+   "divergencia": "A AP5 é uma cópia da MP5. Uma terceira fonte diz só MP5.",
+   "busca": [
+    "mp5 compacta",
+    "mp5k"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/vf5c"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Type 9",
+   "classe": "Submetralhadora",
+   "ids": [
+    "conspiracist-type-9",
+    "marabunta-grande-type-9",
+    "neon-sunset-type-9",
+    "zhang-wu-type-9"
+   ],
+   "marcaReal": "Intratec",
+   "modeloReal": "TEC-DC9",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "tec 9",
+    "tec9"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/type-9"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Gorse 425",
+   "classe": "Escopeta",
+   "ids": [
+    "basher-gorse-425",
+    "fortune-and-son-gorse-425",
+    "san4san-gorse-425",
+    "smuggler-gorse-425"
+   ],
+   "marcaReal": "Remington",
+   "modeloReal": "870 de cano curto",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "escopeta 12",
+    "calibre 12"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/gorse-425"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Super400",
+   "classe": "Escopeta",
+   "ids": [
+    "bruiser-super400",
+    "girardi-super400",
+    "hostile-super400"
+   ],
+   "marcaReal": "Benelli",
+   "modeloReal": "M4 Super 90",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "benelli m4",
+    "escopeta 12",
+    "calibre 12"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/super400"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "AZ1200",
+   "classe": "Escopeta",
+   "ids": [
+    "girardi-az1200",
+    "nitepower-az1200"
+   ],
+   "marcaReal": "Beretta",
+   "modeloReal": "A391 Xtrema 2",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "escopeta 12"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/az1200"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Verro",
+   "classe": "Escopeta",
+   "ids": [
+    "girardi-verro",
+    "throttler-verro"
+   ],
+   "marcaReal": "Beretta",
+   "modeloReal": "A391 Xtrema 2 de cano curto",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "escopeta 12"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/verro"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Comshot 12",
+   "classe": "Escopeta",
+   "ids": [
+    "goodwin-comshot-12",
+    "hellspawn-comshot-12",
+    "unpacked-comshot-12"
+   ],
+   "marcaReal": "Franchi",
+   "modeloReal": "SPAS-12",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "spas 12",
+    "spas",
+    "escopeta 12",
+    "calibre 12"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/comshot-12"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Longshot",
+   "classe": "Escopeta",
+   "ids": [
+    "mason-and-keen-longshot",
+    "woodhatch-longshot"
+   ],
+   "marcaReal": "Beretta",
+   "modeloReal": "DT11",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "escopeta de dois canos"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/longshot"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Shortstraw",
+   "classe": "Escopeta",
+   "ids": [
+    "final-chapter-shortstraw",
+    "mason-and-keen-shortstraw"
+   ],
+   "marcaReal": "Beretta",
+   "modeloReal": "DT11 de cano serrado",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "cano serrado"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/shortstraw"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "SM-69",
+   "classe": "Rifle de precisão",
+   "ids": [
+    "cruel-huntsmans-sm-69",
+    "fib-sm-69",
+    "firebreak-sm-69",
+    "killtelligence-sm-69",
+    "shrewsbury-sm-69"
+   ],
+   "marcaReal": "Remington",
+   "modeloReal": "700 PSS",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "sniper"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sm-69"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "SMS-01",
+   "classe": "Rifle de precisão",
+   "ids": [
+    "gun-nut-sms-01",
+    "iaa-sms-01",
+    "shrewsbury-sms-01"
+   ],
+   "marcaReal": "Remington",
+   "modeloReal": "700 em chassi AICS",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "sniper"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/sms-01"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "FF-SR",
+   "classe": "Rifle de precisão",
+   "ids": [
+    "fairview-ff-sr",
+    "internal-affairs-ff-sr"
+   ],
+   "marcaReal": "Remington",
+   "modeloReal": "MSR",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "sniper"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ff-sr"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "FF-50",
+   "classe": "Rifle de precisão",
+   "ids": [
+    "fairview-ff-50",
+    "island-poacher-ff-50"
+   ],
+   "marcaReal": "Gepard",
+   "modeloReal": "GM6 Lynx",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "sniper 50",
+    "ponto 50",
+    "calibre 50"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/ff-50"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Mediator",
+   "classe": "Fuzil tático",
+   "ids": [
+    "hawk-and-little-mediator",
+    "mossy-mediator"
+   ],
+   "marcaReal": "Ruger",
+   "modeloReal": "PC Carbine",
+   "tambem": null,
+   "divergencia": "Uma das fontes diz \"no estilo da Ruger PC Carbine\".",
+   "busca": [
+    "carabina 9mm"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/mediator"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "W-14",
+   "classe": "Fuzil tático",
+   "ids": [
+    "copperheads-w-14",
+    "shack-attack-w-14",
+    "wortham-w-14"
+   ],
+   "marcaReal": "Ruger",
+   "modeloReal": "Mini-14",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "mini 14"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/w-14"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "Boomer",
+   "classe": "Lançador",
+   "ids": [
+    "hillinger-boomer"
+   ],
+   "marcaReal": "M79",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "lanca granadas",
+    "lancador de granadas"
+   ],
+   "fontes": [
+    {
+     "nome": "GTABase",
+     "url": "https://www.gtabase.com/gta-6/weapons/boomer"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "GLR40",
+   "classe": "Lançador",
+   "ids": [
+    "deever-tech-glr40"
+   ],
+   "marcaReal": "Milkor",
+   "modeloReal": "MGL",
+   "tambem": null,
+   "divergencia": null,
+   "busca": [
+    "lanca granadas",
+    "lancador de granadas"
+   ],
+   "fontes": [
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
+    }
+   ]
+  },
+  {
+   "modelo": "H-AT",
+   "classe": "Lançador",
+   "ids": [
+    "hauners-h-at"
+   ],
+   "marcaReal": "RPG",
+   "modeloReal": null,
+   "tambem": null,
+   "divergencia": "Uma fonte diz RPG-7; a outra diz só \"lançador do tipo RPG\".",
+   "busca": [
+    "rpg 7",
+    "bazuca",
+    "lanca foguete",
+    "lanca missil"
+   ],
+   "fontes": [
+    {
+     "nome": "Beebom",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "nome": "National Armory",
+     "url": "https://naguns.com/how-to/guns-of-gta-6/",
+     "semLink": true
     }
    ]
   }
  ],
  "brasil": {
-  "texto": "Nenhuma fonte escrita confirma uma Taurus no jogo. O que duas fontes dizem é que a pistola da Lucia na arte oficial traz gravado “Made in Brazil”. Uma delas diz que é a Nipper .38, que a Taurus é só o palpite mais citado pelos fãs e que não confirmou a gravação dentro do jogo.",
+  "texto": "Duas fontes dizem que o revólver Akulus lembra o Taurus Raging Hunter, da fabricante brasileira. Sobre a pistola: duas fontes contam que a arma da Lucia na arte oficial traz gravado “Made in Brazil”. Uma delas diz que é a Nipper .38, que a Taurus é só o palpite mais citado pelos fãs e que não confirmou a gravação dentro do jogo. As fontes de armas dizem que a Nipper lembra a argentina Bersa Thunder 380.",
   "fontes": [
    {
     "nome": "Critical Hits",

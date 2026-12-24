@@ -129,6 +129,20 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
 
 // 5. Jornada do jogador no celular
 {
+  if (SPOILER_HISTORIA.length) {
+    const fh = SPOILER_HISTORIA[0];
+    const pg = await newPage(390, 844);
+    const uh = `${BASE}/gta-6/${fh.category_id.replace("gta6-", "")}/${fh.slug}/`;
+    await pg.goto(uh + "?utm_source=instagram&utm_medium=bio", { waitUntil: "networkidle" });
+    const veuH = pg.locator("article[data-spoiler='historia'] .spoiler-veil").first();
+    ok("spoiler de história segue coberto para quem vem da bio do Instagram", await veuH.isVisible());
+    await pg.goto(uh + "?utm_source=instagram&utm_medium=stories&utm_campaign=" + fh.slug, { waitUntil: "load" });
+    ok("spoiler de história já abre para quem chega pelos Stories do Instagram", await veuH.isHidden() && (await pg.evaluate(() => getComputedStyle(document.querySelector("article[data-spoiler='historia'] .spoiler-content")).filter)) === "none");
+    ok("chegada pelos Stories não muda a preferência de spoilers", (await pg.evaluate(() => document.documentElement.dataset.spoilers)) === "on" && (await pg.evaluate(() => localStorage.getItem("gs:spoilers"))) === null);
+    await pg.context().close();
+  }
+}
+{
   const page = await newPage(390, 844);
   await page.goto(BASE + "/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: /O que você quer descobrir/ }).click();
@@ -574,20 +588,37 @@ if (PW) {
   ok("sitemap e central apontam para os comparadores", sm.includes("/gta-6/comparar-veiculos/</loc>") && sm.includes("/gta-6/comparar-armas/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/comparar-armas/"));
   ok("carros raros e armas secretas ligam para o comparador", (await (await fetch(BASE + "/gta-6/carros-raros/")).text()).includes("/gta-6/comparar-veiculos/") && (await (await fetch(BASE + "/gta-6/armas-secretas/")).text()).includes("/gta-6/comparar-armas/"));
   {
+    const hm = await (await fetch(BASE + "/gta-6/mapa/")).text();
+    ok("mapa: mostra o mapa de Leonida com link rastreável para o mapa do app e crédito", /data-mapa-oficial/.test(hm) && hm.includes("mapa-leonida.webp") && hm.includes("/app/mapa?utm_source=site&amp;utm_medium=mapa") && hm.includes("Mapa de Leonida: Rockstar Games"));
+  }
+  {
+    // Central de vídeos (docs/29): central, página própria com o vídeo como conteúdo principal e sitemap de vídeos.
+    const cv = await (await fetch(BASE + "/videos/")).text();
+    const slugs = [...cv.matchAll(/href="\/videos\/([a-z0-9-]+)\/"/g)].map((m) => m[1]);
+    ok("vídeos: a central lista os vídeos do canal por assunto", slugs.length >= 10 && /<h1[^>]*>Vídeos de GTA 6/.test(cv) && cv.includes('"ItemList"'), `${slugs.length} vídeos`);
+    const pv = await (await fetch(BASE + `/videos/${slugs[0]}/`)).text();
+    ok("vídeos: a página do vídeo tem player, VideoObject com data e duração, guia por escrito e endereço canônico próprio", /data-player-central/.test(pv) && pv.includes('"VideoObject"') && /"uploadDate":"20\d\d-/.test(pv) && /"duration":"PT/.test(pv) && pv.includes("O guia por escrito") && pv.includes(`rel="canonical" href="https://`) && pv.includes(`/videos/${slugs[0]}/`));
+    ok("vídeos: o player não carrega o YouTube antes do toque", !/<iframe[^>]+youtube/.test(pv));
+    ok("vídeos: endereço que não existe responde 404", (await status("/videos/nao-existe-este-video/")) === 404);
+    const vs = await fetch(BASE + "/video-sitemap.xml"); const vx = await vs.text();
+    ok("vídeos: o sitemap de vídeos é XML válido do formato do Google", vs.status === 200 && /xml/.test(vs.headers.get("content-type") ?? "") && vx.includes("sitemap-video/1.1") && !/<loc>https:\/\/(www\.)?youtube/.test(vx));
+    ok("vídeos: sitemap principal e robots apontam para a central", (await (await fetch(BASE + "/sitemap.xml")).text()).includes("/videos/") === vx.includes("<video:video>") && (await (await fetch(BASE + "/robots.txt")).text()).length > 0);
+  }
+  {
     // Armas da vida real (docs/28): mesma regra dos carros, por modelo base.
     const R = "/gta-6/armas-da-vida-real/";
     ok(`200 ${R}`, (await status(R)) === 200);
     const h = await (await fetch(BASE + R)).text();
     ok("armas reais: um H1, canonical próprio, FAQ e aviso de não oficial", (h.match(/<h1[\s>]/g) || []).length === 1 && /<link rel="canonical" href="[^"]+\/gta-6\/armas-da-vida-real\/"/.test(h) && h.includes('"FAQPage"') && h.includes("sem ligação com a Rockstar Games"));
     ok("armas reais: mostra a Glock 17 como K17, com fonte, versões e link do comparador", h.includes("Glock 17") && h.includes("K17") && h.includes("gundigest.com") && h.includes("versões no jogo") && h.includes("/gta-6/comparar-armas/?c=") && h.includes("não licença oficial"));
-    ok("armas reais: não afirma Taurus e cita as fontes do Made in Brazil", h.includes("Nenhuma fonte escrita confirma uma Taurus") && h.includes("gameoverdrive.com.br"));
+    ok("armas reais: Made in Brazil com fontes, e fonte de loja citada sem link", h.includes("não confirmou a gravação dentro do jogo") && h.includes("gameoverdrive.com.br") && h.includes("National Armory") && !h.includes("naguns.com"));
     ok("armas reais: sitemap, central e llms.txt apontam para ela", sm.includes("/gta-6/armas-da-vida-real/</loc>") && (await (await fetch(BASE + "/gta-6/ferramentas/")).text()).includes("/gta-6/armas-da-vida-real/") && (await (await fetch(BASE + "/llms.txt")).text()).includes("/gta-6/armas-da-vida-real/"));
     const pa = await newPage(390, 844);
     await pa.goto(BASE + R, { waitUntil: "networkidle" });
     await pa.fill('input[type="search"]', "ak 47");
     await pa.waitForTimeout(300);
     ok("armas reais: busca por AK-47 acha a KZ-59", await pa.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("KZ-59")));
-    await pa.fill('input[type="search"]', "taurus");
+    await pa.fill('input[type="search"]', "barrett");
     await pa.waitForTimeout(300);
     ok("armas reais: o que não tem fonte diz que não vai chutar", await pa.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));
     ok("armas reais: sem rolagem lateral no celular", await pa.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));

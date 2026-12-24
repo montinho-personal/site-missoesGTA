@@ -62,3 +62,9 @@ Buscas pagas usadas: 4 (o limite).
 4. Gun Digest e a matéria de julho da Critical Hits são de antes do lançamento (trailers).
 5. Marca real: em 1922, Kalinga, KVGA-12 e 556 as fontes dão o modelo, não o fabricante: deixei `marca_real` nulo.
 6. O tsv do site tem `ride-free-h-and-l-38` como "Pistola" e `mossy-mediator` com fabricante Wortham; os links da GTABase para as 1922 usam "1992" no endereço.
+
+## Segunda leva (23/12, depois da liberação de naguns.com e hookandbarrel.com)
+- **National Armory (naguns.com)** abriu: lista completa "Guns of GTA 6", com tabela e um parágrafo por arma. Confirmou os 15 modelos da primeira leva e deu a segunda origem a mais 29.
+- **Hook & Barrel** recusou a leitura (403 do próprio site).
+- Ficaram com uma origem só: Drifter, Hobo, W-10, DW-9, DSG, LMG 6, M350, W-22 e a tabela de fabricantes (Klose = Glock etc.), que só a National Armory traz.
+- Dúvida registrada: a National Armory coincide com a GTABase em detalhes raros. Ver docs/28.

@@ -1372,4 +1372,93 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "135_short_proprio_wendy_ronny",
     sql: `select 1;`,
   },
+  {
+    // Quarto retrato do app de 23/12/2026 (commit 569dd0a): só o seed relê os arquivos.
+    id: "136_retrato_app_569dd0a",
+    sql: `select 1;`,
+  },
+  {
+    // Quinto retrato do app de 23/12/2026 (commit 70b61132): só o seed relê os arquivos.
+    id: "137_retrato_app_70b61132",
+    sql: `select 1;`,
+  },
+  {
+    // O Short t5Srj_q36-E (ficha wendy-ronny) saiu do ar no YouTube (vídeo e capa em 404 em 23/12/2026): a capa quebrada sai da página.
+    // Não apaga: volta a "Para revisar" no painel, e o dono religa quando houver vídeo novo.
+    id: "138_tira_do_ar_short_indisponivel",
+    sql: `update tip_videos set status = 'rascunho', note = 'Vídeo indisponível no YouTube em 23/12/2026. Tirado do ar; religar quando houver vídeo novo.' where platform = 'youtube' and video_id = 't5Srj_q36-E';`,
+  },
+  {
+    // Short do próprio canal na ficha mascaras-onde-pegar: só o seed relê tip-videos.json.
+    id: "139_short_proprio_mascaras_onde_pegar",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha crimsonpalms: só o seed relê tip-videos.json.
+    id: "140_short_proprio_crimsonpalms",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos do bloco 3 (23/12): missões que aumentam atributos e a lista de desejos do Randy. Só faz o seed rodar.
+    id: "141_artigos_bloco_3",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos de Natal (24/12): casa de Natal de Key Lento e Candy Cane Lure. Só faz o seed rodar.
+    id: "142_artigos_de_natal",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos dos aplicativos do celular (24/12): guia geral, BuckMe e WAiNK. Só faz o seed rodar.
+    id: "143_artigos_aplicativos_do_celular",
+    sql: `select 1;`,
+  },
+  {
+    // Liga os três artigos dos aplicativos à área "Aplicativos do celular" do app (24/12). Só acrescenta um bloco ao texto.
+    id: "144_artigos_apontam_para_aplicativos_do_app",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## No app
+
+Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam cada aplicativo na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos).
+
+## Risco') where id = 'gta6-aplicativos-do-celular' and body_md not like '%app/aplicativos%';
+update entries set body_md = replace(body_md, '## Risco', '## No app
+
+Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o BuckMe na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-buckme).
+
+## Risco') where id = 'gta6-buckme' and body_md not like '%app/aplicativos%';
+update entries set body_md = replace(body_md, '## Risco', '## No app
+
+Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o WAiNK na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-waink).
+
+## Risco') where id = 'gta6-waink' and body_md not like '%app/aplicativos%';`,
+  },
+  {
+    // Liga os três artigos dos aplicativos às ferramentas que já existem (24/12). Só acrescenta um bloco ao texto.
+    id: "145_artigos_dos_aplicativos_ligam_ferramentas",
+    sql: `update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Ferramentas do site para cada aplicativo
+
+- **WAiNK:** [comparador de veículos](/gta-6/comparar-veiculos/), [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) e [localizador de carros raros](/gta-6/carros-raros/).
+- **BuckMe:** [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) e [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/).
+- **Fitness:** as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).
+- **Câmera:** os [segredos por região](/gta-6/mapa/), para achar o que fotografar.
+
+Todas ficam na [central de ferramentas](/gta-6/ferramentas/).
+
+## O que ainda não se sabe') where id = 'gta6-aplicativos-do-celular' and body_md not like '%## Ferramentas%';
+update entries set body_md = replace(body_md, '## O que não vira dinheiro na conta', '## Ferramentas para planejar o dinheiro
+
+- A [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) mostra quanto falta para a sua meta e o que rende mais.
+- O [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/) lista o que dá para pegar na região onde você está.
+
+O controle é seu: o que você anota nas ferramentas fica só no seu aparelho, sem ligação com o jogo.
+
+## O que não vira dinheiro na conta') where id = 'gta6-buckme' and body_md not like '%## Ferramentas%';
+update entries set body_md = replace(body_md, '## Coleções que contam só de escanear', '## Ferramentas para usar junto com o scan
+
+- O scan mostrou o valor e o rastreador? A [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) diz quanto sobra depois dos custos.
+- Em dúvida entre dois carros? Use o [comparador de veículos](/gta-6/comparar-veiculos/).
+- Para saber onde aparecem os modelos difíceis, abra o [localizador de carros raros](/gta-6/carros-raros/).
+
+## Coleções que contam só de escanear') where id = 'gta6-waink' and body_md not like '%## Ferramentas%';`,
+  },
 ];

@@ -3,7 +3,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Icon } from "./Icon";
-import { captureOrigin } from "@/lib/attribution";
+import { captureOrigin, contarChegada } from "@/lib/attribution";
+import { chegouPelosStories } from "@/lib/visitas";
 import { hookFor } from "@/lib/app-story";
 import { SearchDialog, SearchTrigger } from "./Search";
 import { SpoilerToggle } from "./client";
@@ -107,6 +108,16 @@ export function Consent() {
   // "ssr" no servidor e na hidratação: o aviso só aparece depois de lermos a escolha salva.
   const consent = useSyncExternalStore(subConsent, () => getConsent() ?? "none", () => "ssr");
   const [reopened, setReopened] = useState(false);
+  // Chegada por link de campanha: contagem anônima, com ou sem aceite (ver contarChegada).
+  useEffect(() => { contarChegada(); }, []);
+  // Chegada pelos Stories do Instagram: a marca posta antes da pintura (layout.tsx) só vale na página de chegada.
+  // Ao navegar para outra página, o endereço perde o utm e a proteção volta. A preferência salva não muda.
+  const caminho = usePathname();
+  useEffect(() => {
+    const el = document.documentElement;
+    if (chegouPelosStories(new URLSearchParams(window.location.search))) el.dataset.stories = "1";
+    else delete el.dataset.stories;
+  }, [caminho]);
   useEffect(() => {
     if (consent === "granted") loadGtm();
     const reopen = () => setReopened(true);

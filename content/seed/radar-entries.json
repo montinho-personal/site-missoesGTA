@@ -3285,5 +3285,997 @@
   ],
   "seo_title": "GTA 6 Online: quando sai, se vai ser pago e o que é boato",
   "seo_description": "GTA 6 tem online? Ainda não. Veja o que a Rockstar disse, o que a imprensa apurou sobre 2027 e o que é boato: preço, crossplay e progresso do GTA Online."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-grassrivers",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia; em geral, só quem termina ganha o aumento",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "Dois segredos saem no Capítulo 1; os outros dois, no Capítulo 2",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada aumento vale uma vez por personagem",
+  "missable": "Nenhuma fonte diz que se perdem",
+  "common_mistakes": [
+   "Contar a Fonte da Juventude de Capri como aumento permanente: ela enche as barras acima do normal só por um tempo.",
+   "Ir com o parceiro: na casa do Inferno a garagem fica fechada, e o Dr. Merle só aparece para quem vai sozinho.",
+   "Procurar o Dr. Merle de dia: o ícone do encontro aparece com cadeado. Volte à noite.",
+   "Achar que o código do laboratório do alien é fixo: quatro fontes dizem que muda de jogador para jogador."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-23",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Qual missão de GTA 6 aumenta mais atributos?",
+    "a": "O resgate do alien. Quando a nave leva o alien, aparecem os avisos de vida, fôlego e foco máximos aumentados, os três de uma vez. A Rare Thief mediu barras de 6% a 8% maiores."
+   },
+   {
+    "q": "O aumento vale para o Jason e para a Lucia?",
+    "a": "Em geral, não: só o personagem que termina ganha. A KeenGamer diz isso do alien, e a droga da Mill Station vale só para quem toma. Na The Final Flush, uma fonte diz o mesmo e outra diz que não está confirmado."
+   },
+   {
+    "q": "Dá para aumentar atributo já no Capítulo 1?",
+    "a": "Dá. A The Final Flush (fôlego) e a droga experimental da Mill Station Radar Base (vida) aparecem nas fontes como liberadas no Capítulo 1."
+   },
+   {
+    "q": "A Fonte da Juventude aumenta a vida para sempre?",
+    "a": "Não. Ela enche vida, fôlego e foco acima do normal por um tempo. Um vídeo diz que é permanente, mas nenhuma fonte escrita sustenta isso."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-23T12:00:00Z",
+  "created_at": "2026-12-23T12:00:00Z",
+  "updated_at": "2026-12-23T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 23/12/2026 a partir das fichas do app (alien, final-flush, circulos-inferno, mill-station, fonte-juventude) e de 4 buscas no SerpApi.",
+  "id": "gta6-missoes-que-aumentam-atributos",
+  "category_id": "gta6-missoes-secretas",
+  "slug": "missoes-que-aumentam-atributos",
+  "title": "GTA 6: missões que aumentam vida, fôlego e foco para sempre",
+  "direct_answer": "Quatro segredos do nosso guia aumentam um atributo para sempre em GTA 6. O resgate do alien aumenta vida, fôlego e foco máximos de uma vez (Capítulo 2). A missão The Final Flush aumenta o fôlego (Capítulo 1). A luta contra Satã, em Port Gellhorn, aumenta a vida, segundo os guias (Capítulo 2). A droga experimental da Mill Station Radar Base aumenta a vida máxima de quem toma (Capítulo 1). A Fonte da Juventude de Capri não entra na lista: o efeito dela passa.",
+  "location_text": "Grassrivers, Leonida Keys, Port Gellhorn e o norte de Watson Bay",
+  "steps": [
+   "Capítulo 1: faça The Final Flush. Escaneie o cartaz \"Stop! Don't Flush\" de um banheiro público (o de Corsair Key é o mais citado), responda TRUTH e encontre o Dr. Merle no Frank's Waffles, à noite.",
+   "Capítulo 1: entre na Mill Station Radar Base, ao norte de Watson Bay, e tome a droga experimental da mesa ao lado da cadeira de paciente.",
+   "Capítulo 2: depois da abdução por OVNI, resolva a nave e o laboratório subterrâneo do Southpoint Airfield e leve o alien para fora.",
+   "Capítulo 2: de madrugada e sozinho, vá à casa amarela do norte de Port Gellhorn, siga os metaleiros e vença Satã.",
+   "Troque de personagem e repita o que der: na maioria, só quem termina ganha o aumento."
+  ],
+  "reward": "Aumento permanente de vida, fôlego ou foco máximos",
+  "reward_type": "item",
+  "body_md": "## Os quatro segredos, lado a lado\n\n| Segredo | O que aumenta | A partir de | Grau de certeza |\n|---|---|---|---|\n| Resgate do alien | Vida, fôlego e foco | Capítulo 2 | Confirmado |\n| The Final Flush | Fôlego | Capítulo 1 | Provável |\n| Luta contra Satã (Circles of Hell) | Vida, segundo os guias | Capítulo 2 | Missão confirmada; o aumento, não |\n| Droga experimental da Mill Station | Vida | Capítulo 1 | Confirmado |\n\n## Resgate do alien: vida, fôlego e foco\n\n- **Onde:** começa na nave, depois da abdução por OVNI, e termina no laboratório subterrâneo sob a torre de rádio abandonada, a leste da pista do Southpoint Airfield.\n- **O que precisa:** Capítulo 2. Dentro da nave, alinhe as luzes do painel e ponha a garrafa de leite na máquina: o código do laboratório aparece. Ele muda de jogador para jogador.\n- **O que ganha:** quatro avisos na tela, com foco reforçado na hora e vida, fôlego e foco máximos maiores. Só para o personagem que termina.\n- **Ficha completa:** [Resgate do alien](/gta-6/lugares-secretos/alien/).\n\n## The Final Flush: fôlego\n\n- **Onde:** começa num cartaz \"Stop! Don't Flush\" com QR code em banheiro público. O mais citado é o de Corsair Key. Termina na estação de esgoto de Gloriana Key.\n- **O que precisa:** Capítulo 1. Escaneie o cartaz com o WAiNK, responda TRUTH e vá sozinho, à noite, ao Frank's Waffles, em Tequesta. Salve antes.\n- **O que ganha:** você acorda em casa com o fôlego máximo maior. A GTABase diz que a missão conta para os 100%.\n- **Ficha completa:** [The Final Flush](/gta-6/easter-eggs/final-flush/).\n\n## Luta contra Satã: vida\n\n- **Onde:** casa amarela de esquina na Gellhorn Ave, no norte de Port Gellhorn, com \"Welcome to the Hell hole\" na parede.\n- **O que precisa:** Capítulo 2, que é quando Port Gellhorn abre. Vá sozinho, de madrugada: duas fontes citam de 0h a 4h.\n- **O que ganha:** a escopeta Hellspawn Comshot 12, a camiseta Circles of Hell e tatuagens. O aumento permanente de vida aparece em vários guias, mas uma fonte avisa que ninguém conferiu de forma independente.\n- **Ficha completa:** [Circles of Hell](/gta-6/easter-eggs/circulos-inferno/).\n\n## Droga experimental da Mill Station: vida\n\n- **Onde:** Mill Station Radar Base, um complexo cercado logo ao norte de Watson Bay, depois da ponte, no lado oeste da estrada.\n- **O que precisa:** o Hold to Reset diz que abre no modo livre do Capítulo 1. É uma Operação Ilegal, com guardas de colete.\n- **O que ganha:** a droga fica numa mesa da sala do canto, ao lado da cadeira de paciente, e aumenta a vida máxima de quem toma. O lugar ainda guarda a escopeta única Hostile Super400 e um cofre que abre sem código.\n- **Ficha completa:** [Mill Station Radar Base](/gta-6/armas-e-itens/mill-station/).\n\n## O que não é permanente\n\nA [Fonte da Juventude de Capri](/gta-6/easter-eggs/fonte-juventude/) enche vida, fôlego e foco de uma vez, acima do normal, mas o efeito passa. Vale como reforço antes de uma missão difícil, não como melhoria.\n\n## O que outros guias listam e ainda não temos em ficha\n\nA GTABase lista mais três missões e duas atividades. Ainda não conferimos nenhuma delas em outras fontes, por isso ficam aqui só como aviso:\n\n- Um percurso de obstáculos depois de comer um pacote num contêiner laranja, à beira do Lake Tallaloko (fôlego).\n- Um morango gigante do fazendeiro Kyle McKittrick, em Kelly County, no Capítulo 2 (fôlego).\n- O Project Rumba, no fim do mistério dos bunkers, no Capítulo 3 (foco).\n- Os pontos de meditação e as medalhas de ouro nos estandes de tiro (foco).\n\nQuando cada uma tiver ficha com fonte conferida, ela entra na tabela.\n\n## Grau de certeza\n\n- Alien: três fontes descrevem os mesmos quatro avisos, e a ficha tem o selo confirmado.\n- The Final Flush: cinco fontes descrevem o mesmo começo e o mesmo prêmio. O lugar do fim está em conflito: três dizem Gloriana Key e uma diz Hamlet.\n- Satã: a missão e a escopeta estão confirmadas. O aumento de vida, não.\n- Mill Station: seis fontes descrevem o lugar. Nenhuma diz em quanto a vida aumenta.\n\n## Mais missões secretas\n\nVeja o [localizador de missões e eventos](/gta-6/missoes-e-eventos/) e a categoria de [missões secretas](/gta-6/missoes-secretas/).\n\n## Risco\n\nVaria: a Mill Station tem guardas armados, e depois do alien aparecem agentes armados do lado de fora do laboratório.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: missões de aumento permanente de atributos",
+    "url": "https://www.gtabase.com/pt/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Red Bull: easter eggs",
+    "url": "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6MissionPassed: mapa de loot",
+    "url": "https://gta6missionpassed.com/pages/loot",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "AOEAH: mais de 30 easter eggs",
+    "url": "https://www.aoeah.com/news/4948--top-30-gta-6-best-easter-eggs--secrets-location--loot",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Base: The Final Flush",
+    "url": "https://www.gtabase.com/gta-6/strangers/the-final-flush",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Boss: The Final Flush",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-final-flush",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "AltChar: fôlego permanente",
+    "url": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-permanently-boost-your-stamina-a4PE82k6cfLs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA BOOM: Satã e a escopeta Hellspawn (jogado pelo autor)",
+    "url": "https://www.gtaboom.com/how-to-find-and-beat-satan-in-gta-6-for-the-hellspawn-shotgun-98d3",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GAMINGbible: a missão secreta do Inferno",
+    "url": "https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "ShowGamer: Satã e a Hellspawn Comshot 12",
+    "url": "https://showgamer.com/en/guides/8163-gta-6-gde-nayti-satanu-pobedit-bossa-i-poluchit-drobovik-hellspawn",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Hold to Reset: Mill Station Radar Base",
+    "url": "https://holdtoreset.com/how-to-find-the-mill-station-radar-base-and-get-the-experimental-drug-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Item Level: Mill Station Radar Base",
+    "url": "https://itemlevel.net/gta-6-how-to-clear-mill-station-radar-base-all-key-valuables-locations-safe-code/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Operações Ilegais",
+    "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA BOOM: Fonte da Juventude",
+    "url": "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "The Click: Fonte da Juventude",
+    "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "IGGM (sobre o clipe da IGN): Fonte da Juventude",
+    "url": "https://www.iggm.com/news/gta-6-fountain-of-youth-capri-stat-buffs",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "GTA 6: missões que aumentam vida, fôlego e foco",
+  "seo_description": "Os segredos de GTA 6 que aumentam vida, fôlego e foco para sempre: o alien, The Final Flush, a luta contra Satã e a Mill Station. Onde fica e o que precisa."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-city",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 3,
+  "progress_required": "Capítulo 3, depois da missão Clonin' Keys, Makin' Gs",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada carro da lista é entregue uma vez",
+  "missable": "Nenhuma fonte diz que se perde",
+  "common_mistakes": [
+   "Entregar um carro raro sem querer: o Toros dourado de Casanova Island vale como Toros comum e não rende mais por isso.",
+   "Parar no caminho com um carro de rastreador avançado: o rastreador do Paragon só morre perto da loja do Randy.",
+   "Entregar amassado: na GTA Boom, um Vitello batido rendeu US$ 15.880 em vez de US$ 17.150.",
+   "Tentar registrar um carro de rastreador avançado antes da hora: o Pay 'n' Spray só aceita depois da entrega do Mamba GT ao Randy."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-23",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Como liberar a lista de desejos do Randy?",
+    "a": "Termine a missão Clonin' Keys, Makin' Gs, no Capítulo 3. Ela dá o clonador de chaves, e o Randy passa a pedir os carros."
+   },
+   {
+    "q": "Quantos carros tem a lista do Randy?",
+    "a": "A GTABase conta 15. Ela avisa que outros guias incluem mais carros, como o Coquette D10, que vem de outro trabalho do Randy."
+   },
+   {
+    "q": "Onde entregar os carros do Randy?",
+    "a": "Na Leonida Auto World, em Balsero. Há um posto em frente à oficina para consertar o carro antes da entrega."
+   },
+   {
+    "q": "Como registrar carro com rastreador avançado?",
+    "a": "Depois de algumas entregas, o Randy pede um Declasse Mamba GT '64, que fica em Leaf Links. Vários guias dizem que só depois dessa entrega o Pay 'n' Spray aceita carro com rastreador avançado."
+   },
+   {
+    "q": "Carro raro vale para a lista do Randy?",
+    "a": "Alguns valem. As fontes dizem que o Toros dourado conta como Toros, o Red Queen Dubsta como Dubsta e o Big Shot Baller como Baller ST-D. Se quiser ficar com a versão rara, entregue uma comum."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-23T12:00:00Z",
+  "created_at": "2026-12-23T12:00:00Z",
+  "updated_at": "2026-12-23T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 23/12/2026 a partir das fichas do app (vitello, infernus, paragon, furia, tempesta, banshee, rsx, toros, dubsta-red-queen, baller-big-shot, casanova, leaf-links, m7-junkyard) e de 4 buscas no SerpApi.",
+  "id": "gta6-lista-de-desejos-do-randy",
+  "category_id": "gta6-veiculos",
+  "slug": "lista-de-desejos-do-randy",
+  "title": "Lista de desejos do Randy em GTA 6: onde achar cada carro",
+  "direct_answer": "A lista de desejos do Randy abre no Capítulo 3, depois da missão Clonin' Keys, Makin' Gs, que dá o clonador de chaves. A GTABase conta 15 carros de luxo, roubados em qualquer ordem e entregues na Leonida Auto World, em Balsero. Nosso guia tem ficha de dez deles: Vitello, Infernus, Paragon, Furia, Tempesta, Banshee, Itali RSX, Toros, Dubsta e Baller ST-D. Quase todos têm rastreador avançado: não pare na fuga e conserte o carro antes de entregar.",
+  "location_text": "Vice City, Vice Beach, Capri, Waning Sands e Hamlet; a entrega é na Leonida Auto World, em Balsero",
+  "steps": [
+   "Termine a missão Clonin' Keys, Makin' Gs, no Capítulo 3: ela dá o clonador de chaves e libera a lista.",
+   "Escolha um carro da lista. Alguns só aparecem depois que o Randy manda a dica: se o pedido estiver como \"Unknown\", peça outra dica pelos Lembretes.",
+   "Clone a chave e saia sem reduzir a velocidade: é andar devagar que faz o rastreador avançado chamar a polícia.",
+   "Antes de entregar, conserte o carro no posto em frente à oficina do Randy. Carro inteiro rende bônus; dano baixa o pagamento.",
+   "Entregue na Leonida Auto World, em Balsero, e fale com o Randy para ver se há dica nova."
+  ],
+  "reward": "Pagamento por carro entregue e, depois da entrega do Mamba GT, o registro de carros com rastreador avançado",
+  "reward_type": "dinheiro",
+  "body_md": "## Como a lista funciona\n\n- **Quando abre:** no Capítulo 3, depois da missão Clonin' Keys, Makin' Gs. Ela dá o clonador de chaves, que os carros da lista pedem.\n- **Onde entregar:** na Leonida Auto World, em Balsero.\n- **Dois tipos de carro:** segundo a GTABase, parte dos carros só aparece depois que o Randy manda uma dica, e o resto já está pelo mapa. O jogo acompanha o progresso em Mapa, Roubos.\n- **Rastreador:** os carros da lista têm rastreador avançado. Andar devagar faz o rastreador apitar e chama a polícia.\n- **Pagamento:** dano baixa o valor, e carro inteiro rende bônus. O valor do bônus muda de guia para guia: US$ 5.000, US$ 7.500 ou US$ 10.000.\n\n## Os carros que já têm ficha no guia\n\n| Carro | Onde fica | Pagamento citado | Ficha |\n|---|---|---|---|\n| Pegassi Vitello | Vila de frente para o mar na Flamingo Parkway, em Waning Sands | US$ 17.150 (cartão do jogo) | [Vitello](/gta-6/veiculos/vitello/) |\n| Pegassi Infernus | 7º andar da garagem da delegacia de Crosstown | US$ 15.600 (PowerPyx) | [Infernus](/gta-6/veiculos/infernus/) |\n| Ascot Paragon | Garagem ao lado da casa da pista de pouso, no Chateau Cellerica | De US$ 15.050 a US$ 16.555, conforme o guia | [Paragon](/gta-6/veiculos/paragon/) |\n| Piccia Furia | Vila com portão na Palladia Lane, em Peacock Estates | Cerca de US$ 20.200 (GTABase) | [Furia](/gta-6/veiculos/furia/) |\n| Pegassi Tempesta | Briga do guincho na NE 3rd Street, em Downtown, por volta das 13h | Cerca de US$ 16.300 (GTABase) | [Tempesta](/gta-6/missoes-secretas/tempesta/) |\n| Bravado Banshee | Vagas em frente ao Sweetbay Inn, em Capri, por volta das 3h | Cerca de US$ 3.150 (GTABase) | [Banshee](/gta-6/veiculos/banshee/) |\n| Grotti Itali RSX | Garagem de uma mansão branca na ponta norte de Vespucci Island | US$ 16.600 (PowerPyx) | [Itali RSX](/gta-6/veiculos/rsx/) |\n| Pegassi Toros | Vagas em frente ao Pegassi Residences, em Tequesta Retreat, por volta das 18h30 | US$ 14.575 (PC Gamer) | [Toros](/gta-6/veiculos/toros/) |\n| Benefactor Dubsta | O Red Queen Dubsta, numa mansão de Leaf Links, vale para a lista | US$ 2.535 pelo Red Queen (games.gg) | [Red Queen Dubsta](/gta-6/veiculos/dubsta-red-queen/) |\n| Gallivanter Baller ST-D | O Big Shot Baller, em Washington Beach, vale para a lista | Cerca de US$ 20.200 (GTABase) | [Big Shot Baller](/gta-6/veiculos/baller-big-shot/) |\n\nOs valores são os que cada guia anotou. Eles mudam com o estado do carro.\n\n## Os outros carros da lista\n\nEstes aparecem na lista da GTABase e ainda não têm ficha conferida no nosso guia. Os lugares abaixo vêm de uma fonte só:\n\n- **Bravado Gauntlet Hellfire:** lado sul do ferro-velho Nova Auto, em Hamlet, base da gangue M7. A [ficha do ferro-velho](/gta-6/veiculos/m7-junkyard/) cita o carro nos fundos, quando o pedido do Randy está ativo.\n- **Pfister Growler:** showroom da Marlin Motors, no nordeste de Southside. Nossa [ficha do Growler](/gta-6/veiculos/growler/) ainda está como não verificada.\n- **Buckingham Diamond Jubilee:** atrás da recepção da Status Auto Imports, em Bayside. A [ficha de Leaf Links](/gta-6/veiculos/leaf-links/) cita um nas mansões da ilha.\n- **Buckingham Windsor Drop:** casas das encostas de Tallaloko e a frente do Y Hotel, em Washington Beach.\n- **Ocelot Jugular:** encontro de carros no estacionamento ao sul de Gloriana Key.\n\n## Versão rara vale para a lista?\n\n- **Toros dourado de Casanova Island:** vale como Pegassi Toros, e não rende mais por ser dourado. Para ficar com ele, entregue um Toros comum. [Ficha do Toros dourado](/gta-6/veiculos/casanova/).\n- **Red Queen Dubsta:** vale como Benefactor Dubsta, segundo o Xboxplay.\n- **Big Shot Baller:** vale como Baller ST-D, segundo o Xboxplay.\n- **Vitello pintado da casa de Capri:** a Leonida Hub não sabe se o Randy aceita. [Ficha da casa pintada](/gta-6/easter-eggs/casa-pintada-capri/).\n\n## O Mamba GT e o rastreador avançado\n\nDepois de algumas entregas, o Randy pede um Declasse Mamba GT '64, que fica em Leaf Links (US$ 12.110 na entrega). Vários guias dizem que só depois desse trabalho o Pay 'n' Spray aceita registrar carro com rastreador avançado. As fontes divergem sobre o momento: uma fala no Capítulo 4.\n\nNão confunda com o [Mamba GT do Wyman](/gta-6/veiculos/mamba-gt-wyman/), que é outro carro e outra missão.\n\nSegundo a GTABase, a sequência do Randy termina com um Truffade Thrax, depois dos 15 carros, e com a entrega dos carros no porto. Se quiser um Thrax antes disso, veja a ficha do [Thrax do Boone Speedway](/gta-6/veiculos/boone-hipercarro/).\n\n## Entregar ou ficar com o carro\n\nPara comparar o que o Randy paga com o custo do registro, use a [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/). O artigo [Como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/) explica o registro e a garagem.\n\n## Grau de certeza\n\n- O lugar de cada carro da tabela vem da ficha dele. Vitello, Infernus, Paragon, Furia, Tempesta, Itali RSX e Red Queen Dubsta têm o selo confirmado; Banshee, Toros e Big Shot Baller, o selo provável.\n- O total de 15 carros e os lugares dos cinco carros sem ficha vêm de uma fonte só (GTABase).\n- Os pagamentos mudam de guia para guia. O do Paragon está em conflito entre PC Gamer, VULKK e GIGA.\n\n## Mais carros raros\n\nVeja o [localizador de carros raros](/gta-6/carros-raros/), os [cinco Emerus](/gta-6/veiculos/emerus-gta-6-onde-achar-os-5/) e os [carros de GTA 6 na vida real](/gta-6/carros-da-vida-real/).\n\n## Risco\n\nMédio a alto: rastreador avançado em quase todos, guardas armados em algumas mansões e a garagem da polícia no caso do Infernus.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "GTABase: Lista de desejos do Randy",
+    "url": "https://www.gtabase.com/pt/gta-6/strangers/randys-wish-list",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Boom: Pegassi Vitello do Randy",
+    "url": "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-vitello-location-and-payout-4c81",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GamesRadar: Pegassi Vitello",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-vitello/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA-Xtreme: carros raros",
+    "url": "https://www.gta-xtreme.com/gta-6/locations/hidden-cars",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6Pat: carros secretos",
+    "url": "https://gta6pat.com/secrets/hidden-cars/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Ascot Paragon",
+    "url": "https://insider-gaming.com/where-to-find-the-ascot-paragon-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: Ascot Paragon",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-ascot-paragon-car-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Detonated: carros raros",
+    "url": "https://detonated.com/gta-6-best-car-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "LibertyCity: mapa do Furia",
+    "url": "https://libertycity.net/map/gta6/3381-randy-vehicle-furia.html",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTAScoop: encontros aleatórios",
+    "url": "https://gtascoop.com/guides/gta-6-random-encounters/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Pegassi Tempesta",
+    "url": "https://insider-gaming.com/gta-6-where-to-find-the-pegassi-tempesta-supercar",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: Bravado Banshee",
+    "url": "https://beebom.com/gta-6-bravado-banshee/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Bravado Banshee",
+    "url": "https://insider-gaming.com/where-to-find-the-bravado-banshee-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Grotti Itali RSX",
+    "url": "https://insider-gaming.com/where-to-find-the-grotti-iitali-rsx-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Gfinity: como roubar o Grotti Itali RSX",
+    "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-steal-the-grotti-itali-rsx-randys-wishlist",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Pegassi Toros",
+    "url": "https://insider-gaming.com/where-to-find-the-pegassi-toros-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GamesRadar: Pegassi Toros",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: carros raros e de destaque",
+    "url": "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "TheClick: os 15 carros Blinged Up",
+    "url": "https://www.theclick.gg/gta-6-blinged-up-vehicle-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PowerPyx: carros Blinged Up",
+    "url": "https://powerpyx.com/gta-6-blinged-up-standout-vehicle-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: ficha do Big Shot Baller-STD",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/blinged-up/big-shot-baller-std/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "VicePulse: locais escondidos",
+    "url": "https://vicepulse.org/gta-6/secrets/hidden-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: os três Pegassi Toros",
+    "url": "https://beebom.com/gta-6-pegassi-toros/amp/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6MissionPassed: mapa de loot",
+    "url": "https://gta6missionpassed.com/pages/loot",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Lista de desejos do Randy em GTA 6: onde achar cada carro",
+  "seo_description": "Os carros da lista de desejos do Randy em GTA 6: onde fica cada um, o que precisa, quanto ele paga e quais versões raras também valem para a entrega."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-leonida-keys",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "A ficha dos veículos de Key Lento põe a lancha no Capítulo 1",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Fica lá o ano inteiro",
+  "missable": "Não: não é evento de data marcada",
+  "common_mistakes": [
+   "Esperar dezembro: a casa fica enfeitada o ano inteiro.",
+   "Só fazer carinho no poodle: o que conta para o registro é estudar.",
+   "Tentar levar a lancha sem engate: ela está numa carreta e pede um veículo com engate de reboque.",
+   "Procurar uma segunda casa: a descrição da lancha fala em \"Holiday House\", que é a mesma casa."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-24",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde fica a casa de Natal do GTA 6?",
+    "a": "Na Sunset Drive, em Key Lento, na beira da água. Saindo do banco Fleeca de Key Lento, siga para o oeste até a orla."
+   },
+   {
+    "q": "A casa de Natal só aparece em dezembro?",
+    "a": "Não. A games.gg diz que é um ponto para visitar o ano inteiro, e não um evento de data marcada."
+   },
+   {
+    "q": "Dá para pegar a lancha de Natal?",
+    "a": "Dá para levar, com um veículo que tenha engate de reboque. A games.gg diz que ela tem alarme e não tem rastreador. Nenhuma fonte que lemos confirma se dá para registrar e ficar com ela."
+   },
+   {
+    "q": "GTA 6 tem evento de Natal ou neve?",
+    "a": "Não achamos anúncio da Rockstar sobre evento de Natal nem neve no modo história. O que existe de Natal no jogo, com fonte, é esta casa e a isca Candy Cane Lure."
+   },
+   {
+    "q": "O que a casa de Natal dá de recompensa?",
+    "a": "Nenhum item nem dinheiro. Ela rende três registros no jogo: a casa, a lancha Rudolph Tao e o poodle de Natal."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-24T00:00:00Z",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 24/12/2026 com a ficha key-lento-destaques do app e as fontes escritas lidas (games.gg e Dexerto). Comparação pela busca comum: a cota do SerpApi estava zerada.",
+  "id": "gta6-casa-de-natal",
+  "category_id": "gta6-easter-eggs",
+  "slug": "casa-de-natal",
+  "title": "Casa de Natal do GTA 6: onde fica e o que tem",
+  "direct_answer": "A casa de Natal do GTA 6 (Christmas House) fica na Sunset Drive, em Key Lento, na beira da água. É uma casa sobre palafitas, listrada de vermelho e branco, com Papai Noel e renas no telhado e bonecos de neve no quintal. Ela fica lá o ano inteiro: não é evento de dezembro. Rende três registros: a casa, pelo WAiNK; a lancha Rudolph Tao, parada numa carreta na frente; e o poodle de Natal, que anda pelo terreno.",
+  "location_text": "Sunset Drive, na beira da água, em Key Lento",
+  "steps": [
+   "Vá a Key Lento. Do banco Fleeca, siga para o oeste, na direção da água, até a Sunset Drive, e procure do lado da orla.",
+   "Reconheça a casa: palafitas, listras vermelhas e brancas, detalhes verdes, Papai Noel e renas no telhado.",
+   "Pare na rua, com a frente da casa à vista, abra o WAiNK e escaneie a casa.",
+   "Escaneie a lancha Rudolph Tao, na carreta em frente. Não precisa roubar para contar.",
+   "Ache o poodle de Natal no terreno e use a opção de estudar: é ela que registra o animal.",
+   "Volte de noite para ver as luzes acesas."
+  ],
+  "reward": "Três registros: a casa (Curiosidades do WAiNK), a lancha Rudolph Tao (veículo de destaque) e o poodle de Natal (Animais)",
+  "reward_type": "cena",
+  "body_md": "## Como chegar\n\n- **Pelo centro de Key Lento:** saia do banco Fleeca, vá para o oeste, na direção da água, e siga até a Sunset Drive. A casa fica do lado da orla.\n- **Pelo sul:** passe pelo centro de mergulho Plunge Masters, na mesma rua, que tem um mural grande na parede, e continue para o nordeste pela beira da água.\n- **Pela casa do Jason:** a games.gg fala em cerca de 800 metros para o sudoeste, pela costa norte, um pouco além da [torre da Badger](/gta-6/armas-e-itens/torre-badger/).\n\n## Como reconhecer\n\nCasa sobre palafitas, listrada de vermelho e branco, com detalhes verdes e deque. No telhado, Papai Noel no trenó, com as renas. No quintal, bengalas doces, bonecos de neve e outros enfeites. Na frente, uma lancha enfeitada em cima de uma carreta.\n\nDe dia as luzes ficam apagadas, mas os enfeites aparecem. De noite a casa inteira acende. Dá para subir no telhado e tirar foto no trenó.\n\n## Os três registros\n\n| O que | Como registrar | Onde aparece no jogo |\n|---|---|---|\n| A casa (Christmas House) | Escanear com o WAiNK, da rua | Locais do WAiNK, Curiosidades |\n| A lancha Rudolph Tao | Escanear com o WAiNK | Veículos de destaque, Leonida Man |\n| O poodle de Natal (Festive Poodle) | Estudar o animal | Animais, Outros |\n\nA descrição da casa no WAiNK fala do dono. Nos vídeos de jogadores, o texto cita uma \"síndrome natalina obsessiva\"; a fonte escrita que lemos não traz a frase.\n\n## A lancha Rudolph Tao\n\n- **O que é:** uma Nagasaki Tao modificada, com nariz vermelho e \"Happy Holidays!\" na lateral. A Dexerto a lista entre os veículos de destaque Leonida Man.\n- **Para contar na coleção:** basta escanear. Ela é um dos doze [veículos de destaque de Key Lento](/gta-6/veiculos/key-lento-destaques/).\n- **Para levar:** ela está numa carreta, então você precisa de um veículo com engate de reboque. Tem alarme e não tem rastreador, segundo a games.gg.\n- **Para ficar com ela:** nenhuma fonte que lemos confirma se dá para registrar. Trate como passeio.\n\n## O poodle de Natal\n\nO Festive Poodle anda pelo terreno da casa. Dá para elogiar, fazer carinho e estudar. Só o estudo registra o animal.\n\n## GTA 6 tem evento de Natal?\n\nNão achamos anúncio da Rockstar sobre evento de Natal nem neve no modo história. Circulam notícias sobre arquivos escondidos e neve ligada por modificação do jogo: é especulação, e não tratamos como fato.\n\nO outro item de Natal com fonte é a [Candy Cane Lure](/gta-6/armas-e-itens/candy-cane-lure/), a isca de bengala doce que pesca o Candy Fish.\n\n## Grau de certeza\n\n- O lugar e a lancha estão na ficha dos veículos de Key Lento, com o selo confirmado.\n- A aparência da casa, os três registros, o alarme da lancha e o poodle vêm de uma fonte escrita (games.gg) e batem com três vídeos de jogadores.\n- O jeito de rebocar a lancha até a água e o texto do WAiNK vêm só de vídeos.\n\n## Mais segredos de Key Lento\n\nVeja os [veículos de destaque de Key Lento](/gta-6/veiculos/key-lento-destaques/) e a categoria de [easter eggs](/gta-6/easter-eggs/).\n\n## Risco\n\nNenhum para visitar e escanear. Levar a lancha dispara o alarme.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "games.gg: onde fica a Christmas House",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-christmas-house-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: Rudolph Tao",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/leonida-man/rudolph-tao/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6.house: veículos de destaque de Key Lento",
+    "url": "https://gta6.house/guides/gta-6-key-lento-standout-vehicles-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Khanlist: 12 veículos de destaque de Key Lento",
+    "url": "https://khanlist.com/story/all-key-lento-standout-vehicles-in-gta-6-26377fbe",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA6 Info: veículos de destaque",
+    "url": "https://gta6info.com/wiki/Standout_Vehicles",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Casa de Natal do GTA 6: onde fica a Christmas House",
+  "seo_description": "A casa de Natal do GTA 6 fica na Sunset Drive, em Key Lento. Veja como chegar, a lancha Rudolph Tao, o poodle de Natal e o que escanear com o WAiNK."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-ambrosia-e-leonard",
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "As fontes não dizem; a tatuagem citada é do Jason",
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": "Nenhuma fonte informa o capítulo. Precisa da vara de pesca e de um barco",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Nenhuma fonte informa",
+  "missable": "Nenhuma fonte diz que se perde",
+  "common_mistakes": [
+   "Procurar a isca em loja: ela não é vendida, só existe na garagem.",
+   "Tentar entrar na casa: só a garagem abre.",
+   "Pescar da margem ou em outro lago: o Candy Fish só aparece no meio do Lake Leonida.",
+   "Desistir nos primeiros bagres: troque de posição ou volte em outro horário."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-24",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde fica a Candy Cane Lure no GTA 6?",
+    "a": "Numa bancada dentro da garagem da Anti Sugar Residence, a sudoeste de Ambrosia. A VGC põe a casa a sudoeste da operação ilegal Irons Building Supply."
+   },
+   {
+    "q": "Onde pescar o Candy Fish?",
+    "a": "No meio do Lake Leonida, a nordeste de Ambrosia, de barco e com a Candy Cane Lure equipada."
+   },
+   {
+    "q": "A Candy Cane Lure é vendida em loja?",
+    "a": "Não. As fontes dizem que ela só se pega de graça na garagem da Anti Sugar Residence."
+   },
+   {
+    "q": "O que o Candy Fish dá?",
+    "a": "Entra na coleção de pesca e conta para o desafio Pro Angler, das 35 espécies. A VGC diz que também libera a tatuagem Candy Fish para o braço do Jason."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-24T00:00:00Z",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 24/12/2026 com três fontes escritas lidas (VGC, games.gg, Critical Hits). Sem ficha no app. Comparação pela busca comum: a cota do SerpApi estava zerada.",
+  "id": "gta6-candy-cane-lure",
+  "category_id": "gta6-armas-e-itens",
+  "slug": "candy-cane-lure",
+  "title": "Candy Cane Lure no GTA 6: onde pegar e pescar o Candy Fish",
+  "direct_answer": "A Candy Cane Lure, a isca de bengala doce do GTA 6, fica de graça numa bancada dentro da garagem da Anti Sugar Residence, a sudoeste de Ambrosia. Nenhuma loja vende. Ela é a única isca que atrai o Candy Fish, um peixe rosa que só aparece no meio do Lake Leonida, a nordeste de Ambrosia. Pescar o peixe conta para o desafio Pro Angler, que pede as 35 espécies, e, segundo a VGC, libera uma tatuagem para o braço do Jason.",
+  "location_text": "Garagem da Anti Sugar Residence, a sudoeste de Ambrosia; o peixe fica no meio do Lake Leonida",
+  "steps": [
+   "Vá à Anti Sugar Residence, a sudoeste de Ambrosia: fica a leste de dois lagos compridos e estreitos.",
+   "Ache a garagem de paredes brancas ao lado da casa. Entre pelos fundos, pelo caminho estreito entre os dois prédios.",
+   "Pegue a Candy Cane Lure na bancada sob a janela, no meio do material de pesca.",
+   "Leve um barco até o meio do Lake Leonida, a nordeste de Ambrosia, e baixe a âncora.",
+   "Equipe a vara, escolha a Candy Cane Lure e ligue o Foco (L3 + R3) para ver os peixes.",
+   "Lance várias vezes: a VGC diz que saem bagres antes de o Candy Fish morder."
+  ],
+  "reward": "A isca Candy Cane Lure, o Candy Fish na coleção de pesca e a tatuagem Candy Fish",
+  "reward_type": "item",
+  "body_md": "## Onde pegar a isca\n\n- **A casa:** Anti Sugar Residence, a sudoeste de Ambrosia. Fica a leste de dois lagos compridos e estreitos, com uma instalação industrial grande mais a leste. A VGC a põe a sudoeste da [Irons Building Supply](/gta-6/armas-e-itens/irons-building-supply/).\n- **Onde entrar:** na casa não dá. A isca está na garagem de paredes brancas, ao lado. Dê a volta pelo caminho estreito entre os dois prédios e entre pelos fundos. A VGC diz que a porta de trás fica aberta; a games.gg fala em arrombar.\n- **Onde está:** numa bancada sob uma janela, cercada de material de pesca. A VGC descreve o lugar como o lado direito da garagem.\n- **Quanto custa:** nada. Nenhuma loja vende.\n\nA casa também conta como uma das Curiosidades do WAiNK, segundo a VGC.\n\n## O que mais tem na garagem\n\n- A carta colecionável dourada do Georgie Macklerath, dos Vice City Manatees.\n- Um Sungrazer 1961 vermelho, que dá para levar. Duas fontes falam em cerca de US$ 4.000 na venda.\n\n## Onde pescar o Candy Fish\n\n- **Lugar:** o meio do Lake Leonida, a nordeste de Ambrosia. As fontes dizem que o peixe só aparece ali.\n- **Barco:** pegue um num cais do lago. Leve a sua vara ou escolha um barco que já tenha varas.\n- **Âncora:** no PS5, segure o direcional para a esquerda, mova o analógico direito para cima e use o menu do barco.\n\n## Como pescar\n\n1. Equipe a vara de pesca e escolha a Candy Cane Lure entre as iscas.\n2. Ligue o Foco (L3 + R3) para destacar os peixes.\n3. Segure L2 (LT) para preparar a vara e segure e solte R2 (RT) para lançar.\n4. Gire devagar o analógico direito para atrair.\n5. Na mordida forte, aperte R2 (RT).\n6. Puxe o analógico esquerdo para o lado contrário ao do peixe e, quando ele cansar, recolha com o direito.\n\nSe não morder, mude de posição ou volte em outro horário: o clima e a hora mexem na pescaria.\n\n## O que você ganha\n\n- O Candy Fish entra na coleção de pesca, em Progresso, Animais, e conta para o desafio Pro Angler, das 35 espécies.\n- Segundo a VGC, pescar o peixe libera a tatuagem Candy Fish para o braço do Jason, em qualquer loja de tatuagem.\n- Se você faz os desafios de pesca do Cal, mande a foto para ele antes de soltar o peixe.\n\nO peixe é solto depois da captura; nenhuma fonte dá preço de venda.\n\n## Dica para antes de sair de Key Lento\n\nA revista Off the Hook marca cinco pontos de pesca no mapa, um deles no Lake Leonida. Ela fica na bancada do galpão embaixo da casa do Jason, em Key Lento. Duas fontes recomendam ler antes de terminar o Capítulo 1.\n\n## Grau de certeza\n\n- A garagem da Anti Sugar Residence e o Lake Leonida aparecem em três fontes escritas (VGC, games.gg e Critical Hits).\n- A tatuagem vem de uma fonte só (VGC).\n- Nenhuma fonte informa o capítulo, se há risco na casa nem se a isca se gasta.\n- Esta página ainda não tem ficha conferida no mapa do app.\n\n## Mais de Natal no GTA 6\n\nVeja a [casa de Natal de Key Lento](/gta-6/easter-eggs/casa-de-natal/), com a lancha Rudolph Tao e o poodle de Natal.\n\n## Risco\n\nNenhuma fonte cita guarda, cachorro ou alarme na garagem.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "VGC: isca secreta e o Candy Fish",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: como pescar o Candy Fish",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-catch-candy-fish-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: onde encontrar a Candy Cane Lure",
+    "url": "https://criticalhits.com.br/dicas/grand-theft-auto-6-onde-encontrar-a-candy-cane-lure/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Candy Cane Lure no GTA 6: onde pegar e pescar o Candy Fish",
+  "seo_description": "A Candy Cane Lure fica na garagem da Anti Sugar Residence, a sudoeste de Ambrosia. Veja como entrar e como pescar o Candy Fish no Lake Leonida."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "A maioria vem desde o começo; BuckMe e RydeMe no Capítulo 1; Scooter Bros e Vice City Real Estate no Capítulo 2",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não se aplica",
+  "common_mistakes": [
+   "Tentar depositar dinheiro vivo pelo aplicativo: o BuckMe só transfere; o depósito é no caixa eletrônico.",
+   "Usar o scanner do WAiNK nos murais 1010: para eles vale a Câmera do celular.",
+   "Pedir o carro pelo Scooter Bros ao lado dele: o pedido fica indisponível; afaste-se uns 150 metros.",
+   "Esperar postar foto no Snapmatic: dá para ver, seguir, curtir e comentar, mas não publicar."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-24",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Como abrir o celular no GTA 6?",
+    "a": "Aperte o direcional para cima. Um toque rápido abre a tela inicial; segurar abre o WAiNK direto."
+   },
+   {
+    "q": "Quantos aplicativos o celular do GTA 6 tem?",
+    "a": "A Beebom lista 14 no celular do Jason e da Lucia. Outra fonte cita também um serviço de vídeo, o On Demand. As listas não batem entre si."
+   },
+   {
+    "q": "Como chamar o carro pelo celular?",
+    "a": "Pelo Scooter Bros, liberado quando o Moses registra o seu primeiro carro, no Capítulo 2. A entrega sai do BuckMe, a partir de uns US$ 100."
+   },
+   {
+    "q": "Dá para postar foto no Snapmatic?",
+    "a": "Não. As fontes dizem que o Jason e a Lucia só podem ver, seguir, curtir e comentar."
+   },
+   {
+    "q": "Onde os códigos (cheats) são digitados?",
+    "a": "No celular: abra com o direcional para cima, segure L1 e aperte R1 (LB e RB no Xbox) e digite a sequência no direcional. Só funciona com o código já liberado."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-24T00:00:00Z",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 24/12/2026 a pedido do dono, com as fichas do app e as fontes escritas lidas. Comparação pela busca comum: cota do SerpApi zerada.",
+  "id": "gta6-aplicativos-do-celular",
+  "category_id": "gta6-dicas",
+  "slug": "aplicativos-do-celular",
+  "title": "Aplicativos do celular no GTA 6: para que serve cada um",
+  "direct_answer": "O celular do GTA 6 abre com o direcional para cima. Os aplicativos que mais importam são cinco: o BuckMe é o banco, o WAiNK escaneia carros e lugares, o RydeMe chama corrida e serve de viagem rápida, o Scooter Bros traz o seu carro até você e o Vice City Real Estate compra garagens. O BuckMe e o RydeMe chegam no Capítulo 1; o Scooter Bros e o Vice City Real Estate, no Capítulo 2, com o Moses. Câmera, Snapmatic e os demais vêm desde o começo.",
+  "location_text": null,
+  "steps": [
+   "Aperte o direcional para cima para abrir o celular. Segurar o direcional para cima abre o WAiNK direto.",
+   "No Capítulo 1, faça a missão Buck Me para ganhar o BuckMe; o RydeMe chega logo depois.",
+   "No Capítulo 2, registre o primeiro carro com o Moses para ganhar o Scooter Bros, e faça a missão Daily Driver para liberar o Vice City Real Estate.",
+   "Antes de roubar um carro, escaneie com o WAiNK.",
+   "Antes de fechar o Capítulo 1, passe para a poupança Family Savings o dinheiro que quer manter."
+  ],
+  "reward": "Nenhuma: é um guia de uso",
+  "reward_type": "nenhuma",
+  "body_md": "## Os aplicativos, lado a lado\n\n| Aplicativo | Para que serve | Quando libera |\n|---|---|---|\n| BuckMe | Banco: conta, poupança, pagamentos e localizador de caixas | Missão Buck Me, Capítulo 1 |\n| WAiNK | Escaneia carros, lugares e QR codes | Desde o começo |\n| RydeMe | Chama corrida e serve de viagem rápida | Logo depois de Buck Me |\n| Scooter Bros | Entrega, conserta e resgata o seu carro | Capítulo 2, com o Moses |\n| Vice City Real Estate | Compra garagens | Capítulo 2, missão Daily Driver |\n| Câmera | Fotos e selfies, com zoom, filtros e lanterna | Desde o começo |\n| Snapmatic | Rede social: ver, seguir, curtir e comentar | Desde o começo |\n| Galeria | Guarda as fotos da Câmera | Desde o começo |\n| Fitness | Acompanha força, fôlego, foco, sono e cansaço | Desde o começo |\n| WhatUp | Mensagens | Desde o começo |\n| Contatos, Notícias, Clima e Ajustes | Agenda, notícias, previsão e papel de parede e toque | Desde o começo |\n\nA lista segue a Beebom. O Game Overdrive cita ainda o On Demand, um serviço de vídeo, que a Beebom não lista.\n\n## BuckMe: o banco\n\nA conta abre na missão Buck Me, no banco Fleeca de Key Lento. O app mostra a conta corrente, a poupança Family Savings, as transações e o localizador de caixas eletrônicos. O que mais pega os jogadores: no fim do Capítulo 1 o saldo da conta é apagado, e só a poupança passa adiante.\n\nTudo em detalhe no [guia do BuckMe](/gta-6/dinheiro/buckme/).\n\n## WAiNK: o scanner\n\nSegure o direcional para cima e aperte R1 (RB no Xbox) para escanear. Num carro, ele mostra trava, alarme, rastreador, valor e custo de registro. Em lugares, conta para coleções. Também lê QR code, como o cartaz que abre a [The Final Flush](/gta-6/easter-eggs/final-flush/).\n\nTudo em detalhe no [guia do WAiNK](/gta-6/dicas/waink/).\n\n## RydeMe: corrida e viagem rápida\n\nChama um carro que leva você pelo mapa, e a corrida sai do BuckMe. Com a conta Silver, do Capítulo 2, as corridas têm 20% de desconto, segundo a games.gg.\n\nUm aviso: viagem rápida nem sempre ajuda. Na casa da [vidente Rita](/gta-6/missoes-secretas/rita-vidente/), chegar direto à porta faz ela trancar: vá de RydeMe até o Pay 'n' Spray de Grayson e siga a pé.\n\n## Scooter Bros: o seu carro até você\n\n- **Quando libera:** quando o Moses registra o seu primeiro carro, no Capítulo 2.\n- **O que faz:** entrega o carro, conserta no lugar e resgata carro apreendido.\n- **Quanto custa:** sai do BuckMe. A All Things How viu taxa base de US$ 100 ou US$ 125, mais a distância: de US$ 129 a US$ 563 pelo mesmo carro. O resgate de apreendido saiu de US$ 550 a US$ 641.\n- **Premium:** US$ 12.500, uma vez só. O app promete 5 entregas grátis por dia; o menu de ajuda fala em até três serviços. As fontes não fecham o número.\n- **Detalhes:** o pedido fica indisponível ao lado do carro (afaste-se uns 150 metros), e o carro chega com o motor desligado.\n\nSó vale para carro seu. Veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/).\n\n## Vice City Real Estate: garagens\n\nA missão Daily Driver, do Moses, no Capítulo 2, dá a garagem grátis da estação de Port Gellhorn, de uma vaga, e libera o app, que vende outras garagens. Com a conta Gold, do Capítulo 3, as garagens têm 20% de desconto, segundo a games.gg.\n\n## Câmera e Snapmatic\n\n- **Câmera:** para os [murais 1010](/gta-6/veiculos/murais-1010/), é a Câmera que vale; o scanner do WAiNK não conta.\n- **Snapmatic:** alguns posts liberam coisas. O post do @1010 sobre a parceria com a Grotti aparece no Capítulo 3 e abre a busca dos murais. Um comentário num post do @ReaLeonida traz o poema dos [quatro cavaleiros](/gta-6/dinheiro/quatro-cavaleiros/).\n\n## Códigos pelo celular\n\nOs códigos do jogo são digitados com o celular aberto: segure L1 e aperte R1 (LB e RB no Xbox) e digite a sequência no direcional. Veja a lista em [cheats e códigos](/gta-6/guia/cheats/).\n\n## Ferramentas do site para cada aplicativo\n\n- **WAiNK:** [comparador de veículos](/gta-6/comparar-veiculos/), [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) e [localizador de carros raros](/gta-6/carros-raros/).\n- **BuckMe:** [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) e [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/).\n- **Fitness:** as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).\n- **Câmera:** os [segredos por região](/gta-6/mapa/), para achar o que fotografar.\n\nTodas ficam na [central de ferramentas](/gta-6/ferramentas/).\n\n## O que ainda não se sabe\n\n- A lista completa: as fontes não batem entre si.\n- O Lifeinvader Marketplace: duas fontes o citam como lugar de venda do [meteorito](/gta-6/easter-eggs/meteorito/), sem explicar como funciona.\n- Preços das garagens e limites diários do Scooter Bros Premium.\n\n## Grau de certeza\n\n- BuckMe, WAiNK, RydeMe, Scooter Bros e Vice City Real Estate aparecem em mais de uma fonte escrita e nas fichas do guia.\n- Os aplicativos menores (Fitness, WhatUp, Notícias, Clima, Ajustes) vêm de uma fonte só (Beebom).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam cada aplicativo na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos).\n\n## Risco\n\nNenhum.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "Beebom: todos os aplicativos do celular",
+    "url": "https://beebom.com/all-gta-6-phone-apps/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Game Overdrive: para que serve cada app do celular",
+    "url": "https://gameoverdrive.com.br/gta-6-apps-celular-para-que-serve/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: como abrir a conta no banco",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-bank-account-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: BuckMe e Family Savings",
+    "url": "https://allthings.how/gta-6-buckme-family-savings/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: o app WAiNK",
+    "url": "https://allthings.how/gta-6-waink-app-explained-how-to-open-scan-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "All Things How: o app Scooter Bros",
+    "url": "https://allthings.how/gta-6-scooter-bros-app/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Aplicativos do celular no GTA 6: para que serve cada um",
+  "seo_description": "BuckMe, WAiNK, RydeMe, Scooter Bros, Snapmatic e os outros apps do celular do GTA 6: para que serve cada um, quando libera e as dicas que importam."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "Missão Buck Me, no Capítulo 1",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não se aplica",
+  "common_mistakes": [
+   "Fechar o Capítulo 1 com dinheiro na conta: o saldo é apagado. Só a Family Savings passa.",
+   "Mandar tudo para a Family Savings: o que entra lá não pode ser sacado.",
+   "Andar com muito dinheiro no bolso: morrer ou ser preso leva tudo.",
+   "Tentar depositar pelo aplicativo: dinheiro vivo só entra pelo caixa eletrônico ou pelo banco.",
+   "Encher a conta até o limite: pagamento que não cabe inteiro fica pendente."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-24",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Como abrir conta no banco no GTA 6?",
+    "a": "Na missão Buck Me, do Capítulo 1, no banco Fleeca de Key Lento. Antes dela, caixas e bancos não abrem conta."
+   },
+   {
+    "q": "Como depositar dinheiro no BuckMe?",
+    "a": "No caixa eletrônico ou no banco. O ATM Finder do aplicativo marca o caixa mais perto. O aplicativo sozinho não deposita dinheiro vivo."
+   },
+   {
+    "q": "O dinheiro do BuckMe some no fim do Capítulo 1?",
+    "a": "O saldo da conta some, junto com o dinheiro do bolso e o esconderijo da casa do Jason. A poupança Family Savings passa para o Capítulo 2."
+   },
+   {
+    "q": "Dá para sacar da Family Savings?",
+    "a": "Não. As fontes dizem que o dinheiro transferido para a Family Savings não pode ser sacado."
+   },
+   {
+    "q": "Qual o limite da conta BuckMe?",
+    "a": "US$ 15.000 no começo. A games.gg diz que sobe pela história: US$ 100.000 no Capítulo 2, US$ 500.000 no Capítulo 3 e US$ 2.000.000 no Capítulo 4."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-24T00:00:00Z",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 24/12/2026 a pedido do dono, com as regras de dinheiro do guia do app e as fontes escritas lidas (All Things How, games.gg, Beebom, Game Overdrive).",
+  "id": "gta6-buckme",
+  "category_id": "gta6-dinheiro",
+  "slug": "buckme",
+  "title": "BuckMe no GTA 6: como funciona e como não perder dinheiro",
+  "direct_answer": "O BuckMe é o banco do celular no GTA 6. A conta abre na missão Buck Me, no Capítulo 1, no banco Fleeca de Key Lento. Dinheiro vivo só entra pelo caixa eletrônico; o aplicativo transfere e paga. O dinheiro do bolso some se você morrer ou for preso; o da conta, não. Mas atenção: no fim do Capítulo 1 o jogo apaga o bolso, o saldo da conta e o esconderijo da casa do Jason. Só a poupança Family Savings passa para o Capítulo 2, e o que entra nela não sai mais.",
+  "location_text": null,
+  "steps": [
+   "Termine a missão Coming Home. Cerca de meio dia de jogo depois, a Lucia liga: encontre-a no banco Fleeca de Key Lento (missão Buck Me).",
+   "Abra o celular (direcional para cima) e toque no ícone roxo com a letra B.",
+   "Use o ATM Finder para marcar o caixa eletrônico mais perto e escolha Deposit no caixa.",
+   "Para guardar na poupança, use Buck Yourself: o dinheiro vai da conta para a Family Savings.",
+   "Antes da missão Tourist Trap, passe para a Family Savings o que quer manter e gaste o resto."
+  ],
+  "reward": "Conta bancária, poupança Family Savings e descontos conforme o nível da conta",
+  "reward_type": "dinheiro",
+  "body_md": "## O que o aplicativo faz\n\n- **Conta corrente:** mostra o saldo e o limite, paga (Pay Someone) e lista as transações.\n- **Family Savings:** a poupança do casal, dividida entre Jason e Lucia. Recebe dinheiro pelo botão Buck Yourself.\n- **ATM Finder:** marca o caixa eletrônico mais perto no mapa.\n\nO aplicativo transfere e paga. Para pôr ou tirar dinheiro vivo, só no caixa eletrônico ou no banco.\n\n## Bolso, conta e poupança\n\n| Onde está o dinheiro | Se você morrer ou for preso | No fim do Capítulo 1 |\n|---|---|---|\n| No bolso (até US$ 20.000 por personagem) | Perde tudo | Apagado |\n| Na conta BuckMe | Fica | Apagado |\n| No esconderijo da casa do Jason | Fica | Apagado |\n| Na Family Savings | Fica | Passa para o Capítulo 2 |\n\nAntes de a conta existir, guarde o dinheiro sob o assoalho do quarto do Jason, em Key Lento.\n\n## Antes de fechar o Capítulo 1\n\n- Passe para a Family Savings o que quer manter. A primeira meta é de US$ 5.000 e, ao bater, paga US$ 2.000 de juros.\n- Gaste o resto em equipamento.\n- Faça um save manual separado.\n- A All Things How aponta a missão Tourist Trap como o ponto sem volta.\n\nO que vai para a poupança não volta: não mande mais do que pode deixar parado.\n\n## Limites da conta\n\n| Nível | Limite | Quando | Bônus |\n|---|---|---|---|\n| Standard | US$ 15.000 | Buck Me, Capítulo 1 | Nenhum |\n| Silver | US$ 100.000 | Coffee Break, Capítulo 2 | 20% de desconto no RydeMe |\n| Gold | US$ 500.000 | Credit Check, Capítulo 3 | 20% de desconto em garagens |\n| Premium | US$ 2.000.000 | Começo do Capítulo 4 | 10% de desconto em pinturas |\n\nA tabela é da games.gg. O limite só sobe pela história. Com a conta cheia, o pagamento que não cabe inteiro fica pendente.\n\n## O que se paga com o BuckMe\n\n- **Compras caras:** as lojas aceitam dinheiro do bolso até US$ 999; acima disso, sai da conta.\n- **Oficina e Pay 'n' Spray:** kits completos, motor, pinturas e o registro saem da conta. Se a compra não passar com dinheiro no bolso, deposite e tente de novo.\n- **Corridas do RydeMe e entregas do Scooter Bros.**\n- **Desconto:** na Zenon's Pawn Shop, em La Perle, uma arma de US$ 2.780 sai por US$ 2.502 pagando com BuckMe.\n\nLeve sempre algumas centenas no bolso: alguns vendedores só aceitam dinheiro vivo.\n\n## O que entra pelo BuckMe\n\nVários pagamentos de encontros caem na conta depois, e não na hora:\n\n- O [turista do urso](/gta-6/missoes-secretas/turista-urso/), salvo, deposita US$ 1.800.\n- O [acidente](/gta-6/missoes-secretas/acidente/) paga de US$ 10.000 a US$ 18.750, conforme a escolha.\n- O casal [Wendy e Ronny](/gta-6/missoes-secretas/wendy-ronny/) paga na saída da casa.\n- O pedido do Wyman pelo [Mamba GT](/gta-6/veiculos/mamba-gt-wyman/) chega pelo app, por US$ 1.500.\n\n## Ferramentas para planejar o dinheiro\n\n- A [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) mostra quanto falta para a sua meta e o que rende mais.\n- O [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/) lista o que dá para pegar na região onde você está.\n\nO controle é seu: o que você anota nas ferramentas fica só no seu aparelho, sem ligação com o jogo.\n\n## O que não vira dinheiro na conta\n\nNotas marcadas e drogas só viram dinheiro num receptador. Veja [como ganhar dinheiro no começo](/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/).\n\n## Grau de certeza\n\n- A abertura da conta, o caixa eletrônico e a poupança que não permite saque aparecem em duas fontes escritas e no guia.\n- O que some no fim do Capítulo 1 aparece na All Things How e no guia do app.\n- Os níveis da conta e os descontos vêm de uma fonte só (games.gg).\n- As metas da poupança estão em conflito: uma fonte mostra US$ 100.000 como alvo seguinte; outra diz que as metas vão até US$ 2.000.000.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/) e o [guia do WAiNK](/gta-6/dicas/waink/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o BuckMe na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-buckme).\n\n## Risco\n\nNenhum no aplicativo. O risco é andar com dinheiro no bolso.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "All Things How: BuckMe e Family Savings",
+    "url": "https://allthings.how/gta-6-buckme-family-savings/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: como abrir a conta no banco",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-a-bank-account-in-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: todos os aplicativos do celular",
+    "url": "https://beebom.com/all-gta-6-phone-apps/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Game Overdrive: para que serve cada app do celular",
+    "url": "https://gameoverdrive.com.br/gta-6-apps-celular-para-que-serve/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "BuckMe no GTA 6: como funciona e como não perder dinheiro",
+  "seo_description": "Como abrir a conta BuckMe no GTA 6, depositar no caixa, usar a poupança Family Savings e não perder o saldo no fim do Capítulo 1. Limites e dicas."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "Vem no celular desde o começo",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não se aplica",
+  "common_mistakes": [
+   "Roubar sem escanear: carro com rastreador chama a polícia quando você reduz ou para.",
+   "Achar que precisa levar o veículo de destaque: escanear já conta para a coleção.",
+   "Usar o WAiNK nos murais 1010: para eles vale a Câmera do celular.",
+   "Dar só um toque no direcional: isso abre a tela inicial; para o scanner, segure."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-24",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Como abrir o WAiNK rápido?",
+    "a": "Segure o direcional para cima. Ele pula o menu do celular e já abre a câmera do scanner. Para escanear, aperte R1 (RB no Xbox)."
+   },
+   {
+    "q": "O que o WAiNK mostra num carro?",
+    "a": "A trava, o alarme, o rastreador, o valor de venda e o custo de registro. Ele não destranca o carro."
+   },
+   {
+    "q": "Quantos lugares dá para escanear?",
+    "a": "A All Things How conta 89 nas três categorias abertas: 31 marcos, 35 curiosidades e 23 esculturas. Há ainda uma categoria trancada e as No Flusher Tags."
+   },
+   {
+    "q": "Preciso roubar o veículo de destaque para ele contar?",
+    "a": "Não. Escanear com o WAiNK já registra o veículo na coleção."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-24T00:00:00Z",
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 24/12/2026 a pedido do dono, com as regras e fichas do app e as fontes escritas lidas (All Things How, Beebom, Game Overdrive).",
+  "id": "gta6-waink",
+  "category_id": "gta6-dicas",
+  "slug": "waink",
+  "title": "WAiNK no GTA 6: como escanear carros, lugares e QR codes",
+  "direct_answer": "O WAiNK é o scanner do celular no GTA 6 e vem desde o começo. Segure o direcional para cima para abrir direto e aperte R1 (RB no Xbox) para escanear. Num carro estacionado, ele mostra a trava, o alarme, o rastreador, o valor de venda e o custo de registro, antes de você roubar. Em lugares, o scan registra marcos, curiosidades e esculturas. Ele também lê QR codes e registra veículos de destaque sem precisar levá-los.",
+  "location_text": null,
+  "steps": [
+   "A pé, segure o direcional para cima: o WAiNK abre já na câmera. Um toque rápido abre só a tela inicial do celular.",
+   "Aponte para o carro ou para o lugar e aperte R1 (RB no Xbox) no aviso WAINK IT.",
+   "No carro, leia a trava, o alarme, o rastreador e o custo de registro antes de decidir.",
+   "Quando aparecer o aviso de scan por perto, procure o que escanear: pode ser um marco ou um veículo de destaque.",
+   "Confira o progresso em Pausa, Progresso, Coleções, WAiNK Locations."
+  ],
+  "reward": "Informação do carro antes do roubo e registros nas coleções",
+  "reward_type": "nenhuma",
+  "body_md": "## Como abrir e escanear\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Abrir o WAiNK direto | Segurar ↑ no direcional | Segurar ↑ no direcional |\n| Escanear | R1 | RB |\n| Voltar | Círculo | B |\n\nFunciona a pé, dentro e fora de prédios. Quando há algo para escanear por perto, o jogo avisa.\n\n## Antes de roubar um carro\n\nO scan mostra o que você vai enfrentar:\n\n- **Trava e ferramenta:** se o carro está trancado e o que abre. O Slim Jim, do Capítulo 2, abre carro trancado sem alarme; os de chave digital pedem o clonador de chaves, do Capítulo 3.\n- **Alarme.**\n- **Rastreador:** sem rastreador, comum ou avançado. É isso que decide onde dá para registrar.\n- **Valor de venda e custo de registro.**\n\nO WAiNK só informa: ele não destranca nada. O Game Overdrive diz que ele também avisa quando o modelo está na lista de pedidos do Randy.\n\nPara saber o que fazer com cada tipo de rastreador, veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/) e a [lista de desejos do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n\n## Ferramentas para usar junto com o scan\n\n- O scan mostrou o valor e o rastreador? A [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) diz quanto sobra depois dos custos.\n- Em dúvida entre dois carros? Use o [comparador de veículos](/gta-6/comparar-veiculos/).\n- Para saber onde aparecem os modelos difíceis, abra o [localizador de carros raros](/gta-6/carros-raros/).\n\n## Coleções que contam só de escanear\n\n- **Veículos de destaque:** basta escanear. É assim com os doze de [Key Lento](/gta-6/veiculos/key-lento-destaques/) e com os [carros dourados](/gta-6/veiculos/carros-dourados-colecao-blinged-up/).\n- **Lugares:** marcos (31), curiosidades (35) e esculturas (23), segundo a All Things How. A [casa de Natal](/gta-6/easter-eggs/casa-de-natal/) é uma das curiosidades.\n- **No Flusher Tags:** aparecem na mesma tela de coleções.\n\nO progresso fica em Pausa, Progresso, Coleções, WAiNK Locations. Há também um desafio de Exploração que pede quatro scans de lugares.\n\n## QR codes\n\nO WAiNK lê QR code. O caso mais útil é o cartaz \"Stop! Don't Flush\" dos banheiros públicos, que abre a missão [The Final Flush](/gta-6/easter-eggs/final-flush/), a do fôlego permanente.\n\n## Quando o WAiNK não serve\n\nPara os [murais 1010](/gta-6/veiculos/murais-1010/), o jogo pede foto com a Câmera do celular. O scanner não conta.\n\n## Grau de certeza\n\n- O atalho e o botão de scan aparecem em três fontes do guia e na All Things How.\n- O que o scan de carro mostra aparece em mais de uma fonte escrita.\n- Os números das coleções vêm de uma fonte só (All Things How).\n- O aviso sobre a lista do Randy vem de uma fonte só (Game Overdrive).\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/) e o [guia do BuckMe](/gta-6/dinheiro/buckme/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o WAiNK na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-waink).\n\n## Risco\n\nNenhum: escanear não chama a polícia.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "All Things How: o app WAiNK",
+    "url": "https://allthings.how/gta-6-waink-app-explained-how-to-open-scan-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: todos os aplicativos do celular",
+    "url": "https://beebom.com/all-gta-6-phone-apps/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Game Overdrive: para que serve cada app do celular",
+    "url": "https://gameoverdrive.com.br/gta-6-apps-celular-para-que-serve/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "WAiNK no GTA 6: como escanear carros, lugares e QR codes",
+  "seo_description": "Como usar o WAiNK no GTA 6: o atalho para abrir, o que o scan mostra antes de roubar um carro, as coleções que contam só de escanear e os QR codes."
  }
 ]

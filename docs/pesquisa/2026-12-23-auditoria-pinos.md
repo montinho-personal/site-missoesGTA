@@ -1,0 +1,239 @@
+# Auditoria dos pinos do app contra o mapa oficial (23/12/2026)
+
+Pedido do Montinho. Método: mapa oficial em resolução cheia (ladrilhos do app, nível 3), os 225 pinos de `conteudo/segredos.json` do app (commit 70b6113) projetados com a fórmula do app, um recorte de perto e um de longe por pino, lidos contra o texto da ficha. Alcança bairro, ilha, rodovia e terreno; loja e prédio não têm rótulo no mapa. Nenhum pino foi alterado: o resultado foi enviado ao app.
+
+Resultado: 218 ok, 4 suspeitos, 3 sem como conferir.
+
+## suspeito
+
+- `palafitas`: O pino cai em água aberta sem nenhuma construção desenhada embaixo: as palafitas que o mapa mostra ficam a oeste-sudoeste e ao sul, e a mais ao norte delas está uns 300 m a oeste-sudoeste do pino. A área geral bate (Atlântico, a nordeste de 'Corsair Key'), mas o mapa não confirma que o pino esteja 'na casa mais ao norte'.
+- `donnie-stash`: O pino está em Southwind, a leste de 'Mile Zero Air Station', mas cai na curva da estrada, na borda de uma enseada; a pequena península com construção e píer aparece uns 120-150 m a sudeste do pino. Para precisão 'exato' o mapa não confirma que esteja em cima do hangar (o rótulo 'Southwind' cobre parte da área).
+- `slator-towing`: O pino está nas alças da I-97 ao lado do rótulo TEQUESTA (uns 500 m a leste do pino), com o aeroporto a oeste; o rótulo SALTON só aparece no recorte de longe, cerca de 2 km ao norte. O viaduto e o aeroporto batem, mas 'sul de Salton' não: pelo mapa a área é Tequesta.
+- `gravekeeper-walton`: O pino fica em Grayson, mas uns 210 m a leste do pino da ficha rita-vidente (comparando a posição do rótulo 'Grayson' nos dois recortes), e o texto diz 'em frente à casa da vidente'. Os dois pinos não ficam frente a frente: um deles está deslocado, ou a 'Seance' do GTADB não é a casa onde está o pino da Rita.
+
+## sem-como-conferir
+
+- `m7-recruta`: O pino está em área urbana de Hamlet, no trecho a leste da rodovia elevada; o texto só cita a loja Big Shots, que não tem rótulo no mapa.
+- `variantes-venda`: O texto não cita lugar do mapa. O pino cai em terra, em cima do rótulo 'Southside', ao norte da Route 35 e uns 1,2 km a nordeste do rótulo 'Hamlet' (fora da cidade de Hamlet em si).
+- `fantasma`: O pino está num cruzamento de estrada com a ferrovia, uns 250 m ao sul da US-628, entre MOREAU e Tallaloko Lakeside Resort; o rótulo MOUNT KALAGA NATIONAL PARK fica cerca de 1,3 km a sudoeste. A loja Killtelligence e a Sassafrass Road não aparecem no mapa, então só a região (Lummox) e a passagem sob os trilhos dão para ver.
+
+## ok
+
+- `casa-jason`: Pino em terra na borda noroeste (lado de Gambit Bay) de Key Lento, perto do trevo da 1A; a casa em si não tem rótulo, mas a distância até o pino da torre da Badger dá uns 590 m, como diz a prova.
+- `papagaio`: Pino em Key Lento entre a rodovia principal e a faixa de areia do lado do mar, como o texto diz; as lojas citadas não têm rótulo no mapa.
+- `torre-badger`: Pino em Key Lento logo a noroeste da rodovia principal, do lado da baía, como o texto diz; lojas e marina não têm rótulo.
+- `comshot`: Pino em Key Lento do lado da baía (noroeste) da rodovia, coberto pelo rótulo 'Key Lento'; parece a uns 60 m da rodovia e a uns 100-150 m da margem, dentro da tolerância de 'perto', mas não colado na água.
+- `gun-nut`: Pino na faixa de areia do lado do mar, no sudeste de Key Lento, como o texto diz; Wonder Whale e Crastenburg não têm rótulo.
+- `arpao`: Pino na beira d'água do lado de Gambit Bay, em Key Lento, a sudoeste da posição do pino da casa do Jason; bar e marina não têm rótulo.
+- `ruiner`: Pino em Key Lento do lado sul/sudeste da rodovia, junto à água e aos píeres, uns 300 m a sul-sudeste da posição da casa do Jason; a loja não tem rótulo.
+- `alan`: Pino em terra colado na rodovia principal de Key Lento (lado sudeste), compatível com 'Sunbelt Highway'; ruas e loja não têm rótulo no mapa.
+- `cool-dog`: Pino na água, em cima do rótulo 'Gambit Bay', a noroeste de Key Lento.
+- `permit-gorse`: Pino numa ilhota ao norte do rótulo 'Permit Keys', a mais ao norte do grupo, a leste de Goose Key/Mile Zero Air Station; o barco não aparece no mapa.
+- `permit-nipper`: Pino na água a uns 30-50 m da ponta sul de uma ilha estreita no leste das 'Permit Keys', ao norte da ponte da 1A e a oeste de 'Maroon Key'.
+- `mile-zero`: Pino no meio das pistas, sobre os rótulos 'Goose Key' e 'Mile Zero Air Station'.
+- `drug-mule`: Pino na água logo ao norte da fileira de ilhotas que fica ao norte de 'Riquezas Keys', a noroeste de 'Mile Zero Air Station'.
+- `barcos-corsair`: Pino em mar aberto a leste da ilha com o rótulo 'Corsair Key', do lado do Atlântico; Corsair Key fica a nordeste de Key Lento.
+- `oculos-donnie`: Pino em Key Lento do lado da baía, a noroeste da rodovia, praticamente no mesmo ponto do pino da torre da Badger (um pouco a oeste).
+- `caranguejo`: Pino numa ilhota do pântano com o rótulo 'Gullet Marsh' a nordeste e 'Wetman Bay' ao sul; a torre de fracking não tem rótulo.
+- `cabana-pantano`: Pino numa ilhota do pântano ao lado do rótulo 'Pelican Valley', a sudoeste de Hamlet/Boone Speedway e a leste de Gullet Marsh.
+- `fishing-shacks`: Pino na margem norte de uma ilha de areia colada ao rótulo 'Wetman Bay', a oeste de Pelican Valley e a noroeste de Key Lento.
+- `manatee`: Pino na estrada que desce de Hamlet (Boone Speedway ao norte), com 'Cottonmouth Lake' a sudoeste e a pista do aeródromo a sudeste, como o texto diz.
+- `skunk-ape`: Pino em terra junto a uma estrada, logo a leste do rótulo 'Cottonmouth Lake' e ao sul de 'Pelican Valley'/Hamlet.
+- `sunrise`: Pino num laço de estrada logo ao norte do rótulo 'Cottonmouth Lake', ao sul de 'Pelican Valley'.
+- `alien`: Pino em terra logo a leste da pista desenhada (Southpoint Airfield, sem rótulo), entre ela e a rodovia, ao sul de Hamlet.
+- `cacadores`: Pino em terra numa estrada ao sul de Hamlet/Boone Speedway, junto ao rótulo 'Pelican Valley'; como é só a região, bate.
+- `apollo`: Pino sobre o rótulo 'South Vice-Dale', a leste de Hamlet e ao sul da Route 35, ao lado das lagoas retangulares; o rótulo 'Peregrine Bay' fica uns 1,3 km a sudeste, então 'em Peregrine Bay' é aproximado.
+- `hamlet-storage`: Pino em Hamlet colado no lado oeste da rodovia elevada, a sudeste de 'Boone Speedway'; loja de penhor sem rótulo.
+- `m7-junkyard`: Pino no centro-leste de Hamlet, logo a oeste da rodovia elevada e a leste de 'Boone Speedway'.
+- `boone-hipercarro`: Pino logo ao sul do oval com o rótulo 'Boone Speedway', no sudoeste de Hamlet.
+- `ovo`: Pino logo abaixo do rótulo 'Bluegrass', ao norte de 'Hamlet Correctional Institution'/Hamlet e a oeste de 'Southside'.
+- `palmer`: Pino na ponta sudeste da faixa de areia de Bobcat Key, onde a ponte liga à cidade 'Watson Bay', ao sul do 'Henry J Edwards Airport'.
+- `paramotor`: Pino em terra numa ilhota verde no extremo norte de Bobcat Key, com o rótulo 'Bobcat Bight' logo a sudoeste (alto da baía).
+- `faca-tanque`: Pino na areia da costa oeste de Bobcat Key, de frente para 'Bobcat Bight', uns 450 m ao sul da ponta do paramotor.
+- `weed-big-pine`: Pino num conjunto de galpões ao norte da Route 82, com 'Big Pine' ao sul e círculos (silos) ao lado; fica na borda de 'Breakwater Quarry'. Gator Shack sem rótulo.
+- `ffsr-watson`: Pino na ponta sudeste da faixa de areia de Bobcat Key, junto à ponte para 'Watson Bay', mesmo conjunto do pino do Palmer.
+- `watson-safehouse`: Pino em terra na ponta oeste da cidade 'Watson Bay', junto à ponte para a faixa de areia; como é só a região (West Watson Bay), bate.
+- `watson-mansao`: Pino à beira d'água a nordeste do rótulo 'Watson Bay', ao norte da estrada que sai da cidade para leste. O rótulo 'North Heron River' não aparece: o rio nomeado mais perto é 'Pelican River', uns 600 m a sudeste.
+- `ilha-sos`: Pino em cima de uma ilhota minúscula isolada no golfo, a oeste-sudoeste de 'Watson Bay', ao sul de 'Bobcat Key' e ao norte de 'Mile Zero Air Station'.
+- `banshee`: Pino em terra no centro de 'Capri', a oeste de 'Tortoise Lake'; ruas e pousada sem rótulo, mas é só a região.
+- `ritual-capri`: Pino no norte de 'Capri', na margem noroeste de 'Tortoise Lake', logo ao sul da linha do trem.
+- `brooks`: Pino na beira da baía, no norte de 'Port Gellhorn', logo a leste da ponte que vai para Draper Island. O mapa chama a baía de 'Draper Bay'; o nome 'Bocamar' não aparece.
+- `cascara`: Pino na faixa de areia da orla oeste de 'Port Gellhorn', no ponto onde a ponte do trem vinda de 'Draper Island' chega em terra, de frente para 'Draper Bay'.
+- `circulos-inferno`: Pino no bairro de ruas em grade do norte de 'Port Gellhorn', a leste da ponte; caixa d'água e Stash House sem rótulo.
+- `kingpin`: Pino na faixa urbana do sul de Port Gellhorn, junto ao escudo da Interstate 404 e ao norte do Gellhorn Raceway; fica uns 60 m ao sul do pino da oficina do Moses, como o texto diz.
+- `elegy-drift`: Pino dentro do complexo do autódromo, na parte norte, ao lado de um circuito pequeno; o rótulo Gellhorn Raceway aparece uns 500 m ao sul.
+- `sultan-moses`: Pino no sul de Port Gellhorn, colado às pistas da Interstate 404 (lado leste da pista oeste). A oficina em si não tem rótulo no mapa.
+- `sofa-arvore`: Pino no meio da área urbana, em cima do rótulo PORT GELLHORN. Tanglewood Lane e o trailer não aparecem no mapa, então só o bairro se confirma.
+- `charger-rv`: Só região: pino na ponta norte da área urbana de Port Gellhorn, logo ao sul do Father Scrumpy's Red Apple Orchard; bate com 'ao norte de Port Gellhorn'.
+- `ufo`: Pino em morro de mata com estradinhas de terra, cerca de 1,2 km a leste do rótulo PORT GELLHORN e a leste da Interstate 404, fora da rodovia. O Starlet Motel não tem rótulo.
+- `monumento`: Pino em morro logo ao norte do Father Scrumpy's Red Apple Orchard, a noroeste do rótulo MANIFEST CANYON e ao sul de SOUTH WEST LUMMOX COUNTY, ao norte de Port Gellhorn, colado a uma rodovia.
+- `dino-golf`: Pino logo abaixo do rótulo FROGSWATER, a leste de uma estrada norte-sul e ao norte de um cruzamento, com Howe Dairy ao sul; Kelly County confere.
+- `belville`: Só região: pino na parte oeste do bairro, colado ao rótulo Belville, ao norte da avenida principal (Cellerica fica ao sul).
+- `motoqueiros`: Pino num prédio isolado na margem sul do Lake Leonida, uns 600 m a leste do rótulo Ambrosia, do outro lado do canal. Fica na borda da cidade, não no miolo; o bar não tem rótulo.
+- `hog-stars`: Pino dentro da malha de Ambrosia, logo a oeste da rodovia que corta a cidade (US-35), ao norte do rótulo Ambrosia e ao sul do Ambrosia Raceway Park. As lojas citadas não têm rótulo.
+- `doca-leonida`: Pino na beira do Lake Leonida, lado leste/sudeste, entre a água e a estrada, com píeres logo ao lado; rótulo Lake Leonida a noroeste.
+- `vitello`: Pino na ilha-barreira ao sul do rótulo VINEWOOD BEACH e a sudeste de Waning Sands, entre a faixa de areia (leste) e o canal (oeste), em terra.
+- `russo`: Pino na ponta norte do parque verde da orla, a leste do rótulo DOWNTOWN e ao sul da Sahara Arena. Os prédios citados não têm rótulo.
+- `conspiracionista`: Pino em terra, cerca de 400 m ao norte do rótulo BALSERO, logo ao norte do viaduto, numa área de lotes; oeste de Vice City confere. O Griffin Shooting Range não tem rótulo.
+- `carrier`: Pino entre galpões colados aos laços de trilhos (pátio de trens), a sudeste do rótulo BALSERO e ao norte de SALTON.
+- `dominator-anarchist`: Pino em terra entre os rótulos LA PERLE e BAYSIDE, a leste da Interstate 97; bate com Bayside. Ressalva: o texto diz que o jogo chama de Balsero, mas o rótulo BALSERO fica uns 3,5 km a sudoeste.
+- `janjak`: Pino a oeste da Interstate 97 e a sudoeste do rótulo LA PERLE (uns 500 m), perto da água a noroeste. Ressalva: está mais perto do rótulo ROCKRIDGE (350 m ao sul) e da Fleeca Field do que do de La Perle.
+- `sneaker`: Pino colado ao rótulo LA PERLE, a oeste da Interstate 97. Ressalva: o texto diz 'sul de La Perle' e o pino cai no meio do bairro; a Del Rio Boulevard não tem rótulo.
+- `laperle-trap`: Pino em terra logo ao norte do rótulo LA PERLE, a oeste da Interstate 97 e ao sul do trevo; norte de Vice City confere. Quartel e Zak's Liquor não têm rótulo.
+- `suv-la-perle`: Pino em terra logo ao norte do rótulo LA PERLE, praticamente no mesmo ponto do pino da laperle-trap, longe da beira do canal.
+- `saber`: Pino na margem leste do rio, colado ao lado oeste do rótulo LITTLE CUBA, com SALTON do outro lado da água a sudoeste.
+- `casa-guardia`: Pino uns 150 m ao norte do rótulo LITTLE CUBA e ao sul/sudeste do rótulo ROCKRIDGE, em terra.
+- `maven`: Só região: pino em cima do rótulo DOWNTOWN, em terra. Shoreline não tem rótulo.
+- `vault`: Pino uma quadra ao sul da rodovia leste-oeste, entre os rótulos CROSSTOWN (norte) e DOWNTOWN (uns 400 m ao sul).
+- `maribel`: Pino logo ao norte da rodovia leste-oeste, ao sul do rótulo CROSSTOWN; bate com 'sul de Crosstown, ao lado da rodovia'.
+- `infernus`: Pino colado ao rótulo CROSSTOWN (lado sudoeste), a leste da Interstate 97 e ao norte da rodovia leste-oeste.
+- `tempesta`: Só região: pino em terra na ponta leste do rótulo DOWNTOWN, junto ao parque da orla. Ressalva: o texto diz 'norte de Downtown' e o pino está no leste; a rua não tem rótulo.
+- `sunrise-motel`: Pino uns 250 m ao norte do rótulo TEQUESTA, a leste da Interstate 97, em terra.
+- `toros`: Pino na ilhota do rótulo TEQUESTA RETREAT, na ponta nordeste, em terra.
+- `furia`: Pino na ponta sul da península rotulada Peacock Estates, na beira d'água, ao sul de PEACOCK BAY; sul de Vice City confere.
+- `lazaretto`: Pino na borda norte do porto, sobre uma forma comprida de navio encostada ao cais, a oeste do rótulo PORT VICE CITY e ao sul de WAXMAN ISLAND.
+- `aqua-stadium`: Pino na faixa construída de frente para a água, colado ao rótulo GLORIANA KEY, em terra.
+- `apto-milkmar`: Pino logo a leste da Interstate 97, entre os rótulos LA PERLE, BAYSIDE e CROSSTOWN. Ressalva: fica uns 440 m ao norte do rótulo CROSSTOWN e mais perto do de LA PERLE (280 m); as ruas não têm rótulo.
+- `sound4sound`: Pino colado ao rótulo STOCKYARD, logo ao sul do viaduto e de DECOR DISTRICT; norte de Vice City confere.
+- `chatfield`: Pino na borda oeste da ilha rotulada WAXMAN ISLAND, logo ao sul/oeste do viaduto que chega de Vice City (Sahara Arena fica do outro lado da água).
+- `penumbra`: Pino na ilha do meio das RIALTO ISLANDS, no braço ao norte da ponte, com CATALAN ISLAND a oeste, CASANOVA ISLAND a leste e o rótulo VESPUCCI ISLAND logo abaixo.
+- `vespucci-mansao`: Pino logo ao sul da ponte, no lado oeste da ilha do meio, colado ao rótulo VESPUCCI ISLAND.
+- `casanova`: Pino sobre o rótulo CASANOVA ISLAND, a ilha mais a leste das três, na metade sul e um pouco a leste do meio.
+- `rsx`: Pino na ponta norte da ilha do meio (Vespucci), sobre o rótulo RIALTO ISLANDS, ao norte da ponte.
+- `starfish`: Pino na beira norte-nordeste da ilha rotulada STARFISH ISLAND, em terra.
+- `flusher`: Pino em Starfish Island, na metade sul-sudeste. Ressalva: cai no miolo da ilha, uns 150 m da margem sul, e a prova fala de propriedade com píer (beira d'água); dentro da tolerância de 'perto'.
+- `dexter`: Pino em cima do rótulo WASHINGTON ISLAND, com PENMARCH ISLE a sudoeste e OLDBY ISLAND ao sul. Ressalva: no recorte não dá para distinguir se é a borda norte da ilha nem ver o canal.
+- `crimsonpalms`: Pino na primeira fileira de prédios colada à faixa de areia, uns 500 m ao norte do rótulo WASHINGTON BEACH e a nordeste de WASHINGTON ISLAND.
+- `growler`: Só região: pino em terra no miolo de Vice Beach, a leste do parque verde; o rótulo OCEAN BEACH aparece uns 550 m ao sul-sudeste. A Fig Street não tem rótulo.
+- `paragon`: Pino em terra na faixa urbana de Vice Beach, logo acima do rótulo OCEAN BEACH, na rua colada à faixa verde e à praia; bate com Shore Drive, Ocean Beach. O bar em si não é rotulado.
+- `sunlite`: Pino em cima do rótulo OCEAN BEACH, na última fileira de quadras antes da faixa verde e da areia, de frente para a praia. O motel não é rotulado, mas bairro e posição batem.
+- `leaf-links`: Pino na ilha rotulada LEAF LINKS, no canto sudeste do campo de golfe, perto da margem voltada para PENMARCH ISLE.
+- `hyde`: Pino na costa oeste da ilha rotulada HYDE ISLAND, em forma de C, com SAINT ATTAWAY ISLANDS a sudoeste e Moreau River logo ao sul, no extremo norte do mapa.
+- `galpao-vigia`: Pino no começo do rótulo MOUNT KALAGA NATIONAL PARK, com a US-628 a oeste; comparando com o recorte do meteorito (cume), fica uns 800-900 m a oeste do cume. A torre Stone Hills não é rotulada.
+- `meteorito`: Pino sob o rótulo MOUNT KALAGA NATIONAL PARK, na encosta junto aos anéis do cume, com um lago/represa a nordeste; a área geral bate (precisão de região).
+- `turista-urso`: Rótulo MacAlister Gold Mine uns 250 m ao norte do pino, a oeste de MOREAU; o pino está em terra junto à ferrovia, ao norte do braço d'água. Área geral bate.
+- `tallaloko`: Pino em terra na margem leste/nordeste do Lake Tallaloko, com Millport ao sul e EAST LUMMOX COUNTY ao norte. A fazenda M7 e o Finns Diner não são rotulados.
+- `faca-tubarao`: Pino na água, logo ao norte do rótulo SAINT ATTAWAY ISLANDS, a oeste de HYDE ISLAND e ao norte de Bonanza.
+- `frampton`: Pino em terra na ponta norte estreita da ilha maior de FRAMPTON ISLANDS, de frente para o rótulo Partridge Bay.
+- `deadringer`: Pino em terra na margem sul do Moreau River (rótulo logo ao norte), a leste de MOREAU e ao norte da US-628; EAST LUMMOX COUNTY aparece uns 2 km a sudeste. Área geral bate.
+- `redneck`: Pino ao sul do rótulo MOREAU e do MacAlister Gold Mine, sobre a linha do trem, com um curso d'água logo ao sul (margem norte). Bate com o pouco que o texto dá.
+- `caverna-lummox`: Pino colado ao rótulo MacAlister Gold Mine, no morro a oeste de MOREAU e ao sul de Bonanza. A Moreau Watch Tower não é rotulada.
+- `furry`: Pino em rua entre os rótulos BAYSIDE (a nordeste) e CROSSTOWN (ao sul), a leste da I-97. Jack of Hearts e o apartamento não são rotulados.
+- `tootsie`: Rótulo Howe Dairy uns 250 m a nordeste do pino, que está numa estrada de fazenda em KELLY COUNTY; EMERALD SPRINGS fica a sudeste e Ambrosia a leste. Obs.: os prédios grandes da fazenda aparecem ao norte/noroeste do pino, não a oeste como diz a prova.
+- `freddie`: Pino em NORTH LEONARD COUNTY, entre a I-297 (ao norte) e a ferrovia (ao sul), a leste da US-35 e logo ao norte da foz de um rio no Lake Leonida. A One Eyed Willie's não é rotulada.
+- `portal-vice-city`: Pino em cima do rótulo T.H. Power Station, na parte centro-norte da ilha da usina, a leste de HAMLET e ao sul de SOUTH VICE-DALE.
+- `quatro-cavaleiros`: Pino em terra a oeste do Lake Tallaloko, numa ruazinha em laço ao sul do rótulo Tallaloko Lakeside Resort.
+- `gauntlet-dom`: Pino na ponta norte da península de Grayson, com San Malo Bay a oeste e trilhos logo a leste. Obs.: neste mapa o pino fica ao norte (levemente noroeste do centro) do rótulo Grayson, não bem a nordeste; a posição do rótulo pode ser diferente da do mapa do jogo.
+- `vamos-dom`: Pino na península curva do noroeste de Capri, em rua sem saída, voltada para Capri Sound; a área geral bate.
+- `ecto-parkland`: Pino na malha residencial de Capri, a sudeste do rótulo Capri, ao sul do Tortoise Lake e junto ao escudo da US-183. Obs.: fica no lado leste/centro-leste da cidade, não no extremo sudeste.
+- `growler-vanessa`: Pino uns 150 m ao sul do rótulo LA PERLE, a oeste da I-97. As lojas citadas não são rotuladas.
+- `bones-mario`: Pino a sudoeste de MOREAU e ao sul do rótulo MacAlister Gold Mine, em terra na margem sul do curso d'água e da ferrovia. A fábrica Lawton e o posto 24/7 não são rotulados.
+- `parlor-apartments`: Pino logo abaixo do rótulo ROCKRIDGE, no meio do bairro, a oeste da I-97 e a sudeste do Fleeca Field.
+- `cigar-import-front`: Pino entre LA PERLE (ao nordeste) e ROCKRIDGE (ao sul), a oeste da I-97 e ao norte do Fleeca Field; bate com sul de La Perle, na divisa que uma fonte chama de Rockridge.
+- `saber-facility`: Pino junto à ferrovia e a um canal/rio, a leste do rótulo BALSERO e a sudoeste de ROCKRIDGE, ao norte de SALTON. A VICE Auto Customs não é rotulada.
+- `mill-station`: Pino logo ao norte da ponte que sai de Watson Bay, colado à estrada (lado oeste), ao lado do rótulo Grassrivers.
+- `june-warehouse`: Pino na faixa urbana logo abaixo do rótulo PORT GELLHORN, a oeste da I-404, junto à linha do trem; fica um pouco ao sul do meio da cidade. Obs.: o mapa mostra a rodovia como Interstate 404; 'US-9' e Glenwood Ave não aparecem.
+- `stash-house-kolt`: Pino nas ruas residenciais do trecho norte da cidade, acima do rótulo PORT GELLHORN e a oeste do trevo da rodovia. Oficina e Brooks Boatworks não são rotulados.
+- `irons-building-supply`: Pino no lado oeste de Ambrosia, junto às linhas de trem, entre Ambrosia Rodeo Association (ao norte) e o rótulo Ambrosia.
+- `kamar-devon`: Pino uns 350 m ao norte do rótulo SOUTHSIDE, a oeste da I-97 e de PEACOCK BAY. A Ernesto's Pawn não é rotulada.
+- `southside-trap-house`: Pino logo acima do rótulo SOUTHSIDE, a oeste da rodovia e de PEACOCK BAY. O hospital e o Xero Car Wash não são rotulados.
+- `ocean-beach-lab`: Pino na malha urbana uns 250 m ao norte do rótulo OCEAN BEACH, em Vice Beach, a uma ou duas quadras da orla.
+- `carter-boathouse`: Pino na ponta norte de Bonanza, na linha da costa voltada para Okchiloha Bay, com SAINT ATTAWAY ISLANDS a leste.
+- `backroom-weed-front`: Pino na parte sul da faixa urbana de PORT GELLHORN, colado à I-404 (o escudo cobre o ponto), ao norte da Dale County 62.
+- `vamos-moses`: Pino a nordeste do rótulo Grayson, perto da costa e da linha do trem, a oeste do rótulo LUMMOX COUNTY e ao norte de SOUTH WEST LUMMOX COUNTY. A Rockledge Road não é rotulada.
+- `emilios-lectro`: Pino a sudeste do rótulo ROCKRIDGE, logo a noroeste do grande trevo da I-97.
+- `carta-vanessa`: Pino logo abaixo do rótulo BAYSIDE, na borda leste das quadras (junto à faixa verde da orla), ao norte de CROSSTOWN e uns 250 m a leste do pino do furry.
+- `final-flush`: Pino em terra em Corsair Key (rótulo logo abaixo), colado ao lado oeste da rodovia 1A, com Peregrine Bay a oeste. Obs.: fica na metade norte da ilha, mas a faixa de areia ainda continua para o norte depois dele.
+- `cartas-jack-of-hearts`: Pino em Rockridge, uns 200 m ao norte do rótulo ROCKRIDGE e a leste do Fleeca Field, onde a prova põe a carta nº 16.
+- `covgari`: Pino na ponta noroeste do rótulo DECOR DISTRICT, na parte norte do distrito, com LEAF LINKS do outro lado da água a leste.
+- `yasmani-joias`: Pino em cima do rótulo LITTLE CUBA, entre SALTON (sudoeste) e DOWNTOWN (leste).
+- `capri-cops`: Pino em cima do rótulo Capri, no centro da cidade, a sudoeste do Tortoise Lake. A praça Beacon Circle e o Bean Machine não são rotulados.
+- `conteineres-millport`: Pino num cais com pátio na costa, uns 700 m a nordeste do rótulo Millport, logo abaixo de 'Lummox County'; em terra, na beira do Millport Basin.
+- `tunel-prisao`: Pino logo ao norte do complexo rotulado 'Leonida State Prison', a oeste da US 183 e do Emerald River, em Kelly County.
+- `tres-atiradores`: Pino na parte norte da área urbana de 'Washington Island', acima do rótulo 'Washington Beach', em terra. Os prédios citados (Aichi, delegacia) não têm rótulo.
+- `domestobot`: Pino colado à borda norte da via elevada, entre os rótulos 'Balsero' (noroeste) e 'Salton' (sul), a oeste de 'Vice City'. A loja não tem rótulo.
+- `alvan-west`: Pino num grupo pequeno de prédios junto ao trevo, cerca de 1 km a leste de 'Port Gellhorn', em Kelly County, a oeste de 'Howe Dairy'. O motel não tem rótulo.
+- `iate-undaunted`: Pino em mar aberto, no 'Gulf of Leonida', cerca de 1 km a oeste da costa de 'Bobcat Key', com 'Henry J Edwards Airport' a leste. Bate com a área geral.
+- `ej-k17`: Pino encostado no rótulo 'Manifest Canyon', ao sul da Interstate 297, com linha de trem passando perto.
+- `relogio-argonaut`: Pino na ponta sul da faixa de terra abaixo do rótulo 'Catalan Key', com casas, logo antes da ponte da 1A que segue para o sul.
+- `relogio-ambassador-vespucci`: Pino na ilha do meio das 'Rialto Islands' (entre 'Catalan Island' e 'Casanova Island'), na parte norte, lado oeste; o rótulo 'Vespucci Island' fica logo abaixo.
+- `relogio-kaleidoscope`: Pino em cima do rótulo 'Casanova Island', a ilha mais a leste das 'Rialto Islands', na metade oeste e norte da ilha.
+- `relogio-ark-royal-vespucci`: Pino na parte sul da ilha do meio, sobre o rótulo 'Vespucci Island', lado leste, logo acima de 'Salton Memorial Island'.
+- `spiderweb-coquette`: Pino na beira leste do extremo nordeste de 'Key Lento', logo ao sul da cabeceira da ponte da 1A (placa TOLL) que sai para 'Shoeless Keys'.
+- `meerwunder`: Pino num banco de areia na ponta norte da ilha central, encostado no rótulo 'Featherstone Islands', em Lummox County.
+- `starlet-motel`: Mesmo grupo de prédios do pino dos turistas: cerca de 1 km a leste de 'Port Gellhorn', a oeste de 'Howe Dairy'. O motel não tem rótulo.
+- `infernus-dourado`: Pino no lado leste da US 35, entre a rodovia e o 'Lake Leonida', a sudeste do rótulo 'Ambrosia Raceway Park', no norte de Ambrosia.
+- `dubsta-dourado`: Pino na borda oeste de 'Starfish Island', em terra, ao norte de 'Waxman Island'.
+- `dubsta-red-queen`: Pino na margem sul da ilha rotulada 'Leaf Links', acima de 'Penmarch Isle' e a leste de 'Decor District'.
+- `paragon-queen-bee`: Pino na faixa de casas junto à praia, ao sul do rótulo 'Vinewood Beach', algumas casas antes da ponte que sai para o sul.
+- `windsor-gold-scarab`: Pino no extremo sul da faixa de 'Vinewood Beach', em terra, logo antes da ponte para o sul; bate com a área geral.
+- `torlan-ambergris`: Pino num conjunto de docas à beira d'água, a leste da Interstate 97, logo ao norte da ponte comprida e do campo de golfe 'Leaf Links'. O rótulo 'Waning Sands' fica uns 2 km ao norte; o galpão não tem rótulo.
+- `baller-pink-sunset`: Pino num bairro a sudeste do rótulo 'Belville' e de 'Cellerica', ao sul da via principal; bate com a área geral.
+- `fcr-booty`: Pino na área de prédios compridos do lado leste do 'VCIA / Vice City International Airport', a oeste da Interstate 97.
+- `caddy-glamor`: Pino logo abaixo do rótulo 'Mount Hailes Country Club', junto aos prédios da sede, com 'Waning Sands' a sudeste.
+- `comet-buttermilk`: Pino na ponta oeste da península de baixo das duas do noroeste de 'Capri', onde a rua acaba num retorno, de frente para o 'Capri Sound'.
+- `boomazoom-nugget`: Pino na ponta nordeste da ilha oeste das 'Rialto Islands', em cima do rótulo 'Catalan Island'; bate com a área geral.
+- `baller-big-shot`: Pino na área urbana entre os rótulos 'Washington Island' e 'Washington Beach', em terra, uma quadra para dentro da praia.
+- `emerus-honeycomb`: Pino em cima do rótulo 'Crosstown', colado ao lado leste do laço da linha de trem, a leste da Interstate 97. O hospital e a locadora não têm rótulo.
+- `emerus-seaspray`: Pino na orla oeste da península de cima (a em gancho) do noroeste de 'Capri', de frente para o 'Capri Sound'.
+- `emerus-black-widow`: Pino na borda nordeste da ilha do porto, logo acima do rótulo 'Port Vice City', em terra, ao sul de 'Waxman Island'.
+- `dirty-drifter`: Pino junto à estrada costeira em curva, encostado no rótulo 'Bonanza', em terra, ao norte de 'MacAlister Gold Mine'. A Carter Mining não tem rótulo no mapa.
+- `scared-shit`: Pino logo abaixo do rótulo 'Crosstown', a leste de 'Rockridge' e da Interstate 97, a oeste de 'FLAM' e logo ao norte da via expressa.
+- `murais-1010`: Pino no nó entre a Interstate 97, as vias elevadas e a linha de trem, a leste do aeroporto e cerca de 1,3 km ao sul do rótulo 'Salton'. Ressalva: o rótulo mais próximo é 'Tequesta', uns 450 m a leste; o mapa não mostra onde Salton acaba.
+- `iate-belpoint`: Pino na pequena lagoa abraçada pela ponta sul curva da ilha rotulada 'Belpoint', a oeste de 'Capri'; o conjunto de prédios da ponta fica a sudeste.
+- `casa-pintada-capri`: Pino na margem norte do noroeste de 'Capri', na beira d'água, na base da península em gancho; a linha de trem cruza a água uns 400 m a leste. A ponte levadiça não tem rótulo.
+- `gentrifier-comet`: Mesmo nó da Interstate 97 a leste do aeroporto, cerca de 1,3 km ao sul do rótulo 'Salton'; bate com a área geral. Ressalva: o rótulo mais próximo é 'Tequesta', uns 450 m a leste.
+- `rita-vidente`: Pino na beira do mar, colado à esquerda do rótulo 'Grayson', de frente para a 'San Malo Bay'.
+- `gentrifier-luta`: Pino em cima do rótulo 'Boone Speedway', uns 250 m a leste do oval da pista, ao sul de 'Hamlet Correctional Institution', dentro de 'Hamlet'.
+- `comet-s2-gellhorn`: Pino em cima do rótulo 'Gellhorn Raceway', nos prédios compridos no meio do autódromo, ao sul de 'Port Gellhorn'.
+- `tsunami-zorrusso`: Pino na margem nordeste da península rotulada 'Peacock Estates', perto da ponta, ao sul das docas de 'Peacock Bay'.
+- `ganado-mcclane`: Pino no leste de 'Hamlet', logo a leste da rodovia que corta a cidade, a leste de 'Boone Speedway' e a sudoeste de 'South Vice-Dale'. A garagem e a loja não têm rótulo.
+- `old-goliath`: Pino no canto noroeste da malha urbana de 'Ambrosia', logo abaixo do rótulo 'Ambrosia Rodeo Association'. A loja e o campo de beisebol não têm rótulo.
+- `lovers-lookout`: Pino num morro logo a leste do trevo da Interstate 297 com a 628, ao norte de 'Manifest Canyon' e a sudeste de 'Grayson', abaixo de 'South West Lummox County'.
+- `roda-gigante`: Pino na ponta do cais da marina de 'Downtown', sobre a água, a sudeste do rótulo 'Sahara Arena' e a oeste de 'Waxman Island'.
+- `hung-carbon-rs`: Pino num campo ao sul do 'Lake Leonida', a leste de 'Ambrosia' e ao norte de 'Belville' e 'Chateau Cellerica', logo a leste da linha de trem e ao norte de um pátio de tanques redondos.
+- `estacoes-burg`: Pino no mar aberto a leste-sudeste do rótulo 'Key Lento', fora da ilha, como o texto diz para a estação a leste de Key Lento.
+- `faca-amaldicoada`: Pino na parte norte de 'Little Hardin Island', na margem leste, com 'Millport Basin' e 'Millport' a oeste; a ponta mesmo da ilha fica um pouco a noroeste do pino (cerca de 200 m).
+- `emerus-ocean-beach`: Pino em terra no miolo de 'Vice Beach', com o rótulo 'Ocean Beach' logo ao sul; para precisão de região, bate.
+- `dante-vitello`: Pino na beira oeste/sudoeste de 'Starfish Island', logo a oeste de onde a ponte que vem de 'Waxman Island' chega à ilha.
+- `lombank-downtown`: Pino no sul de 'Downtown', colado ao escudo da Interstate 397, logo ao norte da rodovia.
+- `fonte-juventude`: Pino no sul de 'Capri', a sudoeste do 'Tortoise Lake' e a oeste do estádio; loja e hospital não têm rótulo no mapa.
+- `terminal-e-porto`: Pino na ponta noroeste da ilha rotulada 'Port Vice City', no cais norte, ao sul de 'Waxman Island'.
+- `black-eagle-armazem`: Pino num grupo de prédios dentro de um anel de ruas ao norte do canal; o rótulo 'Balsero' aparece uns 650 m a sul-sudeste, do outro lado das rodovias, e o 'Tisha-Wocka Flea Market' a sudoeste. Fica na borda norte do bairro, já na faixa verde: bate com a prova, mas não está no miolo de Balsero.
+- `dolce-vita-rsx`: Pino na margem oeste da metade norte da ilha logo acima do rótulo 'Vespucci Island' (sob 'Rialto Islands'), entre 'Catalan Island' e 'Casanova Island'.
+- `schutzen-catalan`: Pino em cima do rótulo 'Catalan Island', nas Rialto Islands, com a ponte do oeste saindo para sudoeste.
+- `armazem-bluegrass`: Pino logo abaixo do rótulo 'Bluegrass', com a ferrovia em diagonal ao norte, a 'Hamlet Correctional Institution' ao sul e o aeroporto (VCIA) a nordeste.
+- `montana-cereza`: Pino na ponta sudeste do bloco de terra por onde passa a rodovia, junto ao rótulo 'Waxman Island', ao sul de 'Starfish Island'; o Savannah não tem rótulo.
+- `picape-palafita-gellhorn`: Pino no lado oeste de 'Port Gellhorn', junto à faixa de areia de 'Draper Bay'; as ruas citadas não têm rótulo.
+- `status-rsx`: Área geral bate: rótulo 'Gellhorn' ao lado e 'Leonida State Prison' a sudeste (pino a noroeste do presídio). Atenção: o rótulo 'Gellhorn Raceway' só aparece no recorte de longe, cerca de 1 km a oeste, do outro lado da I-404 e da County 62, então 'logo a leste da curva 12' não dá para confirmar.
+- `camera-turista`: Pino em terra na beira d'água, a oeste da rodovia, com 'Shoeless Keys' a leste, 'Gambit Bay' ao sul, 'Pelican Valley' ao norte e 'Key Lento' logo ao sul.
+- `pixel-elegy`: Pino na orla sul de 'Capri', na borda da areia, logo a nordeste de onde o píer comprido chega à praia; 'Tortoise Lake' a nordeste e o estádio a leste.
+- `leviatan`: Pino em mar aberto no 'Gulf of Leonida', a oeste da ponta sul de 'Bobcat Key' e a noroeste de 'Watson Bay'. Pela escala parece mais de 1 km da ponta de areia (uns 1,5 a 2 km), mas para região serve.
+- `chapeu-faca-donnie`: Pino em cima do rótulo 'Big Pine', logo ao sul da US-82 e a noroeste de 'Grassrivers'.
+- `chameleon-elegy`: Pino no lote verde com casas logo ao norte do grande parque gramado do oeste de Vice Beach/'Ocean Beach'; as lojas não têm rótulo.
+- `schutzen-dwnply`: Pino logo abaixo do rótulo 'Stockyard', colado ao elevado, ao sul de 'Decor District'.
+- `fr36-gellhorn`: Pino na reta larga ao lado da praia, acima do rótulo 'Gellhorn Raceway', ao sul de Port Gellhorn e da I-404.
+- `cofre-mount-hailes`: Pino nos prédios junto ao rótulo 'Mount Hailes Country Club', ao norte de 'Waning Sands'/'Sabal Palms' e a nordeste do 'Lake Leonida'.
+- `moto-franklin`: Pino em 'Key Lento', do lado norte da rodovia 1A, com 'Gambit Bay' a noroeste; a loja não tem rótulo.
+- `gato-fantasma-grayson`: Pino em área de morro logo ao sul do rótulo 'Grayson', acima de 'South West Lummox County'; a SR-73 não tem escudo no mapa (só a 628).
+- `low-point-nipper`: Pino entre 'Rockridge' e 'Little Cuba' (rótulo uns 300 m ao sul), logo ao sul da via expressa que cruza a I-97, com canal a oeste.
+- `driveshaft-devanity`: Pino junto ao rótulo 'North Leonard County', ao lado da Interstate 297 e ao norte do 'Lake Leonida'; a fazenda e o Free State não têm rótulo.
+- `martha-lyle`: Pino ao norte do rótulo 'Moreau' e a leste de 'Bonanza', com as 'Saint Attaway Islands' a nordeste.
+- `chapeu-arthur`: Pino na ponta sul da mancha urbana de 'Port Gellhorn', a oeste da I-404 e logo ao norte do 'Gellhorn Raceway'.
+- `casa-barbie`: Pino em terra na faixa de praia ao sul de 'Vinewood Beach', a sudeste de 'Waning Sands' e a leste da I-97; a Flamingo Pkwy não tem rótulo.
+- `represa-kalaga`: Pino na beira sudoeste de um lago dentro do 'Mount Kalaga National Park'; o lago não tem rótulo no recorte, mas o terreno bate com a margem sudoeste do reservatório.
+- `cottonmouth-carro`: Pino na margem leste do 'Cottonmouth Lake', ao sul de 'Pelican Valley' e de 'Hamlet', junto a uma estradinha.
+- `selkie-hole`: Pino logo a noroeste do rótulo 'Emerald Springs', na borda oeste da área de água, em 'Kelly County', com acesso curto saindo da estrada.
+- `key-lento-destaques`: Pino no nordeste de 'Key Lento', colado à rodovia do lado leste, logo ao sul da junção onde sai a Toll 1A.
+- `caverna-stranger-things`: Pino junto ao rótulo 'Manifest Canyon', na ponta oeste de um trecho de trilho (boca de túnel) que desce para sudeste, a nordeste de 'Port Gellhorn'.
+- `caverna-cachoeira-kalaga`: Pino em cima do rótulo 'Mount Kalaga National Park', com o lago (reservatório) a nordeste e o relevo mais alto a sul/sudeste.
+- `jaqueta-andy`: Pino no norte de 'Key Lento', a oeste da rodovia, na margem de 'Gambit Bay'; para região, bate.
+- `crawler-nancy`: Pino na beira d'água a nordeste de 'Grayson', a oeste da 'MacAlister Gold Mine' e a sudoeste de 'Bonanza', com a ferrovia logo ao sul.
+- `cuban-hermes`: Pino no cais sudoeste de 'Draper Island', de frente para 'Draper Bay'.
+- `alvino-starfish`: Pino no lado sudeste de 'Starfish Island', em terra, perto da margem.
+- `banco-sinfrontera`: Pino em cima do rótulo 'Tequesta', logo a oeste da linha do metrô elevado e a leste da I-97.
+- `electric-fang-butterfly`: Pino em cima do rótulo 'Stockyard', ao sul de 'Decor District' e do elevado.
+- `mamba-gt-wyman`: Pino na costa norte, a leste do rótulo 'Bonanza' e logo a sudoeste das 'Saint Attaway Islands', ao norte de 'Moreau'.
+- `wendy-ronny`: Pino em terra logo ao sul do rótulo 'Frogswater', ao norte do rio e da 'Howe Dairy', em Kelly County; fica colado em Frogswater, não no meio do caminho para Port Gellhorn, mas para região serve. A US-70 não tem escudo no mapa.
+- `mascara-cirurgica`: Pino no cais do lado norte de 'Capri', a noroeste do 'Tortoise Lake', perto da ponte do trem.
+- `mascara-senador`: Pino em terra em Vice Beach, logo ao norte do rótulo 'Ocean Beach'; a joalheria não tem rótulo.

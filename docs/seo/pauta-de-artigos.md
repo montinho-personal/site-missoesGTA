@@ -245,6 +245,69 @@ O volume não foi medido, porque o SerpApi não traz esse dado.
 | "GTA 6 GOTY" | REL | O Jogo do Ano já está no `gta6-g009`; talvez uma nota curta própria |
 | Atualizar `gta6-g009` | — | A seção "Online" do g009 pode ganhar um link para o artigo novo e a menção à reportagem do Kotaku (sem mudar o que diz) |
 
+### Bloco 3: missões que aumentam atributos e a lista do Randy (23/12/2026)
+
+O Montinho pediu o próximo bloco em 23/12. Os dois temas são os itens 1 e 3 de "Vale um artigo" da rotina de 16/12. O item 2 (Estranhos e Doidos) ficou para depois: as fichas ainda não marcam quais missões são desse tipo, e a lista teria de vir de fora.
+
+Buscas SerpApi (8, google, gl=br, hl=pt-br, em 23/12/2026): gta 6 missões que aumentam atributos · gta 6 aumentar vida máxima · gta 6 aumentar fôlego permanente · gta 6 permanent stat boost secret missions · gta 6 lista de desejos do randy · gta 6 randy wish list all cars locations · gta 6 carros do randy onde encontrar · gta 6 mamba gt randy rastreador avançado. Respostas guardadas fora do repositório.
+
+| Artigo | Quem está em 1º hoje | Por que o nosso vale | Onde o nosso perde |
+|---|---|---|---|
+| `/gta-6/missoes-secretas/missoes-que-aumentam-atributos/` | "gta 6 missões que aumentam atributos": um vídeo do YouTube; a GTABase em português vem em 2º e a Critical Hits em 3º. "aumentar fôlego permanente": Adrenaline | Diz o grau de certeza de cada aumento (o de Satã não foi conferido), se vale para os dois personagens, inclui a droga da Mill Station (que a GTABase só tem num comentário de leitor) e avisa que a Fonte da Juventude não é permanente | A GTABase lista seis missões e duas atividades; nós temos ficha de quatro. As que faltam estão citadas no artigo como "uma fonte, sem ficha" |
+| `/gta-6/veiculos/lista-de-desejos-do-randy/` | "gta 6 lista de desejos do randy": a IGN em tradução automática; a GTABase em 2º, a IGN Brasil em 4º. "carros do randy onde encontrar": TechTudo em 2º | Liga cada carro à ficha com o lugar conferido no mapa, mostra o conflito dos pagamentos, diz quais versões raras valem para a entrega (Toros dourado, Red Queen Dubsta, Big Shot Baller) e explica o Mamba GT e o rastreador avançado | Temos ficha de 10 dos 15 carros. Os outros cinco estão com o lugar de uma fonte só |
+
+Não deu para ler a PowerPyx (o endereço não está liberado na rede desta sessão); a comparação foi feita com a GTABase.
+
+#### Ideias que apareceram nas buscas
+
+| Ideia | Busca de onde veio | Observação |
+|---|---|---|
+| Viagem dos cogumelos (contêiner laranja do Lake Tallaloko) | GTABase, lista de atributos | Sem ficha. Enviado ao app como candidato |
+| Morango gigante do Kyle McKittrick (missão do avião agrícola) | GTABase | Sem ficha. As fichas tootsie e farm-fix citam o Kyle. Enviado ao app |
+| Project Rumba (lavagem cerebral, bunkers do presidente Russo) | GTABase; REL "Project rumba gta 6" | Sem ficha. Enviado ao app |
+| Pontos de meditação | REL "Locais de meditação GTA 6"; GTABase | Possível ficha de coleção ou artigo |
+| Estandes de tiro (Griffin e Rodgers Ranch) | REL "Estande de tiro GTA 6", "Rodgers Ranch GTA 6" | Possível ficha |
+| Como aumentar o foco | REL "Aumentar foco gta 6", "Como aumentar o foco permanente no gta 6"; PAA | Cabe no artigo dos atributos quando o Project Rumba e a meditação tiverem ficha |
+| Perfil criminal | REL "Perfil criminal GTA 6" (em duas buscas) | Já estava nas ideias vindas do app. Possível artigo |
+| Carros da lista sem ficha: Ocelot Jugular, Windsor Drop, Gauntlet Hellfire, Diamond Jubilee | REL "Ocelot Jugular GTA 6"; GTABase | Enviado ao app como candidatos |
+| Thrax do Randy (Dalton Island) | REL "Truffade Thrax GTA 6 Randy"; PAA "Where can Randy find the Thrax" | Sem ficha própria. Enviado ao app |
+| Como tirar ou registrar o rastreador avançado | REL "Como tirar rastreador avançado GTA 6", "Como registrar carros com rastreador avançado no GTA 6" | O artigo do Randy responde em parte; `/gta-6/dicas/como-guardar-carros-roubados/` pode ganhar a pergunta |
+| O que se ganha ao terminar a lista | PAA "What do you get for completing Randy's list"; REL "Randy car list reward" | A GTABase cita o Tempesta do Raul e uma garagem. Uma fonte só: não entrou como fato |
+
+
+### Artigos de Natal (24/12/2026)
+
+Pedido do Montinho em 24/12, fora dos blocos de 2. Antes, conferência do que o app já tinha: 3 vídeos curtos, 1 vídeo completo e 1 carrossel sobre a casa de Natal de Key Lento, sem ficha própria (pista F7cj do app).
+
+A cota do SerpApi estava zerada. Com o ok do Montinho, a comparação foi feita com a busca comum (4 consultas), que não mostra a posição exata no Google brasileiro.
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/easter-eggs/casa-de-natal/` | Só páginas em inglês e francês (Insider Gaming, games.gg, Gfinity, The Click, Xboxplay). Nenhuma em português | Único em português; junta casa, lancha e poodle, diz como registrar cada um e responde se GTA 6 tem evento de Natal |
+| `/gta-6/armas-e-itens/candy-cane-lure/` | VGC, Insider Gaming, Gfinity; em português, a Critical Hits | Junta o que três fontes dizem, mostra onde divergem (porta aberta ou arrombar) e o que nenhuma informa |
+
+Fontes lidas: games.gg (duas páginas), Dexerto, VGC e Critical Hits. Não abriram nesta sessão: Insider Gaming (403), Gfinity, The Click, Xboxplay, GTA BOOM, MeowDB e GTA Boss (endereços não liberados na rede). O que só elas dizem não entrou.
+
+Ideias que apareceram: desafio Pro Angler (as 35 espécies de peixe) e os desafios de pesca do Cal; revista Off the Hook; as 35 Curiosidades do WAiNK. Enviadas ao app como candidatos.
+
+
+### Artigos dos aplicativos do celular (24/12/2026)
+
+Pedido do Montinho em 24/12 (chegou pelo app e ele confirmou aqui): artigos sobre os aplicativos do celular do jogo. Antes, conferência: nenhuma página do site tinha um aplicativo no título; só citações em fichas.
+
+Cota do SerpApi zerada: com o ok do Montinho, comparação pela busca comum (4 consultas), sem a posição exata no Google brasileiro.
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/aplicativos-do-celular/` | Beebom (inglês); em português, o Game Overdrive | Liga cada app às fichas que o usam (Rita, murais 1010, quatro cavaleiros, meteorito), traz os preços do Scooter Bros e diz onde as listas não batem |
+| `/gta-6/dinheiro/buckme/` | games.gg, All Things How, GamerBlurb (inglês). Nada em português na primeira página | Tabela do que some em cada situação, o aviso do fim do Capítulo 1, os níveis da conta e os pagamentos de encontros que caem no app |
+| `/gta-6/dicas/waink/` | All Things How, Nerds Chalk, Beat Cop (inglês) | Atalho, o que o scan mostra, coleções que contam só de escanear, QR code e quando vale a Câmera |
+
+Fontes lidas: Beebom, Game Overdrive, All Things How (BuckMe, WAiNK e Scooter Bros) e games.gg. Não abriram nesta sessão: GameLeap, eGamers, GamerBlurb, Gamer Guides e Nerds Chalk. Uma página da All Things How de agosto, de antes do lançamento, não foi usada.
+
+Ideias que apareceram: artigo próprio do Scooter Bros (preços e Premium), garagens e o Vice City Real Estate, metas da Family Savings ("Save for the Future"), RydeMe e viagem rápida, o app Fitness (sono e cansaço).
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

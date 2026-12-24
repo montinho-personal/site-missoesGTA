@@ -41,6 +41,7 @@ Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem pergunt
 - Só a capa carrega; o YouTube (sem cookies) abre no toque. Play e clique são medidos. Nunca o mesmo vídeo duas vezes na página.
 - O quadro sempre diz para onde leva. Nada de botão com cara de vídeo que abre outra coisa sem avisar.
 - O teste e2e confere os três casos; página que foge do padrão é defeito.
+- **Central de vídeos (`/videos/`, docs/29, pedido de 23/12/2026):** cada vídeo do canal com data do YouTube tem página própria, e nela o vídeo toca (é a exceção: o Google só indexa vídeo que dá para assistir na página). Nas fichas, a regra acima não muda.
 - **Canal do YouTube (pedido do Renato, 10/12/2026):** convite para seguir o canal em três lugares: linha logo abaixo da capa do vídeo do guia, cartão `SeguirCanal` no fim de toda ficha e artigo (depois das perguntas frequentes) e botão "Siga no YouTube" no rodapé. O link é `canal.inscrever` (`src/lib/site.ts`), que abre o pedido de inscrição do YouTube. Sem número de inscritos inventado e sem promessa que o canal não cumpre.
 
 ## Publicação automática (regra do Renato, 08/12/2026)
@@ -65,3 +66,14 @@ Antes de publicar, sempre:
 - Ferramenta ou seção nova.
 - Qualquer coisa que custe dinheiro.
 - Qualquer coisa que não tenha volta.
+
+## Mapa oficial de Leonida (decisão do dono em 23/12/2026)
+- O Montinho decidiu usar o mapa do jogo ("É decisão minha, pode fazer!"), avisado do risco de pedido de retirada. No app é a D-083.
+- No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.
+- Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento.
+- Se a Rockstar ou a Take-Two reclamar, tirar a imagem e o bloco da página na hora e avisar o app.
+
+## Spoiler aberto para quem vem dos Stories (decisão do dono em 24/12/2026)
+
+Quem chega com `utm_source=instagram&utm_medium=stories` vê os trechos com spoiler já abertos na página de chegada (`chegouPelosStories`, em `src/lib/visitas.ts`; a marca `data-stories` no `<html>` é posta antes da pintura em `src/app/layout.tsx`, o CSS do véu a respeita e o `Consent`, no `Chrome.tsx`, tira a marca ao sair da página de chegada). Não muda a preferência salva nem vale para bio, Reels ou outras origens: o dono escolheu só os Stories.
+

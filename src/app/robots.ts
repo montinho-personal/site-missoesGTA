@@ -17,7 +17,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: SEARCH_AND_ANSWER_BOTS, allow: "/", disallow: PRIVATE },
       { userAgent: TRAINING_BOTS, disallow: "/" },
     ],
-    sitemap: abs("/sitemap.xml"),
+    sitemap: [abs("/sitemap.xml"), abs("/video-sitemap.xml")],
     host: site.url,
   };
 }

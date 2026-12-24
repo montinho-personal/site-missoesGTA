@@ -1,4 +1,5 @@
 import { getEstatisticas } from "@/server/estatisticas";
+import { getCentralDeVideos } from "@/server/central-de-videos";
 import { getArmasVidaReal, getVidaReal } from "@/server/vida-real";
 import type { MetadataRoute } from "next";
 import { entryUrl, getCategories, getGames, getPublishedEntries, getRegions } from "@/server/content";
@@ -81,5 +82,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
   out.unshift({ url: abs("/"), lastModified: latest([...allDates]) });
   for (const p of ["/app/", "/app/como-baixar-e-usar/", "/sobre/", "/metodologia/", "/radar/", "/ajuda/", "/enviar-descoberta/", "/contato/", "/privacidade/", "/termos/"]) out.push({ url: abs(p) });
+  // Central de vídeos (docs/29): a central e uma página por vídeo elegível. O detalhe de cada vídeo vai em /video-sitemap.xml.
+  const { dentro: videos } = await getCentralDeVideos();
+  if (videos.length > 0) {
+    out.push({ url: abs("/videos/"), lastModified: new Date(videos[0].publicado) });
+    for (const v of videos) out.push({ url: abs(`/videos/${v.slug}/`), lastModified: new Date(v.publicado) });
+  }
   return out;
 }

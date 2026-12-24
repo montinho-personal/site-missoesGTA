@@ -68,10 +68,11 @@ describe("armas da vida real: dados publicados", () => {
     const linhas = montarLinhasDeArmas(d, armas.itens as ItemComparavel[]);
     expect(linhas.length).toBe(d.modelos.length);
     for (const m of d.modelos) expect(m.marcaReal.trim().length, m.modelo).toBeGreaterThan(1);
-    expect(linhas.length).toBeGreaterThanOrEqual(15);
+    expect(linhas.length).toBeGreaterThanOrEqual(44);
     const achar = (q: string) => buscarVidaReal(linhas, q)[0]?.nomeJogo;
-    expect([achar("ak 47"), achar("glock"), achar("desert eagle"), achar("colt 1911"), achar("uzi"), achar("mp5"), achar("ar15"), achar("calibre 12")]).toEqual(["KZ-59", "K17", "Kalinga .50", "1922", "Vatra", "VF5", "556", "Moreland 850"]);
-    expect(achar("taurus")).toBeUndefined();
+    expect([achar("ak 47"), achar("glock"), achar("desert eagle"), achar("colt 1911"), achar("uzi"), achar("mp5"), achar("ar15"), achar("remington 870")]).toEqual(["KZ-59", "K17", "Kalinga .50", "1922", "Vatra", "VF5", "556", "Moreland 850"]);
+    expect([achar("taurus"), achar("spas 12"), achar("fal"), achar("tec 9"), achar("bazuca")]).toEqual(["Akulus", "Comshot 12", "FRA", "Type 9", "H-AT"]);
+    expect(achar("barrett")).toBeUndefined();
     expect(exemplosArmasVR(agrupar(d, linhas))).toEqual(["AK-47", "Glock", "Desert Eagle", "AR-15", "Colt 1911", "Uzi"]);
     for (const x of faqArmasVR(agrupar(d, linhas), "GTA 6", (dados as { brasil: { texto: string } }).brasil.texto)) expect(`${x.q} ${x.a}`).not.toMatch(/undefined|NaN|null/);
   });

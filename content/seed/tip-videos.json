@@ -1313,11 +1313,24 @@
   "status": "aprovado"
  },
  {
-  "entry_id": "gta6-wendy-ronny",
+  "entry_id": "gta6-mascaras-onde-pegar",
   "platform": "youtube",
-  "video_id": "t5Srj_q36-E",
-  "url": "https://www.youtube.com/watch?v=t5Srj_q36-E",
-  "title": "Ela pede socorro na estrada do GTA 6 (o que tem na casa dela?)",
+  "video_id": "8EZJ_ET1j8s",
+  "url": "https://www.youtube.com/watch?v=8EZJ_ET1j8s",
+  "title": "4 máscaras de graça no GTA 6 (a última você rouba de ladrões)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-crimsonpalms",
+  "platform": "youtube",
+  "video_id": "I7fWHdnrOek",
+  "url": "https://www.youtube.com/watch?v=I7fWHdnrOek",
+  "title": "5 veículos dourados escondidos no GTA 6 (o último nem precisa roubar)",
   "creator_name": "Missões Secretas GTA",
   "creator_url": "https://www.youtube.com/@missoessecretasgta",
   "theme": null,

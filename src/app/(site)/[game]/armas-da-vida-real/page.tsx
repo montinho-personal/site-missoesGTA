@@ -24,6 +24,8 @@ type Props = PageProps<"/[game]/armas-da-vida-real">;
 async function montar(game: string) {
   const { dados, coletadoEm, brasil } = getArmasVidaReal(game);
   const linhas = montarLinhasDeArmas(dados, getEstatisticas("armas", game).itens);
+  // Fonte que é página de loja aparece só pelo nome: o endereço fica no arquivo de dados e não vai para a tela.
+  for (const l of linhas) l.fontes = l.fontes.map((f) => (f.semLink ? { nome: f.nome, url: `sem-link:${f.nome}`, semLink: true } : f));
   // "Onde achar": só ficha publicada, não desmentida, que cita uma versão da arma pelo nome inteiro no título ou na recompensa.
   const publicadas = (await getPublishedEntries(game)).filter((e) => e.verification_status !== "desmentido" && e.kind !== "guia");
   const textos = publicadas.map((e) => ({ id: e.id, texto: `${e.title} ${e.reward ?? ""}` }));
