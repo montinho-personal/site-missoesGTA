@@ -1413,4 +1413,23 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "143_artigos_aplicativos_do_celular",
     sql: `select 1;`,
   },
+  {
+    // Liga os três artigos dos aplicativos à área "Aplicativos do celular" do app (24/12). Só acrescenta um bloco ao texto.
+    id: "144_artigos_apontam_para_aplicativos_do_app",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## No app
+
+Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam cada aplicativo na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos).
+
+## Risco') where id = 'gta6-aplicativos-do-celular' and body_md not like '%app/aplicativos%';
+update entries set body_md = replace(body_md, '## Risco', '## No app
+
+Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o BuckMe na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-buckme).
+
+## Risco') where id = 'gta6-buckme' and body_md not like '%app/aplicativos%';
+update entries set body_md = replace(body_md, '## Risco', '## No app
+
+Quem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o WAiNK na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-waink).
+
+## Risco') where id = 'gta6-waink' and body_md not like '%app/aplicativos%';`,
+  },
 ];
