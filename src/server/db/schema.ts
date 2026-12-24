@@ -1467,4 +1467,19 @@ update entries set body_md = replace(body_md, '## Coleções que contam só de e
     sql: `update entries set body_md = replace(body_md, 'Só vale para carro seu.', 'Só vale para carro seu. Preços e a conta do Premium estão no [guia do Scooter Bros](/gta-6/veiculos/scooter-bros/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%er Bros](/gta-6/veiculos/scooter-bros/%';
 update entries set body_md = replace(body_md, 'as garagens têm 20% de desconto, segundo a games.gg.', 'as garagens têm 20% de desconto, segundo a games.gg. A lista com preços está em [garagens do GTA 6](/gta-6/veiculos/garagens/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%ns do GTA 6](/gta-6/veiculos/garagens/%';`,
   },
+  {
+    // Retrato do app de 24/12 (fichas casa-natal e isca-candy-cane, 23 alteradas): o seed relê os arquivos.
+    // Os dois artigos de Natal passam a apontar para as fichas novas.
+    id: "147_retrato_do_app_24_12_e_artigos_de_natal_ligam_fichas",
+    sql: `update entries set body_md = replace(body_md, '## Grau de certeza', '## Ficha com o pino no mapa
+
+O ponto exato da casa está na ficha [Casa de Natal de Key Lento](/gta-6/easter-eggs/casa-natal/).
+
+## Grau de certeza') where id = 'gta6-casa-de-natal' and body_md not like '%Ficha com o pino%';
+update entries set body_md = replace(body_md, '## Grau de certeza', '## Ficha com o pino no mapa
+
+O ponto exato da casa e do lago está na ficha [Isca Candy Cane e o Peixe-Doce](/gta-6/easter-eggs/isca-candy-cane/).
+
+## Grau de certeza') where id = 'gta6-candy-cane-lure' and body_md not like '%Ficha com o pino%';`,
+  },
 ];
