@@ -275,6 +275,22 @@ Não deu para ler a PowerPyx (o endereço não está liberado na rede desta sess
 | O que se ganha ao terminar a lista | PAA "What do you get for completing Randy's list"; REL "Randy car list reward" | A GTABase cita o Tempesta do Raul e uma garagem. Uma fonte só: não entrou como fato |
 
 
+### Artigos de Natal (24/12/2026)
+
+Pedido do Montinho em 24/12, fora dos blocos de 2. Antes, conferência do que o app já tinha: 3 vídeos curtos, 1 vídeo completo e 1 carrossel sobre a casa de Natal de Key Lento, sem ficha própria (pista F7cj do app).
+
+A cota do SerpApi estava zerada. Com o ok do Montinho, a comparação foi feita com a busca comum (4 consultas), que não mostra a posição exata no Google brasileiro.
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/easter-eggs/casa-de-natal/` | Só páginas em inglês e francês (Insider Gaming, games.gg, Gfinity, The Click, Xboxplay). Nenhuma em português | Único em português; junta casa, lancha e poodle, diz como registrar cada um e responde se GTA 6 tem evento de Natal |
+| `/gta-6/armas-e-itens/candy-cane-lure/` | VGC, Insider Gaming, Gfinity; em português, a Critical Hits | Junta o que três fontes dizem, mostra onde divergem (porta aberta ou arrombar) e o que nenhuma informa |
+
+Fontes lidas: games.gg (duas páginas), Dexerto, VGC e Critical Hits. Não abriram nesta sessão: Insider Gaming (403), Gfinity, The Click, Xboxplay, GTA BOOM, MeowDB e GTA Boss (endereços não liberados na rede). O que só elas dizem não entrou.
+
+Ideias que apareceram: desafio Pro Angler (as 35 espécies de peixe) e os desafios de pesca do Cal; revista Off the Hook; as 35 Curiosidades do WAiNK. Enviadas ao app como candidatos.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

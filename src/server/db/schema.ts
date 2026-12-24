@@ -1403,4 +1403,9 @@ update entries set title = 'GTA 6 Online: quando sai, se vai ser pago e o que é
     id: "141_artigos_bloco_3",
     sql: `select 1;`,
   },
+  {
+    // Artigos de Natal (24/12): casa de Natal de Key Lento e Candy Cane Lure. Só faz o seed rodar.
+    id: "142_artigos_de_natal",
+    sql: `select 1;`,
+  },
 ];
