@@ -1508,4 +1508,9 @@ Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-cel
     id: "150_artigos_camera_e_plugins",
     sql: `update entries set body_md = replace(body_md, '- **Câmera:** para os [murais 1010]', '- **Guias:** a [Câmera do celular](/gta-6/dicas/camera-do-celular/) e os [plug-ins do celular](/gta-6/dicas/plug-ins-do-celular/), com o scanner da polícia e o Key Cloner.\n- **Câmera:** para os [murais 1010]') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/camera-do-celular/%';`,
   },
+  {
+    // Retrato do app de 25/12 (ficha nova ocean-view-trofeu): o seed relê os arquivos.
+    id: "151_retrato_do_app_25_12",
+    sql: `select 1;`,
+  },
 ];
