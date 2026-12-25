@@ -324,6 +324,20 @@ Fontes lidas: KeenGamer, All Things How (garagens e Scooter Bros) e Critical Hit
 Pautas do documento do dono agrupadas aqui: "Scooter Bros: como funciona" com "Premium vale a pena?"; "Vice City Real Estate: como comprar garagens" com "Melhores garagens". Ideias que apareceram: troféu Little Boxes, moradias da campanha, o que fazer com carro apreendido.
 
 
+### Fitness e RydeMe (25/12/2026)
+
+Terceiro par do cluster dos aplicativos, com o ok do Montinho ("Pode fazer os artigos do Fitness e RydeMe"). Cota do SerpApi zerada: comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/fitness/` | Insider Gaming, GTABase, Gfinity, Beebom, Dexerto (inglês) | Tabela do que cada atributo faz e como sobe, o que é de graça na casa do Jason, ligação com as missões que aumentam atributo para sempre e o que ainda não se sabe |
+| `/gta-6/dicas/rydeme/` | Vice, Dot Esports, KeenGamer, All Things How (inglês) | Comparação RydeMe, táxi, ônibus e trem, a conta dos US$ 100, o aviso da Rita e os conflitos de capítulo e de desconto |
+
+Fontes lidas: Beebom (atributos), KeenGamer (viagem rápida), games.gg (conta no banco) e as regras do guia do app. Não abriram: Insider Gaming, GTABase, Kami Labs, PlayDay, TechWiser, The Droid Guy, Vice, Dot Esports, Digit, GamerFuzion, Pindrop e MetaForge. Duas páginas da All Things How eram de antes do lançamento e não entraram como fato.
+
+Pautas do documento do dono agrupadas aqui: "Fitness: como evoluir os atributos" com "Como aumentar força, cardio e Focus". Ideias que apareceram: lista de academias com preço, Project Rumba (foco permanente), ônibus e trem em artigo próprio.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

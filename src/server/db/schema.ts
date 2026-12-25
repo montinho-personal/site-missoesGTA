@@ -1495,4 +1495,12 @@ insert into redirects (from_path, to_path, code) values
   on conflict (from_path) do update set to_path = excluded.to_path;
 `,
   },
+  {
+    // Artigos do Fitness e do RydeMe (25/12): o seed relê os arquivos; o artigo pilar ganha os dois links.
+    id: "149_artigos_fitness_e_rydeme",
+    sql: `update entries set body_md = replace(body_md, '- **Fitness:** as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).', '- **Fitness:** o [guia do Fitness](/gta-6/dicas/fitness/) e as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/fitness/%';
+update entries set body_md = replace(body_md, 'Um aviso: viagem rápida nem sempre ajuda.', 'Como pedir, pular a viagem e quanto custa está no [guia do RydeMe](/gta-6/dicas/rydeme/).
+
+Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/rydeme/%';`,
+  },
 ];
