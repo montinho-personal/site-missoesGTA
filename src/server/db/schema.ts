@@ -1513,4 +1513,9 @@ Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-cel
     id: "151_retrato_do_app_25_12",
     sql: `select 1;`,
   },
+  {
+    // Shorts de Natal do próprio canal nas fichas casa-natal e key-lento-destaques: só o seed relê tip-videos.json.
+    id: "152_shorts_de_natal",
+    sql: `select 1;`,
+  },
 ];

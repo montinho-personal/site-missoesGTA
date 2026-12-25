@@ -1337,5 +1337,31 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-casa-natal",
+  "platform": "youtube",
+  "video_id": "Fbl8sjZFu20",
+  "url": "https://www.youtube.com/watch?v=Fbl8sjZFu20",
+  "title": "A casa onde é Natal o ano inteiro no GTA 6 (easter egg)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-key-lento-destaques",
+  "platform": "youtube",
+  "video_id": "rwxVAbuvbcY",
+  "url": "https://www.youtube.com/watch?v=rwxVAbuvbcY",
+  "title": "A lancha de Natal escondida no GTA 6 (como levar pra água)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
