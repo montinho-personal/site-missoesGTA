@@ -1,4 +1,5 @@
-// De onde a pessoa veio (só com consentimento, como a medição; a contagem anônima de chegadas, no fim do arquivo, é a exceção). Fica neste navegador e segue com o pedido,
+// De onde a pessoa veio (guardado no navegador só com consentimento; as exceções, sem gravar nada no aparelho, são a origem
+// da compra feita na mesma visita e a contagem anônima de chegadas). Fica neste navegador e segue com o pedido,
 // para o painel mostrar a origem de cada compra sem depender do Google Analytics.
 // Primeiro toque: a primeira origem conhecida (90 dias). Último toque: a visita que trouxe a pessoa agora.
 import { chaveDaVisita, visitaDoEndereco } from "./visitas";
@@ -30,12 +31,39 @@ export function captureOrigin(now: number) {
   } catch {}
 }
 
-/** O que vai junto com o pedido: último e primeiro toque. Vazio se não houver nada guardado. */
+/**
+ * Origem de campanha tirada só do endereço (UTM ou clique de anúncio). Sem nada disso, null.
+ * Função pura: é o que vale para a compra de quem não aceitou a medição (decisão do dono em 24/12/2026).
+ */
+const CAMPANHA = ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid"] as const;
+export function origemDoEndereco(p: URLSearchParams, pathname: string, dia: string): Origin | null {
+  const o: Origin = {};
+  for (const k of CAMPANHA) { const v = (p.get(k) ?? "").trim(); if (v) o[k] = clip(v); }
+  if (Object.keys(o).length === 0) return null;
+  o.landing = clip(pathname);
+  o.at = dia.slice(0, 10);
+  return o;
+}
+
+/**
+ * Origem desta visita, guardada só na memória da página: sem cookie e sem gravar nada no aparelho.
+ * Some ao fechar ou recarregar. Serve para a compra feita na mesma visita por quem chegou por link de campanha.
+ */
+let daVisita: Origin | null = null;
+export function lembrarOrigemDaVisita(now: number) {
+  if (daVisita) return;
+  try { const url = new URL(window.location.href); daVisita = origemDoEndereco(url.searchParams, url.pathname, new Date(now).toISOString()); } catch {}
+}
+
+/** O que vai junto com o pedido: último e primeiro toque. Sem nada guardado, vai a origem desta visita, se houver. */
 export function readOrigin(): string {
   try {
-    const last = JSON.parse(localStorage.getItem(LAST) ?? "null") as Origin | null;
-    const first = JSON.parse(localStorage.getItem(FIRST) ?? "null") as (Origin & { exp?: number }) | null;
-    if (!last && !first) return "";
+    let last: Origin | null = null; let first: (Origin & { exp?: number }) | null = null;
+    try {
+      last = JSON.parse(localStorage.getItem(LAST) ?? "null") as Origin | null;
+      first = JSON.parse(localStorage.getItem(FIRST) ?? "null") as (Origin & { exp?: number }) | null;
+    } catch {}
+    if (!last && !first) return daVisita ? JSON.stringify({ ultimo: daVisita }) : "";
     if (first) delete first.exp;
     return JSON.stringify({ ultimo: last ?? undefined, primeiro: first ?? undefined });
   } catch { return ""; }

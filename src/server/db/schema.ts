@@ -1461,4 +1461,51 @@ update entries set body_md = replace(body_md, '## Coleções que contam só de e
 
 ## Coleções que contam só de escanear') where id = 'gta6-waink' and body_md not like '%## Ferramentas%';`,
   },
+  {
+    // Artigos de garagens e do Scooter Bros (24/12): o seed relê os arquivos; o artigo pilar ganha os dois links.
+    id: "146_artigos_garagens_e_scooter_bros",
+    sql: `update entries set body_md = replace(body_md, 'Só vale para carro seu.', 'Só vale para carro seu. Preços e a conta do Premium estão no [guia do Scooter Bros](/gta-6/veiculos/scooter-bros/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%er Bros](/gta-6/veiculos/scooter-bros/%';
+update entries set body_md = replace(body_md, 'as garagens têm 20% de desconto, segundo a games.gg.', 'as garagens têm 20% de desconto, segundo a games.gg. A lista com preços está em [garagens do GTA 6](/gta-6/veiculos/garagens/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%ns do GTA 6](/gta-6/veiculos/garagens/%';`,
+  },
+  {
+    // Retrato do app de 24/12 (fichas casa-natal e isca-candy-cane, 23 alteradas): o seed relê os arquivos.
+    // Os dois artigos de Natal passam a apontar para as fichas novas.
+    id: "147_retrato_do_app_24_12_e_artigos_de_natal_ligam_fichas",
+    sql: `update entries set body_md = replace(body_md, '## Grau de certeza', '## Ficha com o pino no mapa
+
+O ponto exato da casa está na ficha [Casa de Natal de Key Lento](/gta-6/easter-eggs/casa-natal/).
+
+## Grau de certeza') where id = 'gta6-casa-de-natal' and body_md not like '%Ficha com o pino%';
+update entries set body_md = replace(body_md, '## Grau de certeza', '## Ficha com o pino no mapa
+
+O ponto exato da casa e do lago está na ficha [Isca Candy Cane e o Peixe-Doce](/gta-6/easter-eggs/isca-candy-cane/).
+
+## Grau de certeza') where id = 'gta6-candy-cane-lure' and body_md not like '%Ficha com o pino%';`,
+  },
+  {
+    // Decisão do dono em 24/12: os dois artigos de Natal se juntam às fichas novas do app (mesmo assunto, uma página só).
+    // Os artigos ficam arquivados (não apagados) e o endereço antigo leva à ficha.
+    id: "148_artigos_de_natal_viram_redirecionamento",
+    sql: `
+update entries set workflow_status = 'arquivado', updated_at = now() where id in ('gta6-casa-de-natal', 'gta6-candy-cane-lure') and workflow_status = 'publicado';
+update entries set body_md = replace(body_md, '/gta-6/easter-eggs/casa-de-natal/', '/gta-6/easter-eggs/casa-natal/') where id = 'gta6-waink';
+insert into redirects (from_path, to_path, code) values
+  ('/gta-6/easter-eggs/casa-de-natal/', '/gta-6/easter-eggs/casa-natal/', 301),
+  ('/gta-6/armas-e-itens/candy-cane-lure/', '/gta-6/easter-eggs/isca-candy-cane/', 301)
+  on conflict (from_path) do update set to_path = excluded.to_path;
+`,
+  },
+  {
+    // Artigos do Fitness e do RydeMe (25/12): o seed relê os arquivos; o artigo pilar ganha os dois links.
+    id: "149_artigos_fitness_e_rydeme",
+    sql: `update entries set body_md = replace(body_md, '- **Fitness:** as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).', '- **Fitness:** o [guia do Fitness](/gta-6/dicas/fitness/) e as [missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/).') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/fitness/%';
+update entries set body_md = replace(body_md, 'Um aviso: viagem rápida nem sempre ajuda.', 'Como pedir, pular a viagem e quanto custa está no [guia do RydeMe](/gta-6/dicas/rydeme/).
+
+Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/rydeme/%';`,
+  },
+  {
+    // Artigos da Câmera e dos plug-ins do celular (25/12): o seed relê os arquivos; o artigo pilar ganha os dois links.
+    id: "150_artigos_camera_e_plugins",
+    sql: `update entries set body_md = replace(body_md, '- **Câmera:** para os [murais 1010]', '- **Guias:** a [Câmera do celular](/gta-6/dicas/camera-do-celular/) e os [plug-ins do celular](/gta-6/dicas/plug-ins-do-celular/), com o scanner da polícia e o Key Cloner.\n- **Câmera:** para os [murais 1010]') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/camera-do-celular/%';`,
+  },
 ];

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Icon } from "./Icon";
-import { captureOrigin, contarChegada } from "@/lib/attribution";
+import { captureOrigin, contarChegada, lembrarOrigemDaVisita } from "@/lib/attribution";
 import { chegouPelosStories } from "@/lib/visitas";
 import { hookFor } from "@/lib/app-story";
 import { SearchDialog, SearchTrigger } from "./Search";
@@ -109,7 +109,7 @@ export function Consent() {
   const consent = useSyncExternalStore(subConsent, () => getConsent() ?? "none", () => "ssr");
   const [reopened, setReopened] = useState(false);
   // Chegada por link de campanha: contagem anônima, com ou sem aceite (ver contarChegada).
-  useEffect(() => { contarChegada(); }, []);
+  useEffect(() => { contarChegada(); lembrarOrigemDaVisita(Date.now()); }, []);
   // Chegada pelos Stories do Instagram: a marca posta antes da pintura (layout.tsx) só vale na página de chegada.
   // Ao navegar para outra página, o endereço perde o utm e a proteção volta. A preferência salva não muda.
   const caminho = usePathname();

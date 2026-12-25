@@ -277,6 +277,8 @@ Não deu para ler a PowerPyx (o endereço não está liberado na rede desta sess
 
 ### Artigos de Natal (24/12/2026)
 
+**Atualização de 24/12, à tarde:** o app publicou as fichas `casa-natal` e `isca-candy-cane`. Para não ter duas páginas com a mesma busca, o Montinho mandou juntar: os dois artigos foram arquivados e os endereços redirecionam para as fichas (migração 148).
+
 Pedido do Montinho em 24/12, fora dos blocos de 2. Antes, conferência do que o app já tinha: 3 vídeos curtos, 1 vídeo completo e 1 carrossel sobre a casa de Natal de Key Lento, sem ficha própria (pista F7cj do app).
 
 A cota do SerpApi estava zerada. Com o ok do Montinho, a comparação foi feita com a busca comum (4 consultas), que não mostra a posição exata no Google brasileiro.
@@ -306,6 +308,48 @@ Cota do SerpApi zerada: com o ok do Montinho, comparação pela busca comum (4 c
 Fontes lidas: Beebom, Game Overdrive, All Things How (BuckMe, WAiNK e Scooter Bros) e games.gg. Não abriram nesta sessão: GameLeap, eGamers, GamerBlurb, Gamer Guides e Nerds Chalk. Uma página da All Things How de agosto, de antes do lançamento, não foi usada.
 
 Ideias que apareceram: artigo próprio do Scooter Bros (preços e Premium), garagens e o Vice City Real Estate, metas da Family Savings ("Save for the Future"), RydeMe e viagem rápida, o app Fitness (sono e cansaço).
+
+
+### Garagens e Scooter Bros (24/12/2026)
+
+Segundo par do cluster dos aplicativos, com o ok do Montinho em 24/12 ("Pode fazer os artigos do Scooter Bros e garagens"). Cota do SerpApi zerada: comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/veiculos/garagens/` | GTABase (pt), Critical Hits (2 páginas), PlayNews, All Things How | Preço cheio e com desconto lado a lado, as grátis, as de segredo ligadas às nossas fichas e onde as fontes divergem (como o desconto chega; 14 ou 15 garagens) |
+| `/gta-6/veiculos/scooter-bros/` | All Things How (inglês). Nada em português na primeira página | Os três serviços com preços de exemplo, a conta do Premium e os bloqueios do app |
+
+Fontes lidas: KeenGamer, All Things How (garagens e Scooter Bros) e Critical Hits (2 páginas). Não abriram: Red Bull, GTABase (403), PlayNews, All GTA World, gta.guide e LibertyCity. Os preços do Scooter Bros vêm de uma fonte só e o artigo diz isso.
+
+Pautas do documento do dono agrupadas aqui: "Scooter Bros: como funciona" com "Premium vale a pena?"; "Vice City Real Estate: como comprar garagens" com "Melhores garagens". Ideias que apareceram: troféu Little Boxes, moradias da campanha, o que fazer com carro apreendido.
+
+
+### Fitness e RydeMe (25/12/2026)
+
+Terceiro par do cluster dos aplicativos, com o ok do Montinho ("Pode fazer os artigos do Fitness e RydeMe"). Cota do SerpApi zerada: comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/fitness/` | Insider Gaming, GTABase, Gfinity, Beebom, Dexerto (inglês) | Tabela do que cada atributo faz e como sobe, o que é de graça na casa do Jason, ligação com as missões que aumentam atributo para sempre e o que ainda não se sabe |
+| `/gta-6/dicas/rydeme/` | Vice, Dot Esports, KeenGamer, All Things How (inglês) | Comparação RydeMe, táxi, ônibus e trem, a conta dos US$ 100, o aviso da Rita e os conflitos de capítulo e de desconto |
+
+Fontes lidas: Beebom (atributos), KeenGamer (viagem rápida), games.gg (conta no banco) e as regras do guia do app. Não abriram: Insider Gaming, GTABase, Kami Labs, PlayDay, TechWiser, The Droid Guy, Vice, Dot Esports, Digit, GamerFuzion, Pindrop e MetaForge. Duas páginas da All Things How eram de antes do lançamento e não entraram como fato.
+
+Pautas do documento do dono agrupadas aqui: "Fitness: como evoluir os atributos" com "Como aumentar força, cardio e Focus". Ideias que apareceram: lista de academias com preço, Project Rumba (foco permanente), ônibus e trem em artigo próprio.
+
+
+### Câmera e plug-ins do celular (25/12/2026)
+
+Quarto par do cluster dos aplicativos, com o ok do Montinho ("Pode fazer os artigos da Câmera e dos plug-ins"). Comparação pela busca comum (4 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/camera-do-celular/` | GTABase, TalkEsport, Beebom, games.gg, Critical Hits | Câmera, Galeria, Photo Studio e Snapmatic numa página só, com a tabela de onde cada foto fica e os segredos que pedem foto ou nascem de um post |
+| `/gta-6/dicas/plug-ins-do-celular/` | games.gg, All Things How, PC Gamer, SlashGear (Key Cloner); All Things How, Kotaku (scanner) | Os dois plug-ins juntos, o que o Key Cloner não faz (rastreador, Slim Jim, vidro) e a ligação com a lista do Randy e os carros raros |
+
+Fontes lidas: Critical Hits, Beebom, games.gg (4 páginas), All Things How (2) e VGC. Não abriram: TalkEsport, BeatCop, Roonby, GamingProMax, Kotaku; PC Gamer e Dexerto vieram sem o texto.
+
+Pautas do documento do dono agrupadas aqui: Câmera, Galeria e Snapmatic numa página; Cop Scanner e Key Cloner noutra. Ideias que apareceram: lista completa dos carros que pedem Key Cloner (hoje fonte única), posts do Snapmatic que marcam lugares.
 
 
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
