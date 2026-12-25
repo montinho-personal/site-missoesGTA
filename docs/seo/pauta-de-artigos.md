@@ -352,6 +352,20 @@ Fontes lidas: Critical Hits, Beebom, games.gg (4 páginas), All Things How (2) e
 Pautas do documento do dono agrupadas aqui: Câmera, Galeria e Snapmatic numa página; Cop Scanner e Key Cloner noutra. Ideias que apareceram: lista completa dos carros que pedem Key Cloner (hoje fonte única), posts do Snapmatic que marcam lugares.
 
 
+### Fugir da polícia e WhatUp com Contatos (25/12/2026)
+
+Com o ok do Montinho ("Pode fazer os artigos de fugir da polícia e WhatUp"). Comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/como-fugir-da-policia/` | Red Bull, KeenGamer, RankedBoost, Dexerto, GTABase, Overgear (inglês) | Duas tabelas (o que cada estrela diz; como apagar cada ícone), o que fazer antes, durante e depois, ligação com scanner, máscaras e rastreador, e o truque da van dito como relato |
+| `/gta-6/dicas/whatup-e-contatos/` | Nerds Chalk, KeenGamer, games.gg, Beebom | Os dois aplicativos juntos, quem manda trabalho por mensagem e para quem vale ligar, com ligação às fichas |
+
+Fontes lidas: KeenGamer (2), Beebom (5, parte de antes do lançamento), VGC, games.gg e All Things How. Não abriram: RankedBoost, Overgear, GTABase, Red Bull, PC Gamer (sem texto) e Gaming Deputy.
+
+Ideias que apareceram: perfil criminal (cinco níveis; o último não tem volta), o que se perde ao ser preso, lista completa de contatos, Lembretes.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

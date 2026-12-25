@@ -1518,4 +1518,10 @@ Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-cel
     id: "152_shorts_de_natal",
     sql: `select 1;`,
   },
+  {
+    // Artigos de fugir da polícia e do WhatUp com Contatos (25/12): o seed relê os arquivos; dois artigos ganham os links.
+    id: "153_artigos_policia_e_whatup",
+    sql: `update entries set body_md = replace(body_md, '- **Guias:** a [Câmera do celular]', '- **Mensagens e ligações:** o guia do [WhatUp e dos Contatos](/gta-6/dicas/whatup-e-contatos/). E, para usar o scanner, [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n- **Guias:** a [Câmera do celular]') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/whatup-e-contatos/%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', 'Para usar o scanner numa fuga, veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n\n## O que ainda não se sabe') where id = 'gta6-plug-ins-do-celular' and body_md not like '%dicas/como-fugir-da-policia/%';`,
+  },
 ];
