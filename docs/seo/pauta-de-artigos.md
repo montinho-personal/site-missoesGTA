@@ -338,6 +338,20 @@ Fontes lidas: Beebom (atributos), KeenGamer (viagem rápida), games.gg (conta no
 Pautas do documento do dono agrupadas aqui: "Fitness: como evoluir os atributos" com "Como aumentar força, cardio e Focus". Ideias que apareceram: lista de academias com preço, Project Rumba (foco permanente), ônibus e trem em artigo próprio.
 
 
+### Câmera e plug-ins do celular (25/12/2026)
+
+Quarto par do cluster dos aplicativos, com o ok do Montinho ("Pode fazer os artigos da Câmera e dos plug-ins"). Comparação pela busca comum (4 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/camera-do-celular/` | GTABase, TalkEsport, Beebom, games.gg, Critical Hits | Câmera, Galeria, Photo Studio e Snapmatic numa página só, com a tabela de onde cada foto fica e os segredos que pedem foto ou nascem de um post |
+| `/gta-6/dicas/plug-ins-do-celular/` | games.gg, All Things How, PC Gamer, SlashGear (Key Cloner); All Things How, Kotaku (scanner) | Os dois plug-ins juntos, o que o Key Cloner não faz (rastreador, Slim Jim, vidro) e a ligação com a lista do Randy e os carros raros |
+
+Fontes lidas: Critical Hits, Beebom, games.gg (4 páginas), All Things How (2) e VGC. Não abriram: TalkEsport, BeatCop, Roonby, GamingProMax, Kotaku; PC Gamer e Dexerto vieram sem o texto.
+
+Pautas do documento do dono agrupadas aqui: Câmera, Galeria e Snapmatic numa página; Cop Scanner e Key Cloner noutra. Ideias que apareceram: lista completa dos carros que pedem Key Cloner (hoje fonte única), posts do Snapmatic que marcam lugares.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
