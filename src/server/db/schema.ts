@@ -1508,4 +1508,20 @@ Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-cel
     id: "150_artigos_camera_e_plugins",
     sql: `update entries set body_md = replace(body_md, '- **Câmera:** para os [murais 1010]', '- **Guias:** a [Câmera do celular](/gta-6/dicas/camera-do-celular/) e os [plug-ins do celular](/gta-6/dicas/plug-ins-do-celular/), com o scanner da polícia e o Key Cloner.\n- **Câmera:** para os [murais 1010]') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/camera-do-celular/%';`,
   },
+  {
+    // Retrato do app de 25/12 (ficha nova ocean-view-trofeu): o seed relê os arquivos.
+    id: "151_retrato_do_app_25_12",
+    sql: `select 1;`,
+  },
+  {
+    // Shorts de Natal do próprio canal nas fichas casa-natal e key-lento-destaques: só o seed relê tip-videos.json.
+    id: "152_shorts_de_natal",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos de fugir da polícia e do WhatUp com Contatos (25/12): o seed relê os arquivos; dois artigos ganham os links.
+    id: "153_artigos_policia_e_whatup",
+    sql: `update entries set body_md = replace(body_md, '- **Guias:** a [Câmera do celular]', '- **Mensagens e ligações:** o guia do [WhatUp e dos Contatos](/gta-6/dicas/whatup-e-contatos/). E, para usar o scanner, [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n- **Guias:** a [Câmera do celular]') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/whatup-e-contatos/%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', 'Para usar o scanner numa fuga, veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n\n## O que ainda não se sabe') where id = 'gta6-plug-ins-do-celular' and body_md not like '%dicas/como-fugir-da-policia/%';`,
+  },
 ];
