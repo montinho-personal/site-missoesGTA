@@ -1622,4 +1622,16 @@ O Scooter Bros também tira carro apreendido, por US$ 550 a US$ 700, mas as saco
 
 ## Grau de certeza'), updated_at = now() where id = 'gta6-scooter-bros' and body_md not like '%veiculos/patio-de-apreensao/%';`,
   },
+  {
+    // Artigos do fim do Capítulo 1 e do estande de tiro (26/12): o seed relê os arquivos; quatro artigos ganham os links.
+    id: "158_artigos_capitulo_1_e_estande",
+    sql: `update entries set body_md = replace(body_md, '1. Vá ao Rodgers Ranch & Shooting Range, em Kelly County', '1. Vá ao [Rodgers Ranch & Shooting Range](/gta-6/dicas/estande-de-tiro/), em Kelly County'), updated_at = now() where id = 'gta6-modo-foco' and body_md not like '%dicas/estande-de-tiro/%';
+update entries set body_md = replace(body_md, 'Isso é da história, não de morrer ou ser preso.', 'Isso é da história, não de morrer ou ser preso. Veja [o que fazer antes do fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/).'), updated_at = now() where id = 'gta6-preso-ou-morrer' and body_md not like '%dicas/antes-do-fim-do-capitulo-1/%';
+update entries set body_md = replace(replace(body_md, 'faça antes da missão Tourist Trap, que é o ponto sem volta do Capítulo 1, segundo o TechTudo.', 'faça antes da missão Tourist Trap, que é o ponto sem volta. Veja [o que mais fazer antes do fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/).'), '- Prazo antes de Tourist Trap: uma fonte só (TechTudo).', '- Prazo antes de Tourist Trap: TechTudo e IGN Brasil.'), updated_at = now() where id = 'gta6-meditacao' and body_md not like '%dicas/antes-do-fim-do-capitulo-1/%';
+update entries set body_md = replace(body_md, '## Antes de fechar o Capítulo 1
+', '## Antes de fechar o Capítulo 1
+
+A lista completa, com itens e missões, está em [o que fazer antes do fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/).
+'), updated_at = now() where id = 'gta6-buckme' and body_md not like '%dicas/antes-do-fim-do-capitulo-1/%';`,
+  },
 ];

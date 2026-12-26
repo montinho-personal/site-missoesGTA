@@ -416,6 +416,20 @@ Fontes lidas: games.gg (2) e TechTudo. Polygon, Game8, Duuro, IGN, GTA Base e Po
 Ideias que apareceram: "Jutting Cliff Meditation location" e "Worn Stone Meditation location" (buscas por ponto), "GTA 6 Hamlet impound lot location", "Vice City impound location", missão Impounded Vehicle, clubes de strip (TechTudo), "como conseguir o melhor final" (spoiler: só com ok).
 
 
+### Fim do Capítulo 1 e estande de tiro (26/12/2026)
+
+Com o ok do Montinho ("Pode fazer"). SerpApi: 4 consultas (2 em português, 2 em inglês).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-1/` | IGN Brasil, Sortir à Paris, TechTudo; em inglês Game8, MetaForge, GamesRadar | Junta o que some, o que fica, a lista e os itens que se perdem antes, com fichas próprias e sem contar a história |
+| `/gta-6/dicas/estande-de-tiro/` | Insider Gaming, Pizza Fria, Critical Hits, Solo Jugadores; em inglês GTABase, IGN | Tabela de armas por nível, prêmios das medalhas e dicas dos 12 desafios numa página |
+
+Fontes lidas: IGN Brasil, TechTudo e MetaForge (capítulo); Pizza Fria, Insider Gaming Brasil, Critical Hits e GTABase (estande).
+
+Ideias que apareceram: o que fazer antes do fim do Capítulo 2 (TechTudo tem) e do Capítulo 3, lista de missões por capítulo, "quantos capítulos tem GTA 6", missões da Shirley, relação com a Lucia.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
