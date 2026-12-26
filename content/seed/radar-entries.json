@@ -3968,7 +3968,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-24",
+  "last_verified_on": "2026-12-26",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -3992,6 +3992,10 @@
    {
     "q": "Onde os códigos (cheats) são digitados?",
     "a": "No celular: abra com o direcional para cima, segure L1 e aperte R1 (LB e RB no Xbox) e digite a sequência no direcional. Só funciona com o código já liberado."
+   },
+   {
+    "q": "Dá para jogar GTA 6 no celular?",
+    "a": "Não. O GTA 6 saiu para PS5 e Xbox Series. Este guia é sobre o celular que Jason e Lucia usam dentro do jogo."
    }
   ],
   "related": [],
@@ -4000,7 +4004,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-24T00:00:00Z",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 24/12/2026 a pedido do dono, com as fichas do app e as fontes escritas lidas. Comparação pela busca comum: cota do SerpApi zerada.",
   "id": "gta6-aplicativos-do-celular",
@@ -4093,7 +4097,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-24",
+  "last_verified_on": "2026-12-26",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -4125,7 +4129,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-24T00:00:00Z",
   "created_at": "2026-12-24T00:00:00Z",
-  "updated_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 24/12/2026 a pedido do dono, com as regras de dinheiro do guia do app e as fontes escritas lidas (All Things How, games.gg, Beebom, Game Overdrive).",
   "id": "gta6-buckme",
@@ -4143,7 +4147,7 @@
   ],
   "reward": "Conta bancária, poupança Family Savings e descontos conforme o nível da conta",
   "reward_type": "dinheiro",
-  "body_md": "## O que o aplicativo faz\n\n- **Conta corrente:** mostra o saldo e o limite, paga (Pay Someone) e lista as transações.\n- **Family Savings:** a poupança do casal, dividida entre Jason e Lucia. Recebe dinheiro pelo botão Buck Yourself.\n- **ATM Finder:** marca o caixa eletrônico mais perto no mapa.\n\nO aplicativo transfere e paga. Para pôr ou tirar dinheiro vivo, só no caixa eletrônico ou no banco.\n\n## Bolso, conta e poupança\n\n| Onde está o dinheiro | Se você morrer ou for preso | No fim do Capítulo 1 |\n|---|---|---|\n| No bolso (até US$ 20.000 por personagem) | Perde tudo | Apagado |\n| Na conta BuckMe | Fica | Apagado |\n| No esconderijo da casa do Jason | Fica | Apagado |\n| Na Family Savings | Fica | Passa para o Capítulo 2 |\n\nAntes de a conta existir, guarde o dinheiro sob o assoalho do quarto do Jason, em Key Lento.\n\n## Antes de fechar o Capítulo 1\n\n- Passe para a Family Savings o que quer manter. A primeira meta é de US$ 5.000 e, ao bater, paga US$ 2.000 de juros.\n- Gaste o resto em equipamento.\n- Faça um save manual separado.\n- A All Things How aponta a missão Tourist Trap como o ponto sem volta.\n\nO que vai para a poupança não volta: não mande mais do que pode deixar parado.\n\n## Limites da conta\n\n| Nível | Limite | Quando | Bônus |\n|---|---|---|---|\n| Standard | US$ 15.000 | Buck Me, Capítulo 1 | Nenhum |\n| Silver | US$ 100.000 | Coffee Break, Capítulo 2 | 20% de desconto no RydeMe |\n| Gold | US$ 500.000 | Credit Check, Capítulo 3 | 20% de desconto em garagens |\n| Premium | US$ 2.000.000 | Começo do Capítulo 4 | 10% de desconto em pinturas |\n\nA tabela é da games.gg. O limite só sobe pela história. Com a conta cheia, o pagamento que não cabe inteiro fica pendente.\n\n## O que se paga com o BuckMe\n\n- **Compras caras:** as lojas aceitam dinheiro do bolso até US$ 999; acima disso, sai da conta.\n- **Oficina e Pay 'n' Spray:** kits completos, motor, pinturas e o registro saem da conta. Se a compra não passar com dinheiro no bolso, deposite e tente de novo.\n- **Corridas do RydeMe e entregas do Scooter Bros.**\n- **Desconto:** na Zenon's Pawn Shop, em La Perle, uma arma de US$ 2.780 sai por US$ 2.502 pagando com BuckMe.\n\nLeve sempre algumas centenas no bolso: alguns vendedores só aceitam dinheiro vivo.\n\n## O que entra pelo BuckMe\n\nVários pagamentos de encontros caem na conta depois, e não na hora:\n\n- O [turista do urso](/gta-6/missoes-secretas/turista-urso/), salvo, deposita US$ 1.800.\n- O [acidente](/gta-6/missoes-secretas/acidente/) paga de US$ 10.000 a US$ 18.750, conforme a escolha.\n- O casal [Wendy e Ronny](/gta-6/missoes-secretas/wendy-ronny/) paga na saída da casa.\n- O pedido do Wyman pelo [Mamba GT](/gta-6/veiculos/mamba-gt-wyman/) chega pelo app, por US$ 1.500.\n\n## Ferramentas para planejar o dinheiro\n\n- A [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) mostra quanto falta para a sua meta e o que rende mais.\n- O [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/) lista o que dá para pegar na região onde você está.\n\nO controle é seu: o que você anota nas ferramentas fica só no seu aparelho, sem ligação com o jogo.\n\n## O que não vira dinheiro na conta\n\nNotas marcadas e drogas só viram dinheiro num receptador. Veja [como ganhar dinheiro no começo](/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/).\n\n## Grau de certeza\n\n- A abertura da conta, o caixa eletrônico e a poupança que não permite saque aparecem em duas fontes escritas e no guia.\n- O que some no fim do Capítulo 1 aparece na All Things How e no guia do app.\n- Os níveis da conta e os descontos vêm de uma fonte só (games.gg).\n- As metas da poupança estão em conflito: uma fonte mostra US$ 100.000 como alvo seguinte; outra diz que as metas vão até US$ 2.000.000.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/) e o [guia do WAiNK](/gta-6/dicas/waink/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o BuckMe na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-buckme).\n\n## Risco\n\nNenhum no aplicativo. O risco é andar com dinheiro no bolso.",
+  "body_md": "## O que o aplicativo faz\n\n- **Conta corrente:** mostra o saldo e o limite, paga (Pay Someone) e lista as transações.\n- **Family Savings:** a poupança do casal, dividida entre Jason e Lucia. Recebe dinheiro pelo botão Buck Yourself.\n- **ATM Finder:** marca o caixa eletrônico mais perto no mapa.\n\nO aplicativo transfere e paga. Para pôr ou tirar dinheiro vivo, só no caixa eletrônico ou no banco.\n\n## Bolso, conta e poupança\n\n| Onde está o dinheiro | Se você morrer ou for preso | No fim do Capítulo 1 |\n|---|---|---|\n| No bolso (até US$ 20.000 por personagem) | Perde tudo | Apagado |\n| Na conta BuckMe | Fica | Apagado |\n| No esconderijo da casa do Jason | Fica | Apagado |\n| Na Family Savings | Fica | Passa para o Capítulo 2 |\n\nAntes de a conta existir, guarde o dinheiro sob o assoalho do quarto do Jason, em Key Lento.\n\n## Antes de fechar o Capítulo 1\n\n- Passe para a Family Savings o que quer manter. A primeira meta é de US$ 5.000 e, ao bater, paga US$ 2.000 de juros.\n- Gaste o resto em equipamento.\n- Faça um save manual separado.\n- A All Things How aponta a missão Tourist Trap como o ponto sem volta.\n\nO que vai para a poupança não volta: não mande mais do que pode deixar parado.\n\n## Limites da conta\n\n| Nível | Limite | Quando | Bônus |\n|---|---|---|---|\n| Standard | US$ 15.000 | Buck Me, Capítulo 1 | Nenhum |\n| Silver | US$ 100.000 | Coffee Break, Capítulo 2 | 20% de desconto no RydeMe |\n| Gold | US$ 500.000 | Credit Check, Capítulo 3 | 20% de desconto em garagens |\n| Premium | US$ 2.000.000 | Começo do Capítulo 4 | 10% de desconto em pinturas |\n\nA tabela é da games.gg. O limite só sobe pela história. Com a conta cheia, o pagamento que não cabe inteiro fica pendente.\n\n## O que se paga com o BuckMe\n\n- **Compras caras:** as lojas aceitam dinheiro do bolso até US$ 999; acima disso, sai da conta.\n- **Oficina e Pay 'n' Spray:** kits completos, motor, pinturas e o registro saem da conta. Se a compra não passar com dinheiro no bolso, deposite e tente de novo.\n- **Corridas do RydeMe e entregas do Scooter Bros.**\n- **Desconto:** na Zenon's Pawn Shop, em La Perle, uma arma de US$ 2.780 sai por US$ 2.502 pagando com BuckMe.\n\nLeve sempre algumas centenas no bolso: alguns vendedores só aceitam dinheiro vivo.\n\n## O que entra pelo BuckMe\n\nVários pagamentos de encontros caem na conta depois, e não na hora:\n\n- O [turista do urso](/gta-6/missoes-secretas/turista-urso/), salvo, deposita US$ 1.800.\n- O [acidente](/gta-6/missoes-secretas/acidente/) paga de US$ 10.000 a US$ 18.750, conforme a escolha.\n- O casal [Wendy e Ronny](/gta-6/missoes-secretas/wendy-ronny/) paga na saída da casa.\n- O pedido do Wyman pelo [Mamba GT](/gta-6/veiculos/mamba-gt-wyman/) chega pelo app, por US$ 1.500.\n\n## Ferramentas para planejar o dinheiro\n\n- A [calculadora de dinheiro](/gta-6/calculadora-de-dinheiro/) mostra quanto falta para a sua meta e o que rende mais.\n- O [localizador de dinheiro escondido](/gta-6/dinheiro-escondido/) lista o que dá para pegar na região onde você está.\n\nO controle é seu: o que você anota nas ferramentas fica só no seu aparelho, sem ligação com o jogo.\n\n## O que não vira dinheiro na conta\n\nNotas marcadas e drogas só viram dinheiro num receptador. Veja [como ganhar dinheiro no começo](/gta-6/dinheiro/como-ganhar-dinheiro-no-inicio/).\n\n## Grau de certeza\n\n- A abertura da conta, o caixa eletrônico e a poupança que não permite saque aparecem em duas fontes escritas e no guia.\n- O que some no fim do Capítulo 1 aparece na All Things How e no guia do app.\n- Os níveis da conta e os descontos vêm de uma fonte só (games.gg).\n- As metas da poupança estão em conflito: uma fonte mostra US$ 100.000 como alvo seguinte; outra diz que as metas vão até US$ 2.000.000.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/) e o [guia do WAiNK](/gta-6/dicas/waink/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o BuckMe na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-buckme).\n\n## Risco\n\nNenhum no aplicativo. O risco é andar com dinheiro no bolso. Veja [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).",
   "verification_status": "provavel",
   "sources": [
    {
@@ -4535,7 +4539,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-25",
+  "last_verified_on": "2026-12-26",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -4559,6 +4563,10 @@
    {
     "q": "Os atributos caem se eu parar de treinar?",
     "a": "As fontes lidas não fecham isso. Uma página de antes do lançamento dizia que os ganhos regridem; a Beebom, de depois, não descreve queda."
+   },
+   {
+    "q": "Como deixar o Jason musculoso no GTA 6?",
+    "a": "Treinando força com frequência: pesos no terraço da casa dele ou aparelhos de academia. Termine o exercício antes de sair, senão o progresso da sessão se perde, e coma proteína depois."
    }
   ],
   "related": [],
@@ -4567,7 +4575,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-25T00:00:00Z",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2026-12-25T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 25/12/2026 a pedido do dono. Uma fonte escrita principal (Beebom) e as regras do guia do app; percentuais ditos como aproximados. Comparação pela busca comum.",
   "id": "gta6-fitness",
@@ -4585,7 +4593,7 @@
   ],
   "reward": "Mais vida, mais fôlego e mais tempo de foco",
   "reward_type": "nenhuma",
-  "body_md": "## Os três atributos\n\n| Atributo | O que aumenta | Como sobe |\n|---|---|---|\n| Força | Vida máxima | Musculação |\n| Cardio | Fôlego: correr e nadar por mais tempo | Corrida, bicicleta, natação, caiaque, esteira e saco de pancada |\n| Foco | Tempo da câmera lenta em combate | Meditação, minigolfe, sinuca, pesca, tiro ao alvo |\n\nCada atributo tem quatro níveis. Os níveis aparecem no aplicativo Fitness e no menu de pausa, no perfil de cada personagem.\n\n## O que o aplicativo mostra\n\n- O nível de força, cardio e foco.\n- Calorias e alimentação.\n- Sono e composição do corpo.\n- As janelas de treino disponíveis.\n\n## Força\n\n- **Exercícios:** supino, agachamento, levantamento terra, crucifixo, barra fixa e kettlebell.\n- **Quanto treinar:** encha a barra do treino até a linha branca. A Beebom diz que duas séries de agachamento e duas de supino costumam bastar, e que isso varia.\n- **De graça:** o quintal da casa do Jason, em Key Lento, tem agachamento, supino e kettlebell.\n\n## Cardio\n\n- **Na rua:** correr, pedalar, nadar e remar de caiaque.\n- **Na academia:** esteira e bicicleta ergométrica.\n- **Em casa:** o saco de pancada que fica guardado na casa do Jason.\n\n## Foco\n\nO foco sobe por atividade, e a Beebom dá valores aproximados:\n\n| Atividade | Quanto sobe (aproximado) |\n|---|---|\n| Meditação | 12% |\n| Minigolfe | 10% |\n| Sinuca | 8% |\n| [Pesca](/gta-6/dicas/pesca/) | 5% |\n| Desafios do estande de tiro | 4% ou mais |\n| Pequenas atividades do dia, como basquete | 3% |\n\n- O foco não tem janela de treino nem limite diário.\n- O estande Rodgers Ranch, em Kelly County, cobra US$ 5 de entrada, e o desafio conta mesmo se você falhar.\n- A pesca libera quando o Cal convida, na história.\n- Os percentuais vêm de uma fonte só.\n\n## Academia\n\n- **Onde:** no mapa, em Atividades, Fitness.\n- **Matrícula:** paga no balcão. A Beebom fala em cerca de US$ 600 em algumas academias, sem dizer quais.\n- **Treino em dupla:** o parceiro faz o treino dele enquanto você controla o seu.\n\nO site ainda não tem a lista das academias com endereço e preço de cada uma.\n\n## Comida, sono e cansaço\n\n- Barras e shakes de proteína ajudam na recuperação e podem encurtar a espera até o próximo treino.\n- Dormir em casa ajuda a manter a condição.\n- Treinar exausto rende menos.\n- **Efeitos que passam:** café e banho dão foco por um tempo; cigarro dá foco e tira vida.\n\n## Aumentos que não dependem de treino\n\nAlgumas missões secretas aumentam vida, fôlego ou foco para sempre, sem academia. Veja as [missões que aumentam atributos](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/), como o [resgate do alien](/gta-6/lugares-secretos/alien/) e a [The Final Flush](/gta-6/easter-eggs/final-flush/).\n\n## O que ainda não se sabe\n\n- Se os atributos caem quando você para de treinar, e em quanto tempo.\n- A lista de academias, com endereço e preço.\n- Quanto cada nível aumenta de vida e de fôlego, em números.\n- Como o peso e a aparência do corpo mudam.\n\n## Grau de certeza\n\n- Os três atributos e o que o aplicativo mostra: Beebom e o guia do app, que cita três fontes.\n- Exercícios, níveis e percentuais do foco: uma fonte só (Beebom, de 20/11).\n- Quatro outras páginas sobre o assunto não abriram nesta pesquisa.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra o Fitness na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-fitness).\n\n## Risco\n\nNenhum.",
+  "body_md": "## Os três atributos\n\n| Atributo | O que aumenta | Como sobe |\n|---|---|---|\n| Força | Vida máxima | Musculação |\n| Cardio | Fôlego: correr e nadar por mais tempo | Corrida, bicicleta, natação, caiaque, esteira e saco de pancada |\n| Foco | Tempo da câmera lenta em combate | Meditação, minigolfe, sinuca, pesca, tiro ao alvo |\n\nCada atributo tem quatro níveis. Os níveis aparecem no aplicativo Fitness e no menu de pausa, no perfil de cada personagem.\n\n## O que o aplicativo mostra\n\n- O nível de força, cardio e foco.\n- Calorias e alimentação.\n- Sono e composição do corpo.\n- As janelas de treino disponíveis.\n\n## Força\n\n- **Exercícios:** supino, agachamento, levantamento terra, crucifixo, barra fixa e kettlebell.\n- **Quanto treinar:** encha a barra do treino até a linha branca. A Beebom diz que duas séries de agachamento e duas de supino costumam bastar, e que isso varia.\n- **De graça:** o quintal da casa do Jason, em Key Lento, tem agachamento, supino e kettlebell.\n\n## Cardio\n\n- **Na rua:** correr, pedalar, nadar e remar de caiaque.\n- **Na academia:** esteira e bicicleta ergométrica.\n- **Em casa:** o saco de pancada que fica guardado na casa do Jason.\n\n## Foco\n\nO foco sobe por atividade, e a Beebom dá valores aproximados:\n\n| Atividade | Quanto sobe (aproximado) |\n|---|---|\n| Meditação | 12% |\n| Minigolfe | 10% |\n| Sinuca | 8% |\n| [Pesca](/gta-6/dicas/pesca/) | 5% |\n| Desafios do estande de tiro | 4% ou mais |\n| Pequenas atividades do dia, como basquete | 3% |\n\n- O foco não tem janela de treino nem limite diário.\n- O estande Rodgers Ranch, em Kelly County, cobra US$ 5 de entrada, e o desafio conta mesmo se você falhar.\n- A pesca dá para fazer desde o começo, com a vara do píer da casa do Jason.\n- Os percentuais vêm de uma fonte só.\n- Os ganhos de Foco são permanentes e o nível vai de 1 a 4 (Pizza Fria e games.gg). Veja o [guia do Modo Foco](/gta-6/dicas/modo-foco/).\n\n## Academia\n\n- **Onde:** no mapa, em Atividades, Fitness.\n- **Matrícula:** paga no balcão. A Beebom fala em cerca de US$ 600 em algumas academias, sem dizer quais.\n- **Treino em dupla:** o parceiro faz o treino dele enquanto você controla o seu.\n\nO site ainda não tem a lista das academias com endereço e preço de cada uma.\n\n## Comida, sono e cansaço\n\n- Barras e shakes de proteína ajudam na recuperação e podem encurtar a espera até o próximo treino.\n- Dormir em casa ajuda a manter a condição.\n- Treinar exausto rende menos.\n- **Efeitos que passam:** café e banho dão foco por um tempo; cigarro dá foco e tira vida.\n\n## Aumentos que não dependem de treino\n\nAlgumas missões secretas aumentam vida, fôlego ou foco para sempre, sem academia. Veja as [missões que aumentam atributos](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/), como o [resgate do alien](/gta-6/lugares-secretos/alien/) e a [The Final Flush](/gta-6/easter-eggs/final-flush/).\n\n## O que ainda não se sabe\n\n- Se os atributos caem quando você para de treinar, e em quanto tempo.\n- A lista de academias, com endereço e preço.\n- Quanto cada nível aumenta de vida e de fôlego, em números.\n- Como o peso e a aparência do corpo mudam.\n\n## Grau de certeza\n\n- Os três atributos e o que o aplicativo mostra: Beebom e o guia do app, que cita três fontes.\n- Exercícios, níveis e percentuais do foco: uma fonte só (Beebom, de 20/11).\n- Quatro outras páginas sobre o assunto não abriram nesta pesquisa.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra o Fitness na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-fitness).\n\n## Risco\n\nNenhum.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -4605,6 +4613,20 @@
    {
     "nome": "Game Overdrive: para que serve cada app do celular",
     "url": "https://gameoverdrive.com.br/gta-6-apps-celular-para-que-serve/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Pizza Fria: atributos de Jason e Lucia",
+    "url": "https://pizzafria.ig.com.br/artigos/gta-vi-aumentar-atributos-jason-lucia/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: como aumentar o Foco",
+    "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/grand-theft-auto-6-como-aumentar-o-focus-e-subir-de-n%C3%ADvel/",
     "tipo": "imprensa",
     "data": null,
     "nota": null
@@ -4984,7 +5006,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-25",
+  "last_verified_on": "2026-12-26",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -5008,6 +5030,10 @@
    {
     "q": "Dá para se esconder dentro do carro?",
     "a": "Dá. Com o carro parado, segure Círculo (B no Xbox). Serve quando a polícia conhece o seu rosto, mas não o carro."
+   },
+   {
+    "q": "O que acontece se eu for preso no GTA 6?",
+    "a": "Você perde o dinheiro do bolso e as armas que não são suas, paga uma taxa no BuckMe e é solto perto dali. O carro pode ir para o pátio."
    }
   ],
   "related": [],
@@ -5016,7 +5042,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-25T00:00:00Z",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2026-12-25T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 25/12/2026 a pedido do dono. KeenGamer, Beebom (4 páginas, parte de antes do lançamento) e VGC, mais as regras do guia do app. Comparação pela busca comum.",
   "id": "gta6-como-fugir-da-policia",
@@ -5035,7 +5061,7 @@
   ],
   "reward": "Menos perseguições e menos dinheiro perdido",
   "reward_type": "nenhuma",
-  "body_md": "## O que cada estrela está dizendo\n\n| Estrela | O que significa | O que fazer |\n|---|---|---|\n| Vazada | Crime denunciado; a polícia não sabe quem foi | Saia antes de ela chegar |\n| Branca cheia | A polícia está vendo você | Quebre a linha de visão |\n| Piscando | Perderam você de vista e procuram no último lugar | Afaste-se sem chamar atenção |\n| Vermelha | A perseguição acabou, mas a área segue quente | Saia da área e mude a descrição |\n\nO jogo tem até seis estrelas. Com três ou mais, fugir num carro comum fica quase impossível, segundo a Beebom. Nos níveis altos aparecem cães e faixas de pregos. Na sexta estrela, a área quente pode cobrir o mapa inteiro.\n\n## Os ícones embaixo das estrelas\n\nOs ícones mostram o que a polícia sabe. Cada um se apaga de um jeito.\n\n| Ícone | O que a polícia sabe | Como apagar |\n|---|---|---|\n| Carro | O veículo do crime | Largue o carro, pegue outro ou pinte no Pay 'n' Spray |\n| Cabide | A sua roupa | Troque de roupa numa loja ou com a roupa reserva do porta-malas |\n| Pessoa | A sua aparência | Chapéu, óculos, máscara ou corte de cabelo novo |\n| Arma | Você foi visto armado | Guarde a arma |\n| Duas pessoas | O crime foi da dupla | Separe o Jason da Lucia |\n| Câmera | Uma câmera gravou você | As fontes só dão a prevenção: cubra o rosto antes |\n\n## Enquanto a polícia está vendo você\n\n- Use ruas estreitas, becos e prédios para sair da vista.\n- Com três estrelas ou mais, largue o carro e siga a pé, pulando muros.\n- Use o modo Foco para ver onde estão os policiais. Eles aparecem em azul.\n- Os carros da polícia não mostram cone de visão no minimapa: o que vale é a linha de visão.\n\n## Depois de despistar\n\n- **Roupa:** guarde uma roupa reserva no porta-malas do seu carro. Dá para trocar sem ir à loja.\n- **Sem guarda-roupa:** segure L1 (LB no Xbox) e, na aba Itens, vire o boné ou tire os óculos.\n- **Carro:** troque de carro só depois de sair da vista, ou pinte no Pay 'n' Spray. Nenhuma fonte lida dá o preço.\n- **Dentro do carro:** com o carro parado, segure Círculo (B) para se esconder. Serve quando a polícia conhece o rosto, mas não o carro.\n- **Espere:** a atenção na área some com o tempo. Nenhuma fonte diz quanto tempo.\n\n## Antes do crime\n\n- **Cubra o rosto.** Máscara evita que a câmera e as testemunhas descrevam você. Veja [onde pegar cada máscara](/gta-6/easter-eggs/mascaras-onde-pegar/).\n- **Sem testemunha, sem denúncia.** A estrela começa quando alguém denuncia. O guia do app registra um comando para derrubar o celular de quem está ligando (Quadrado, ou X no Xbox), de uma fonte só.\n- **Saia antes da polícia chegar.** Com a estrela ainda vazada, ela investiga o lugar sem procurar você.\n- **Ouça o rádio.** O [scanner da polícia](/gta-6/dicas/plug-ins-do-celular/) chega no Capítulo 1 e avisa para onde ela é mandada.\n\n## Carro roubado com rastreador\n\nCarro moderno pode ter rastreador, e o avançado manda a posição para a polícia. O [WAiNK](/gta-6/dicas/waink/) mostra isso antes do roubo. Veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/).\n\n## Truque de jogador: a van parada\n\nJogadores relatam que dá para se esconder no compartimento de trás de uma van estacionada, com as portas fechadas. O guia do app registra o relato com ressalvas: nem todo mundo conseguiu repetir, e se a polícia vê você entrar, atira na van. Trate como relato, não como regra do jogo.\n\n## Fugir matando custa caro\n\nAtacar policiais e civis puxa o [perfil criminal](/gta-6/dicas/perfil-criminal/) do personagem para o lado violento. São cinco níveis, e o último não tem volta. Tiro em braço e perna derruba sem matar e mantém o perfil em Profissional.\n\n## O que ainda não se sabe\n\n- Quanto tempo a área quente demora para esfriar.\n- O preço da pintura no Pay 'n' Spray para tirar o carro da descrição.\n- O que se perde ao ser preso ou morrer, em números.\n- Se dá para subornar ou acalmar a polícia: o guia do app tem um comando de acalmar, de uma fonte só e sem o botão.\n\n## Grau de certeza\n\n- Estrelas e ícones: KeenGamer e Beebom descrevem igual.\n- Trocar de roupa limpa o calor: KeenGamer, Beebom e VGC.\n- Parte das páginas da Beebom foi escrita antes do lançamento, a partir de prévias. O que só aparece nelas (cães, faixas de pregos, carro comum com três estrelas) está dito como da Beebom.\n- Não há código para baixar as estrelas: Red Bull, pelo resumo da busca; a página não abriu.\n- Cinco outras páginas sobre o assunto não abriram nesta pesquisa.\n\n## Mais dicas\n\nVeja [para que serve cada aplicativo do celular](/gta-6/dicas/aplicativos-do-celular/).\n\n## Risco\n\nSer pego ou morrer tira dinheiro e tempo. Salve antes de um roubo grande.",
+  "body_md": "## O que cada estrela está dizendo\n\n| Estrela | O que significa | O que fazer |\n|---|---|---|\n| Vazada | Crime denunciado; a polícia não sabe quem foi | Saia antes de ela chegar |\n| Branca cheia | A polícia está vendo você | Quebre a linha de visão |\n| Piscando | Perderam você de vista e procuram no último lugar | Afaste-se sem chamar atenção |\n| Vermelha | A perseguição acabou, mas a área segue quente | Saia da área e mude a descrição |\n\nO jogo tem até seis estrelas. Com três ou mais, fugir num carro comum fica quase impossível, segundo a Beebom. Nos níveis altos aparecem cães e faixas de pregos. Na sexta estrela, a área quente pode cobrir o mapa inteiro.\n\n## Os ícones embaixo das estrelas\n\nOs ícones mostram o que a polícia sabe. Cada um se apaga de um jeito.\n\n| Ícone | O que a polícia sabe | Como apagar |\n|---|---|---|\n| Carro | O veículo do crime | Largue o carro, pegue outro ou pinte no Pay 'n' Spray |\n| Cabide | A sua roupa | Troque de roupa numa loja ou com a roupa reserva do porta-malas |\n| Pessoa | A sua aparência | Chapéu, óculos, máscara ou corte de cabelo novo |\n| Arma | Você foi visto armado | Guarde a arma |\n| Duas pessoas | O crime foi da dupla | Separe o Jason da Lucia |\n| Câmera | Uma câmera gravou você | As fontes só dão a prevenção: cubra o rosto antes |\n\n## Enquanto a polícia está vendo você\n\n- Use ruas estreitas, becos e prédios para sair da vista.\n- Com três estrelas ou mais, largue o carro e siga a pé, pulando muros.\n- Use o modo Foco para ver onde estão os policiais. Eles aparecem em azul.\n- Os carros da polícia não mostram cone de visão no minimapa: o que vale é a linha de visão.\n\n## Depois de despistar\n\n- **Roupa:** guarde uma roupa reserva no porta-malas do seu carro. Dá para trocar sem ir à loja.\n- **Sem guarda-roupa:** segure L1 (LB no Xbox) e, na aba Itens, vire o boné ou tire os óculos.\n- **Carro:** troque de carro só depois de sair da vista, ou pinte no Pay 'n' Spray. Nenhuma fonte lida dá o preço.\n- **Dentro do carro:** com o carro parado, segure Círculo (B) para se esconder. Serve quando a polícia conhece o rosto, mas não o carro.\n- **Espere:** a atenção na área some com o tempo. Nenhuma fonte diz quanto tempo.\n\n## Antes do crime\n\n- **Cubra o rosto.** Máscara evita que a câmera e as testemunhas descrevam você. Veja [onde pegar cada máscara](/gta-6/easter-eggs/mascaras-onde-pegar/).\n- **Sem testemunha, sem denúncia.** A estrela começa quando alguém denuncia. O guia do app registra um comando para derrubar o celular de quem está ligando (Quadrado, ou X no Xbox), de uma fonte só.\n- **Saia antes da polícia chegar.** Com a estrela ainda vazada, ela investiga o lugar sem procurar você.\n- **Ouça o rádio.** O [scanner da polícia](/gta-6/dicas/plug-ins-do-celular/) chega no Capítulo 1 e avisa para onde ela é mandada.\n\n## Carro roubado com rastreador\n\nCarro moderno pode ter rastreador, e o avançado manda a posição para a polícia. O [WAiNK](/gta-6/dicas/waink/) mostra isso antes do roubo. Veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/).\n\n## Truque de jogador: a van parada\n\nJogadores relatam que dá para se esconder no compartimento de trás de uma van estacionada, com as portas fechadas. O guia do app registra o relato com ressalvas: nem todo mundo conseguiu repetir, e se a polícia vê você entrar, atira na van. Trate como relato, não como regra do jogo.\n\n## Fugir matando custa caro\n\nAtacar policiais e civis puxa o [perfil criminal](/gta-6/dicas/perfil-criminal/) do personagem para o lado violento. São cinco níveis, e o último não tem volta. Se não der para fugir, veja [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/) e como se render. O [Modo Foco](/gta-6/dicas/modo-foco/) mostra os policiais em azul. Tiro em braço e perna derruba sem matar e mantém o perfil em Profissional.\n\n## O que ainda não se sabe\n\n- Quanto tempo a área quente demora para esfriar.\n- O preço da pintura no Pay 'n' Spray para tirar o carro da descrição.\n- O que se perde ao ser preso ou morrer, em números.\n- Se dá para subornar ou acalmar a polícia: o guia do app tem um comando de acalmar, de uma fonte só e sem o botão.\n\n## Grau de certeza\n\n- Estrelas e ícones: KeenGamer e Beebom descrevem igual.\n- Trocar de roupa limpa o calor: KeenGamer, Beebom e VGC.\n- Parte das páginas da Beebom foi escrita antes do lançamento, a partir de prévias. O que só aparece nelas (cães, faixas de pregos, carro comum com três estrelas) está dito como da Beebom.\n- Não há código para baixar as estrelas: Red Bull, pelo resumo da busca; a página não abriu.\n- Cinco outras páginas sobre o assunto não abriram nesta pesquisa.\n\n## Mais dicas\n\nVeja [para que serve cada aplicativo do celular](/gta-6/dicas/aplicativos-do-celular/).\n\n## Risco\n\nSer pego ou morrer tira dinheiro e tempo. Salve antes de um roubo grande.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -5103,7 +5129,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-25",
+  "last_verified_on": "2026-12-26",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -5127,6 +5153,10 @@
    {
     "q": "Como chamar o parceiro até você?",
     "a": "Segure o direcional para a direita e aperte Triângulo (Y no Xbox), segundo o KeenGamer."
+   },
+   {
+    "q": "O GTA 6 tem WhatsApp?",
+    "a": "Não com esse nome. O aplicativo de mensagens do jogo se chama WhatUp e funciona como uma paródia."
    }
   ],
   "related": [],
@@ -5135,7 +5165,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-25T00:00:00Z",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2026-12-25T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 25/12/2026 a pedido do dono. Quatro páginas lidas, todas de depois do lançamento, e as regras do guia do app. Comparação pela busca comum.",
   "id": "gta6-whatup-e-contatos",
@@ -5238,6 +5268,18 @@
    {
     "q": "O nível de procurado muda o perfil?",
     "a": "Não, segundo a Beebom. O que muda o perfil é o que você faz, não as estrelas."
+   },
+   {
+    "q": "O perfil criminal muda o final do GTA 6?",
+    "a": "Sim, segundo a VGC e o IGN Brasil: é uma das coisas que contam para o final. Não contamos aqui como."
+   },
+   {
+    "q": "Como diminuir o perfil criminal no GTA 6?",
+    "a": "Derrube inimigos sem matar, mirando nas áreas amarelas do Modo Foco, fuja sem ser visto e não mate civis, policiais nem animais domésticos."
+   },
+   {
+    "q": "Como se chamam os perfis criminais em português?",
+    "a": "Profissional, Hostil, Brutal, Psicopata e Irremediável, segundo o IGN Brasil."
    }
   ],
   "related": [],
@@ -5253,7 +5295,7 @@
   "category_id": "gta6-dicas",
   "slug": "perfil-criminal",
   "title": "Perfil criminal no GTA 6: os 5 níveis e como mudar",
-  "direct_answer": "O perfil criminal do GTA 6 mede o quanto o personagem é violento. São cinco níveis: Professional, Hardened, Violent, Psycho e Irredeemable. Nos dois primeiros, derrubar sem matar dá bônus de Foco; no Violent e no Psycho, quem dá o bônus é o tiro na cabeça. No Psycho você perde a opção de se render à polícia. Os quatro primeiros níveis têm volta. O Irredeemable é permanente. Jason e Lucia têm perfis separados.",
+  "direct_answer": "O perfil criminal do GTA 6 mede o quanto o personagem é violento. São cinco níveis: Profissional, Hostil, Brutal, Psicopata e Irremediável (em inglês: Professional, Hardened, Violent, Psycho e Irredeemable). Nos dois primeiros, derrubar sem matar dá bônus de Foco; no Brutal e no Psicopata, quem dá o bônus é o tiro na cabeça. No Psicopata você perde a opção de se render à polícia. Os quatro primeiros níveis têm volta. O Irremediável é permanente. Jason e Lucia têm perfis separados.",
   "location_text": null,
   "steps": [
    "Veja o seu perfil: Pausa, Mapa, aba JASON & LUCIA, escolha o personagem. O perfil é a primeira linha.",
@@ -5264,7 +5306,7 @@
   ],
   "reward": "Bônus de Foco de acordo com o jeito de jogar",
   "reward_type": "nenhuma",
-  "body_md": "## Os cinco níveis\n\n| Nível | Como se chega | Bônus de Foco | O que muda |\n|---|---|---|---|\n| Professional | Derrubar sem matar e não ser visto | Ações sem morte | Dá para se render |\n| Hardened | Usar a força com frequência | Ações sem morte | Pode subir ou descer |\n| Violent | Matar policiais e civis sem necessidade, atirar em quem já caiu | Tiro na cabeça | Voltar exige mudar o jeito de jogar |\n| Psycho | Matar civis, policiais e animais domésticos com frequência | Tiro na cabeça | Não dá mais para se render |\n| Irredeemable | Continuar violento depois do Psycho | Nenhum | Permanente |\n\nOs nomes e a ordem batem na VGC e na All Things How, que se apoia no texto de ajuda do próprio jogo.\n\n## O que puxa para cada lado\n\n**Para o lado Professional**\n\n- Derrubar sem matar.\n- Cometer o crime sem ser visto.\n- Parar uma viatura que persegue você sem fazer vítimas.\n- Ameaçar em vez de atirar: ameaça não mexe no perfil.\n\n**Para o lado Psycho**\n\n- Matar civis.\n- Matar policiais.\n- Matar animais domésticos.\n- Atirar em inimigo já derrubado.\n\nDefender-se de quem ataca você não conta para o Violent, segundo a All Things How.\n\n## Como derrubar sem matar\n\nNo modo Foco (L3 e R3 mirando; LS e RS no Xbox), braços, pernas e mãos aparecem em amarelo. Acerto no amarelo derruba sem matar. Cabeça e peito matam.\n\n## Onde ver o seu perfil\n\n- **No jogo:** segure o direcional para a direita. A faixa de troca de personagem mostra o ícone do perfil de cada um.\n- **No menu:** Pausa, Mapa, aba JASON & LUCIA (L1), escolha o personagem. O perfil criminal é a primeira linha.\n- **A explicação do jogo:** Pausa, Help, JASON & LUCIA, CRIMINAL PROFILE.\n\n## Psycho: o último aviso\n\nNo Psycho você perde a opção de se render, e uma dica da tela de carregamento diz que a polícia pode atirar mais rápido ao ver você. Ainda dá para voltar, jogando sem mortes nas missões seguintes.\n\n## Irredeemable: sem volta\n\nQuem continua violento depois do Psycho vira Irredeemable, e esse nível é permanente. Não tem bônus de Foco. A VGC diz que ele muda o final da história; não contamos aqui como. A Beebom diz que o ícone do Psycho racha em três estágios de aviso antes, e que a única saída é carregar um salvamento de antes da mudança.\n\n## Perfil criminal e polícia\n\nO perfil não é o nível de procurado. As estrelas dizem o quanto a polícia caça você agora; o perfil diz como você costuma agir. Veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n\n## O que ainda não se sabe\n\n- Quanto tempo leva para descer um nível.\n- Se o perfil muda preços, diálogos ou a reação das pessoas na rua.\n- Se há troféu ligado a algum perfil.\n\n## Grau de certeza\n\n- Os cinco níveis, os bônus de Foco e a perda da rendição no Psycho: VGC (25/11) e All Things How (18/12).\n- Onde ver o perfil: uma fonte só (All Things How).\n- Estágios de aviso e o salvamento como saída: uma fonte só (Beebom). O resumo da própria página chama o segundo nível de Aggressive; as outras duas dizem Hardened.\n- O Irredeemable muda o final: uma fonte só (VGC).\n- Três outras páginas não abriram nesta pesquisa.\n\n## Risco\n\nO Irredeemable não tem volta. Se o perfil chegar ao Psycho, guarde um salvamento separado.",
+  "body_md": "## Os cinco níveis\n\n| Nível | Em inglês | Ícone | Bônus de Foco | O que muda |\n|---|---|---|---|---|\n| Profissional | Professional | Amarelo | Ações sem morte | Dá para se render |\n| Hostil | Hardened | Laranja | Ações sem morte | Pode subir ou descer |\n| Brutal | Violent | Roxo | Tiro na cabeça | Voltar exige mudar o jeito de jogar |\n| Psicopata | Psycho | Cinza | Tiro na cabeça | Não dá mais para se render |\n| Irremediável | Irredeemable | Preto | Nenhum | Permanente |\n\n**Como se chega a cada um**\n\n- **Profissional:** derrubar sem matar e não ser visto.\n- **Hostil:** usar a força com frequência.\n- **Brutal:** matar policiais e civis sem necessidade, atirar em quem já caiu.\n- **Psicopata:** matar civis, policiais e animais domésticos com frequência.\n- **Irremediável:** continuar violento depois do Psicopata.\n\nOs nomes e a ordem batem na VGC e na All Things How, que se apoia no texto de ajuda do próprio jogo. Os nomes em português e as cores dos ícones são do IGN Brasil. No resto desta página usamos os nomes em inglês, como aparecem na maioria dos guias.\n\n## O que puxa para cada lado\n\n**Para o lado Professional**\n\n- Derrubar sem matar.\n- Cometer o crime sem ser visto.\n- Parar uma viatura que persegue você sem fazer vítimas.\n- Ameaçar em vez de atirar: ameaça não mexe no perfil.\n\n**Para o lado Psycho**\n\n- Matar civis.\n- Matar policiais.\n- Matar animais domésticos.\n- Atirar em inimigo já derrubado.\n\nDefender-se de quem ataca você não conta para o Violent, segundo a All Things How.\n\n## Como derrubar sem matar\n\nNo [Modo Foco](/gta-6/dicas/modo-foco/) (L3 e R3 mirando; LS e RS no Xbox), braços, pernas e mãos aparecem em amarelo. Acerto no amarelo derruba sem matar. Cabeça e peito matam.\n\n## Onde ver o seu perfil\n\n- **No jogo:** segure o direcional para a direita. A faixa de troca de personagem mostra o ícone do perfil de cada um.\n- **No menu:** Pausa, Mapa, aba JASON & LUCIA (L1), escolha o personagem. O perfil criminal é a primeira linha.\n- **A explicação do jogo:** Pausa, Help, JASON & LUCIA, CRIMINAL PROFILE.\n\n## Psycho: o último aviso\n\nNo Psycho você perde a opção de se render, e uma dica da tela de carregamento diz que a polícia pode atirar mais rápido ao ver você. Ainda dá para voltar, jogando sem mortes nas missões seguintes.\n\n## Irredeemable: sem volta\n\nQuem continua violento depois do Psycho vira Irredeemable, e esse nível é permanente. Não tem bônus de Foco. A VGC diz que ele muda o final da história; não contamos aqui como. Antes de travar, o jogo avisa que o perfil está se aproximando do Irredeemable e, depois, que está muito perto (games.gg). A Beebom fala em três estágios, com o ícone rachando. As duas dizem que a única saída é carregar um salvamento de antes da mudança.\n\n## Perfil criminal e polícia\n\nO perfil não é o nível de procurado. As estrelas dizem o quanto a polícia caça você agora; o perfil diz como você costuma agir. Render-se não muda o perfil, segundo a games.gg. Veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/) e [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).\n\n## O que ainda não se sabe\n\n- Quanto tempo leva para descer um nível.\n- Se o perfil muda preços, diálogos ou a reação das pessoas na rua.\n- Se há troféu ligado a algum perfil.\n\n## Grau de certeza\n\n- Os cinco níveis, os bônus de Foco e a perda da rendição no Psycho: VGC (25/11) e All Things How (18/12).\n- Onde ver o perfil: All Things How, IGN Brasil e games.gg.\n- Nomes em português e cores dos ícones: IGN Brasil (25/11). A games.gg descreve os dois últimos como cinza claro e cinza escuro rachado.\n- Avisos antes do Irredeemable e o salvamento como saída: Beebom e games.gg. O resumo da própria página chama o segundo nível de Aggressive; as outras duas dizem Hardened.\n- O perfil conta para o final: VGC e IGN Brasil.\n- Três outras páginas não abriram nesta pesquisa.\n\n## Risco\n\nO Irredeemable não tem volta. Se o perfil chegar ao Psycho, guarde um salvamento separado.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -5284,6 +5326,20 @@
    {
     "nome": "Beebom: perfil criminal",
     "url": "https://beebom.com/gta-6-criminal-profile-explained/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "IGN Brasil: perfil criminal",
+    "url": "https://br.ign.com/grand-theft-auto-vi/157927/perfil-criminal-em-gta-6-quais-os-niveis-e-como-funciona-o-sistema-de-moralidade-que-impacta-o-final",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: perfil criminal",
+    "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/gta-6-criminal-profile-entenda-todos-os-estados-e-como-funcionam/",
     "tipo": "imprensa",
     "data": null,
     "nota": null
@@ -5342,6 +5398,14 @@
    {
     "q": "A Lucia pode fazer os desafios do Cal?",
     "a": "As fontes dizem que os desafios são do Jason: o Cal manda as mensagens para ele."
+   },
+   {
+    "q": "Onde comprar vara de pesca no GTA 6?",
+    "a": "A vara não se compra. Pegue de graça no píer atrás da casa do Jason ou em outros cais e barcos de pesca. O que se compra são as iscas, na Iscas e Armas Chuck's, em Key Lento."
+   },
+   {
+    "q": "Qual isca usar no desafio Pegue um peixe maior?",
+    "a": "A isca de água salgada pequena, que já vem com você. O peixe é o bodião-comum, de mais de 2 libras, em Gambit Bay."
    }
   ],
   "related": [],
@@ -5369,7 +5433,7 @@
   ],
   "reward": "Imponte Blazin' Phoenix e a garagem de Scuttlebutt Drive, pelos 5 desafios do Cal",
   "reward_type": "veiculo",
-  "body_md": "## Os 5 desafios do Cal\n\nO Cal manda o primeiro por mensagem depois da missão Feng Shui, no Capítulo 1. Cada desafio aparece no mapa como um peixe numa área roxa. A lista é da games.gg, atualizada em 24/12.\n\n| # | Peixe | Peso mínimo | Isca | Onde |\n|---|---|---|---|---|\n| 1 | Stoplight Parrotfish | 2 lb | Salgada pequena | Gambit Bay |\n| 2 | Atlantic Spadefish | 6 lb | Salgada média | Leonida Straits, ao sul de Key Lento |\n| 3 | Channel Catfish | 6 lb 2 oz | Doce média | Buckskin Swamp |\n| 4 | Permit | 20 lb 2 oz | Salgada grande | Ao largo de Catalan Key |\n| 5 | Cobia | 21 lb 1 oz | Salgada grande | Atlântico, a leste de Vice Beach |\n\n- O jogo mostra o peso em libras (lb). Uma libra dá cerca de 0,45 kg: a cobia do último desafio passa de 9,5 kg.\n- Dá para continuar depois do Capítulo 1.\n- O primeiro desafio já dá o troféu Baited My Tackle.\n- A isca grande só aparece nas lojas a partir do Capítulo 3, então os dois últimos esperam até lá.\n\n## O prêmio: carro e garagem\n\nDepois da foto da cobia, o Cal liga e manda o Jason à Coastal Auto Care, em Key Lento. Fale com o Joey e pegue no pátio o **Imponte Blazin' Phoenix**. Junto vem a **garagem de Scuttlebutt Drive**, atrás da loja Canoes and Kayaks, com uma vaga. Veja [todas as garagens](/gta-6/veiculos/garagens/).\n\n## As 6 iscas\n\n| Isca | Preço | Quando | Peixes |\n|---|---|---|---|\n| Doce pequena | Grátis | Desde o começo | 5 |\n| Salgada pequena | Grátis | Desde o começo | 7 |\n| Doce média | US$ 45 | Mais adiante na história | 4 |\n| Salgada média | US$ 56 | Capítulo 1 | 9 |\n| Salgada grande | US$ 125 | Capítulo 3 | 9 |\n| Bengala Doce | Grátis, escondida | Quando você achar | 1 |\n\n- **Onde comprar:** Chuck's Tackle & Shot, em Key Lento, e as Ammu-Nation com ícone de peixe no mapa.\n- **A escondida:** a [isca Bengala Doce](/gta-6/easter-eggs/isca-candy-cane/) é a única que pega o Peixe-Doce.\n\n## Comandos\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Equipar a vara | L1, aba Equipment | LB, aba Equipment |\n| Trocar a isca | Direcional ← ou → | Direcional ← ou → |\n| Segurar a vara | L2 | LT |\n| Lançar | Segure e solte R2 | Segure e solte RT |\n| Fisgar | R2 | RT |\n| Controlar o peixe | Analógico esquerdo | Analógico esquerdo |\n| Recolher | Gire o analógico direito | Gire o analógico direito |\n| Refazer o lance | Círculo | B |\n\nQuem não gosta de girar o analógico pode trocar em Configurações, Gameplay, Fishing: a opção Hold recolhe segurando um botão.\n\n## Onde pescar\n\n- **Perto de casa:** o píer do Jason e Gambit Bay.\n- **De barco:** solte a âncora pelo menu do veículo e lance. O modo Foco mostra manchas claras na água.\n- **Depois do Capítulo 1:** o barco do Jason some com a casa. Use os barcos do cais ao lado do Rusty Anchor.\n- **Pontos marcados:** a revista Off the Hook, na oficina sob a [casa do Jason](/gta-6/easter-eggs/casa-jason/), marca cinco pontos de pesca.\n\nO KeenGamer diz que o nascer e o pôr do sol rendem peixes maiores e que tempestade atrapalha. É uma fonte só.\n\n## Os 35 peixes e os desafios do menu\n\nSão 35 espécies. Os seus peixes ficam em Pausa, Progress, Animals, Fishing. Em Progress, Challenges, Survival há quatro desafios de pesca:\n\n- **Big Fish:** um peixe de 20 lb ou mais.\n- **Catch of the Day:** três peixes com cada tamanho de isca, doce e salgada, no mesmo dia de jogo.\n- **Angler:** quatro espécies diferentes em menos de seis minutos.\n- **Pro Angler:** as 35 espécies.\n\nPescar 100 peixes libera o filtro Fisheye, um dos códigos do jogo, depois do fim da história.\n\n## Para que serve pescar\n\n- **Foco:** pescar aumenta o Foco. Veja o [guia do Fitness](/gta-6/dicas/fitness/).\n- **Carro e garagem:** pelos desafios do Cal.\n- **Dinheiro:** nenhum. Peixe não se vende.\n\n## O que ainda não se sabe\n\n- Quanto de Foco cada peixe dá: a Beebom fala em cerca de 5%, sem dizer por qual peixe.\n- Se dá para guardar o peixe: uma fonte fala em pescar e soltar, outra mostra a opção Keep na tela.\n- Se a Lucia pode pescar fora dos desafios do Cal.\n\n## Grau de certeza\n\n- Lista dos cinco desafios, com peso e isca: uma fonte só (games.gg). O KeenGamer confirma o primeiro.\n- Prêmio (carro e garagem): games.gg e Critical Hits. A Critical Hits põe a cobia em Ocean Beach e dá 9,5 kg; a games.gg, a leste de Vice Beach e 21 lb 1 oz. Os pesos são quase iguais.\n- Comandos: games.gg e KeenGamer.\n- As seis iscas, os preços e os desafios do menu: uma fonte só (games.gg).\n- Duas outras páginas não abriram nesta pesquisa.\n\n## Risco\n\nNenhum.",
+  "body_md": "## Os 5 desafios do Cal\n\nO Cal manda o primeiro por mensagem depois da missão Feng Shui, no Capítulo 1. Cada desafio aparece no mapa como um peixe numa área roxa. A lista bate na games.gg (atualizada em 24/12) e na Etalon Game (30/11), de onde vêm os nomes em português.\n\n| # | Peixe | Em inglês | Peso mínimo | Isca | Onde |\n|---|---|---|---|---|---|\n| 1 | Bodião-comum | Stoplight Parrotfish | 2 lb (0,9 kg) | Salgada pequena | Gambit Bay, a oeste de Key Lento |\n| 2 | Peixe-enxada | Atlantic Spadefish | 6 lb (2,7 kg) | Salgada média | Estreitos de Leonida, ao sul de Key Lento |\n| 3 | Bagre | Channel Catfish | 6 lb 2 oz (2,8 kg) | Doce média | Pântano Buckskin |\n| 4 | Sernambiguara | Permit | 20 lb 2 oz (9,1 kg) | Salgada grande | A leste da ponta sul de Catalan Key |\n| 5 | Bijupirá | Cobia | 21 lb 1 oz (9,6 kg) | Salgada grande | A leste de Vice Beach, em frente a Ocean Beach |\n\n- O primeiro desafio se chama Pegue um peixe maior.\n- No segundo, o Cal pede antes que você compre a isca salgada média e avise que comprou. Só então ele manda o lugar.\n- Na ficha do peixe, escolha enviar o resultado ao Cal. Se só aparecer a opção de soltar, o peso não bateu.\n- O jogo mostra o peso em libras (lb). Uma libra dá cerca de 0,45 kg.\n- Dá para continuar depois do Capítulo 1.\n- O primeiro desafio já dá o troféu Baited My Tackle.\n- A isca grande só aparece nas lojas a partir do Capítulo 3, então os dois últimos esperam até lá.\n\n## O prêmio: carro e garagem\n\nDepois da foto da cobia, o Cal liga e manda o Jason à Coastal Auto Care, em Key Lento. Fale com o Joey e pegue no pátio o **Imponte Blazin' Phoenix**. Junto vem a **garagem de Scuttlebutt Drive**, atrás da loja Canoes and Kayaks, com uma vaga. Veja [todas as garagens](/gta-6/veiculos/garagens/).\n\n## As 6 iscas\n\n| Isca | Preço | Quando | Peixes |\n|---|---|---|---|\n| Doce pequena | Grátis | Desde o começo | 5 |\n| Salgada pequena | Grátis | Desde o começo | 7 |\n| Doce média | US$ 45 | Mais adiante na história | 4 |\n| Salgada média | US$ 56 | Capítulo 1 | 9 |\n| Salgada grande | US$ 125 | Capítulo 3 | 9 |\n| Bengala Doce | Grátis, escondida | Quando você achar | 1 |\n\n- **Onde comprar:** Chuck's Tackle & Shot, em Key Lento, e as Ammu-Nation com ícone de peixe no mapa.\n- **A escondida:** a [isca Bengala Doce](/gta-6/easter-eggs/isca-candy-cane/) é a única que pega o Peixe-Doce.\n\n## Comandos\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Equipar a vara | L1, aba Equipment | LB, aba Equipment |\n| Trocar a isca | Direcional ← ou → | Direcional ← ou → |\n| Segurar a vara | L2 | LT |\n| Lançar | Segure e solte R2 | Segure e solte RT |\n| Fisgar | R2 | RT |\n| Controlar o peixe | Analógico esquerdo | Analógico esquerdo |\n| Recolher | Gire o analógico direito | Gire o analógico direito |\n| Refazer o lance | Círculo | B |\n\nQuem não gosta de girar o analógico pode trocar em Configurações, Gameplay, Fishing: a opção Hold recolhe segurando um botão.\n\n## Onde pescar\n\n- **Perto de casa:** o píer do Jason e Gambit Bay.\n- **De barco:** solte a âncora pelo menu do veículo e lance. O modo Foco mostra manchas claras na água.\n- **Depois do Capítulo 1:** o barco do Jason some com a casa. Use os barcos do cais ao lado do Rusty Anchor.\n- **Pontos marcados:** a revista Off the Hook, na oficina sob a [casa do Jason](/gta-6/easter-eggs/casa-jason/), marca cinco pontos de pesca.\n\nO KeenGamer diz que o nascer e o pôr do sol rendem peixes maiores e que tempestade atrapalha. É uma fonte só.\n\n## Os 35 peixes e os desafios do menu\n\nSão 35 espécies. Os seus peixes ficam em Pausa, Progress, Animals, Fishing. Em Progress, Challenges, Survival há quatro desafios de pesca:\n\n- **Big Fish:** um peixe de 20 lb ou mais.\n- **Catch of the Day:** três peixes com cada tamanho de isca, doce e salgada, no mesmo dia de jogo.\n- **Angler:** quatro espécies diferentes em menos de seis minutos.\n- **Pro Angler:** as 35 espécies.\n\nPescar 100 peixes libera o filtro Fisheye, um dos códigos do jogo, depois do fim da história.\n\n## Para que serve pescar\n\n- **Foco:** pescar aumenta o Foco. Veja o [guia do Fitness](/gta-6/dicas/fitness/).\n- **Carro e garagem:** pelos desafios do Cal.\n- **Jantar:** dá para ficar com o peixe e grelhar na churrasqueira.\n- **Dinheiro:** nenhum. Peixe não se vende.\n\n## O que ainda não se sabe\n\n- Quanto de Foco cada peixe dá: a Beebom fala em cerca de 5%, sem dizer por qual peixe.\n- Se a Lucia pode pescar fora dos desafios do Cal.\n\n## Grau de certeza\n\n- Lista dos cinco desafios, com peso e isca: games.gg e Etalon Game batem.\n- Ficar com o peixe para grelhar: Solo Jugadores e Eurogamer.\n- Prêmio (carro e garagem): games.gg e Critical Hits. A Critical Hits põe a cobia em Ocean Beach e dá 9,5 kg; a games.gg, a leste de Vice Beach e 21 lb 1 oz. Os pesos são quase iguais.\n- Comandos: games.gg e KeenGamer.\n- As seis iscas, os preços e os desafios do menu: uma fonte só (games.gg).\n- Duas outras páginas não abriram nesta pesquisa.\n\n## Risco\n\nNenhum.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -5399,10 +5463,239 @@
     "tipo": "imprensa",
     "data": null,
     "nota": null
+   },
+   {
+    "nome": "Etalon Game: desafios de pesca do Cal",
+    "url": "https://etalongame.com/pt/gta-6-pesca-desafios-cal/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Solo Jugadores: como pescar",
+    "url": "https://www.solojugadores.com/pt/gta-vi-como-pescar-dicas/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
    }
   ],
   "tags": [],
   "seo_title": "Pesca no GTA 6: como pescar, iscas e os 5 desafios do Cal",
   "seo_description": "Como pescar no GTA 6: onde pegar a vara, os comandos, as 6 iscas com preço, os 5 desafios do Cal com peixe, peso e lugar, e o carro e a garagem de prêmio."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "Vale desde o começo do jogo",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não se aplica",
+  "common_mistakes": [
+   "Andar com muito dinheiro no bolso: é tudo o que você perde de uma vez.",
+   "Tentar se render com a arma na mão: a polícia atira, mesmo com uma estrela.",
+   "Ser tirado do banco do motorista: o carro é apreendido e as sacolas do porta-malas somem.",
+   "Achar que o banco protege de tudo: a taxa sai do saldo do BuckMe.",
+   "Contar com a rendição no perfil Psycho: a opção some."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-26",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "O que acontece quando você morre no GTA 6?",
+    "a": "Você perde o dinheiro do bolso, as armas que não são suas e as sacolas de saque, paga uma taxa no BuckMe e volta num lugar seguro perto dali. O carro pode ser apreendido."
+   },
+   {
+    "q": "Perde as armas ao morrer no GTA 6?",
+    "a": "Só as que não são suas, como as pegas do chão. As armas que você comprou ou ganhou ficam."
+   },
+   {
+    "q": "O dinheiro do banco some quando sou preso?",
+    "a": "Não. O saldo do BuckMe fica, com o desconto de uma taxa. A poupança Family Savings nunca se perde."
+   },
+   {
+    "q": "Como se render no GTA 6?",
+    "a": "Com a arma guardada e no máximo duas estrelas, segure R1 (RB no Xbox) quando o aviso aparecer. Isso é da Critical Hits."
+   },
+   {
+    "q": "É melhor morrer ou ser preso?",
+    "a": "As perdas são quase as mesmas. Ser preso mantém os bônus de comida e de treino, e render-se longe do carro evita o pátio."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-26T00:00:00Z",
+  "created_at": "2026-12-26T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 26/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Critical Hits e games.gg; o que é de fonte única está dito.",
+  "id": "gta6-preso-ou-morrer",
+  "category_id": "gta6-dicas",
+  "slug": "preso-ou-morrer",
+  "title": "Preso ou morto no GTA 6: o que você perde e como evitar",
+  "direct_answer": "Ao morrer ou ser preso no GTA 6, você perde todo o dinheiro do bolso (até US$ 20.000 por personagem), as armas que não são suas e as sacolas de saque que estiver carregando. O saldo do BuckMe fica, com o desconto de uma taxa, e a poupança Family Savings nunca se perde. As suas armas ficam. O carro pode ir para o pátio de apreensão. Em missão, as duas coisas só voltam você ao último ponto de controle.",
+  "location_text": null,
+  "steps": [
+   "Antes de se arriscar, deposite o dinheiro do bolso num caixa eletrônico.",
+   "Deixe o carro longe do lugar do crime: carro distante não é apreendido.",
+   "Para se render, guarde a arma e segure R1 (RB no Xbox) quando o aviso aparecer no canto inferior direito.",
+   "Se mudar de ideia quando o policial chegar para algemar, aperte Quadrado (X no Xbox) várias vezes para tentar escapar.",
+   "Depois, pegue o carro no pátio de apreensão ou pelo Scooter Bros."
+  ],
+  "reward": "Guardar o dinheiro e o carro antes de se arriscar",
+  "reward_type": "nenhuma",
+  "body_md": "## Morrer ou ser preso: lado a lado\n\n| | Morrer (Wasted) | Ser preso (Busted) |\n|---|---|---|\n| Dinheiro do bolso | Perde tudo | Perde tudo |\n| Saldo do BuckMe | Fica, menos uma taxa | Fica, menos uma taxa |\n| Family Savings | Fica | Fica |\n| Dinheiro guardado no esconderijo | Fica | Fica |\n| Suas armas | Ficam | Ficam |\n| Armas que não são suas | Perde | Perde |\n| Sacolas de saque | Perde | Perde, se a polícia pegar você antes de fugir do roubo |\n| Bônus de comida e treino | Perde | Ficam |\n| Onde você volta | Lugar seguro perto dali | Solto na rua, perto de onde foi pego |\n\nA tabela junta a Critical Hits (7/12) e a games.gg (atualizada em 18/12). O limite do bolso é de US$ 20.000 por personagem, e Jason e Lucia têm cada um o seu.\n\n## A taxa\n\nAs duas fontes dizem que sai dinheiro do [BuckMe](/gta-6/dinheiro/buckme/). A Critical Hits dá o valor: taxa hospitalar ou de liberação de até US$ 843. A games.gg fala só em uma pequena taxa de manutenção, sem valor.\n\n## E o carro?\n\n- **Morrendo dentro do seu carro:** ele vai para o pátio de apreensão.\n- **Preso ao volante:** se a polícia tira você do banco do motorista, o carro é apreendido e as sacolas do porta-malas somem.\n- **Preso longe do carro:** o carro fica onde está.\n- **Carro roubado sem registro:** some.\n\nPara ter o carro de volta, vá ao pátio ou chame o [Scooter Bros](/gta-6/veiculos/scooter-bros/). A games.gg avisa que buscar você mesmo mantém o que está no porta-malas, e que pelo Scooter Bros as sacolas podem se perder. As páginas que lemos não dão o endereço nem o preço do pátio.\n\n## Como se render\n\n1. Guarde a arma: a curta no bolso, a longa nas costas.\n2. Tenha no máximo duas estrelas.\n3. Quando o aviso aparecer no canto inferior direito, segure **R1** no PS5 ou **RB** no Xbox.\n4. Deixe o policial algemar.\n\nPara desistir e tentar fugir, aperte **Quadrado** (PS5) ou **X** (Xbox) várias vezes quando ele se aproximar. Se escapar, você não é preso e fica com tudo, mas o nível de procurado sobe.\n\nRender-se não muda o [perfil criminal](/gta-6/dicas/perfil-criminal/), segundo a games.gg. Nos perfis Psicopata e Irremediável a opção de se render some.\n\n## Em missão é diferente\n\nMorrer ou ser preso durante uma missão volta você ao último ponto de controle. As perdas acima valem para o jogo livre.\n\n## Como perder menos\n\n- **Deposite antes:** o dinheiro só entra no BuckMe por caixa eletrônico. Pelo celular não dá.\n- **Use o esconderijo:** no Capítulo 1, o assoalho do quarto do Jason guarda dinheiro.\n- **Estacione longe:** carro distante não é apreendido.\n- **Guarde o saque logo:** sacola na mão ou no porta-malas é a primeira coisa a sumir.\n- **Suas armas voltam:** estão no porta-malas do seu carro ou no armário de armas de uma Ammu-Nation.\n\nMelhor ainda é não ser pego: veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n\n## Aviso sobre o fim do Capítulo 1\n\nNo fim do Capítulo 1, o jogo tira o dinheiro do bolso, o saldo da conta do BuckMe e o que estiver sob o assoalho. Só a Family Savings passa para o Capítulo 2. Isso é da história, não de morrer ou ser preso.\n\n## O que ainda não se sabe\n\n- O valor exato da taxa em cada caso.\n- Onde fica o pátio de apreensão e quanto custa tirar o carro.\n- Se o valor da taxa muda com o perfil criminal ou com as estrelas.\n\n## Grau de certeza\n\n- O que se perde e o que fica: Critical Hits e games.gg batem.\n- Valor da taxa (até US$ 843): uma fonte só (Critical Hits).\n- Regras da rendição (duas estrelas, arma guardada, botões): uma fonte só (Critical Hits). A games.gg confirma o R1.\n- Bônus de comida e treino, lugar onde você volta e o aviso do Scooter Bros: uma fonte só (games.gg).\n- A pesquisa de intenção foi feita no SerpApi em 26/12; TechTudo e Eurogamer aparecem na busca mas não tratam das perdas.\n\n## Risco\n\nNenhum em ler. O risco é andar com o bolso cheio.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "Critical Hits: diferença entre morrer e se render",
+    "url": "https://criticalhits.com.br/dicas/gta-6-diferenca-entre-morrer-e-se-render/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: o que acontece quando você morre ou é preso",
+    "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/gta-6-o-que-acontece-quando-voc%C3%AA-morre-ou-%C3%A9-preso/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: dinheiro, esconderijo e BuckMe",
+    "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/grand-theft-auto-6-sistema-de-dinheiro-explicado-com-dinheiro-e-saques/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Preso ou morto no GTA 6: o que você perde e como evitar",
+  "seo_description": "O que acontece quando você morre ou é preso no GTA 6: o dinheiro do bolso, as armas, a taxa no BuckMe, o carro no pátio e como se render sem perder o carro."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 1,
+  "progress_required": "Libera na missão Down to Earth, no Capítulo 1",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não se aplica",
+  "common_mistakes": [
+   "Economizar o Foco fora do combate: ali ele não gasta a barra.",
+   "Deixar os cerca de 30 segundos acabarem: desligue antes e religue na hora.",
+   "Atirar na mira vermelha querendo manter o perfil Profissional.",
+   "Treinar só um personagem: Jason e Lucia têm níveis de Foco separados.",
+   "Confundir bônus com nível: café, chá e banho dão bônus que passa; o nível fica."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-26",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Como ativar o Modo Foco no GTA 6?",
+    "a": "Aperte os dois analógicos ao mesmo tempo: L3 + R3 no PS5, LS + RS no Xbox."
+   },
+   {
+    "q": "Como aumentar o Foco no GTA 6?",
+    "a": "Com estande de tiro, pesca, golfe, sinuca, basquete e meditação. O mais rápido é repetir o desafio iniciante do Rodgers Ranch & Shooting Range."
+   },
+   {
+    "q": "O Foco aumenta para sempre?",
+    "a": "Sim. Os níveis de Foco são permanentes, de 1 a 4. Só os bônus de comida, bebida e banho passam."
+   },
+   {
+    "q": "O que significam as cores do Modo Foco?",
+    "a": "Verde é dinheiro, roxo é droga, azul é polícia, vermelho é perigo ou arma no chão e branco é ponto de interesse. Isso é do TechTudo."
+   },
+   {
+    "q": "Quando o Modo Foco é liberado?",
+    "a": "Na missão Down to Earth, no Capítulo 1, segundo a games.gg."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-26T00:00:00Z",
+  "created_at": "2026-12-26T00:00:00Z",
+  "updated_at": "2026-12-26T00:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 26/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. TechTudo, games.gg, Pizza Fria e IGN Brasil; fonte única dita.",
+  "id": "gta6-modo-foco",
+  "category_id": "gta6-dicas",
+  "slug": "modo-foco",
+  "title": "Modo Foco no GTA 6: como usar, cores e como aumentar",
+  "direct_answer": "O Modo Foco do GTA 6 liga apertando os dois analógicos juntos: L3 + R3 no PS5, LS + RS no Xbox. Fora do combate, ele destaca o que importa por cor e não gasta a barra. Mirando, vira o Foco de Combate: o tempo desacelera, a barra gasta e a cor da mira diz se o tiro mata (vermelha) ou só derruba (amarela). O Foco tem quatro níveis, e os ganhos são permanentes. O jeito mais rápido de subir é repetir o desafio iniciante do estande Rodgers Ranch.",
+  "location_text": null,
+  "steps": [
+   "Aperte L3 + R3 juntos (LS + RS no Xbox) para ligar o Foco.",
+   "Leia as cores: verde é dinheiro, roxo é droga, azul é polícia, vermelho é perigo, branco é ponto de interesse.",
+   "Mire com o Foco ligado para entrar no Foco de Combate.",
+   "Mira amarela derruba sem matar; mira vermelha mata.",
+   "Para subir o nível, vá ao Rodgers Ranch & Shooting Range, pague US$ 5 e repita o desafio iniciante."
+  ],
+  "reward": "Tempo mais lento no tiroteio e visão que destaca dinheiro, polícia e pistas",
+  "reward_type": "nenhuma",
+  "body_md": "## Como ativar\n\n- **PS5:** L3 + R3 juntos.\n- **Xbox:** LS + RS juntos.\n- **Quando libera:** na missão Down to Earth, no Capítulo 1. Um tiroteio durante o voo abre o tutorial.\n\nA tela perde as cores, o tempo desacelera e o que importa ganha destaque. Jason e Lucia têm a mesma habilidade, com o mesmo efeito.\n\n## O que cada cor mostra\n\n| Cor | O que é |\n|---|---|\n| Verde | Dinheiro |\n| Roxo | Drogas |\n| Azul | Policiais |\n| Vermelho | Perigo: inimigos, alarmes, explosivos. Também armas no chão |\n| Branco | Outros pontos de interesse e eventos |\n\nA tabela é do TechTudo, que diz ter zerado o jogo.\n\n## Fora do combate\n\n- **Não gasta a barra.**\n- **Dura cerca de 30 segundos a pé.** Se acabar, espere alguns segundos. Se você desligar antes, religa na hora.\n- **Ao volante:** dura menos quanto mais rápido você vai. Ajuda nas fugas, de carro ou de barco.\n- **Sons:** um sinal branco pulsando mostra de onde vem um barulho e se é o começo de uma atividade.\n- **Perseguição:** o carro seguido deixa um rastro branco.\n- **Caça:** mostra as pegadas e a espécie. Escolhido o animal, a trilha fica na tela mesmo com o Foco desligado.\n- **Pesca:** mostra manchas claras na água, onde vale lançar. Veja o [guia de pesca](/gta-6/dicas/pesca/).\n- **Pistas:** destaca bilhetes com código e pacotes perdidos.\n\n## Foco de Combate\n\nMirar com o Foco ligado abre o Foco de Combate. Aqui a barra gasta.\n\n- **Inimigos em vermelho.**\n- **Mira amarela:** o tiro derruba sem matar. Vale para braços, pernas e mãos.\n- **Mira vermelha:** o tiro mata.\n- **Em veículo:** mirando, o Foco mostra os pontos fracos.\n\nO tiro amarelo é o que mantém o [perfil criminal](/gta-6/dicas/perfil-criminal/) em Profissional.\n\n## O que enche a barra\n\n- **Sozinha:** a barra volta depois que você para de usar.\n- **Pelo perfil criminal:** nos perfis Profissional e Hostil, derrubar sem matar recupera o Foco. Nos perfis Brutal e Psicopata, quem recupera é o tiro na cabeça.\n- **Bônus que passam:** café, chá e comida ou bebida com o ícone do Foco. Banho enche a barra e dá um bônus curto. Adrenalina enche a barra e reduz o gasto.\n\n## Como aumentar o Foco\n\nO Foco tem quatro níveis, e cada nível dá mais tempo de câmera lenta. O nível aparece no aplicativo [Fitness](/gta-6/dicas/fitness/), como um olho roxo, e na aba Jason & Lucia do menu.\n\n- **Os ganhos são permanentes.** Não há janela de treino nem limite por dia.\n- **Jason e Lucia sobem separados.**\n\n**O jeito mais rápido: estande de tiro**\n\n1. Vá ao Rodgers Ranch & Shooting Range, em Kelly County, na ponta nordeste de Port Gellhorn.\n2. Compre o termo de responsabilidade com o atendente, por US$ 5.\n3. Faça o desafio iniciante. Ele dura poucos segundos e conta mesmo com nota ruim.\n4. Saia, recomece e repita até o nível 4.\n\n**Outras formas, mais lentas**\n\n- Pesca\n- Golfe\n- Sinuca\n- Basquete\n- Meditação, nos pontos de meditação de Leonida\n- Em combate, cada inimigo derrubado ou tiro na cabeça que conta para o seu perfil\n\n## Troféu\n\nO troféu Pontaria focada pede cinco inimigos eliminados numa única ativação do Foco de Combate, segundo o TechTudo.\n\n## O que ainda não se sabe\n\n- Quanto tempo de câmera lenta cada nível dá.\n- Onde ficam todos os pontos de meditação.\n- Quanto cada atividade vale: a Beebom dá percentuais aproximados, a games.gg não.\n\n## Grau de certeza\n\n- Como ativar: TechTudo, games.gg e Pizza Fria.\n- Cores, duração de 30 segundos, sons, rastros e o troféu: uma fonte só (TechTudo).\n- Mira amarela e vermelha: TechTudo e IGN Brasil.\n- Ganhos permanentes e o estande Rodgers Ranch por US$ 5: Pizza Fria e games.gg.\n- Quatro níveis, bônus de café, chá, banho e adrenalina, e a missão que libera: uma fonte só (games.gg).\n- A pesquisa de intenção foi feita no SerpApi em 26/12.\n\n## Risco\n\nNenhum.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "TechTudo: Modo Foco",
+    "url": "https://www.techtudo.com.br/guia/2026/11/modo-foco-gta-6-edjogos.ghtml",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: como aumentar o Foco",
+    "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/grand-theft-auto-6-como-aumentar-o-focus-e-subir-de-n%C3%ADvel/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Pizza Fria: atributos de Jason e Lucia",
+    "url": "https://pizzafria.ig.com.br/artigos/gta-vi-aumentar-atributos-jason-lucia/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "IGN Brasil: perfil criminal",
+    "url": "https://br.ign.com/grand-theft-auto-vi/157927/perfil-criminal-em-gta-6-quais-os-niveis-e-como-funciona-o-sistema-de-moralidade-que-impacta-o-final",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Modo Foco no GTA 6: como ativar, as cores e como aumentar",
+  "seo_description": "Como ativar o Modo Foco no GTA 6 (L3 + R3), o que cada cor mostra, como funciona no tiroteio, o que enche a barra e o jeito mais rápido de subir o Foco."
  }
 ]

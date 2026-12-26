@@ -1545,4 +1545,67 @@ O Joey entrega a garagem e o carro Blazin'' Phoenix. A garagem fica atrás da lo
 update entries set body_md = replace(body_md, 'O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal.', 'O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal. A lista dos cinco desafios está no [guia de pesca](/gta-6/dicas/pesca/).') where id = 'gta6-garagens' and body_md not like '%dicas/pesca/%';
 update entries set body_md = replace(body_md, '| Pesca | 5% |', '| [Pesca](/gta-6/dicas/pesca/) | 5% |') where id = 'gta6-fitness' and body_md not like '%dicas/pesca/%';`,
   },
+  {
+    // Artigos de preso ou morrer e do Modo Foco, e revisão dos artigos de 23 a 26/12 com a pesquisa do SerpApi (26/12).
+    id: "156_preso_ou_morrer_modo_foco_e_revisao",
+    sql: `update entries set body_md = replace(replace(replace(replace(replace(replace(replace(replace(body_md, '| Nível | Como se chega | Bônus de Foco | O que muda |
+|---|---|---|---|
+| Professional | Derrubar sem matar e não ser visto | Ações sem morte | Dá para se render |
+| Hardened | Usar a força com frequência | Ações sem morte | Pode subir ou descer |
+| Violent | Matar policiais e civis sem necessidade, atirar em quem já caiu | Tiro na cabeça | Voltar exige mudar o jeito de jogar |
+| Psycho | Matar civis, policiais e animais domésticos com frequência | Tiro na cabeça | Não dá mais para se render |
+| Irredeemable | Continuar violento depois do Psycho | Nenhum | Permanente |
+
+', '| Nível | Em inglês | Ícone | Bônus de Foco | O que muda |
+|---|---|---|---|---|
+| Profissional | Professional | Amarelo | Ações sem morte | Dá para se render |
+| Hostil | Hardened | Laranja | Ações sem morte | Pode subir ou descer |
+| Brutal | Violent | Roxo | Tiro na cabeça | Voltar exige mudar o jeito de jogar |
+| Psicopata | Psycho | Cinza | Tiro na cabeça | Não dá mais para se render |
+| Irremediável | Irredeemable | Preto | Nenhum | Permanente |
+
+**Como se chega a cada um**
+
+- **Profissional:** derrubar sem matar e não ser visto.
+- **Hostil:** usar a força com frequência.
+- **Brutal:** matar policiais e civis sem necessidade, atirar em quem já caiu.
+- **Psicopata:** matar civis, policiais e animais domésticos com frequência.
+- **Irremediável:** continuar violento depois do Psicopata.
+
+'), 'que se apoia no texto de ajuda do próprio jogo.', 'que se apoia no texto de ajuda do próprio jogo. Os nomes em português e as cores dos ícones são do IGN Brasil. No resto desta página usamos os nomes em inglês, como aparecem na maioria dos guias.'), 'A Beebom diz que o ícone do Psycho racha em três estágios de aviso antes, e que a única saída é carregar um salvamento de antes da mudança.', 'Antes de travar, o jogo avisa que o perfil está se aproximando do Irredeemable e, depois, que está muito perto (games.gg). A Beebom fala em três estágios, com o ícone rachando. As duas dizem que a única saída é carregar um salvamento de antes da mudança.'), 'Veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).', 'Render-se não muda o perfil, segundo a games.gg. Veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/) e [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).'), 'No modo Foco (L3 e R3 mirando; LS e RS no Xbox)', 'No [Modo Foco](/gta-6/dicas/modo-foco/) (L3 e R3 mirando; LS e RS no Xbox)'), '- Onde ver o perfil: uma fonte só (All Things How).', '- Onde ver o perfil: All Things How, IGN Brasil e games.gg.
+- Nomes em português e cores dos ícones: IGN Brasil (25/11). A games.gg descreve os dois últimos como cinza claro e cinza escuro rachado.'), '- Estágios de aviso e o salvamento como saída: uma fonte só (Beebom).', '- Avisos antes do Irredeemable e o salvamento como saída: Beebom e games.gg.'), '- O Irredeemable muda o final: uma fonte só (VGC).', '- O perfil conta para o final: VGC e IGN Brasil.'), sources = sources || '[{"nome": "IGN Brasil: perfil criminal", "url": "https://br.ign.com/grand-theft-auto-vi/157927/perfil-criminal-em-gta-6-quais-os-niveis-e-como-funciona-o-sistema-de-moralidade-que-impacta-o-final", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "games.gg: perfil criminal", "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/gta-6-criminal-profile-entenda-todos-os-estados-e-como-funcionam/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, faq = faq || '[{"q": "O perfil criminal muda o final do GTA 6?", "a": "Sim, segundo a VGC e o IGN Brasil: é uma das coisas que contam para o final. Não contamos aqui como."}, {"q": "Como diminuir o perfil criminal no GTA 6?", "a": "Derrube inimigos sem matar, mirando nas áreas amarelas do Modo Foco, fuja sem ser visto e não mate civis, policiais nem animais domésticos."}, {"q": "Como se chamam os perfis criminais em português?", "a": "Profissional, Hostil, Brutal, Psicopata e Irremediável, segundo o IGN Brasil."}]'::jsonb, direct_answer = 'O perfil criminal do GTA 6 mede o quanto o personagem é violento. São cinco níveis: Profissional, Hostil, Brutal, Psicopata e Irremediável (em inglês: Professional, Hardened, Violent, Psycho e Irredeemable). Nos dois primeiros, derrubar sem matar dá bônus de Foco; no Brutal e no Psicopata, quem dá o bônus é o tiro na cabeça. No Psicopata você perde a opção de se render à polícia. Os quatro primeiros níveis têm volta. O Irremediável é permanente. Jason e Lucia têm perfis separados.', last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-perfil-criminal' and not (faq::text like '%O perfil criminal muda o final do GTA 6?%');
+update entries set body_md = replace(replace(replace(replace(replace(replace(body_md, '| # | Peixe | Peso mínimo | Isca | Onde |
+|---|---|---|---|---|
+| 1 | Stoplight Parrotfish | 2 lb | Salgada pequena | Gambit Bay |
+| 2 | Atlantic Spadefish | 6 lb | Salgada média | Leonida Straits, ao sul de Key Lento |
+| 3 | Channel Catfish | 6 lb 2 oz | Doce média | Buckskin Swamp |
+| 4 | Permit | 20 lb 2 oz | Salgada grande | Ao largo de Catalan Key |
+| 5 | Cobia | 21 lb 1 oz | Salgada grande | Atlântico, a leste de Vice Beach |
+
+', '| # | Peixe | Em inglês | Peso mínimo | Isca | Onde |
+|---|---|---|---|---|---|
+| 1 | Bodião-comum | Stoplight Parrotfish | 2 lb (0,9 kg) | Salgada pequena | Gambit Bay, a oeste de Key Lento |
+| 2 | Peixe-enxada | Atlantic Spadefish | 6 lb (2,7 kg) | Salgada média | Estreitos de Leonida, ao sul de Key Lento |
+| 3 | Bagre | Channel Catfish | 6 lb 2 oz (2,8 kg) | Doce média | Pântano Buckskin |
+| 4 | Sernambiguara | Permit | 20 lb 2 oz (9,1 kg) | Salgada grande | A leste da ponta sul de Catalan Key |
+| 5 | Bijupirá | Cobia | 21 lb 1 oz (9,6 kg) | Salgada grande | A leste de Vice Beach, em frente a Ocean Beach |
+
+- O primeiro desafio se chama Pegue um peixe maior.
+- No segundo, o Cal pede antes que você compre a isca salgada média e avise que comprou. Só então ele manda o lugar.
+- Na ficha do peixe, escolha enviar o resultado ao Cal. Se só aparecer a opção de soltar, o peso não bateu.
+'), 'A lista é da games.gg, atualizada em 24/12.', 'A lista bate na games.gg (atualizada em 24/12) e na Etalon Game (30/11), de onde vêm os nomes em português.'), '- O jogo mostra o peso em libras (lb). Uma libra dá cerca de 0,45 kg: a cobia do último desafio passa de 9,5 kg.
+', '- O jogo mostra o peso em libras (lb). Uma libra dá cerca de 0,45 kg.
+'), '- **Dinheiro:** nenhum. Peixe não se vende.', '- **Jantar:** dá para ficar com o peixe e grelhar na churrasqueira.
+- **Dinheiro:** nenhum. Peixe não se vende.'), '- Se dá para guardar o peixe: uma fonte fala em pescar e soltar, outra mostra a opção Keep na tela.
+', ''), '- Lista dos cinco desafios, com peso e isca: uma fonte só (games.gg). O KeenGamer confirma o primeiro.', '- Lista dos cinco desafios, com peso e isca: games.gg e Etalon Game batem.
+- Ficar com o peixe para grelhar: Solo Jugadores e Eurogamer.'), sources = sources || '[{"nome": "Etalon Game: desafios de pesca do Cal", "url": "https://etalongame.com/pt/gta-6-pesca-desafios-cal/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Solo Jugadores: como pescar", "url": "https://www.solojugadores.com/pt/gta-vi-como-pescar-dicas/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, faq = faq || '[{"q": "Onde comprar vara de pesca no GTA 6?", "a": "A vara não se compra. Pegue de graça no píer atrás da casa do Jason ou em outros cais e barcos de pesca. O que se compra são as iscas, na Iscas e Armas Chuck''s, em Key Lento."}, {"q": "Qual isca usar no desafio Pegue um peixe maior?", "a": "A isca de água salgada pequena, que já vem com você. O peixe é o bodião-comum, de mais de 2 libras, em Gambit Bay."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-pesca' and not (faq::text like '%Onde comprar vara de pesca no GTA 6?%');
+update entries set body_md = replace(body_md, 'São cinco níveis, e o último não tem volta.', 'São cinco níveis, e o último não tem volta. Se não der para fugir, veja [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/) e como se render. O [Modo Foco](/gta-6/dicas/modo-foco/) mostra os policiais em azul.'), faq = faq || '[{"q": "O que acontece se eu for preso no GTA 6?", "a": "Você perde o dinheiro do bolso e as armas que não são suas, paga uma taxa no BuckMe e é solto perto dali. O carro pode ir para o pátio."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-como-fugir-da-policia' and not (faq::text like '%O que acontece se eu for preso no GTA 6?%');
+update entries set body_md = replace(body_md, '- A pesca libera quando o Cal convida, na história.
+- Os percentuais vêm de uma fonte só.', '- A pesca dá para fazer desde o começo, com a vara do píer da casa do Jason.
+- Os percentuais vêm de uma fonte só.
+- Os ganhos de Foco são permanentes e o nível vai de 1 a 4 (Pizza Fria e games.gg). Veja o [guia do Modo Foco](/gta-6/dicas/modo-foco/).'), sources = sources || '[{"nome": "Pizza Fria: atributos de Jason e Lucia", "url": "https://pizzafria.ig.com.br/artigos/gta-vi-aumentar-atributos-jason-lucia/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "games.gg: como aumentar o Foco", "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/grand-theft-auto-6-como-aumentar-o-focus-e-subir-de-n%C3%ADvel/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, faq = faq || '[{"q": "Como deixar o Jason musculoso no GTA 6?", "a": "Treinando força com frequência: pesos no terraço da casa dele ou aparelhos de academia. Termine o exercício antes de sair, senão o progresso da sessão se perde, e coma proteína depois."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-fitness' and not (faq::text like '%Como deixar o Jason musculoso no GTA 6?%');
+update entries set faq = faq || '[{"q": "Dá para jogar GTA 6 no celular?", "a": "Não. O GTA 6 saiu para PS5 e Xbox Series. Este guia é sobre o celular que Jason e Lucia usam dentro do jogo."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-aplicativos-do-celular' and not (faq::text like '%Dá para jogar GTA 6 no celular?%');
+update entries set faq = faq || '[{"q": "O GTA 6 tem WhatsApp?", "a": "Não com esse nome. O aplicativo de mensagens do jogo se chama WhatUp e funciona como uma paródia."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-whatup-e-contatos' and not (faq::text like '%O GTA 6 tem WhatsApp?%');
+update entries set body_md = replace(body_md, 'O risco é andar com dinheiro no bolso.', 'O risco é andar com dinheiro no bolso. Veja [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).'), last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-buckme' and body_md not like '%erde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).%';`,
+  },
 ];

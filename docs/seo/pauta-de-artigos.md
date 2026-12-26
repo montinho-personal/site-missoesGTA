@@ -380,6 +380,28 @@ Fontes lidas: VGC, All Things How e Beebom (perfil); games.gg (2), KeenGamer e C
 Ideias que apareceram: lista dos 35 peixes com lugar (hoje fonte única), os quatro desafios de pesca do menu, o que se perde ao ser preso.
 
 
+### Preso ou morrer, Modo Foco e revisão com o SerpApi (26/12/2026)
+
+Com o ok do Montinho ("Pode fazer os artigos de ser preso ou morrer e Modo Foco com serp api. E pode revisar os que você fez sem usar a serp"). O SerpApi voltou a responder em 26/12. Foram 16 consultas (Google Brasil, em português): 3 para os artigos novos e 13 para os artigos de 23 a 26/12.
+
+| Artigo | O que a busca mostrou | O que fizemos |
+|---|---|---|
+| `/gta-6/dicas/preso-ou-morrer/` (novo) | Quase só vídeo; texto de Critical Hits e games.gg | Tabela morrer x ser preso, a taxa, o carro, como se render |
+| `/gta-6/dicas/modo-foco/` (novo) | TechTudo em 1º; REL "aumentar foco", "como meditar", "estande de tiro" | Cores, Foco de Combate, o que enche a barra, estande Rodgers Ranch |
+| Perfil criminal | TechTudo, Tecmundo, IGN Brasil; REL "Hostil", "irremediável", "muda o final", "como diminuir" | Nomes em português e cores (IGN Brasil), 3 perguntas novas, avisos com 2ª fonte |
+| Pesca | Solo Jugadores, Etalon Game, Eurogamer; REL "Pegue um peixe maior", "peixe enxada", "bodião comum", "onde comprar vara" | Nomes em português e kg; a lista dos 5 desafios ganhou 2ª fonte; 2 perguntas novas |
+| Fugir da polícia | Tecmundo, TechTudo, Eurogamer; REL "perfil criminal" | Ligação com preso ou morrer e Modo Foco; 1 pergunta nova |
+| Fitness | Pizza Fria, Tecmundo; REL "como deixar o Jason musculoso", "foco permanente" | Foco permanente (2 fontes), correção sobre quando a pesca libera, 1 pergunta nova |
+| Aplicativos do celular | PAA "É possível jogar GTA 6 no celular?" | 1 pergunta nova |
+| WhatUp e Contatos | "Vai ter WhatsApp no GTA 6?" (SBT, vídeos) | 1 pergunta nova |
+| BuckMe | Arkade, TechTudo; REL "como aumentar limite" (já coberto) | Ligação com preso ou morrer |
+| WAiNK, garagens, Scooter Bros, RydeMe, Câmera, plug-ins | Intenções já cobertas | Sem mudança |
+
+Liberados no ambiente, com o ok do Montinho no cartão: techtudo.com.br, solojugadores.com, eurogamer.pt, etalongame.com e br.ign.com.
+
+Ideias que apareceram: "Key Cloner não aparece / não funciona" (sem fonte ainda), pátio de apreensão (onde fica e quanto custa), pontos de meditação, estande de tiro e medalhas, "quantos carros posso ter", "estrela vermelha", finais e perfil criminal (spoiler: só com ok), Arkade como concorrente do BuckMe, Phoenix vermelho da missão Atenção Indesejada.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
