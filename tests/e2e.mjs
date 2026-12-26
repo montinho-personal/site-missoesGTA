@@ -235,8 +235,9 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   await page.waitForSelector("[role=status]");
   ok("envio da comunidade é aceito", true);
 
-  // lista de espera
-  await page.goto(BASE + "/app/", { waitUntil: "networkidle" });
+  // lista de espera ("load" e não "networkidle": o Chromium às vezes deixa aberta a revalidação dos prefetches em cache,
+  // com o servidor já respondido, e a rede nunca fica ociosa; o preenchimento abaixo já espera o formulário)
+  await page.goto(BASE + "/app/", { waitUntil: "load" });
   await page.getByLabel("Seu e-mail").fill("teste-e2e@example.com");
   await page.locator("#avise-me").getByRole("checkbox").check();
   await page.waitForTimeout(2600);
