@@ -402,6 +402,20 @@ Liberados no ambiente, com o ok do Montinho no cartão: techtudo.com.br, solojug
 Ideias que apareceram: "Key Cloner não aparece / não funciona" (sem fonte ainda), pátio de apreensão (onde fica e quanto custa), pontos de meditação, estande de tiro e medalhas, "quantos carros posso ter", "estrela vermelha", finais e perfil criminal (spoiler: só com ok), Arkade como concorrente do BuckMe, Phoenix vermelho da missão Atenção Indesejada.
 
 
+### Meditação e pátio de apreensão (26/12/2026)
+
+Com o ok do Montinho ("Pode"). SerpApi: 4 consultas (2 em português, 2 em inglês).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/meditacao/` | Vídeos, mapa do GTA Base, TechTudo; em inglês IGN, PowerPyx, GameSpot, Polygon | Como meditar com os botões, tabela dos 10 pontos, por que uns dizem 10, 11 ou 18, o ponto que se perde e o troféu com 15 |
+| `/gta-6/veiculos/patio-de-apreensao/` | Vídeos, games.gg, bo3.gg, GameBoost; em inglês Game8, IGN, Polygon | Tabela comparando buscar você mesmo e Scooter Bros, os 11 pátios, o aviso do porta-malas |
+
+Fontes lidas: games.gg (2) e TechTudo. Polygon, Game8, Duuro, IGN, GTA Base e PowerPyx só pelo trecho da busca. bo3.gg não abriu.
+
+Ideias que apareceram: "Jutting Cliff Meditation location" e "Worn Stone Meditation location" (buscas por ponto), "GTA 6 Hamlet impound lot location", "Vice City impound location", missão Impounded Vehicle, clubes de strip (TechTudo), "como conseguir o melhor final" (spoiler: só com ok).
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

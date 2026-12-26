@@ -1608,4 +1608,18 @@ update entries set faq = faq || '[{"q": "Dá para jogar GTA 6 no celular?", "a":
 update entries set faq = faq || '[{"q": "O GTA 6 tem WhatsApp?", "a": "Não com esse nome. O aplicativo de mensagens do jogo se chama WhatUp e funciona como uma paródia."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-whatup-e-contatos' and not (faq::text like '%O GTA 6 tem WhatsApp?%');
 update entries set body_md = replace(body_md, 'O risco é andar com dinheiro no bolso.', 'O risco é andar com dinheiro no bolso. Veja [o que você perde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).'), last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-buckme' and body_md not like '%erde ao ser preso ou morrer](/gta-6/dicas/preso-ou-morrer/).%';`,
   },
+  {
+    // Artigos de meditação e do pátio de apreensão (26/12): o seed relê os arquivos; quatro artigos ganham os links.
+    id: "157_artigos_meditacao_e_patio",
+    sql: `update entries set body_md = replace(replace(body_md, 'As páginas que lemos não dão o endereço nem o preço do pátio.', 'Veja [onde ficam os pátios e como tirar o carro](/gta-6/veiculos/patio-de-apreensao/).'), '- Onde fica o pátio de apreensão e quanto custa tirar o carro.
+', ''), updated_at = now() where id = 'gta6-preso-ou-morrer' and body_md not like '%veiculos/patio-de-apreensao/%';
+update entries set body_md = replace(replace(body_md, '- Meditação, nos pontos de meditação de Leonida', '- [Meditação](/gta-6/dicas/meditacao/), nos 10 pontos de Leonida'), '- Onde ficam todos os pontos de meditação.
+', ''), updated_at = now() where id = 'gta6-modo-foco' and body_md not like '%dicas/meditacao/%';
+update entries set body_md = replace(body_md, '| Meditação | 12% |', '| [Meditação](/gta-6/dicas/meditacao/) | 12% |'), updated_at = now() where id = 'gta6-fitness' and body_md not like '%dicas/meditacao/%';
+update entries set body_md = replace(body_md, '## Grau de certeza', '## Carro no pátio da polícia
+
+O Scooter Bros também tira carro apreendido, por US$ 550 a US$ 700, mas as sacolas do porta-malas podem sumir. Veja [os 11 pátios e como tirar o carro de graça](/gta-6/veiculos/patio-de-apreensao/).
+
+## Grau de certeza'), updated_at = now() where id = 'gta6-scooter-bros' and body_md not like '%veiculos/patio-de-apreensao/%';`,
+  },
 ];
