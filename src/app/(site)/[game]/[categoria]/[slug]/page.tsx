@@ -9,7 +9,7 @@ import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, near
 import { TipVideos } from "@/components/TipVideos";
 import { VideoDoCanal } from "@/components/VideoDoCanal";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
-import { ehTreino } from "@/lib/treino";
+import { campanhaDoTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
 import { VideoDoGuia } from "@/components/VideoDoGuia";
 import { segundosDoVideo, tituloLimpo, videoDoGuiaLd } from "@/lib/videos-do-canal";
@@ -91,6 +91,7 @@ export default async function EntryPage({ params }: Props) {
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
   const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
+  const treino = campanhaDoTreino(entry);
   // Faro de Grana: ficha com dinheiro, cofre, mercadoria ou item valioso ganha o quadro de marcar (mesmo id da ferramenta). Ficha de veículo já tem o quadro da coleção.
   const achados = montarAchados(all);
   // Ficha que é missão, roubo, encontro ou evento ganha o quadro do Corre Fora do Radar no lugar do quadro do achado: um registro só por ficha.
@@ -260,8 +261,8 @@ export default async function EntryPage({ params }: Props) {
               : armaBruta && !arma ? <ConviteFerramenta f={ferramenta("armas")} game={game} placement="ficha_apos_passos" context={entry.id} />
               : null}
 
-            {/* Só nas dicas do Treino de Leonida: o link para o site do Montinho. */}
-            {ehTreino(entry.tags) && <MontinhoTreino context={entry.id} />}
+            {/* Só nas dicas do Treino de Leonida e no artigo de Fitness: o link para o site do Montinho. */}
+            {treino && <MontinhoTreino context={entry.id} campaign={treino} />}
 
             {hasPitch && <AppPitch entry={entry} nearby={nearby} sameRegion={sameRegion} sale={sale} />}
 

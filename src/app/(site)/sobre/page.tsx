@@ -4,6 +4,7 @@ import { Callout, JsonLd } from "@/components/ui";
 import { pageMeta, orgLd } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { narrators } from "@/lib/voice";
+import { montinhoUrl } from "@/lib/treino";
 
 export const metadata = pageMeta({ title: "Sobre o projeto", description: `Quem faz o ${site.name}, por que ele existe e como trabalhamos: um portal independente de fãs sobre os segredos de GTA 6.`, path: "/sobre/" });
 
@@ -41,7 +42,7 @@ export default function Sobre() {
           <li><strong>Piada é piada, fato é fato.</strong> O humor fica nos textos do site. A ficha de cada descoberta é seca de propósito.</li>
         </ul>
         <h2>Quem faz de verdade</h2>
-        <p>Uma equipe pequena de jogadores que acompanha a série desde os primeiros jogos. Quando uma descoberta for testada por alguém da equipe dentro do jogo, a página registra a plataforma, a versão e a data.</p>
+        <p>Uma equipe pequena de jogadores que acompanha a série desde os primeiros jogos. À frente dela está o Montinho, dono deste guia. Fora do jogo, ele é personal trainer: conheça o trabalho dele em <a href={montinhoUrl("sobre", "sobre")} target="_blank" rel="noopener">montinhopersonal.com.br</a>. Quando uma descoberta for testada por alguém da equipe dentro do jogo, a página registra a plataforma, a versão e a data.</p>
         <h2>Como o projeto se sustenta</h2>
         <p>O portal é gratuito e as respostas ficam completas aqui. O projeto se mantém com o <Link href="/app/">aplicativo</Link>, que vende organização e praticidade para quem quer explorar a fundo. Não escondemos resposta para forçar ninguém a comprar. Isso é coisa de vilão de missão secundária.</p>
         <h2>Para ir mais fundo</h2>
