@@ -1524,4 +1524,18 @@ Um aviso: viagem rápida nem sempre ajuda.') where id = 'gta6-aplicativos-do-cel
     sql: `update entries set body_md = replace(body_md, '- **Guias:** a [Câmera do celular]', '- **Mensagens e ligações:** o guia do [WhatUp e dos Contatos](/gta-6/dicas/whatup-e-contatos/). E, para usar o scanner, [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n- **Guias:** a [Câmera do celular]') where id = 'gta6-aplicativos-do-celular' and body_md not like '%dicas/whatup-e-contatos/%';
 update entries set body_md = replace(body_md, '## O que ainda não se sabe', 'Para usar o scanner numa fuga, veja [como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/).\n\n## O que ainda não se sabe') where id = 'gta6-plug-ins-do-celular' and body_md not like '%dicas/como-fugir-da-policia/%';`,
   },
+  {
+    // Artigo de garagens: passo a passo da garagem de Scuttlebutt Drive, com a segunda fonte (ok do dono em 26/12).
+    id: "154_garagem_scuttlebutt_drive",
+    sql: `update entries set body_md = replace(replace(replace(body_md, '- **Scuttlebutt Drive Garage, em Key Lento:** o KeenGamer liga aos desafios de pesca do Cal. Fonte única.', '- **Scuttlebutt Drive Garage, em Key Lento:** prêmio dos desafios de pesca do Cal. O passo a passo está logo abaixo.'), '## Grau de certeza', '## Como liberar a garagem de Scuttlebutt Drive
+
+1. Jogue com o Jason e faça todos os desafios de pesca do Cal. Eles começam no Capítulo 1, com o desafio Catch a Bigger Fish.
+2. No último, pesque uma cobia de mais de 9,5 kg em Ocean Beach.
+3. Fale com o Joey na Coastal Auto Care, em Key Lento.
+
+O Joey entrega a garagem e o carro Blazin'' Phoenix. A garagem fica atrás da loja Canoes and Kayaks e tem uma vaga. Ela não está à venda e não conta para o troféu Little Boxes. O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal.
+
+## Grau de certeza'), '- Se dá para vender garagem: nenhuma fonte diz.', '- Garagem de Scuttlebutt Drive: duas fontes ligam à pesca do Cal; o passo a passo e o nome do carro vêm de uma (Critical Hits).
+- Se dá para vender garagem: nenhuma fonte diz.'), sources = sources || '[{"nome": "Critical Hits: garagem de Scuttlebutt Drive", "url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-a-garagem-scuttlebutt-drive/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, faq = faq || '[{"q": "Como liberar a garagem de Scuttlebutt Drive?", "a": "Termine os desafios de pesca do Cal com o Jason e fale com o Joey na Coastal Auto Care. Ele entrega a garagem e o carro Blazin'' Phoenix."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-garagens' and body_md not like '%Como liberar a garagem de Scuttlebutt%';`,
+  },
 ];
