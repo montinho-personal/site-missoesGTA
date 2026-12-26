@@ -1640,4 +1640,9 @@ A lista completa, com itens e missões, está em [o que fazer antes do fim do Ca
     sql: `update entries set body_md = replace(body_md, 'Veja [todas as garagens](/gta-6/veiculos/garagens/).', 'Veja [o lugar exato no mapa](/gta-6/veiculos/pesca-cal-phoenix/) e [todas as garagens](/gta-6/veiculos/garagens/).'), updated_at = now() where id = 'gta6-pesca' and body_md not like '%pesca-cal-phoenix%';
 update entries set body_md = replace(body_md, 'está no [guia de pesca](/gta-6/dicas/pesca/).', 'está no [guia de pesca](/gta-6/dicas/pesca/), e o lugar no mapa, na [ficha do Blazin'' Phoenix](/gta-6/veiculos/pesca-cal-phoenix/).'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%pesca-cal-phoenix%';`,
   },
+  {
+    // Shorts do próprio canal abertos em 26/12 (serial killer, onde vender, clonador de chave): só o seed relê tip-videos.json.
+    id: "160_shorts_de_26_12",
+    sql: `select 1;`,
+  },
 ];
