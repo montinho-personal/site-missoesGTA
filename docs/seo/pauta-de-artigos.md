@@ -366,6 +366,20 @@ Fontes lidas: KeenGamer (2), Beebom (5, parte de antes do lançamento), VGC, gam
 Ideias que apareceram: perfil criminal (cinco níveis; o último não tem volta), o que se perde ao ser preso, lista completa de contatos, Lembretes.
 
 
+### Perfil criminal e pesca (26/12/2026)
+
+Com o ok do Montinho ("Pode fazer os artigos do perfil criminal e da pesca"). Comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/perfil-criminal/` | Red Bull, VGC, Insider Gaming, Dot Esports, Beebom, GTABase (inglês) | Tabela dos cinco níveis, o que puxa para cada lado, onde ver o perfil e o aviso do Irredeemable, sem contar o final |
+| `/gta-6/dicas/pesca/` | games.gg, KeenGamer, GTA Boss, FinalBoss (inglês) | Os 5 desafios do Cal numa tabela com peso, isca e lugar, o prêmio (carro e garagem), as 6 iscas com preço e os comandos de PS5 e Xbox |
+
+Fontes lidas: VGC, All Things How e Beebom (perfil); games.gg (2), KeenGamer e Critical Hits (pesca). Não abriram: iGeeksBlog, ClutchPoints, Dot Esports, FinalBoss e GamesRadar.
+
+Ideias que apareceram: lista dos 35 peixes com lugar (hoje fonte única), os quatro desafios de pesca do menu, o que se perde ao ser preso.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

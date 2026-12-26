@@ -1538,4 +1538,11 @@ O Joey entrega a garagem e o carro Blazin'' Phoenix. A garagem fica atrás da lo
 ## Grau de certeza'), '- Se dá para vender garagem: nenhuma fonte diz.', '- Garagem de Scuttlebutt Drive: duas fontes ligam à pesca do Cal; o passo a passo e o nome do carro vêm de uma (Critical Hits).
 - Se dá para vender garagem: nenhuma fonte diz.'), sources = sources || '[{"nome": "Critical Hits: garagem de Scuttlebutt Drive", "url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-a-garagem-scuttlebutt-drive/", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb, faq = faq || '[{"q": "Como liberar a garagem de Scuttlebutt Drive?", "a": "Termine os desafios de pesca do Cal com o Jason e fale com o Joey na Coastal Auto Care. Ele entrega a garagem e o carro Blazin'' Phoenix."}]'::jsonb, last_verified_on = '2026-12-26', updated_at = now() where id = 'gta6-garagens' and body_md not like '%Como liberar a garagem de Scuttlebutt%';`,
   },
+  {
+    // Artigos do perfil criminal e da pesca (26/12): o seed relê os arquivos; três artigos ganham os links.
+    id: "155_artigos_perfil_criminal_e_pesca",
+    sql: `update entries set body_md = replace(body_md, 'Atacar policiais e civis puxa o perfil criminal do personagem para o lado violento. São cinco níveis, e o último não tem volta, segundo a Beebom.', 'Atacar policiais e civis puxa o [perfil criminal](/gta-6/dicas/perfil-criminal/) do personagem para o lado violento. São cinco níveis, e o último não tem volta.') where id = 'gta6-como-fugir-da-policia' and body_md not like '%dicas/perfil-criminal/%';
+update entries set body_md = replace(body_md, 'O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal.', 'O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal. A lista dos cinco desafios está no [guia de pesca](/gta-6/dicas/pesca/).') where id = 'gta6-garagens' and body_md not like '%dicas/pesca/%';
+update entries set body_md = replace(body_md, '| Pesca | 5% |', '| [Pesca](/gta-6/dicas/pesca/) | 5% |') where id = 'gta6-fitness' and body_md not like '%dicas/pesca/%';`,
+  },
 ];
