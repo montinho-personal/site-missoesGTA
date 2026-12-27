@@ -1645,4 +1645,16 @@ update entries set body_md = replace(body_md, 'está no [guia de pesca](/gta-6/d
     id: "160_shorts_de_26_12",
     sql: `select 1;`,
   },
+  {
+    // Artigos dos carros à prova de balas e do relacionamento (27/12): o seed relê os arquivos; quatro artigos ganham os links.
+    id: "161_artigos_blindados_e_relacionamento",
+    sql: `update entries set body_md = replace(body_md, 'O nível máximo é Hot Together (4/4).', 'O nível máximo é Hot Together (4/4): veja [como aumentar](/gta-6/dicas/relacionamento-jason-e-lucia/).'), updated_at = now() where id = 'gta6-finais' and body_md not like '%relacionamento-jason-e-lucia%';
+update entries set body_md = replace(body_md, '| Relação com a Lucia |', '| [Relação com a Lucia](/gta-6/dicas/relacionamento-jason-e-lucia/) |'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-1' and body_md not like '%relacionamento-jason-e-lucia%';
+update entries set body_md = replace(body_md, 'segundo a games.gg. Nenhuma fonte dá números.', 'segundo a games.gg. Nenhuma fonte dá números. Veja [o que aumenta e o que faz cair](/gta-6/dicas/relacionamento-jason-e-lucia/).'), updated_at = now() where id = 'gta6-whatup-e-contatos' and body_md not like '%relacionamento-jason-e-lucia%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Carro que aguenta tiro
+
+Quatro carros já vêm com alguma proteção. Veja [onde achar os carros à prova de balas](/gta-6/veiculos/carros-a-prova-de-balas/).
+
+## O que ainda não se sabe'), updated_at = now() where id = 'gta6-como-fugir-da-policia' and body_md not like '%carros-a-prova-de-balas%';`,
+  },
 ];

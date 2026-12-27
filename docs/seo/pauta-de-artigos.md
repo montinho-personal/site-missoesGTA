@@ -430,6 +430,20 @@ Fontes lidas: IGN Brasil, TechTudo e MetaForge (capítulo); Pizza Fria, Insider 
 Ideias que apareceram: o que fazer antes do fim do Capítulo 2 (TechTudo tem) e do Capítulo 3, lista de missões por capítulo, "quantos capítulos tem GTA 6", missões da Shirley, relação com a Lucia.
 
 
+### Carros à prova de balas e relacionamento (27/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 7 consultas (4 para escolher a pauta, 3 para escrever).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/veiculos/carros-a-prova-de-balas/` | Vídeos e Reels, Pizza Fria; em inglês VICE, Eurogamer, VGC, Polygon | Tabela do que cada carro aguenta, divergências ditas, código da garagem e ligação com as fichas |
+| `/gta-6/dicas/relacionamento-jason-e-lucia/` | IGN Brasil, Eurogamer, GTABase, Pizza Fria; em inglês Polygon, CBR, Forbes | O que aumenta, o que derruba e como recuperar numa página, com a Old Goliath e o Capítulo 1 |
+
+Deixado de fora de propósito: repetir o mesmo roubo trocando de personagem para ganhar bônus (parece brecha do jogo).
+
+Ideias que apareceram: as 6 bicicletas Pedal Power (há mais de uma fonte: Critical Hits, PowerPyx, Game8, Portal do Pixel), o que fazer antes do fim do Capítulo 2 (Solo Jugadores, Sortir à Paris), "Tsunami Zorrusso localização" e "é qual carro na vida real", "relacionamento no Capítulo 4".
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
