@@ -444,6 +444,20 @@ Deixado de fora de propósito: repetir o mesmo roubo trocando de personagem para
 Ideias que apareceram: as 6 bicicletas Pedal Power (há mais de uma fonte: Critical Hits, PowerPyx, Game8, Portal do Pixel), o que fazer antes do fim do Capítulo 2 (Solo Jugadores, Sortir à Paris), "Tsunami Zorrusso localização" e "é qual carro na vida real", "relacionamento no Capítulo 4".
 
 
+### Bicicletas Pedal Power e fim do Capítulo 2 (27/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 8 consultas.
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/veiculos/bicicletas-pedal-power/` | Rock Paper Shotgun, PowerPyx, Game8, Game Rant, IGN; em português, Critical Hits e Portal do Pixel (busca anterior) | Avisa que a Candyman pode sumir e separa da moto da árvore |
+| `/gta-6/dicas/antes-do-fim-do-capitulo-2/` | Reels, Sortir à Paris, IGN Brasil, TechTudo; em inglês Eurogamer, GameSpot, Beebom | O que some, o que fica e o que trava numa página só, com as divergências ditas |
+
+O Starlet Motel já tinha página (`starlet-motel-o-que-fazer-antes-de-sair-capitulo-2`): ela fica com cartas, revistas, Wyman e colar; o artigo novo só resume e aponta para lá.
+
+Ideias que apareceram: o que fazer antes do fim do Capítulo 3 (MetaForge e GTABase têm), lista das 27 missões do Capítulo 2, 11 motos de corrida (MetaForge), 34 relógios (TechTudo), desafio de BMX, "o que acontece quando você morre".
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
