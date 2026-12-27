@@ -12,7 +12,7 @@ export function SeguirCanal({ context, placement = "fim_do_artigo" }: { context?
   return (
     <aside data-seguir-canal data-seguir-redes aria-labelledby="h-redes" className="card max-w-3xl border-pink/40 bg-gradient-to-br from-pink/10 via-ink-800 to-ink-800 p-5 sm:p-6 no-print">
       <p className="label text-pink inline-flex items-center gap-2"><Icon name="play" size={16} />YouTube e Instagram</p>
-      <h2 id="h-redes" className="mt-2 font-display text-xl sm:text-2xl font-extrabold leading-tight">Missões secretas em vídeos de 40 segundos</h2>
+      <h2 id="h-redes" className="mt-2 font-display text-xl sm:text-2xl font-extrabold leading-tight">Missões secretas em vídeos de menos de 1 minuto</h2>
       <p className="mt-2 text-fg-muted">O lugar no mapa, o passo a passo e o prêmio, direto ao ponto. Siga para ver as próximas antes de todo mundo.</p>
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         <TrackLink {...ext} href={canal.inscrever} className="btn btn-primary" event="cta_click" params={{ cta_key: "youtube_inscrever", ...p }}>
@@ -70,7 +70,7 @@ export function SeguirCanalMenu() {
         <span className="grid size-10 shrink-0 place-items-center rounded-full bg-pink/15 text-pink"><Icon name="play" size={22} /></span>
         <span className="min-w-0">
           <span className="block font-display text-lg font-bold leading-tight text-fg">Siga no YouTube</span>
-          <span className="block text-sm text-fg-muted">Missões secretas em vídeos de 40 segundos</span>
+          <span className="block text-sm text-fg-muted">Missões secretas em vídeos de menos de 1 minuto</span>
         </span>
       </TrackLink>
       <TrackLink {...ext} href={instagram.url} className={box} event="cta_click" params={{ cta_key: "instagram_seguir", placement: "menu_mobile" }}>

@@ -3,8 +3,8 @@
 import { thumbUrl } from "@/lib/video-url";
 import { SeguirCanalLinha } from "./SeguirCanal";
 
-// Sem a duração conhecida, vale a dos Shorts do canal (uns 40 segundos); o vídeo deitado passa disso e diz quanto dura.
-const duracao = (seg?: number) => !seg || seg <= 60 ? "Uns 40 segundos" : seg < 120 ? "Pouco mais de 1 minuto" : `Uns ${Math.round(seg / 60)} minutos`;
+// Sem a duração conhecida, vale a dos Shorts do canal (menos de 1 minuto); o vídeo deitado passa disso e diz quanto dura.
+const duracao = (seg?: number) => !seg || seg <= 60 ? "Menos de 1 minuto" : seg < 120 ? "Pouco mais de 1 minuto" : `Uns ${Math.round(seg / 60)} minutos`;
 
 export function VideoDoGuia({ videoId, title, href, context, segundos }: { videoId: string; title: string; href: string; context: string; segundos?: number }) {
   const capa = thumbUrl({ platform: "youtube", id: videoId });
