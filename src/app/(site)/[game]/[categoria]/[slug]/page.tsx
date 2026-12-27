@@ -173,7 +173,7 @@ export default async function EntryPage({ params }: Props) {
 
       <div className="relative mt-6">
         <div className="spoiler-veil absolute inset-x-0 top-0 z-10 card p-6 flex-col items-start gap-3 max-w-3xl">
-          <p className="font-display text-xl font-bold">Esta página tem spoilers da história</p>
+          <p className="font-display text-xl font-bold">Segura essa fita: tem spoiler da história</p>
           <p className="text-fg-muted">Sua proteção contra spoilers está ligada. O conteúdo fica coberto até você decidir ver.</p>
           <RevealButton />
         </div>

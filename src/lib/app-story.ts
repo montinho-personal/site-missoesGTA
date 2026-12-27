@@ -3,6 +3,7 @@
 // A ideia: o app revela o segredo; a aventura (a fuga, o caos, a história) é do jogador.
 // Atenção: a piada do 4,20 depende do preço. Se o preço mudar no painel, revise estes textos,
 // o cartão do menu (Chrome.tsx), o painel que sobe (sticky-copy.ts) e as chamadas (migração 011).
+// A voz da marca inteira, com vocabulário e regras por canal, está em docs/30-identidade-verbal.md.
 
 /**
  * O gancho na língua da rua (decisão do Montinho em 27/11/2026): "{n} segredos pra meter o loko".
@@ -19,6 +20,8 @@ export const appStory = {
   /** A assinatura. Vai em toda chamada principal. */
   tagline: "O segredo a gente revela. A aventura é você quem vive.",
   taglineShort: "O segredo a gente revela. A aventura é sua.",
+  /** Fecho das chamadas (identidade verbal, 27/12/2026). Não troca a assinatura dos títulos: entra no texto de apoio. */
+  signature: "A gente passa a visão. O corre é contigo.",
   /** O que o app é, em uma frase. "{n} segredos" vira o número do dia (fillCount). */
   promise: "Seu comparsa de bolso: {n} segredos pra meter o loko, com o mapa, o passo a passo e o vídeo de quem já fez.",
   /** O manifesto, em parágrafos curtos (página do app). */

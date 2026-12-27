@@ -111,7 +111,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
           {visible.map((e) => <li key={e.id}><EntryCard e={e} headingLevel={2} /></li>)}
         </ul>
       ) : entries.length > 0 ? (
-        <EmptyState title="Nada com essa combinação de filtros">
+        <EmptyState title="Deu ruim, parça: nada com esses filtros">
           <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); }}>limpe todos</button>.</p>
         </EmptyState>
       ) : (

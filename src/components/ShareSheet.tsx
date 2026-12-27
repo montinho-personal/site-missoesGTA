@@ -50,7 +50,7 @@ export function ShareSheet({ ctx, storyPath, compact }: { ctx: ShareContext; sto
           </button>
         )}
         <button type="button" className={`${btn} border-ink-500 text-fg-muted hover:border-cyan hover:text-cyan`}
-          onClick={async () => { try { await navigator.clipboard.writeText(withUtm(ctx.url, "copia", campaign)); say("Link copiado."); track("share", { method: "copy", context: campaign }); } catch {} }}>
+          onClick={async () => { try { await navigator.clipboard.writeText(withUtm(ctx.url, "copia", campaign)); say("Link copiado. Manda pra rapaziada."); track("share", { method: "copy", context: campaign }); } catch {} }}>
           <Icon name="share" size={18} />Copiar link
         </button>
       </div>

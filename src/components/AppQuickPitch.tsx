@@ -1,6 +1,8 @@
 import { Icon } from "./Icon";
 import { TrailerCompact } from "./TrailerVideo";
 import { TrackLink } from "./client";
+import { appStory } from "@/lib/app-story";
+import { piada420 } from "@/lib/preco-420";
 import type { Entry } from "@/lib/types";
 
 /**
@@ -33,7 +35,7 @@ export function AppQuickPitch({ entry, nearby, sameRegion, total, sale }: { entr
         </ol>
         <div className="mt-4"><TrailerCompact placement="entry_after_answer_video" /></div>
         <p className="mt-4 rounded-lg border border-gold/40 bg-gold/5 px-3.5 py-2.5 text-[0.97rem]">
-          <strong className="text-gold font-display">{price}</strong> libera <strong>os {total} segredos</strong> do arquivo. Pagamento único, sem mensalidade. O segredo a gente revela; a aventura é sua.
+          <strong className="text-gold font-display">{price}</strong> libera <strong>os {total} segredos</strong> do arquivo. Pagamento único, sem mensalidade. {piada420(price, entry.id)} {appStory.signature}
         </p>
         <div className="mt-4 flex flex-col sm:flex-row sm:items-center gap-3">
           <TrackLink href="/app/#comprar" className="btn btn-app" event="cta_click" params={{ cta_key: "ficha_rapida", placement: "entry_after_answer", context: entry.id }}>

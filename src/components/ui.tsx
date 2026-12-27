@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Icon } from "./Icon";
 import { TrailerCompact } from "./TrailerVideo";
 import { statusInfo, spoilerLabel } from "@/lib/labels";
+import { comPiada420 } from "@/lib/preco-420";
 import type { Cta, EntryCardData, SpoilerLevel, VerificationStatus } from "@/lib/types";
 import { FavButton, RevealButton, TrackLink } from "./client";
 
@@ -66,7 +67,7 @@ export function EntryCard({ e, headingLevel = 3 }: { e: EntryCardData; headingLe
           <p className="text-[0.97rem] text-fg-muted line-clamp-3">{e.answer}</p>
         </div>
         <div className="spoiler-veil absolute inset-0 z-10 flex-col items-start justify-center gap-2">
-          <p className="font-semibold">Contém spoiler da história</p>
+          <p className="font-semibold">Segura essa fita: tem spoiler da história</p>
           <RevealButton />
         </div>
       </div>
@@ -95,7 +96,7 @@ export function AppCta({ cta, placement, context, video = true }: { cta: Cta | u
         <div className="grow">
           <p className="label text-violet mb-2 inline-flex items-center gap-2"><Icon name="phone" size={15} />{cta.eyebrow}</p>
           <p className="font-display text-2xl font-extrabold leading-tight">{cta.headline}</p>
-          {cta.body && <p className="mt-2 text-fg-muted">{cta.body}</p>}
+          {cta.body && <p className="mt-2 text-fg-muted">{comPiada420(cta.body)}</p>}
           {video && <div className="mt-4"><TrailerCompact placement={`${placement}_video`} /></div>}
         </div>
         <TrackLink href="/app/" className="btn btn-app shrink-0" event="cta_click" params={{ cta_key: cta.key, placement, context: context ?? "" }}>

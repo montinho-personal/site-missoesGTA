@@ -12,6 +12,7 @@ import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { appConfig, featureStatusLabel, type FeatureStatus } from "@/lib/app-config";
 import { abs, site } from "@/lib/site";
 import { appStory, fillCount, hookFor } from "@/lib/app-story";
+import { ehPreco420, piada420 } from "@/lib/preco-420";
 import { TrailerFeature } from "@/components/TrailerVideo";
 import { trailerLd } from "@/lib/trailer";
 import { appSecretCount } from "@/server/app-count";
@@ -80,7 +81,7 @@ export default async function AppPage() {
               <div className="mt-7 flex flex-wrap gap-3">{primaryCta}<Link href="/app/como-baixar-e-usar/" className="btn btn-ghost">Como baixar e usar</Link></div>
               <p className="mt-5 inline-flex flex-wrap items-baseline gap-x-2.5 gap-y-1 rounded-xl border border-gold/50 bg-ink-950/60 px-4 py-2.5">
                 <span className="font-display text-3xl font-black text-gold">{sale.priceLabel}</span>
-                <span className="text-sm text-fg-muted">pagamento único · sem mensalidade</span>
+                <span className="text-sm text-fg-muted">pagamento único · sem mensalidade{ehPreco420(sale.priceLabel) && " · sim,\u00a04,20\u00a0😏"}</span>
               </p>
               {!selling && <p className="mt-4 text-sm text-fg-subtle max-w-lg">Transparência: o aplicativo está em construção e ainda não foi lançado. Abaixo, cada função traz o estado real em que se encontra.</p>}
             </div>
@@ -186,7 +187,7 @@ export default async function AppPage() {
             <div>
               <p className="label text-violet mb-3">{selling ? "Pronto para explorar?" : "Lista de aviso"}</p>
               <h2 id="h-avise" className="text-3xl sm:text-4xl font-extrabold">Seu próximo segredo está esperando para ser descoberto.</h2>
-              <p className="mt-3 text-fg-muted">{selling ? `${appStory.price} O app abre liberado na hora e a confirmação chega no seu e-mail. O segredo a gente revela; a aventura é sua.` : "Deixe seu e-mail e a gente avisa no dia do lançamento. Um aviso só. Quem manda dez e-mails por semana é a seguradora."}</p>
+              <p className="mt-3 text-fg-muted">{selling ? `${appStory.price} O app abre liberado na hora e a confirmação chega no seu e-mail. ${piada420(sale.priceLabel, 7)} ${appStory.signature}` : "Deixe seu e-mail e a gente avisa no dia do lançamento. Um aviso só. Quem manda dez e-mails por semana é a seguradora."}</p>
             </div>
             {selling ? <BuyForm priceLabel={sale.priceLabel!} priceCents={sale.cents} /> : <WaitlistForm source="app_landing" />}
           </div>

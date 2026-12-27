@@ -3,6 +3,7 @@ import { Breadcrumbs, Callout, FaqList, JsonLd } from "@/components/ui";
 import { Icon } from "@/components/Icon";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { piada420 } from "@/lib/preco-420";
 import { saleConfig } from "@/server/mercadopago";
 import { TrailerCompact } from "@/components/TrailerVideo";
 
@@ -230,7 +231,7 @@ export default async function ComoBaixarEUsar() {
 
           <div className="mt-12 card border-violet/40 p-6 sm:p-8">
             <p className="font-display text-2xl font-extrabold">Pronto para o primeiro pino?</p>
-            <p className="mt-2 text-fg-muted">{sale.enabled ? `Acesso completo por ${sale.priceLabel}, pagamento único.` : "Deixe seu e-mail e a gente avisa no dia do lançamento."}</p>
+            <p className="mt-2 text-fg-muted">{sale.enabled ? `Acesso completo por ${sale.priceLabel}, pagamento único. ${piada420(sale.priceLabel, 5)}` : "Deixe seu e-mail e a gente avisa no dia do lançamento."}</p>
             <Link href="/app/#avise-me" className="btn btn-app mt-5">{sale.enabled ? "Comprar o aplicativo" : "Quero ser avisado"}<Icon name="arrow" size={18} /></Link>
           </div>
           <p className="mt-8 text-sm text-fg-subtle">{site.independence}</p>

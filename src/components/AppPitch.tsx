@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Icon } from "./Icon";
 import { TrackLink } from "./client";
+import { appStory } from "@/lib/app-story";
 import { precisionInfo } from "@/lib/labels";
+import { piada420 } from "@/lib/preco-420";
 import type { Entry } from "@/lib/types";
 
 const dist = (m: number) => (m < 950 ? `${Math.max(50, Math.round(m / 50) * 50)} m` : `${(m / 1000).toFixed(1).replace(".", ",")} km`);
@@ -62,7 +64,7 @@ export function AppPitch({ entry, nearby, sameRegion, sale }: { entry: Entry; ne
           </TrackLink>
           <Link href="/app/" className="link text-[0.97rem]">Ver como o aplicativo funciona</Link>
         </div>
-        <p className="mt-5 font-display text-lg font-bold">O segredo a gente revela. A aventura é você quem vive.</p>
+        <p className="mt-5 font-display text-lg font-bold">{sale.enabled && `${piada420(sale.priceLabel, `${entry.id}-fim`)} `}{appStory.signature}</p>
         {!sale.enabled && <p className="mt-3 text-sm text-fg-subtle">O aplicativo ainda não foi lançado. A ficha completa continua aqui, de graça.</p>}
       </div>
     </aside>

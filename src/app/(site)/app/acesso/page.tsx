@@ -36,7 +36,7 @@ export default async function Acesso({ searchParams }: { searchParams: Promise<R
       {row?.status === "pago" && row.code && row.lic === "ativa" && (
         <div className="card border-ok/60 p-6">
           <p className="label text-ok">Pagamento confirmado</p>
-          <h2 className="mt-2 text-3xl font-black">Seu acesso está liberado.</h2>
+          <h2 className="mt-2 text-3xl font-black">Salve, comparsa! Seu acesso está liberado.</h2>
           <p className="mt-3 text-fg-muted">Toque no botão no celular onde você vai jogar: o app abre já liberado. Em qualquer outro celular, entre no app com <strong className="text-fg">o seu e-mail e a senha que você criou</strong>.</p>
           <a href={link!} className="btn btn-app mt-5 w-full sm:w-auto text-lg">Abrir o app<Icon name="arrow" size={18} /></a>
           <p className="mt-4 text-fg-muted">{row.access_email_at ? <>Mandamos a confirmação para <strong className="text-fg">{mask(row.email)}</strong>, com o mesmo botão.</> : <>A confirmação está a caminho do seu e-mail, <strong className="text-fg">{mask(row.email)}</strong>, com o mesmo botão.</>} Vale para até 3 celulares. Esqueceu a senha? <Link href="/conta/esqueci-senha/" className="link">Crie uma nova</Link>.</p>
