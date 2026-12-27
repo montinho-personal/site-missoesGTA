@@ -366,6 +366,70 @@ Fontes lidas: KeenGamer (2), Beebom (5, parte de antes do lançamento), VGC, gam
 Ideias que apareceram: perfil criminal (cinco níveis; o último não tem volta), o que se perde ao ser preso, lista completa de contatos, Lembretes.
 
 
+### Perfil criminal e pesca (26/12/2026)
+
+Com o ok do Montinho ("Pode fazer os artigos do perfil criminal e da pesca"). Comparação pela busca comum (2 consultas).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/perfil-criminal/` | Red Bull, VGC, Insider Gaming, Dot Esports, Beebom, GTABase (inglês) | Tabela dos cinco níveis, o que puxa para cada lado, onde ver o perfil e o aviso do Irredeemable, sem contar o final |
+| `/gta-6/dicas/pesca/` | games.gg, KeenGamer, GTA Boss, FinalBoss (inglês) | Os 5 desafios do Cal numa tabela com peso, isca e lugar, o prêmio (carro e garagem), as 6 iscas com preço e os comandos de PS5 e Xbox |
+
+Fontes lidas: VGC, All Things How e Beebom (perfil); games.gg (2), KeenGamer e Critical Hits (pesca). Não abriram: iGeeksBlog, ClutchPoints, Dot Esports, FinalBoss e GamesRadar.
+
+Ideias que apareceram: lista dos 35 peixes com lugar (hoje fonte única), os quatro desafios de pesca do menu, o que se perde ao ser preso.
+
+
+### Preso ou morrer, Modo Foco e revisão com o SerpApi (26/12/2026)
+
+Com o ok do Montinho ("Pode fazer os artigos de ser preso ou morrer e Modo Foco com serp api. E pode revisar os que você fez sem usar a serp"). O SerpApi voltou a responder em 26/12. Foram 16 consultas (Google Brasil, em português): 3 para os artigos novos e 13 para os artigos de 23 a 26/12.
+
+| Artigo | O que a busca mostrou | O que fizemos |
+|---|---|---|
+| `/gta-6/dicas/preso-ou-morrer/` (novo) | Quase só vídeo; texto de Critical Hits e games.gg | Tabela morrer x ser preso, a taxa, o carro, como se render |
+| `/gta-6/dicas/modo-foco/` (novo) | TechTudo em 1º; REL "aumentar foco", "como meditar", "estande de tiro" | Cores, Foco de Combate, o que enche a barra, estande Rodgers Ranch |
+| Perfil criminal | TechTudo, Tecmundo, IGN Brasil; REL "Hostil", "irremediável", "muda o final", "como diminuir" | Nomes em português e cores (IGN Brasil), 3 perguntas novas, avisos com 2ª fonte |
+| Pesca | Solo Jugadores, Etalon Game, Eurogamer; REL "Pegue um peixe maior", "peixe enxada", "bodião comum", "onde comprar vara" | Nomes em português e kg; a lista dos 5 desafios ganhou 2ª fonte; 2 perguntas novas |
+| Fugir da polícia | Tecmundo, TechTudo, Eurogamer; REL "perfil criminal" | Ligação com preso ou morrer e Modo Foco; 1 pergunta nova |
+| Fitness | Pizza Fria, Tecmundo; REL "como deixar o Jason musculoso", "foco permanente" | Foco permanente (2 fontes), correção sobre quando a pesca libera, 1 pergunta nova |
+| Aplicativos do celular | PAA "É possível jogar GTA 6 no celular?" | 1 pergunta nova |
+| WhatUp e Contatos | "Vai ter WhatsApp no GTA 6?" (SBT, vídeos) | 1 pergunta nova |
+| BuckMe | Arkade, TechTudo; REL "como aumentar limite" (já coberto) | Ligação com preso ou morrer |
+| WAiNK, garagens, Scooter Bros, RydeMe, Câmera, plug-ins | Intenções já cobertas | Sem mudança |
+
+Liberados no ambiente, com o ok do Montinho no cartão: techtudo.com.br, solojugadores.com, eurogamer.pt, etalongame.com e br.ign.com.
+
+Ideias que apareceram: "Key Cloner não aparece / não funciona" (sem fonte ainda), pátio de apreensão (onde fica e quanto custa), pontos de meditação, estande de tiro e medalhas, "quantos carros posso ter", "estrela vermelha", finais e perfil criminal (spoiler: só com ok), Arkade como concorrente do BuckMe, Phoenix vermelho da missão Atenção Indesejada.
+
+
+### Meditação e pátio de apreensão (26/12/2026)
+
+Com o ok do Montinho ("Pode"). SerpApi: 4 consultas (2 em português, 2 em inglês).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/meditacao/` | Vídeos, mapa do GTA Base, TechTudo; em inglês IGN, PowerPyx, GameSpot, Polygon | Como meditar com os botões, tabela dos 10 pontos, por que uns dizem 10, 11 ou 18, o ponto que se perde e o troféu com 15 |
+| `/gta-6/veiculos/patio-de-apreensao/` | Vídeos, games.gg, bo3.gg, GameBoost; em inglês Game8, IGN, Polygon | Tabela comparando buscar você mesmo e Scooter Bros, os 11 pátios, o aviso do porta-malas |
+
+Fontes lidas: games.gg (2) e TechTudo. Polygon, Game8, Duuro, IGN, GTA Base e PowerPyx só pelo trecho da busca. bo3.gg não abriu.
+
+Ideias que apareceram: "Jutting Cliff Meditation location" e "Worn Stone Meditation location" (buscas por ponto), "GTA 6 Hamlet impound lot location", "Vice City impound location", missão Impounded Vehicle, clubes de strip (TechTudo), "como conseguir o melhor final" (spoiler: só com ok).
+
+
+### Fim do Capítulo 1 e estande de tiro (26/12/2026)
+
+Com o ok do Montinho ("Pode fazer"). SerpApi: 4 consultas (2 em português, 2 em inglês).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-1/` | IGN Brasil, Sortir à Paris, TechTudo; em inglês Game8, MetaForge, GamesRadar | Junta o que some, o que fica, a lista e os itens que se perdem antes, com fichas próprias e sem contar a história |
+| `/gta-6/dicas/estande-de-tiro/` | Insider Gaming, Pizza Fria, Critical Hits, Solo Jugadores; em inglês GTABase, IGN | Tabela de armas por nível, prêmios das medalhas e dicas dos 12 desafios numa página |
+
+Fontes lidas: IGN Brasil, TechTudo e MetaForge (capítulo); Pizza Fria, Insider Gaming Brasil, Critical Hits e GTABase (estande).
+
+Ideias que apareceram: o que fazer antes do fim do Capítulo 2 (TechTudo tem) e do Capítulo 3, lista de missões por capítulo, "quantos capítulos tem GTA 6", missões da Shirley, relação com a Lucia.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
