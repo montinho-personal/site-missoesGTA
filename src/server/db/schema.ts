@@ -1776,4 +1776,9 @@ Veja [o que fazer antes do fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capi
 update entries set body_md = replace(body_md, '- **Lugares:** marcos', '- **Bicicletas:** as [seis da coleção Pedal Power](/gta-6/veiculos/bicicletas-pedal-power/).
 - **Lugares:** marcos'), updated_at = now() where id = 'gta6-waink' and body_md not like '%bicicletas-pedal-power%';`,
   },
+  {
+    // Segundo retrato do app de 27/12: furia-dragon-gate, placa-buckskin e 16 fichas alteradas, mais o Short do portal de Vice City (o seed relê os arquivos).
+    id: "165_retrato_do_app_27_12_b",
+    sql: `select 1;`,
+  },
 ];

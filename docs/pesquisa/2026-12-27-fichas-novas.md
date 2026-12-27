@@ -11,3 +11,12 @@ SerpApi, Google Brasil, 1 busca por ficha.
 | `canhao-gellhorn` | "gta 6 fumar no canhão port gellhorn" | Só Reels e vídeos ("fumei de um canhão") |
 
 Termos para virar apelidos (dependem da aprovação do Montinho na sessão do app): "jacaré mutante", "crocodilo de quatro olhos"; "lavagem cerebral do presidente"; "morango gigante", "fazendeiro do morango"; "sereia do aquário"; "fumar o canhão".
+
+## Segunda rodada (noite)
+
+| Ficha | Busca feita | O que apareceu |
+|---|---|---|
+| `furia-dragon-gate` | "furia dragon gate gta 6 y hotel localização" | GTABase em português ("Furia portal do dragão"), VICE, Insider Gaming, Radio Times e Game8. Relacionadas: vender ou ficar, qual é na vida real |
+| `placa-buckskin` | "buckskin swamp placa enigma gta 6 duke mustang .357" | Shorts, Instagram e Facebook; nenhuma página em português explicando o enigma |
+
+Termos para virar apelidos (dependem da aprovação do Montinho na sessão do app): "Ferrari do dragão", "carro do Y Hotel"; "enigma do pântano", "placa vermelha do pântano", "placa que mente".
