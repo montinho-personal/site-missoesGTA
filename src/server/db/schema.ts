@@ -1677,4 +1677,87 @@ Quando cada uma tiver ficha com fonte conferida, ela entra na tabela.', '## Outr
 
 A GTABase lista mais um, que ainda não conferimos em outra fonte: um percurso de obstáculos depois de comer um pacote num contêiner laranja, à beira do Lake Tallaloko (fôlego).'), updated_at = now() where id = 'gta6-missoes-que-aumentam-atributos' and body_md not like '%easter-eggs/kyle-morango/%';`,
   },
+  {
+    // Ok do dono em 27/12: artigo dos atributos passa a seis segredos; o de preço ganha a brincadeira do 4,20 e perde a contagem velha do app.
+    id: "163_atributos_seis_e_preco",
+    sql: `update entries set body_md = $j$## Os seis segredos, lado a lado
+
+| Segredo | O que aumenta | A partir de |
+|---|---|---|
+| Resgate do alien | Vida, fôlego e foco | Capítulo 2 |
+| The Final Flush | Fôlego | Capítulo 1 |
+| Luta contra Satã (Circles of Hell) | Vida, segundo os guias | Capítulo 2 |
+| Droga experimental da Mill Station | Vida | Capítulo 1 |
+| Morango mutante do Kyle | Fôlego | Capítulo 2 |
+| Projeto Rumba (lavagem cerebral) | Foco | Capítulo 3 |
+
+## Resgate do alien: vida, fôlego e foco
+
+- **Onde:** começa na nave, depois da abdução por OVNI, e termina no laboratório subterrâneo sob a torre de rádio abandonada, a leste da pista do Southpoint Airfield.
+- **O que precisa:** Capítulo 2. Dentro da nave, alinhe as luzes do painel e ponha a garrafa de leite na máquina: o código do laboratório aparece. Ele muda de jogador para jogador.
+- **O que ganha:** quatro avisos na tela, com foco reforçado na hora e vida, fôlego e foco máximos maiores. Só para o personagem que termina.
+- **Ficha completa:** [Resgate do alien](/gta-6/lugares-secretos/alien/).
+
+## The Final Flush: fôlego
+
+- **Onde:** começa num cartaz "Stop! Don't Flush" com QR code em banheiro público. O mais citado é o de Corsair Key. Termina na estação de esgoto de Gloriana Key.
+- **O que precisa:** Capítulo 1. Escaneie o cartaz com o WAiNK, responda TRUTH e vá sozinho, à noite, ao Frank's Waffles, em Tequesta. Salve antes.
+- **O que ganha:** você acorda em casa com o fôlego máximo maior. A GTABase diz que a missão conta para os 100%.
+- **Ficha completa:** [The Final Flush](/gta-6/easter-eggs/final-flush/).
+
+## Luta contra Satã: vida
+
+- **Onde:** casa amarela de esquina na Gellhorn Ave, no norte de Port Gellhorn, com "Welcome to the Hell hole" na parede.
+- **O que precisa:** Capítulo 2, que é quando Port Gellhorn abre. Vá sozinho, de madrugada: duas fontes citam de 0h a 4h.
+- **O que ganha:** a escopeta Hellspawn Comshot 12, a camiseta Circles of Hell e tatuagens. O aumento permanente de vida aparece em vários guias, mas uma fonte avisa que ninguém conferiu de forma independente.
+- **Ficha completa:** [Circles of Hell](/gta-6/easter-eggs/circulos-inferno/).
+
+## Droga experimental da Mill Station: vida
+
+- **Onde:** Mill Station Radar Base, um complexo cercado logo ao norte de Watson Bay, depois da ponte, no lado oeste da estrada.
+- **O que precisa:** o Hold to Reset diz que abre no modo livre do Capítulo 1. É uma Operação Ilegal, com guardas de colete.
+- **O que ganha:** a droga fica numa mesa da sala do canto, ao lado da cadeira de paciente, e aumenta a vida máxima de quem toma. O lugar ainda guarda a escopeta única Hostile Super400 e um cofre que abre sem código.
+- **Ficha completa:** [Mill Station Radar Base](/gta-6/armas-e-itens/mill-station/).
+
+## Morango mutante do Kyle: fôlego
+
+- **Onde:** começa no cartaz "Pilot Wanted", do lado de fora da recepção do Starlet Motel, em Kelly County. O morango fica na McKittrick Farm, a fazenda com pista de pouso em Frogswater.
+- **O que precisa:** Capítulo 2. Faça os dois trabalhos do Kyle: pulverizar os campos com o avião e levar a van de químicos ao celeiro.
+- **O que ganha:** quando ele oferecer o morango, escolha Comer. O fôlego máximo sobe para sempre, mas só com o primeiro. Se recusar, você perde o aumento.
+- **Ficha completa:** [Morango mutante do Kyle](/gta-6/easter-eggs/kyle-morango/).
+
+## Projeto Rumba: foco
+
+- **Onde:** no bunker da IAA a oeste de Big Pine, na sala da cadeira com a TV em espiral.
+- **O que precisa:** Capítulo 3 e os bunkers do presidente Russo já terminados. Escolha o personagem antes de sentar: só quem termina ganha.
+- **O que ganha:** foco máximo maior para sempre, a pistola única Brainwasher 1922 e a tatuagem Brainwash. Pegue a pistola ao lado da TV antes de sair.
+- **Ficha completa, com os códigos:** [Projeto Rumba](/gta-6/easter-eggs/projeto-rumba/).
+
+## O que não é permanente
+
+A [Fonte da Juventude de Capri](/gta-6/easter-eggs/fonte-juventude/) enche vida, fôlego e foco de uma vez, acima do normal, mas o efeito passa. Vale como reforço antes de uma missão difícil, não como melhoria.
+
+## Outros aumentos permanentes
+
+- **Foco:** [meditação](/gta-6/dicas/meditacao/) e [estande de tiro](/gta-6/dicas/estande-de-tiro/).
+- **Fôlego:** a GTABase cita um percurso de obstáculos depois de comer um pacote num contêiner laranja, à beira do Lake Tallaloko. Ainda não conferimos em outra fonte.
+
+## Grau de certeza
+
+- Alien (confirmado): três fontes descrevem os mesmos quatro avisos, e a ficha tem o selo confirmado.
+- The Final Flush (provável): cinco fontes descrevem o mesmo começo e o mesmo prêmio. O lugar do fim está em conflito: três dizem Gloriana Key e uma diz Hamlet.
+- Satã: a missão e a escopeta estão confirmadas. O aumento de vida, não.
+- Mill Station (confirmado): seis fontes descrevem o lugar. Nenhuma diz em quanto a vida aumenta.
+- Morango do Kyle (confirmado): GTA Playbook, KeenGamer e MetaForge descrevem o aumento.
+- Projeto Rumba (confirmado): a maioria das fontes dá o foco ao terminar a simulação. Só a HeistAtlas diz que ele vem depois, no fim da história do José.
+
+## Mais missões secretas
+
+Veja o [localizador de missões e eventos](/gta-6/missoes-e-eventos/) e a categoria de [missões secretas](/gta-6/missoes-secretas/).
+
+## Risco
+
+Varia: a Mill Station tem guardas armados, e depois do alien aparecem agentes armados do lado de fora do laboratório. No trabalho do Kyle, roubar a van dá tiroteio e duas estrelas; pagar US$ 5.000 evita a briga.$j$, direct_answer = $j$Seis segredos do nosso guia aumentam um atributo para sempre em GTA 6. No Capítulo 1: The Final Flush (fôlego) e a droga experimental da Mill Station Radar Base (vida). No Capítulo 2: o resgate do alien (vida, fôlego e foco de uma vez), o morango mutante do Kyle (fôlego) e a luta contra Satã, em Port Gellhorn (vida, segundo os guias). No Capítulo 3: o Projeto Rumba (foco). A Fonte da Juventude de Capri não entra na lista: o efeito dela passa.$j$, progress_required = $j$Dois segredos saem no Capítulo 1, três no Capítulo 2 e um no Capítulo 3$j$, missable = $j$O do Kyle se perde se você recusar o morango. Dos outros, nenhuma fonte diz que se perdem$j$, location_text = $j$Grassrivers, Leonida Keys, Kelly County, Big Pine, Port Gellhorn e o norte de Watson Bay$j$, steps = $j$["Capítulo 1: faça The Final Flush. Escaneie o cartaz \\"Stop! Don't Flush\\" de um banheiro público (o de Corsair Key é o mais citado), responda TRUTH e encontre o Dr. Merle no Frank's Waffles, à noite.", "Capítulo 1: entre na Mill Station Radar Base, ao norte de Watson Bay, e tome a droga experimental da mesa ao lado da cadeira de paciente.", "Capítulo 2: depois da abdução por OVNI, resolva a nave e o laboratório subterrâneo do Southpoint Airfield e leve o alien para fora.", "Capítulo 2: de madrugada e sozinho, vá à casa amarela do norte de Port Gellhorn, siga os metaleiros e vença Satã.", "Capítulo 2: leia o cartaz \\"Pilot Wanted\\" no Starlet Motel, faça os dois trabalhos do Kyle e coma o morango que ele oferecer.", "Capítulo 3: termine os bunkers do presidente Russo, volte ao de Big Pine e sente na cadeira da TV em espiral para fazer o Projeto Rumba.", "Troque de personagem e repita o que der: na maioria, só quem termina ganha o aumento."]$j$::jsonb, common_mistakes = $j$["Contar a Fonte da Juventude de Capri como aumento permanente: ela enche as barras acima do normal só por um tempo.", "Ir com o parceiro: na casa do Inferno a garagem fica fechada, e o Dr. Merle só aparece para quem vai sozinho.", "Procurar o Dr. Merle de dia: o ícone do encontro aparece com cadeado. Volte à noite.", "Achar que o código do laboratório do alien é fixo: quatro fontes dizem que muda de jogador para jogador.", "Recusar o morango do Kyle: só o primeiro que ele oferece aumenta o fôlego para sempre."]$j$::jsonb, sources = $j$[{"nome": "GTABase: missões de aumento permanente de atributos", "url": "https://www.gtabase.com/pt/gta-6/articles/all-permanent-stat-boost-missions-in-gta-6", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Red Bull: easter eggs", "url": "https://www.redbull.com/int-en/gta-6-easter-eggs", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA6MissionPassed: mapa de loot", "url": "https://gta6missionpassed.com/pages/loot", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "AOEAH: mais de 30 easter eggs", "url": "https://www.aoeah.com/news/4948--top-30-gta-6-best-easter-eggs--secrets-location--loot", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA Base: The Final Flush", "url": "https://www.gtabase.com/gta-6/strangers/the-final-flush", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA Boss: The Final Flush", "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-final-flush", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "AltChar: fôlego permanente", "url": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-permanently-boost-your-stamina-a4PE82k6cfLs", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA BOOM: Satã e a escopeta Hellspawn (jogado pelo autor)", "url": "https://www.gtaboom.com/how-to-find-and-beat-satan-in-gta-6-for-the-hellspawn-shotgun-98d3", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GAMINGbible: a missão secreta do Inferno", "url": "https://www.gamingbible.com/news/gta-6-secret-hell-mission-satan-location-rewards-623661-20261123", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "ShowGamer: Satã e a Hellspawn Comshot 12", "url": "https://showgamer.com/en/guides/8163-gta-6-gde-nayti-satanu-pobedit-bossa-i-poluchit-drobovik-hellspawn", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Hold to Reset: Mill Station Radar Base", "url": "https://holdtoreset.com/how-to-find-the-mill-station-radar-base-and-get-the-experimental-drug-in-gta-6/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Item Level: Mill Station Radar Base", "url": "https://itemlevel.net/gta-6-how-to-clear-mill-station-radar-base-all-key-valuables-locations-safe-code/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Insider Gaming: Operações Ilegais", "url": "https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA BOOM: Fonte da Juventude", "url": "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "The Click: Fonte da Juventude", "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "IGGM (sobre o clipe da IGN): Fonte da Juventude", "url": "https://www.iggm.com/news/gta-6-fountain-of-youth-capri-stat-buffs", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA Playbook: missões do Kyle", "url": "https://gtaplaybook.com/gta6/answers/kyle/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "KeenGamer: missões do Kyle", "url": "https://www.keengamer.com/articles/guides/gta-6-kyle-mckittrick-red-hulk-questline-walkthrough/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MetaForge: Kyle e o morango", "url": "https://metaforge.app/gta-6/gta-6-kyle-mckittrick-farm-collect-chemicals", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GameSpot: Project Rumba", "url": "https://www.gamespot.com/articles/gta-6-project-rumba-brainwash/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "HeistAtlas: Project Rumba", "url": "https://heistatlas.com/en/database/missions/project-rumba/", "tipo": "imprensa", "data": null, "nota": null}]$j$::jsonb, last_verified_on = '2026-12-27', updated_at = now() where id = 'gta6-missoes-que-aumentam-atributos';
+update entries set body_md = replace(body_md, $j$com os 125 segredos, o pino no mapa e os vídeos de quem já fez, custa R$ 4,20, uma vez só. É o troco do jogo.$j$, $j$com todos os segredos do guia, o pino no mapa e os vídeos de quem já fez, custa R$ 4,20, uma vez só. Sim, 4,20. Entendedores entenderão. 😏 É o troco do jogo.$j$), updated_at = now() where id = 'gta6-g002';`,
+  },
 ];
