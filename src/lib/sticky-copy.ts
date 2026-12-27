@@ -37,17 +37,17 @@ const CATEGORY: Record<string, { list: StickyCopy; entry: StickyCopy }> = {
 };
 
 const PAGES: Record<string, StickyCopy> = {
-  home: { title: "{n} segredos pra meter o loko.", line: "Mapa, passo a passo e vídeo no app. R$ 4,20, uma vez só. Sim, 4,20. 😏", context: "home" },
-  segredos: { title: "Tudo isso num mapa só, mano.", line: "No aplicativo você vê tudo no mapa e risca o que já fez.", context: "segredos" },
+  home: { title: "{n} segredos pra meter o loko.", line: "Missão nova todo dia no app. R$ 4,20, uma vez só. Sim, 4,20. 😏", context: "home" },
+  segredos: { title: "Tudo isso num mapa só, mano.", line: "No aplicativo você marca o que já fez e vê o que falta.", context: "segredos" },
   jogo: { title: "Leonida é grande. Não se perde, parça.", line: "Cada segredo com pino, vídeo e a sua lista do que falta.", context: "hub" },
   mapa: { title: "As regiões viram pinos no aplicativo.", line: "O mapa que este site não tem: ponto por ponto, com precisão.", context: "mapa" },
   regiao: { title: "Essa quebrada inteira, pino por pino.", line: "No aplicativo você monta a rota e faz tudo no mesmo rolê.", context: "regiao" },
   sobre: { title: "Seu comparsa de bolso.", line: "O segredo a gente revela. A aventura é você quem vive.", context: "sobre" },
   metodologia: { title: "Mesma régua. Agora com mapa.", line: "O selo de cada ficha vai junto para o aplicativo.", context: "metodologia" },
-  radar: { title: "O arquivo cresce. Seu mapa também.", line: "No aplicativo, as fichas novas aparecem no mapa.", context: "radar" },
+  radar: { title: "O arquivo cresce. Seu mapa também.", line: "No aplicativo, missão nova e correção entram todo dia.", context: "radar" },
   favoritos: { title: "Porta-luvas é bom. Mapa é melhor.", line: "No aplicativo, o que você salvou vira pino e checklist.", context: "favoritos" },
   ajuda: { title: "Dúvida resolvida? Bora jogar.", line: "O aplicativo mostra o que fazer perto de onde você está.", context: "ajuda" },
-  padrao: { title: "{n} segredos pra meter o loko.", line: "A gente passa a visão. R$ 4,20, uma vez só. Sim, 4,20. 😏", context: "padrao" },
+  padrao: { title: "{n} segredos pra meter o loko.", line: "Marca o que já fez no app. R$ 4,20, uma vez só. Sim, 4,20. 😏", context: "padrao" },
 };
 
 /** Onde a barra NÃO aparece: a própria página do app, compra, formulários e textos legais. */

@@ -28,6 +28,7 @@ export async function GET() {
     `- [Carros da vida real](${abs("/gta-6/carros-da-vida-real/")}): o carro de verdade que cada veículo do jogo lembra, só quando duas fontes escritas concordam; é semelhança apontada pela imprensa, não licença oficial`,
     `- [Armas da vida real](${abs("/gta-6/armas-da-vida-real/")}): a arma de verdade que cada modelo de arma do jogo lembra, só quando duas fontes escritas concordam; é semelhança apontada pela imprensa, não licença oficial`,
     `- [Ferramentas](${abs("/gta-6/ferramentas/")}): central de ferramentas`,
+    `- [Aplicativo Missões Secretas GTA 6](${abs("/app/")}): app pago, de pagamento único, que abre no navegador e se instala na tela de início. Reúne os segredos já catalogados pela equipe, com pino no mapa, passo a passo e vídeo; é atualizado todo dia com missões novas e correções; o jogador marca o que já fez, vê o que falta e o que some no fim do capítulo; monta uma sequência de paradas; tem modo sem spoiler e uso sem internet`,
     `- [Como verificamos](${abs("/metodologia/")}): critérios de cada status`,
     `- [Radar](${abs("/radar/")}): histórico de atualizações`, "",
     "## Categorias",

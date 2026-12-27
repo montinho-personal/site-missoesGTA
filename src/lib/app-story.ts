@@ -24,6 +24,15 @@ export const appStory = {
   signature: "A gente passa a visão. O corre é contigo.",
   /** O que o app é, em uma frase. "{n} segredos" vira o número do dia (fillCount). */
   promise: "Seu comparsa de bolso: {n} segredos pra meter o loko, com o mapa, o passo a passo e o vídeo de quem já fez.",
+  /**
+   * As vantagens de ter o app (pedido do Montinho em 27/12/2026): entram em toda peça que fala dele.
+   * As três primeiras são obrigatórias quando couber: tudo num lugar só, missão nova todo dia e marcar o que já fez.
+   * Só entra aqui o que o app já faz. A lista comentada, por canal, está em docs/30, seção 14.
+   */
+  perks: {
+    short: "Missão nova todo dia, e você marca o que já fez.",
+    full: "Todas as missões secretas que a gente já mapeou, num lugar só. O guia é atualizado todo dia, com missão nova e correção, e você marca cada uma como feita para não esquecer qual já fez.",
+  },
   /** O manifesto, em parágrafos curtos (página do app). */
   manifesto: [
     "Desde moleque a gente tá ligado: GTA nunca foi só seguir a seta amarela.",

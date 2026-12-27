@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Icon } from "./Icon";
 import { TrailerCompact } from "./TrailerVideo";
 import { statusInfo, spoilerLabel } from "@/lib/labels";
+import { appStory } from "@/lib/app-story";
 import { comPiada420 } from "@/lib/preco-420";
 import type { Cta, EntryCardData, SpoilerLevel, VerificationStatus } from "@/lib/types";
 import { FavButton, RevealButton, TrackLink } from "./client";
@@ -96,7 +97,7 @@ export function AppCta({ cta, placement, context, video = true }: { cta: Cta | u
         <div className="grow">
           <p className="label text-violet mb-2 inline-flex items-center gap-2"><Icon name="phone" size={15} />{cta.eyebrow}</p>
           <p className="font-display text-2xl font-extrabold leading-tight">{cta.headline}</p>
-          {cta.body && <p className="mt-2 text-fg-muted">{comPiada420(cta.body)}</p>}
+          {cta.body && <p className="mt-2 text-fg-muted">{comPiada420(cta.body)} {/marca o que já/.test(cta.body) ? "E entra missão nova todo dia." : appStory.perks.short}</p>}
           {video && <div className="mt-4"><TrailerCompact placement={`${placement}_video`} /></div>}
         </div>
         <TrackLink href="/app/" className="btn btn-app shrink-0" event="cta_click" params={{ cta_key: cta.key, placement, context: context ?? "" }}>

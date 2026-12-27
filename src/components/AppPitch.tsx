@@ -57,6 +57,10 @@ export function AppPitch({ entry, nearby, sameRegion, sale }: { entry: Entry; ne
               </div>
             </li>
           )}
+          <li className="flex gap-3.5">
+            <span className="text-violet shrink-0 mt-0.5"><Icon name="check" size={24} /></span>
+            <p><strong className="font-semibold">Fez? Marca como feita.</strong> <span className="text-fg-muted">O app guarda o que você já fez e mostra o que falta. E todo dia entra missão nova e correção, sem pagar de novo.</span></p>
+          </li>
         </ul>
         <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
           <TrackLink href="/app/#avise-me" className="btn btn-app" event="cta_click" params={{ cta_key: "ficha_mapa", placement: "entry_after_steps", context: entry.id }}>

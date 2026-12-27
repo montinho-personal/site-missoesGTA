@@ -115,13 +115,13 @@ Não mudar origem nem jeito deles sem ok do Montinho. Ficção e informação ve
 
 **Roteiro-base do comercial:**
 
-> Salve, parça! Tu acha que conhece tudo do GTA 6? Carro raro, grana escondida, missão secreta... tem muito corre passando batido por aí. Por isso a gente criou o teu comparsa de bolso. Mapa, localização, vídeos e centenas de segredos, tudo na palma da mão. E sabe quanto custa essa fita? R$ 4,20. Sim, mano. Quatro e vinte. Entendedores entenderão. Pagamento único. Sem mensalidade. A gente passa a visão. O corre é contigo. Bora?
+> Salve, parça! Tu acha que conhece tudo do GTA 6? Carro raro, grana escondida, missão secreta... tem muito corre passando batido por aí. Por isso a gente criou o teu comparsa de bolso. Mapa, localização, vídeos e centenas de segredos, tudo na palma da mão. Todo dia entra missão nova, e tu marca as que já fez pra nunca esquecer. E sabe quanto custa essa fita? R$ 4,20. Sim, mano. Quatro e vinte. Entendedores entenderão. Pagamento único. Sem mensalidade. A gente passa a visão. O corre é contigo. Bora?
 
 **Limites:** só telas reais do app e números do dia. Sem música, imagem ou personagem de terceiros sem autorização. O código de cofre nunca vai na legenda. Short não leva link: a chamada é para o link do perfil.
 
 ## 9. Redes sociais
 
-- **Legenda do Instagram:** abre com "📌 Salva esse post", corpo com pinos, número de missões do dia, "👉 Link na bio: Missões Secretas GTA 6", uma pergunta e "Guia não oficial, sem ligação com a Rockstar Games."
+- **Legenda do Instagram:** abre com "📌 Salva esse post", corpo com pinos, número de missões do dia, uma linha de vantagens ("Missão nova todo dia 🔥 e você marca as que já fez ✅"), "👉 Link na bio: Missões Secretas GTA 6", uma pergunta e "Guia não oficial, sem ligação com a Rockstar Games."
 - **Stories:** uma ideia por tela, gancho em pergunta e link marcado para a ficha.
 - **Anúncio:** promete só o que o app faz hoje. Sem urgência nem escassez falsa.
 - **Comentário:** responde a dúvida primeiro; a piada vem depois. Nunca zoar quem perguntou.
@@ -149,8 +149,9 @@ A brincadeira está em como se conta, nunca no que se conta. Não transformar bo
 4. Os fatos têm fonte e as ressalvas ficaram?
 5. Títulos, links e resposta direta de SEO ficaram intactos?
 6. O preço apareceu? A brincadeira do 4,20 está junto?
-7. Coube no lugar sem mexer no design?
-8. Ajuda mesmo o jogador?
+7. Fala do app? As três vantagens da seção 14 estão lá?
+8. Coube no lugar sem mexer no design?
+9. Ajuda mesmo o jogador?
 
 ## 13. Aplicação no site em 27/12/2026
 
@@ -171,3 +172,31 @@ A brincadeira está em como se conta, nunca no que se conta. Não transformar bo
 **Mantido por já funcionar:** título do início, página 404, busca sem resultado, porta-luvas vazio, painel que sobe, textos do WhatsApp, anúncios da Rádio Arquivo FM. **Mantido por proteção:** artigos, fichas, textos das categorias, FAQ, títulos e descrições de busca.
 
 **Conferido em 27/12/2026, antes de publicar:** retrato das 467 páginas antes e depois, com título, descrição, canonical, H1 a H6, dados estruturados, classes de estilo e destino dos links idênticos (só mudou o texto de apoio do cartão do app no menu); 6 páginas-chave com a venda aberta em 360, 390 e 1.280 px, sem nada fora da tela e com o botão do painel do mesmo tamanho; compra simulada, 46 de 46; ponta a ponta, 417 de 417.
+
+## 14. As vantagens do app, em toda comunicação
+
+Pedido do Montinho em 27/12/2026: toda peça que fala do app diz por que vale a pena baixar. No código: `appStory.perks` e `appConfig.features`.
+
+**As três que sempre entram, nesta ordem:**
+
+1. **Tudo num lugar só:** todas as missões secretas que a gente já mapeou, mais carro raro, grana, arma, bunker, easter egg e código de cofre.
+2. **Missão nova todo dia:** o guia é atualizado todo dia, com missão nova e correção. Paga uma vez e recebe tudo.
+3. **Marca o que já fez:** um toque e fica como feita. Nunca mais esquece qual já fez, e vê o que falta.
+
+**As que entram quando couber (escolha a que combina com o assunto):**
+
+| Vantagem | Quando usar |
+|---|---|
+| Pino no mapa e vídeo de quem já fez, dentro da ficha | Post de um segredo |
+| Aviso do que some no fim do capítulo | Dinheiro e missões que se perdem |
+| GPS do Corre: 3, 5 ou 7 paradas em sequência | "O que fazer hoje" |
+| Meu próximo corre: diz por onde começar | Quem começou agora |
+| Plano da meta de dinheiro | Grana |
+| Modo sem spoiler | Quem ainda está na história |
+| Funciona sem internet, por até 7 dias, depois de baixar o guia | Quem joga longe do Wi-Fi |
+| Patente, troféus e ranking | Quem quer platinar e disputar com os amigos |
+| Vale para até 3 celulares, sem loja de aplicativo | Dúvida de compra |
+
+**Uma linha pronta:** "Missão nova todo dia, e você marca o que já fez."
+
+**Limites:** não dizer "todas as missões secretas do jogo": o GTA 6 ainda está sendo explorado e ninguém tem a lista fechada. Diga "todas as que a gente já mapeou" ou o número do dia. O progresso fica no aparelho: não prometer que ele passa sozinho para outro celular. Artigo e resposta rápida não viram propaganda: a vantagem fica nos blocos do app.

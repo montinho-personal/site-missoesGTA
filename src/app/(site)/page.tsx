@@ -174,14 +174,13 @@ export default async function Home() {
             <div className="p-6 sm:p-10">
               <p className="label text-violet mb-3">{hookFor(secrets)}</p>
               <h2 id="h-app" className="text-3xl sm:text-4xl font-extrabold">O segredo a gente revela. A aventura é você quem vive.</h2>
-              <p className="mt-4 text-fg-muted">Seu comparsa de bolso: o mapa, o passo a passo e o vídeo de quem já fez. Saber onde tá a grana não garante que você sai vazado com ela, e é aí que começa a graça. R$ 4,20, uma vez só. Sim, 4,20. Entendedores entenderão. 😏</p>
+              <p className="mt-4 text-fg-muted">Seu comparsa de bolso: o mapa, o passo a passo e o vídeo de quem já fez, com missão nova todo dia. Saber onde tá a grana não garante que você sai vazado com ela, e é aí que começa a graça. R$ 4,20, uma vez só. Sim, 4,20. Entendedores entenderão. 😏</p>
               <ul className="mt-5 flex flex-col gap-2.5">
                 {appConfig.features.slice(0, 3).map((f) => (
                   <li key={f.key} className="flex gap-3"><Icon name="check" size={20} className="text-violet shrink-0 mt-1" /><span><strong className="font-semibold">{f.title}.</strong> <span className="text-fg-muted">{f.text}</span></span></li>
                 ))}
               </ul>
               <TrackLink href="/app/" className="btn btn-app mt-7" event="cta_click" params={{ cta_key: "home_app", placement: "home_app_section" }}>Conhecer o aplicativo<Icon name="arrow" size={18} /></TrackLink>
-              {appConfig.stage === "pre_lancamento" && <p className="mt-3 text-sm text-fg-subtle">Em preparação. Na página do aplicativo dizemos o que já existe e o que ainda é plano.</p>}
             </div>
             <div className="grid-paper relative border-t md:border-t-0 md:border-l border-ink-600 flex items-center justify-center p-6 sm:p-8">
               <TrailerFeature placement="home_app" />

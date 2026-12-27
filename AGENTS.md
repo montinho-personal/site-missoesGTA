@@ -29,6 +29,7 @@ Antes de escrever qualquer texto que o público lê (site, legenda, roteiro, an�
 
 - A voz é a do comparsa malandro e esperto: "A gente passa a visão. O corre é contigo." A intensidade muda por canal: 95% em Reels e Shorts, 25% em artigo de SEO, 10% ou menos em pagamento, suporte e texto legal.
 - **Apareceu R$ 4,20 em divulgação, a brincadeira vai junto** (`src/lib/preco-420.ts`). Nunca em campo de preço, dados estruturados, recibo ou botão de pagar.
+- **Falou do app, disse a vantagem:** tudo num lugar só, missão nova e correção todo dia, e marcar o que já fez. As outras e os limites estão no doc 30, seção 14. Nunca "todas as missões do jogo": é "todas as que a gente já mapeou".
 - A voz não toca em endereço, título e descrição de busca, H1/H2 estratégico, texto de link, resposta rápida, passo a passo, tabela, fonte nem ressalva.
 - O texto se adapta ao espaço que existe. Mudança de voz não mexe em design nem em função.
 
