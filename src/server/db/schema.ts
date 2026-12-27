@@ -1657,4 +1657,24 @@ Quatro carros já vêm com alguma proteção. Veja [onde achar os carros à prov
 
 ## O que ainda não se sabe'), updated_at = now() where id = 'gta6-como-fugir-da-policia' and body_md not like '%carros-a-prova-de-balas%';`,
   },
+  {
+    // Retrato do app de 27/12: cinco fichas novas e 29 alteradas (o seed relê os arquivos); o artigo dos atributos liga às fichas do Kyle e do Projeto Rumba.
+    id: "162_retrato_do_app_27_12",
+    sql: `update entries set body_md = replace(body_md, '## O que outros guias listam e ainda não temos em ficha
+
+A GTABase lista mais três missões e duas atividades. Ainda não conferimos nenhuma delas em outras fontes, por isso ficam aqui só como aviso:
+
+- Um percurso de obstáculos depois de comer um pacote num contêiner laranja, à beira do Lake Tallaloko (fôlego).
+- Um morango gigante do fazendeiro Kyle McKittrick, em Kelly County, no Capítulo 2 (fôlego).
+- O Project Rumba, no fim do mistério dos bunkers, no Capítulo 3 (foco).
+- Os pontos de meditação e as medalhas de ouro nos estandes de tiro (foco).
+
+Quando cada uma tiver ficha com fonte conferida, ela entra na tabela.', '## Outros aumentos permanentes
+
+- **Morango do fazendeiro Kyle** (fôlego), em Kelly County, no Capítulo 2. Só o primeiro morango vale para sempre. [Veja a ficha](/gta-6/easter-eggs/kyle-morango/).
+- **Projeto Rumba** (foco), no bunker perto de Big Pine, no Capítulo 3. [Veja a ficha](/gta-6/easter-eggs/projeto-rumba/).
+- **[Meditação](/gta-6/dicas/meditacao/)** e **[estande de tiro](/gta-6/dicas/estande-de-tiro/)** (foco).
+
+A GTABase lista mais um, que ainda não conferimos em outra fonte: um percurso de obstáculos depois de comer um pacote num contêiner laranja, à beira do Lake Tallaloko (fôlego).'), updated_at = now() where id = 'gta6-missoes-que-aumentam-atributos' and body_md not like '%easter-eggs/kyle-morango/%';`,
+  },
 ];
