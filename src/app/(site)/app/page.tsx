@@ -164,10 +164,11 @@ export default async function AppPage() {
 
         <section className="pt-16 sm:pt-24" aria-labelledby="h-comp">
           <h2 id="h-comp" className="text-3xl sm:text-4xl font-extrabold mb-7">Explorar no improviso ou com um comparsa</h2>
-          <div className="card overflow-x-auto" tabIndex={0} role="region" aria-labelledby="h-comp">
-            <table className="w-full text-left text-[0.97rem] min-w-[36rem]">
-              <thead><tr className="border-b border-ink-600"><th scope="col" className="p-4 label text-fg-subtle">Situação</th><th scope="col" className="p-4 label text-fg-subtle">No improviso</th><th scope="col" className="p-4 label text-violet">Com o aplicativo</th></tr></thead>
-              <tbody>{compare.map((r) => <tr key={r[0]} className="border-b border-ink-700 last:border-0"><th scope="row" className="p-4 font-semibold align-top">{r[0]}</th><td className="p-4 text-fg-muted align-top">{r[1]}</td><td className="p-4 align-top">{r[2]}</td></tr>)}</tbody>
+          {/* No celular, cada situação ocupa a linha de cima e as duas colunas ficam lado a lado, sem arrastar. Os role mantêm a leitura de tabela. */}
+          <div className="card overflow-hidden">
+            <table role="table" aria-labelledby="h-comp" className="block sm:table w-full text-left text-[0.97rem]">
+              <thead role="rowgroup" className="block sm:table-header-group"><tr role="row" className="grid grid-cols-2 sm:table-row border-b border-ink-600"><th role="columnheader" scope="col" className="sr-only sm:not-sr-only sm:table-cell sm:p-4 label text-fg-subtle">Situação</th><th role="columnheader" scope="col" className="p-4 label text-fg-subtle">No improviso</th><th role="columnheader" scope="col" className="p-4 label text-violet">Com o aplicativo</th></tr></thead>
+              <tbody role="rowgroup" className="block sm:table-row-group">{compare.map((r) => <tr role="row" key={r[0]} className="grid grid-cols-2 sm:table-row border-b border-ink-700 last:border-0"><th role="rowheader" scope="row" className="col-span-2 px-4 pt-4 sm:p-4 font-semibold align-top">{r[0]}</th><td role="cell" className="px-4 pt-1.5 pb-4 sm:p-4 text-fg-muted align-top">{r[1]}</td><td role="cell" className="px-4 pt-1.5 pb-4 sm:p-4 align-top">{r[2]}</td></tr>)}</tbody>
             </table>
           </div>
           {!appConfig.featuresConfirmed && <p className="mt-3 text-sm text-fg-subtle">A coluna do aplicativo descreve o produto como está sendo planejado. Atualizaremos esta página conforme cada função for entregue.</p>}
