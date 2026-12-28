@@ -51,7 +51,7 @@ export function Footer({ categories }: { categories: Category[] }) {
         </nav>
       </div>
       <div className="border-t border-ink-700">
-        <p className="wrap py-6 text-sm text-fg-subtle max-w-none">{site.independence}</p>
+        <p className="wrap pt-6 pb-24 text-sm text-fg-subtle max-w-none">{site.independence}</p>
       </div>
     </footer>
   );

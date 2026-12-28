@@ -58,6 +58,8 @@ Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem pergunt
 
 O convite mora em `grupo.url` (`src/lib/site.ts`) e a página é `/grupo/`. Aparece onde há dúvida (fim de artigo e ferramenta, junto do `SeguirCanal`; busca sem resultado; ajuda), no menu, no rodapé e depois da compra. Fica fora do miolo da página de venda `/app/`, do pagamento e da barra fixa, para não disputar com a compra. Motivos em `docs/pesquisa/2026-12-28-grupo-de-whatsapp.md`.
 
+**Botão flutuante** (`BotaoFlutuante.tsx`, pedido do dono no mesmo dia): em todas as páginas, menos `/app/*` e `/grupo/`, e abre direto o convite. Painel novo preso no pé da tela tem de chamar `useBaseFixa`, para o botão subir e não cobrir nada. Clique: `cta_key: whatsapp_grupo`, `placement: flutuante`.
+
 ## Publicação automática (regra do Renato, 08/12/2026)
 
 O Renato autorizou publicar no ar **sem pedir o "pode"** estas tarefas de rotina:

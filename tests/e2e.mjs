@@ -212,12 +212,18 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   ok("barra do app escondida no topo da página", (await bar.getAttribute("aria-hidden")) === "true");
   await page.mouse.wheel(0, 900); await page.waitForTimeout(500);
   ok("barra do app sobe depois de rolar, com o texto da categoria", (await bar.getAttribute("aria-hidden")) === "false" && /meio assalto/.test(await bar.innerText()));
+  // Botão flutuante do grupo: abre o convite direto, sobe com a barra do app e desce quando ela fecha.
+  const flut = page.locator("[data-grupo-flutuante]");
+  await page.waitForTimeout(400);
+  { const f = await flut.boundingBox(); const b = await bar.boundingBox();
+    ok("botão flutuante do grupo: convite direto, na tela e acima da barra do app", /^https:\/\/chat\.whatsapp\.com\//.test(await flut.getAttribute("href")) && f.width >= 44 && f.y + f.height <= b.y); }
   await bar.getByRole("button", { name: /Fechar a chamada/ }).click();
   await page.waitForTimeout(400);
   await page.goto(BASE + "/gta-6/veiculos/", { waitUntil: "networkidle" }); await page.mouse.wheel(0, 900); await page.waitForTimeout(500);
   ok("depois de fechada, a barra não volta em outra página", (await page.locator("[role=region][aria-label=Aplicativo]").getAttribute("aria-hidden")) === "true");
   await page.evaluate(() => localStorage.removeItem("gs:sticky-off-until"));
   await page.goto(BASE + "/app/", { waitUntil: "networkidle" }); await page.mouse.wheel(0, 900); await page.waitForTimeout(400);
+  ok("botão flutuante do grupo fora da página de venda", (await page.locator("[data-grupo-flutuante]").count()) === 0);
   ok("barra não aparece na própria página do app", (await page.locator("[role=region][aria-label=Aplicativo]").count()) === 0);
 
   // envio da comunidade

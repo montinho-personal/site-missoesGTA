@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Icon } from "./Icon";
+import { useBaseFixa } from "./useBaseFixa";
 import { getConsent, track } from "@/lib/analytics";
 import { stickyCopyFor } from "@/lib/sticky-copy";
 import { fillCount } from "@/lib/app-story";
@@ -55,8 +56,10 @@ export function StickyAppBar({ saleEnabled, priceLabel, secrets }: { saleEnabled
     return () => io.disconnect();
   }, [path]);
 
+  const show = Boolean(copy) && scrolled && !blocked && !dismissed && !consentOpen;
+  const caixa = useRef<HTMLDivElement>(null);
+  useBaseFixa("--base-app", caixa, show);
   if (!copy) return null;
-  const show = scrolled && !blocked && !dismissed && !consentOpen;
   const close = () => {
     savePause();
     setDismissedNow(true);
@@ -66,6 +69,7 @@ export function StickyAppBar({ saleEnabled, priceLabel, secrets }: { saleEnabled
 
   return (
     <div
+      ref={caixa}
       role="region"
       aria-label="Aplicativo"
       aria-hidden={!show}
