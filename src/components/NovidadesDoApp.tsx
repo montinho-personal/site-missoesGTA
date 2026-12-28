@@ -27,7 +27,7 @@ export async function NovidadesDoApp({ entries }: { entries: Entry[] }) {
           <div className="max-w-2xl">
             <p className="label text-pink inline-flex items-center gap-2">
               <span className="relative inline-flex size-2.5" aria-hidden="true"><span className="absolute inset-0 animate-ping rounded-full bg-pink/70 motion-reduce:hidden" /><span className="relative size-2.5 rounded-full bg-pink" /></span>
-              Acabou de chegar no app · {ultima}
+              Informação quente no app · {ultima}
             </p>
             <h2 id="h-novidades" className="mt-2 text-[1.7rem] sm:text-4xl font-extrabold">Novidades: as últimas missões que subiram</h2>
             <p className="mt-3 text-fg-muted">

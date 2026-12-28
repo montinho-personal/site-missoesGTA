@@ -43,7 +43,7 @@ export function whatsappText(ctx: ShareContext): string {
   }
   if (ctx.kind === "app") {
     const price = ctx.priceLabel ? ` Custa ${ctx.priceLabel}, e sim, o número é de propósito.` : "";
-    return `Achei um app que mostra no mapa onde fica cada segredo do GTA 6, com vídeo de quem já fez e a lista do que você já pegou.${price} 👇\n${link}`;
+    return `Achei um app que mostra no mapa onde fica cada segredo do GTA 6, com vídeo de quem já fez. Entra missão nova todo dia e dá pra marcar as que você já fez.${price} 👇\n${link}`;
   }
   if (ctx.kind === "acesso") {
     return `Peguei o mapa de segredos do GTA 6. Pino de cada missão escondida, vídeo de quem fez e o que dá pra fazer na mesma viagem. Pega aí pra gente caçar junto 👇\n${link}`;

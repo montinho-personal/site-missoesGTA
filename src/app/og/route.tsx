@@ -37,7 +37,7 @@ async function cardFor(path: string): Promise<OgCard> {
   const preco = sale?.priceLabel ?? "R$ 4,20";
   const ctaApp = sale?.enabled ? `App por ${preco}` : "Conheça o app";
   if (path === "/") return { eyebrow: gancho, title: "O GTA 6 esconde muito mais do que você imagina.", chips: ["Pino no mapa", "Passo a passo", "Vídeo de quem fez"], cta: "Bora explorar" };
-  if (path === "/app/") return { eyebrow: `App · ${gancho}`, title: "O segredo a gente revela. A aventura é você quem vive.", chips: [`${preco} uma vez só`, "Sem mensalidade", "Sim, 4,20"], cta: ctaApp, glyph: "R$" };
+  if (path === "/app/") return { eyebrow: `App · ${gancho}`, title: "O segredo a gente revela. A aventura é você quem vive.", chips: [`${preco} uma vez só`, "Missão nova todo dia", "Sim, 4,20"], cta: ctaApp, glyph: "R$" };
   const fixa = FIXAS[path];
   if (fixa) return { cta: "Bora ver", ...fixa };
   const parts = path.split("/").filter(Boolean);

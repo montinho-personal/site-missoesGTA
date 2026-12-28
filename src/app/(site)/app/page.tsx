@@ -12,6 +12,7 @@ import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { appConfig, featureStatusLabel, type FeatureStatus } from "@/lib/app-config";
 import { abs, site } from "@/lib/site";
 import { appStory, fillCount, hookFor } from "@/lib/app-story";
+import { ehPreco420, piada420 } from "@/lib/preco-420";
 import { TrailerFeature } from "@/components/TrailerVideo";
 import { trailerLd } from "@/lib/trailer";
 import { appSecretCount } from "@/server/app-count";
@@ -23,11 +24,13 @@ export const metadata = pageMeta({
 });
 
 const tone: Record<FeatureStatus, string> = { disponivel: "tone-ok", em_desenvolvimento: "tone-gold", planejado: "tone-violet" };
-const icons: Record<string, string> = { fichas: "file", mapa: "pin", checklist: "check", filtros: "grid", spoilers: "shield", requisitos: "file", atualizacoes: "radar", consultor: "target", gps: "compass", meta: "cash" };
+const icons: Record<string, string> = { fichas: "file", mapa: "pin", checklist: "check", filtros: "grid", spoilers: "shield", requisitos: "file", atualizacoes: "radar", consultor: "target", gps: "compass", meta: "cash", perdiveis: "clock", offline: "phone" };
 
 const compare = [
   ["Achar o que fazer por perto", "Abrir vários vídeos e torcer para o ponto estar certo", "Descobertas da região onde você está, numa tela só"],
-  ["Saber o que falta", "Lembrar de cabeça ou anotar em papel", "Checklist marcado conforme você encontra"],
+  ["Saber o que falta", "Lembrar de cabeça ou anotar em papel", "Cada missão marcada como feita: você não repete nem esquece"],
+  ["Ficar por dentro do que é novo", "Vídeo antigo, com informação que já mudou", "Missão nova e correção todo dia, sem pagar de novo"],
+  ["Não perder o que some", "Descobrir depois que o capítulo acabou", "Aviso do que fazer antes de passar de capítulo"],
   ["Evitar spoilers", "Ler o título errado e estragar uma cena", "Conteúdo da história coberto até você liberar"],
   ["Confiar na informação", "Não saber se é boato, mod ou verdade", "O mesmo status de verificação do portal em cada item"],
 ];
@@ -46,11 +49,13 @@ export default async function AppPage() {
   const ultimaRevisao = entries.map((e) => e.last_verified_on).filter(Boolean).sort().at(-1) ?? null;
   const selling = sale.enabled;
   const faq = [
-  { q: "O aplicativo já está disponível?", a: appConfig.stage === "a_venda" ? "Sim. Veja acima as condições e a compatibilidade." : "Ainda não. Estamos preparando o lançamento. Deixe seu e-mail e avisamos quando sair." },
-  { q: "Vai ser pago?", a: sale.isLaunchPrice ? `Sim: ${sale.priceLabel}, pagamento único. É o preço de lançamento e pode subir no futuro; quem compra agora paga uma vez só.` : sale.enabled ? `Sim: ${sale.priceLabel}, pagamento único. Depois de pagar, o app abre liberado na hora e a confirmação chega por e-mail.` : "Sim, o aplicativo será pago. O preço ainda não foi definido e vai aparecer nesta página, junto com a política de reembolso, antes de qualquer cobrança. As fichas continuam abertas e gratuitas aqui no portal." },
+  { q: "O aplicativo já está disponível?", a: selling || appConfig.stage === "a_venda" ? "Sim. Você compra nesta página, o app abre liberado na hora e já dá para instalar na tela de início." : "Ainda não. Estamos preparando o lançamento. Deixe seu e-mail e avisamos quando sair." },
+  { q: "Quanto custa?", a: sale.isLaunchPrice ? `Sim: ${sale.priceLabel}, pagamento único. É o preço de lançamento e pode subir no futuro; quem compra agora paga uma vez só.` : sale.enabled ? `Sim: ${sale.priceLabel}, pagamento único. Depois de pagar, o app abre liberado na hora e a confirmação chega por e-mail.` : "Sim, o aplicativo será pago. O preço ainda não foi definido e vai aparecer nesta página, junto com a política de reembolso, antes de qualquer cobrança. As fichas continuam abertas e gratuitas aqui no portal." },
+  { q: "O aplicativo é atualizado?", a: "Sim, todo dia. Entram missões novas, e pinos, passos e selos são corrigidos quando aparece informação melhor. Quem já comprou recebe tudo sem pagar de novo." },
+  { q: "Dá para marcar as missões que já fiz?", a: "Dá. Um toque marca a missão como feita. O app mostra quanto você já fez, o que ainda falta e o que some no fim do seu capítulo." },
   { q: "É aplicativo de loja?", a: "Não. É um aplicativo web: abre pelo navegador do celular e pode ser instalado na tela de início, sem passar pela App Store nem pelo Google Play." },
   { q: "Em quais aparelhos vai funcionar?", a: "Em qualquer celular ou computador com navegador atual. Foi desenhado primeiro para o celular, com o console ligado ao lado." },
-  { q: "Preciso do aplicativo para usar o portal?", a: "Não. As respostas continuam completas e gratuitas no portal. O aplicativo é para quem quer organização e acompanhamento durante o jogo." },
+  { q: "Preciso do aplicativo para usar o portal?", a: "Não. As respostas continuam completas e gratuitas no portal. O aplicativo é para quem quer tudo no mapa, a lista do que já fez, a rota pronta e o aviso do que some, na mão, durante o jogo." },
   { q: "O aplicativo é oficial da Rockstar?", a: "Não. Assim como o portal, é um projeto independente feito por fãs, sem ligação com a Rockstar Games ou a Take-Two Interactive." },
   { q: "O aplicativo altera o jogo ou acessa meu console?", a: "Não. É um guia de consulta: não modifica o jogo, não é mod e não se conecta ao console." },
 ];
@@ -76,13 +81,13 @@ export default async function AppPage() {
             <div>
               <p className="label text-violet mb-4">{hookFor(secrets)}</p>
               <h1 className="text-[2.3rem] leading-[1.05] sm:text-6xl font-black">O segredo a gente revela. A aventura é você quem vive.</h1>
-              <p className="mt-5 text-lg sm:text-xl text-fg-muted max-w-xl">Carro raro, grana escondida, lugar secreto e missão que o jogo não te mostra. Seu comparsa de bolso entrega a localização, o passo a passo e o vídeo de quem já fez. O resto é contigo, mano.</p>
+              <p className="mt-5 text-lg sm:text-xl text-fg-muted max-w-xl">Carro raro, grana escondida, lugar secreto e missão que o jogo não te mostra. Seu comparsa de bolso entrega a localização, o passo a passo e o vídeo de quem já fez. Entra missão nova todo dia, e você marca o que já fez pra não esquecer. O resto é contigo, mano.</p>
               <div className="mt-7 flex flex-wrap gap-3">{primaryCta}<Link href="/app/como-baixar-e-usar/" className="btn btn-ghost">Como baixar e usar</Link></div>
               <p className="mt-5 inline-flex flex-wrap items-baseline gap-x-2.5 gap-y-1 rounded-xl border border-gold/50 bg-ink-950/60 px-4 py-2.5">
                 <span className="font-display text-3xl font-black text-gold">{sale.priceLabel}</span>
-                <span className="text-sm text-fg-muted">pagamento único · sem mensalidade</span>
+                <span className="text-sm text-fg-muted">pagamento único · sem mensalidade{ehPreco420(sale.priceLabel) && " · sim,\u00a04,20\u00a0😏"}</span>
               </p>
-              {!selling && <p className="mt-4 text-sm text-fg-subtle max-w-lg">Transparência: o aplicativo está em construção e ainda não foi lançado. Abaixo, cada função traz o estado real em que se encontra.</p>}
+              {!selling && <p className="mt-4 text-sm text-fg-subtle max-w-lg">A venda está fechada no momento. Deixe seu e-mail abaixo e a gente avisa.</p>}
             </div>
             <TrailerFeature placement="app_hero" caption="O app em ação, com telas reais, em 1 minuto." />
           </div>
@@ -159,10 +164,11 @@ export default async function AppPage() {
 
         <section className="pt-16 sm:pt-24" aria-labelledby="h-comp">
           <h2 id="h-comp" className="text-3xl sm:text-4xl font-extrabold mb-7">Explorar no improviso ou com um comparsa</h2>
-          <div className="card overflow-x-auto" tabIndex={0} role="region" aria-labelledby="h-comp">
-            <table className="w-full text-left text-[0.97rem] min-w-[36rem]">
-              <thead><tr className="border-b border-ink-600"><th scope="col" className="p-4 label text-fg-subtle">Situação</th><th scope="col" className="p-4 label text-fg-subtle">No improviso</th><th scope="col" className="p-4 label text-violet">Com o aplicativo</th></tr></thead>
-              <tbody>{compare.map((r) => <tr key={r[0]} className="border-b border-ink-700 last:border-0"><th scope="row" className="p-4 font-semibold align-top">{r[0]}</th><td className="p-4 text-fg-muted align-top">{r[1]}</td><td className="p-4 align-top">{r[2]}</td></tr>)}</tbody>
+          {/* No celular, cada situação ocupa a linha de cima e as duas colunas ficam lado a lado, sem arrastar. Os role mantêm a leitura de tabela. */}
+          <div className="card overflow-hidden">
+            <table role="table" aria-labelledby="h-comp" className="block sm:table w-full text-left text-[0.97rem]">
+              <thead role="rowgroup" className="block sm:table-header-group"><tr role="row" className="grid grid-cols-2 sm:table-row border-b border-ink-600"><th role="columnheader" scope="col" className="sr-only sm:not-sr-only sm:table-cell sm:p-4 label text-fg-subtle">Situação</th><th role="columnheader" scope="col" className="p-4 label text-fg-subtle">No improviso</th><th role="columnheader" scope="col" className="p-4 label text-violet">Com o aplicativo</th></tr></thead>
+              <tbody role="rowgroup" className="block sm:table-row-group">{compare.map((r) => <tr role="row" key={r[0]} className="grid grid-cols-2 sm:table-row border-b border-ink-700 last:border-0"><th role="rowheader" scope="row" className="col-span-2 px-4 pt-4 sm:p-4 font-semibold align-top">{r[0]}</th><td role="cell" className="px-4 pt-1.5 pb-4 sm:p-4 text-fg-muted align-top">{r[1]}</td><td role="cell" className="px-4 pt-1.5 pb-4 sm:p-4 align-top">{r[2]}</td></tr>)}</tbody>
             </table>
           </div>
           {!appConfig.featuresConfirmed && <p className="mt-3 text-sm text-fg-subtle">A coluna do aplicativo descreve o produto como está sendo planejado. Atualizaremos esta página conforme cada função for entregue.</p>}
@@ -186,7 +192,7 @@ export default async function AppPage() {
             <div>
               <p className="label text-violet mb-3">{selling ? "Pronto para explorar?" : "Lista de aviso"}</p>
               <h2 id="h-avise" className="text-3xl sm:text-4xl font-extrabold">Seu próximo segredo está esperando para ser descoberto.</h2>
-              <p className="mt-3 text-fg-muted">{selling ? `${appStory.price} O app abre liberado na hora e a confirmação chega no seu e-mail. O segredo a gente revela; a aventura é sua.` : "Deixe seu e-mail e a gente avisa no dia do lançamento. Um aviso só. Quem manda dez e-mails por semana é a seguradora."}</p>
+              <p className="mt-3 text-fg-muted">{selling ? `${appStory.price} O app abre liberado na hora e a confirmação chega no seu e-mail. ${appStory.perks.short} ${piada420(sale.priceLabel, 7)} ${appStory.signature}` : "Deixe seu e-mail e a gente avisa no dia do lançamento. Um aviso só. Quem manda dez e-mails por semana é a seguradora."}</p>
             </div>
             {selling ? <BuyForm priceLabel={sale.priceLabel!} priceCents={sale.cents} /> : <WaitlistForm source="app_landing" />}
           </div>

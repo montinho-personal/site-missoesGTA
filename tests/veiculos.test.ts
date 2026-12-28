@@ -113,9 +113,12 @@ describe("filtros, grupos, coleção e caçada", () => {
     const todos = planejarCacada(vs, { capitulo: 0, objetivo: "raros", soNaoAchados: false, garagem: {} });
     expect(todos.sugestoes.find((s) => s.veiculo.incerto)!.aviso).toContain("fonte única"); // o Vitello saiu daqui em 08/12: ganhou duas fontes
     const vender = planejarCacada(vs, { capitulo: 0, objetivo: "vender", soNaoAchados: false, garagem: {} });
-    expect(vender.sugestoes[0].veiculo.id).toBe("seda-dourado-sound4sound");
+    expect(vender.sugestoes[0].veiculo.id).toBe("piccia-dragon-gate-furia"); // US$ 30.000 desde o retrato de 27/12
+    const venderCap3 = planejarCacada(vs, { capitulo: 3, objetivo: "vender", soNaoAchados: false, garagem: {} });
+    expect(venderCap3.sugestoes[0].veiculo.id).toBe("seda-dourado-sound4sound"); // o Dragon Gate só abre no Cap. 4
+    expect(venderCap3.fora.find((f) => f.veiculo.id === "piccia-dragon-gate-furia")!.porque).toContain("capítulo 4");
     expect(vender.sugestoes.every((s) => s.veiculo.venda)).toBe(true);
-    expect(vender.fora.find((f) => f.veiculo.id === "piccia-furia")!.porque).toContain("Nenhuma fonte");
+    expect(vender.fora.find((f) => f.veiculo.id === "pegassi-tempesta")!.porque).toContain("Nenhuma fonte");
   });
   it("identificar: tira o que a ficha contradiz e mantém o que ela não diz, avisando", () => {
     const c = identificar(vs, { tipo: "carro", cor: "rosa" });

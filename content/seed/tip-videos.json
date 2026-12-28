@@ -1402,5 +1402,18 @@
   "note": "Vídeo próprio do canal (Short), sem ficha no app: toca na própria página (pedido do dono em 11/12/2026).",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-portal-vice-city",
+  "platform": "youtube",
+  "video_id": "PeMT5IiPAfs",
+  "url": "https://www.youtube.com/watch?v=PeMT5IiPAfs",
+  "title": "O portal secreto pra Vice City de 2002 no GTA 6 (moto do Tommy Vercetti)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]

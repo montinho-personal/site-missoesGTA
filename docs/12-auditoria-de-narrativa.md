@@ -1,5 +1,7 @@
 # 12 · Auditoria de narrativa e guia de voz
 
+> Desde 27/12/2026, a voz da marca é definida em [30-identidade-verbal.md](30-identidade-verbal.md). Este documento continua valendo para a história da Nina e do Brian e para o glossário.
+
 Data: 26/11/2026. Escopo: todos os textos do portal e da página do aplicativo. **O aplicativo em si não foi auditado**, porque não tive acesso a ele; a seção 6 traz o que ele precisa seguir para falar a mesma língua.
 
 ## 1. Diagnóstico (antes)

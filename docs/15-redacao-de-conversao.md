@@ -1,5 +1,7 @@
 # 15 · Redação de conversão: como o site anuncia o aplicativo
 
+> A voz e a regra do R$ 4,20 estão em [30-identidade-verbal.md](30-identidade-verbal.md) desde 27/12/2026.
+
 Data: 26/11/2026. Pedido do fundador: "estratégias poderosas de anunciar esse app", com um painel que sobe do pé da tela em toda página (no formato do montinhopersonal.com.br), e o texto encaixado no tom da narrativa e na página onde aparece.
 
 ## A estratégia em uma frase

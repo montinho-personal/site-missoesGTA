@@ -56,7 +56,8 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("pegassi-infernus-1996", "gta6-infernus", "Pegassi Infernus 1996", "Pegassi", "carro", { cores: ["roxo"], venda: um(15600, { para: "Randy", umaFonte: true }), rastreador: "avancado" }),
   v("pegassi-tempesta", "gta6-tempesta", "Pegassi Tempesta", "Pegassi", "carro"),
   v("pegassi-toros", "gta6-toros", "Pegassi Toros", "Pegassi", "carro"),
-  v("piccia-furia", "gta6-furia", "Piccia Furia", "Piccia", "carro"),
+  v("piccia-furia", "gta6-furia", "Piccia Furia", "Piccia", "carro", { venda: um(20200, { para: "Randy", umaFonte: true }), rastreador: "avancado" }),
+  v("piccia-dragon-gate-furia", "gta6-furia-dragon-gate", "Piccia Dragon Gate Furia", "Piccia", "carro", { unico: true, versaoDe: "Piccia Furia", marcas: ["desenho de dragão"], registro: um(36250), venda: um(30000, { para: "Randy" }), rastreador: "avancado" }),
   // Retrato de 12/12: a ficha passou a dar o modelo (Buckingham Bourbon Windsor) e a venda de US$ 22.150. O id fica (progresso salvo).
   v("seda-dourado-sound4sound", "gta6-sound4sound", "Bourbon Windsor dourado do Sound4Sound", "Buckingham", "carro", { cores: ["dourado"], venda: um(22150) }),
   v("supercarro-roxo-chatfield", "gta6-chatfield", "Supercarro roxo com nitro do Chatfield", null, "carro", { semNome: true, estilo: "supercarro", cores: ["roxo"], marcas: ["nitro"] }),

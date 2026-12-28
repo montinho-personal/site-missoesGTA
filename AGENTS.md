@@ -23,6 +23,16 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Antes de criar ou mexer em ferramenta (buscador de cofres, calculadora de dinheiro, localizador de dinheiro escondido, localizador de missões e eventos e as próximas), leia `docs/ferramentas-diretrizes.md`. Cada ferramenta tem o seu documento: `docs/19-ferramentas-e-buscador-de-cofres.md`, `docs/20-calculadora-de-dinheiro.md`, `docs/21-localizador-de-carros-raros.md`, `docs/22-calculadora-de-venda-de-carros.md`, `docs/23-localizador-de-dinheiro-escondido.md`, `docs/24-localizador-de-missoes-e-eventos.md` e `docs/25-localizador-de-armas.md`. Regra de requisito, bloqueio ou liberação usa o motor de `src/lib/disponibilidade.ts`.
 
+## Identidade verbal (regra permanente do Montinho, 27/12/2026)
+
+Antes de escrever qualquer texto que o público lê (site, legenda, roteiro, anúncio, e-mail, artigo novo), leia `docs/30-identidade-verbal.md`. O essencial:
+
+- A voz é a do comparsa malandro e esperto: "A gente passa a visão. O corre é contigo." A intensidade muda por canal: 95% em Reels e Shorts, 25% em artigo de SEO, 10% ou menos em pagamento, suporte e texto legal.
+- **Apareceu R$ 4,20 em divulgação, a brincadeira vai junto** (`src/lib/preco-420.ts`). Nunca em campo de preço, dados estruturados, recibo ou botão de pagar.
+- **Falou do app, disse a vantagem:** tudo num lugar só, missão nova e correção todo dia, e marcar o que já fez. As outras e os limites estão no doc 30, seção 14. Nunca "todas as missões do jogo": é "todas as que a gente já mapeou".
+- A voz não toca em endereço, título e descrição de busca, H1/H2 estratégico, texto de link, resposta rápida, passo a passo, tabela, fonte nem ressalva.
+- O texto se adapta ao espaço que existe. Mudança de voz não mexe em design nem em função.
+
 ## Pense como o usuário (regra do Renato, 09/12/2026)
 
 Toda tela tem de ser intuitiva para quem nunca a viu, no celular:

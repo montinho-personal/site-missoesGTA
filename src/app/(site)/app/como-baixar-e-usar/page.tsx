@@ -3,6 +3,8 @@ import { Breadcrumbs, Callout, FaqList, JsonLd } from "@/components/ui";
 import { Icon } from "@/components/Icon";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { appStory } from "@/lib/app-story";
+import { piada420 } from "@/lib/preco-420";
 import { saleConfig } from "@/server/mercadopago";
 import { TrailerCompact } from "@/components/TrailerVideo";
 
@@ -51,9 +53,9 @@ const B = ({ children }: { children: React.ReactNode }) => <strong className="te
 const faq = [
   { q: "Preciso baixar na Play Store ou na App Store?", a: "Não. É um aplicativo web: você abre o endereço no navegador e adiciona à tela de início. Ele ganha ícone, abre em tela cheia e funciona como um aplicativo de loja, sem ocupar o espaço de um." },
   { q: "Esqueci a senha. E agora?", a: "No aplicativo ou no site, toque em “Esqueci a senha” e digite o e-mail da compra. Chega um link para criar uma senha nova. Se não chegar, olhe o spam ou fale com a gente pelo contato." },
-  { q: "Troquei de celular. Perco o acesso?", a: "Não. No celular novo, entre no app com o seu e-mail e a sua senha. Uma compra vale para até 3 celulares." },
-  { q: "Funciona sem internet?", a: "A ideia é funcionar: depois do primeiro acesso com internet, o aplicativo guarda as fichas no aparelho para você consultar sem sinal. Essa parte ainda está em construção." },
-  { q: "Ocupa muito espaço?", a: "Pouco. Um aplicativo web não instala um pacote grande: guarda só as fichas e o mapa do arquivo." },
+  { q: "Troquei de celular. Perco o acesso?", a: "Não. No celular novo, entre no app com o seu e-mail e a sua senha. Uma compra vale para até 3 celulares. O que você marcou como feito fica no aparelho antigo: para levar, use “Baixar meu progresso” nele e “Trazer progresso” no novo." },
+  { q: "Funciona sem internet?", a: "Funciona. O app guarda sozinho as telas que você abre, e em Ajustes, “Usar sem internet”, dá para baixar o guia inteiro no Wi-Fi. Vale por até 7 dias sem conectar. Vídeos, ranking e envio de foto continuam pedindo internet." },
+  { q: "Ocupa muito espaço?", a: "Pouco. Um aplicativo web não instala um pacote grande. Se você baixar o guia inteiro para usar sem internet, são algumas dezenas de megabytes." },
   { q: "O aplicativo mexe no jogo ou no console?", a: "Não. É um guia de consulta: não é mod, não se conecta ao console e não altera nada no jogo." },
   { q: "Posso desistir da compra?", a: "Pode, em até 7 dias depois da compra, como prevê o Código de Defesa do Consumidor. O valor volta e o código deixa de valer." },
   { q: "É oficial da Rockstar?", a: "Não. É um guia independente feito por fãs, sem ligação com a Rockstar Games ou com a Take-Two Interactive." },
@@ -74,8 +76,8 @@ export default async function ComoBaixarEUsar() {
       </header>
 
       <div className="mt-6 max-w-3xl">
-        <Callout icon="info" title="O aplicativo está em construção">
-          <p>Este manual descreve como ele vai funcionar no lançamento, a partir da especificação do projeto. Quando algo ainda não existe, a gente avisa no próprio texto. {sale.enabled ? "A compra já está aberta." : "A compra ainda não está aberta: deixe seu e-mail na página do aplicativo para ser avisado."}</p>
+        <Callout icon="info" title="O que você leva">
+          <p>{appStory.perks.full} {!sale.enabled && "A venda está fechada no momento: deixe seu e-mail na página do aplicativo para ser avisado."}</p>
         </Callout>
       </div>
 
@@ -86,7 +88,7 @@ export default async function ComoBaixarEUsar() {
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
               {[
                 ["phone", "Um celular ou computador", "Com navegador atualizado: Chrome, Safari, Edge ou Samsung Internet."],
-                ["radar", "Internet no primeiro acesso", "Para instalar e baixar as fichas. Depois, a ideia é funcionar também sem sinal."],
+                ["radar", "Internet no primeiro acesso", "Para instalar e baixar as fichas. Depois, dá para guardar o guia e usar sem sinal."],
                 ["file", "O e-mail da compra", "É para onde vai a confirmação com o botão que abre o app liberado. Nada de código para digitar."],
                 ["shield", "Nada de loja de aplicativos", "Não precisa de Play Store nem App Store, nem de conta Google ou Apple."],
               ].map(([ic, t, d]) => (
@@ -159,7 +161,6 @@ export default async function ComoBaixarEUsar() {
                 <>Pronto. O aplicativo baixa as fichas e abre no <B>Início</B>.</>,
               ]} />
             </div>
-            <p className="mt-3 text-sm text-fg-subtle">Em construção: a liberação automática e o “Já comprei” estão sendo feitos no aplicativo. A compra só abre quando esse caminho estiver funcionando de ponta a ponta.</p>
           </section>
 
           <section id="usar" aria-labelledby="h-usar" className="mt-14 scroll-mt-24">
@@ -170,9 +171,9 @@ export default async function ComoBaixarEUsar() {
                 ["compass", "Início", "Quanto você já fez, quanto de dinheiro escondido já pegou, a próxima parada e o que some no fim do seu capítulo."],
                 ["pin", "Mapa", "Os segredos como pinos, com a cor da categoria. Toque num pino para ver nome, prêmio, selo e capítulo, abrir o passo a passo ou marcar como feito."],
                 ["grid", "Lista", "Filtre por categoria, só os confiáveis, só do seu capítulo, ou esconda o que já fez. Ordene por região, por dinheiro ou pelo que está mais perto."],
-                ["flag", "Rota", "Uma ordem sugerida por capítulo, em voltas, para fazer vários segredos na mesma viagem. Dá para ver a rota desenhada no mapa."],
+                ["bulb", "Cheats", "Os cheats e comandos do jogo, com busca, e as dicas do guia num lugar só."],
                 ["file", "Códigos", "Todos os códigos de cofre e teclado num lugar só, com dígitos grandes para ler de longe, do sofá."],
-                ["menu", "Mais", "Modo sem spoiler, como ler selos e pinos, sugerir um segredo, compartilhar o seu progresso e o aviso de guia não oficial."],
+                ["menu", "Mais", "Modo sem spoiler, como ler selos e pinos, sugerir um segredo, compartilhar o seu progresso o caminho para a Rota do guia e o aviso de guia não oficial."],
               ].map(([ic, t, d]) => (
                 <div key={t} className="card p-4">
                   <dt className="font-display text-lg font-bold inline-flex items-center gap-2"><span className="text-violet"><Icon name={ic} size={20} /></span>{t}</dt>
@@ -230,7 +231,7 @@ export default async function ComoBaixarEUsar() {
 
           <div className="mt-12 card border-violet/40 p-6 sm:p-8">
             <p className="font-display text-2xl font-extrabold">Pronto para o primeiro pino?</p>
-            <p className="mt-2 text-fg-muted">{sale.enabled ? `Acesso completo por ${sale.priceLabel}, pagamento único.` : "Deixe seu e-mail e a gente avisa no dia do lançamento."}</p>
+            <p className="mt-2 text-fg-muted">{sale.enabled ? `Acesso completo por ${sale.priceLabel}, pagamento único. ${piada420(sale.priceLabel, 5)}` : "Deixe seu e-mail e a gente avisa no dia do lançamento."}</p>
             <Link href="/app/#avise-me" className="btn btn-app mt-5">{sale.enabled ? "Comprar o aplicativo" : "Quero ser avisado"}<Icon name="arrow" size={18} /></Link>
           </div>
           <p className="mt-8 text-sm text-fg-subtle">{site.independence}</p>

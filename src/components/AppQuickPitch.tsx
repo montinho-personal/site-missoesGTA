@@ -1,6 +1,8 @@
 import { Icon } from "./Icon";
 import { TrailerCompact } from "./TrailerVideo";
 import { TrackLink } from "./client";
+import { appStory } from "@/lib/app-story";
+import { piada420 } from "@/lib/preco-420";
 import type { Entry } from "@/lib/types";
 
 /**
@@ -13,7 +15,7 @@ export function AppQuickPitch({ entry, nearby, sameRegion, total, sale }: { entr
   const steps: { icon: string; title: string; text: string }[] = [];
   if (entry.coords) steps.push({ icon: "pin", title: "Abra o pino no mapa", text: entry.pin_precision === "exato" ? "Ponto exato: você vai direto, sem comparar print." : "O pino mostra onde procurar, e avisa quando é só a região." });
   if (videos > 0) steps.push({ icon: "eye", title: videos === 1 ? "Assista ao vídeo de quem já fez" : `Assista aos ${videos} vídeos de quem já fez`, text: "Dentro da própria ficha, com o controle na mão." });
-  steps.push({ icon: "check", title: "Siga o passo a passo e marque cada etapa", text: "O app lembra onde você parou e o que já achou." });
+  steps.push({ icon: "check", title: "Siga o passo a passo e marque cada etapa", text: "O app lembra onde você parou, o que já fez e o que falta." });
   const near = nearby > 0 ? nearby : sameRegion;
   if (near > 0) steps.push({ icon: "compass", title: `Aproveita o rolê: mais ${near} ${near === 1 ? "segredo" : "segredos"} ${nearby > 0 ? "a até 2 km" : `em ${entry.region_name ?? "na região"}`}`, text: "Todos no mesmo mapa, para montar a rota." });
   const shown = steps.slice(0, 3);
@@ -33,7 +35,7 @@ export function AppQuickPitch({ entry, nearby, sameRegion, total, sale }: { entr
         </ol>
         <div className="mt-4"><TrailerCompact placement="entry_after_answer_video" /></div>
         <p className="mt-4 rounded-lg border border-gold/40 bg-gold/5 px-3.5 py-2.5 text-[0.97rem]">
-          <strong className="text-gold font-display">{price}</strong> libera <strong>os {total} segredos</strong> do arquivo. Pagamento único, sem mensalidade. O segredo a gente revela; a aventura é sua.
+          <strong className="text-gold font-display">{price}</strong> libera <strong>os {total} segredos</strong> do arquivo, com missão nova e correção todo dia. Pagamento único, sem mensalidade. {piada420(price, entry.id)} {appStory.signature}
         </p>
         <div className="mt-4 flex flex-col sm:flex-row sm:items-center gap-3">
           <TrackLink href="/app/#comprar" className="btn btn-app" event="cta_click" params={{ cta_key: "ficha_rapida", placement: "entry_after_answer", context: entry.id }}>

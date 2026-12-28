@@ -18,7 +18,7 @@ import {
 } from "@/lib/corres";
 
 const TOOL = "corres";
-const FRASES = ["Mais um corre concluído.", "Missão feita. Dossiê atualizado.", "Leonida guardava esse segredo. Guardava."];
+const FRASES = ["Corre finalizado!", "Missão feita. Dossiê atualizado.", "Leonida guardava esse segredo. Guardava."];
 
 /** O dossiê do jogador: registro manual, guardado só neste aparelho. */
 export function useDossie(): Dossie {

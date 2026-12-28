@@ -430,6 +430,46 @@ Fontes lidas: IGN Brasil, TechTudo e MetaForge (capítulo); Pizza Fria, Insider 
 Ideias que apareceram: o que fazer antes do fim do Capítulo 2 (TechTudo tem) e do Capítulo 3, lista de missões por capítulo, "quantos capítulos tem GTA 6", missões da Shirley, relação com a Lucia.
 
 
+### Carros à prova de balas e relacionamento (27/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 7 consultas (4 para escolher a pauta, 3 para escrever).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/veiculos/carros-a-prova-de-balas/` | Vídeos e Reels, Pizza Fria; em inglês VICE, Eurogamer, VGC, Polygon | Tabela do que cada carro aguenta, divergências ditas, código da garagem e ligação com as fichas |
+| `/gta-6/dicas/relacionamento-jason-e-lucia/` | IGN Brasil, Eurogamer, GTABase, Pizza Fria; em inglês Polygon, CBR, Forbes | O que aumenta, o que derruba e como recuperar numa página, com a Old Goliath e o Capítulo 1 |
+
+Deixado de fora de propósito: repetir o mesmo roubo trocando de personagem para ganhar bônus (parece brecha do jogo).
+
+Ideias que apareceram: as 6 bicicletas Pedal Power (há mais de uma fonte: Critical Hits, PowerPyx, Game8, Portal do Pixel), o que fazer antes do fim do Capítulo 2 (Solo Jugadores, Sortir à Paris), "Tsunami Zorrusso localização" e "é qual carro na vida real", "relacionamento no Capítulo 4".
+
+
+### Bicicletas Pedal Power e fim do Capítulo 2 (27/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 8 consultas.
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/veiculos/bicicletas-pedal-power/` | Rock Paper Shotgun, PowerPyx, Game8, Game Rant, IGN; em português, Critical Hits e Portal do Pixel (busca anterior) | Avisa que a Candyman pode sumir e separa da moto da árvore |
+| `/gta-6/dicas/antes-do-fim-do-capitulo-2/` | Reels, Sortir à Paris, IGN Brasil, TechTudo; em inglês Eurogamer, GameSpot, Beebom | O que some, o que fica e o que trava numa página só, com as divergências ditas |
+
+O Starlet Motel já tinha página (`starlet-motel-o-que-fazer-antes-de-sair-capitulo-2`): ela fica com cartas, revistas, Wyman e colar; o artigo novo só resume e aponta para lá.
+
+Ideias que apareceram: o que fazer antes do fim do Capítulo 3 (MetaForge e GTABase têm), lista das 27 missões do Capítulo 2, 11 motos de corrida (MetaForge), 34 relógios (TechTudo), desafio de BMX, "o que acontece quando você morre".
+
+
+### Fim do Capítulo 3 e relógios de luxo (28/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 8 consultas (4 para escolher a pauta, 4 para escrever).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-3/` | TechTudo, GTABase, Solo Jugadores, Instagram; em inglês IGN, MetaForge, VICE, VGC | Junta carros, armas, prazos e revistas, com ligação para cada ficha |
+| `/gta-6/armas-e-itens/relogios-de-luxo/` | Vídeos, GTABase, Adrenaline, Sortir à Paris, TechTudo; em inglês IGN, PowerPyx | Separa por dificuldade, mostra os dez mais fáceis e liga às fichas com passo a passo |
+
+Ideias que apareceram: o que fazer antes do fim do Capítulo 4 (TechTudo, MetaForge e GTABase têm), "quantos capítulos tem GTA 6" (muita concorrência), melhores motos, corridas do Yago, onde vender o que rouba.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
