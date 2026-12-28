@@ -18,7 +18,7 @@ const status = async (p, opts) => (await fetch(BASE + p, { redirect: "manual", .
 const ENTRY = "/gta-6/easter-eggs/skunk-ape/";
 
 // 1. Rotas e códigos HTTP
-for (const p of ["/", "/gta-6/", "/gta-6/segredos/", "/gta-6/perdiveis/", "/gta-6/dinheiro/", "/gta-6/mapa/", "/gta-6/mapa/vice-city/", ENTRY, "/app/", "/app/como-baixar-e-usar/", "/sobre/", "/metodologia/", "/radar/", "/ajuda/", "/contato/", "/enviar-descoberta/", "/privacidade/", "/termos/", "/busca/", "/favoritos/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/search-index.json"])
+for (const p of ["/", "/gta-6/", "/gta-6/segredos/", "/gta-6/perdiveis/", "/gta-6/dinheiro/", "/gta-6/mapa/", "/gta-6/mapa/vice-city/", ENTRY, "/app/", "/app/como-baixar-e-usar/", "/sobre/", "/metodologia/", "/radar/", "/ajuda/", "/grupo/", "/contato/", "/enviar-descoberta/", "/privacidade/", "/termos/", "/busca/", "/favoritos/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/search-index.json"])
   ok(`200 ${p}`, (await status(p)) === 200);
 for (const p of ["/gta-6/missoes-secretas/nao-existe/", "/gta-6/misterios/", "/gta-6/categoria-falsa/", "/gta-5/", "/qualquer/coisa/muito/funda/"]) ok(`404 real em ${p}`, (await status(p)) === 404);
 ok("admin exige login", [302, 303, 307].includes(await status("/admin/")));
@@ -52,6 +52,11 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("Siga o canal no YouTube") && /data-seguir-canal/.test(home) && /data-seguir-canal/.test(await (await fetch(BASE + "/gta-6/veiculos/")).text()) && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta","https://www.instagram.com/missoessecretasgta/"]'));
   { const v = await (await fetch(BASE + "/gta-6/veiculos/")).text(); ok("veículos: filtro Carros, Motos e Barcos no topo da lista", /data-filtro-tipo/.test(v) && v.includes("Motos") && v.includes("Barcos e outros")); }
   ok("Instagram junto do YouTube: no fim do artigo, no rodapé, na home e nas ferramentas", /data-seguir-redes/.test(pg) && (pg.match(/instagram\.com\/missoessecretasgta\//g) ?? []).length >= 2 && (home.match(/instagram\.com\/missoessecretasgta\//g) ?? []).length >= 2 && /data-seguir-redes/.test(await (await fetch(BASE + "/gta-6/codigos-de-cofres/")).text()));
+  // Grupo de WhatsApp (28/12/2026): onde há dúvida, nunca no miolo da página de venda.
+  const miolo = async (p) => (await (await fetch(BASE + p)).text()).split("<footer")[0].split("<main")[1] ?? "";
+  const GRUPO = /href="https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+"/;
+  ok("grupo de WhatsApp: no fim do artigo, na ferramenta, na ajuda, na página própria e no rodapé", GRUPO.test(await miolo(ENTRY)) && GRUPO.test(await miolo("/gta-6/codigos-de-cofres/")) && GRUPO.test(await miolo("/ajuda/")) && GRUPO.test(await miolo("/grupo/")) && GRUPO.test(home.split("<footer")[1]));
+  ok("grupo de WhatsApp fora do miolo da página de venda", !/chat\.whatsapp\.com/.test(await miolo("/app/")));
 }
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
 ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);

@@ -24,6 +24,7 @@ const paths: Record<string, React.ReactNode> = {
   flag: <><path d="M5 21V4M5 4h11l-2 4 2 4H5" /></>,
   play: <><rect x="2.5" y="5" width="19" height="14" rx="4" /><path d="m10 9 5 3-5 3V9Z" fill="currentColor" /></>,
   instagram: <><rect x="3.5" y="3.5" width="17" height="17" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" /></>,
+  chat: <><path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.4-1.1A8.5 8.5 0 1 0 12 3.5Z" /><path d="M8.5 10.5h7M8.5 13.8h4.5" /></>,
   phone: <><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" /><path d="M10.5 18.5h3" /></>,
   check: <><path d="m5 12.5 4.5 4.5L19 7.5" /></>,
   eyeoff: <><path d="M3 3l18 18M10 6c.6-.3 1.3-.5 2-.5 6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3 3.7M6.3 7.7A16 16 0 0 0 2.5 12S6 18.5 12 18.5c1.5 0 2.9-.4 4.1-1" /><path d="M9.9 10a2.75 2.75 0 0 0 3.9 3.9" /></>,

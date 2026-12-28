@@ -54,6 +54,10 @@ Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem pergunt
 - **Central de vídeos (`/videos/`, docs/29, pedido de 23/12/2026):** cada vídeo do canal com data do YouTube tem página própria, e nela o vídeo toca (é a exceção: o Google só indexa vídeo que dá para assistir na página). Nas fichas, a regra acima não muda.
 - **Canal do YouTube (pedido do Renato, 10/12/2026):** convite para seguir o canal em três lugares: linha logo abaixo da capa do vídeo do guia, cartão `SeguirCanal` no fim de toda ficha e artigo (depois das perguntas frequentes) e botão "Siga no YouTube" no rodapé. O link é `canal.inscrever` (`src/lib/site.ts`), que abre o pedido de inscrição do YouTube. Sem número de inscritos inventado e sem promessa que o canal não cumpre.
 
+## Grupo de WhatsApp (pedido do dono em 28/12/2026)
+
+O convite mora em `grupo.url` (`src/lib/site.ts`) e a página é `/grupo/`. Aparece onde há dúvida (fim de artigo e ferramenta, junto do `SeguirCanal`; busca sem resultado; ajuda), no menu, no rodapé e depois da compra. Fica fora do miolo da página de venda `/app/`, do pagamento e da barra fixa, para não disputar com a compra. Motivos em `docs/pesquisa/2026-12-28-grupo-de-whatsapp.md`.
+
 ## Publicação automática (regra do Renato, 08/12/2026)
 
 O Renato autorizou publicar no ar **sem pedir o "pode"** estas tarefas de rotina:

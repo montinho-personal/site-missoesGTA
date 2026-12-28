@@ -30,6 +30,13 @@ export const instagram = {
   url: "https://www.instagram.com/missoessecretasgta/",
 };
 
+/** Grupo de WhatsApp da comunidade (pedido do Montinho em 28/12/2026). Se o convite for redefinido no WhatsApp, troque só aqui. */
+export const grupo = {
+  nome: "Missões Secretas GTA 6",
+  url: "https://chat.whatsapp.com/FrR3ToRUaebLZqeauZSBTe",
+  pagina: "/grupo/",
+};
+
 export const abs = (path: string) => `${site.url}${path.startsWith("/") ? path : `/${path}`}`;
 
 // Navegação principal: poucos itens, rótulos de jogador.

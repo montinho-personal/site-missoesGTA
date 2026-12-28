@@ -43,6 +43,7 @@ export function Footer({ categories }: { categories: Category[] }) {
           <p className="label text-fg-subtle mb-2">Ajuda</p>
           <Link className={a} href="/ajuda/">Central de ajuda</Link>
           <Link className={a} href="/enviar-descoberta/">Enviar uma descoberta</Link>
+          <Link className={a} href="/grupo/">Grupo de WhatsApp</Link>
           <Link className={a} href="/contato/">Contato</Link>
           <Link className={a} href="/privacidade/">Privacidade</Link>
           <Link className={a} href="/termos/">Termos de uso</Link>

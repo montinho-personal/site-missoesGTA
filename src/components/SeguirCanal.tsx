@@ -2,7 +2,8 @@
 // sem promessa que as redes não cumprem: diz o que cada uma tem. Todo clique vira evento cta_click com rede, lugar e página.
 import { Icon } from "./Icon";
 import { TrackLink } from "./client";
-import { canal, instagram } from "@/lib/site";
+import { ConviteGrupo } from "./Grupo";
+import { canal, grupo, instagram } from "@/lib/site";
 
 const ext = { external: true } as const;
 
@@ -10,6 +11,8 @@ const ext = { external: true } as const;
 export function SeguirCanal({ context, placement = "fim_do_artigo" }: { context?: string; placement?: string }) {
   const p = { placement, ...(context ? { context } : {}) };
   return (
+    <div className="grid max-w-3xl gap-4">
+    <ConviteGrupo placement={placement} context={context} />
     <aside data-seguir-canal data-seguir-redes aria-labelledby="h-redes" className="card max-w-3xl border-pink/40 bg-gradient-to-br from-pink/10 via-ink-800 to-ink-800 p-5 sm:p-6 no-print">
       <p className="label text-pink inline-flex items-center gap-2"><Icon name="play" size={16} />YouTube e Instagram</p>
       <h2 id="h-redes" className="mt-2 font-display text-xl sm:text-2xl font-extrabold leading-tight">Missões secretas em vídeos de menos de 1 minuto</h2>
@@ -24,6 +27,7 @@ export function SeguirCanal({ context, placement = "fim_do_artigo" }: { context?
       </div>
       <p className="mt-3 text-sm text-fg-subtle">No Instagram: os Reels das missões e as novidades do app, em {instagram.usuario}.</p>
     </aside>
+    </div>
   );
 }
 
@@ -47,6 +51,9 @@ export function SeguirCanalRodape() {
       </TrackLink>
       <TrackLink {...ext} href={instagram.url} className={pill} event="cta_click" params={{ cta_key: "instagram_seguir", placement: "rodape" }}>
         <Icon name="instagram" size={18} />Siga no Instagram
+      </TrackLink>
+      <TrackLink {...ext} href={grupo.url} className={pill} event="cta_click" params={{ cta_key: "whatsapp_grupo", placement: "rodape" }}>
+        <Icon name="chat" size={18} />Grupo no WhatsApp
       </TrackLink>
     </div>
   );
@@ -78,6 +85,13 @@ export function SeguirCanalMenu() {
         <span className="min-w-0">
           <span className="block font-display text-lg font-bold leading-tight text-fg">Siga no Instagram</span>
           <span className="block text-sm text-fg-muted">Reels das missões e novidades do app</span>
+        </span>
+      </TrackLink>
+      <TrackLink {...ext} href={grupo.url} className="flex items-center gap-3 rounded-[14px] border border-[#25d366]/50 bg-[#25d366]/5 p-3.5 no-underline" event="cta_click" params={{ cta_key: "whatsapp_grupo", placement: "menu_mobile" }}>
+        <span className="grid size-10 shrink-0 place-items-center rounded-full bg-[#25d366]/15 text-[#5fe39a]"><Icon name="chat" size={22} /></span>
+        <span className="min-w-0">
+          <span className="block font-display text-lg font-bold leading-tight text-fg">Grupo no WhatsApp</span>
+          <span className="block text-sm text-fg-muted">Travou? Pergunta pra rapaziada</span>
         </span>
       </TrackLink>
     </div>
