@@ -470,6 +470,20 @@ Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 8 consultas (4 par
 Ideias que apareceram: o que fazer antes do fim do Capítulo 4 (TechTudo, MetaForge e GTABase têm), "quantos capítulos tem GTA 6" (muita concorrência), melhores motos, corridas do Yago, onde vender o que rouba.
 
 
+### Fim do Capítulo 4 e melhores motos (28/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 18 consultas (12 para pauta e concorrência, 6 para conferir onde fica cada moto).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-4/` | TechTudo, Solo Jugadores, GTABase; em inglês MetaForge, Beebom, VICE | Separa o que some antes do ponto sem volta do que some nele; sem contar a história |
+| `/gta-6/veiculos/melhores-motos/` | Insider Gaming, GTABase; em inglês VICE, Dexerto, Game8 | Diz qual pegar para cada uso, com as notas do comparador e o capítulo de cada uma |
+
+Divergências: MetaForge e Solo Jugadores dizem que os cofres dos bancos não se perdem, o TechTudo os lista como perdíveis; a Insider Gaming põe a KD's SFB 1000 no Capítulo 3, quatro fontes no 4; o TechTudo diz que nenhuma arma se perde no capítulo, três fontes dizem que sim.
+
+Ideias que apareceram: antes do fim do Capítulo 5, qual carro escolher na Status Auto Imports, missões do Pilot Pete, armas únicas do Capítulo 4, os 11 veículos da coleção Race Bikes.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

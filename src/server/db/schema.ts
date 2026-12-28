@@ -1810,4 +1810,23 @@ update entries set body_md = replace(replace(body_md, '- Quanto do motel fica ab
     id: "168_retrato_do_app_28_12",
     sql: `select 1;`,
   },
+  {
+    // Artigos do fim do Capítulo 4 e das melhores motos (28/12): o seed relê os arquivos; três páginas ganham os links.
+    id: "169_artigos_capitulo_4_e_motos",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## O próximo ponto sem volta
+
+Veja [o que fazer antes do fim do Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/).
+
+## Risco'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%antes-do-fim-do-capitulo-4%';
+update entries set body_md = replace(body_md, '## Risco', '## Até quando dá para fazer
+
+Antes de começar a missão Cabo de guerra (Power Play). Veja [tudo o que some no Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/).
+
+## Risco'), updated_at = now() where id = 'gta6-bad-driver-felipe' and body_md not like '%antes-do-fim-do-capitulo-4%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Quer motor?
+
+Veja as [melhores motos do GTA 6 e onde achar cada uma](/gta-6/veiculos/melhores-motos/).
+
+## O que ainda não se sabe'), updated_at = now() where id = 'gta6-bicicletas-pedal-power' and body_md not like '%melhores-motos%';`,
+  },
 ];
