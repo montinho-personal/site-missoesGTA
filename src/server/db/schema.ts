@@ -1781,4 +1781,14 @@ update entries set body_md = replace(body_md, '- **Lugares:** marcos', '- **Bici
     id: "165_retrato_do_app_27_12_b",
     sql: `select 1;`,
   },
+  {
+    // Artigos do fim do Capítulo 3 e dos relógios de luxo (28/12): o seed relê os arquivos; duas páginas ganham os links.
+    id: "166_artigos_capitulo_3_e_relogios",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## O próximo ponto sem volta
+
+Veja [o que fazer antes do fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).
+
+## Risco'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-2' and body_md not like '%antes-do-fim-do-capitulo-3%';
+update entries set body_md = replace(body_md, ' e os de avançar e parar o tempo.', ' e os de avançar e parar o tempo. As setas destes dois já aparecem na GTABase e no TechTudo, que não são fontes independentes: estão no artigo dos [relógios de luxo](/gta-6/armas-e-itens/relogios-de-luxo/), que liberam os dois.'), updated_at = now() where id = 'gta6-cheats-e-codigos' and body_md not like '%relogios-de-luxo%';`,
+  },
 ];

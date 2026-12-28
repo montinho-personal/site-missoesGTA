@@ -458,6 +458,18 @@ O Starlet Motel já tinha página (`starlet-motel-o-que-fazer-antes-de-sair-capi
 Ideias que apareceram: o que fazer antes do fim do Capítulo 3 (MetaForge e GTABase têm), lista das 27 missões do Capítulo 2, 11 motos de corrida (MetaForge), 34 relógios (TechTudo), desafio de BMX, "o que acontece quando você morre".
 
 
+### Fim do Capítulo 3 e relógios de luxo (28/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 8 consultas (4 para escolher a pauta, 4 para escrever).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-3/` | TechTudo, GTABase, Solo Jugadores, Instagram; em inglês IGN, MetaForge, VICE, VGC | Junta carros, armas, prazos e revistas, com ligação para cada ficha |
+| `/gta-6/armas-e-itens/relogios-de-luxo/` | Vídeos, GTABase, Adrenaline, Sortir à Paris, TechTudo; em inglês IGN, PowerPyx | Separa por dificuldade, mostra os dez mais fáceis e liga às fichas com passo a passo |
+
+Ideias que apareceram: o que fazer antes do fim do Capítulo 4 (TechTudo, MetaForge e GTABase têm), "quantos capítulos tem GTA 6" (muita concorrência), melhores motos, corridas do Yago, onde vender o que rouba.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.
