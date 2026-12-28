@@ -1596,7 +1596,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.000",
-  "last_verified_on": "2026-12-03",
+  "last_verified_on": "2026-12-28",
   "evidence_type": "relatos",
   "spoiler_level": "leve",
   "media": [],
@@ -1607,7 +1607,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-04T00:00:00Z",
   "created_at": "2026-12-04T00:00:00Z",
-  "updated_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-28T12:00:00Z",
   "summary": "",
   "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em quatro fontes escritas.",
   "id": "gta6-starlet-motel-capitulo-2",
@@ -1625,7 +1625,7 @@
   ],
   "reward": "Foco extra para a Lucia e US$ 50 do Wyman (segundo uma fonte), três cartas colecionáveis e o colar da Lucia de volta",
   "reward_type": "item",
-  "body_md": "## O colar da Lucia\n\nA Linda, gerente do motel, fica com o colar como garantia do aluguel. Ele só existe se o Jason comprou o colar no Capítulo 1, na joalheria The Siren's Chest, em Key Lento (US$ 475, segundo uma fonte).\n\n- Se a Lucia falar com a Linda logo na chegada, a dívida é de US$ 900.\n- Se você for às compras antes e a Linda cobrar no quarto, sobe para US$ 1.080.\n- Uma fonte manda pagar antes da missão Slam Dunk.\n\nNenhuma fonte que lemos diz que o colar se perde de vez se você não pagar.\n\n## O Wyman e o carro\n\n- Uma fonte diz que a Lucia ganha 3% de foco e que o Wyman depois manda US$ 50 pelo BuckMe. As outras não falam de recompensa.\n- O carro muda de fonte para fonte: Dominator para duas, Mamba GT para outra.\n- Ele aparece nas listas do que se perde no Capítulo 2, mas nenhuma fonte diz com clareza que some depois.\n\n## As cartas\n\n- Só a da geladeira é perda certa: a cozinha fecha depois de Checking Out.\n- O banheiro da recepção continua aberto depois da mudança, segundo uma fonte. Então a carta Vicki provavelmente não se perde, ao contrário do que diz um vídeo que circula.\n\n## Dois livros de quebra\n\n- \"Help Me Help You Help Me\": na mesa da recepção.\n- \"Children of Wizard Wang\": no balcão do refeitório.\n\n## E no resto do capítulo?\n\nVeja [o que fazer antes do fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/): o que some, o que passa adiante e as missões que travam.\n\n## Risco\n\nNenhum: não há luta.",
+  "body_md": "## O colar da Lucia\n\nA Linda, gerente do motel, fica com o colar como garantia do aluguel. Ele só existe se o Jason comprou o colar no Capítulo 1, na joalheria The Siren's Chest, em Key Lento (US$ 475, segundo uma fonte).\n\n- Se a Lucia falar com a Linda logo na chegada, a dívida é de US$ 900.\n- Se você for às compras antes e a Linda cobrar no quarto, sobe para US$ 1.080.\n- Uma fonte manda pagar antes da missão Slam Dunk.\n\n### Não pagou? Dá para tentar depois\n\nA Insider Gaming diz que o colar pode estar na recepção no Capítulo 3. É uma fonte só, então pagar a Linda antes ainda é o mais seguro.\n\n- A polícia ocupa o motel em quase todo o Capítulo 3. Entre na recepção sem ser visto.\n- Atrás do balcão, vá ao escritório e arrombe a caixa trancada.\n- Dentro há dinheiro e joias. Se você já pagou a dívida, as joias não são o colar.\n\n## O Wyman e o carro\n\n- Uma fonte diz que a Lucia ganha 3% de foco e que o Wyman depois manda US$ 50 pelo BuckMe. As outras não falam de recompensa.\n- O carro muda de fonte para fonte: Dominator para duas, Mamba GT para outra.\n- Ele aparece nas listas do que se perde no Capítulo 2, mas nenhuma fonte diz com clareza que some depois.\n\n## As cartas\n\n- Só a da geladeira é perda certa: a cozinha fecha depois de Checking Out.\n- O banheiro da recepção continua aberto depois da mudança, segundo uma fonte. Então a carta Vicki provavelmente não se perde, ao contrário do que diz um vídeo que circula.\n\n## Dois livros de quebra\n\n- \"Help Me Help You Help Me\": na mesa da recepção.\n- \"Children of Wizard Wang\": no balcão do refeitório.\n\n## E no resto do capítulo?\n\nVeja [o que fazer antes do fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/): o que some, o que passa adiante e as missões que travam.\n\n## Risco\n\nNenhum: não há luta.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -1655,6 +1655,20 @@
     "tipo": "imprensa",
     "data": null,
     "nota": null
+   },
+   {
+    "nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2",
+    "url": "https://insider-gaming.com/starlet-motel-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2",
+    "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."
    }
   ],
   "tags": [
@@ -6524,7 +6538,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-27",
+  "last_verified_on": "2026-12-28",
   "evidence_type": "relatos",
   "spoiler_level": "leve",
   "media": [],
@@ -6556,7 +6570,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-27T12:00:00Z",
   "created_at": "2026-12-27T12:00:00Z",
-  "updated_at": "2026-12-27T12:00:00Z",
+  "updated_at": "2026-12-28T12:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 27/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. TechTudo, IGN Brasil, MetaForge, Beebom, Game Rant e GTABase; divergências e fonte única ditas.",
   "id": "gta6-antes-do-fim-do-capitulo-2",
@@ -6575,7 +6589,7 @@
   ],
   "reward": "Não perder as missões e os itens que só existem no Capítulo 2",
   "reward_type": "nenhuma",
-  "body_md": "Este guia diz o que se perde, sem contar por quê.\n\n## Onde fica o ponto sem volta\n\nÉ a missão **Checking Out**, que aparece no mapa como **Move to Vice City**. Ela abre depois de Afternoon Delight, quando você junta US$ 15.000 para a mudança.\n\n## O que some e o que fica\n\n| Some | Passa adiante |\n|---|---|\n| Quarto do Starlet Motel como esconderijo | Dinheiro do bolso e do banco |\n| Encontro com o Wyman no estacionamento | Carros |\n| Cartas e revistas de dentro do motel | Missões do Billy e do Moses |\n| | Port Gellhorn e Kelly County |\n\nÉ bem mais leve que o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/), em que o dinheiro some.\n\n## Lista: faça antes de Checking Out\n\n- **Salve à parte.** Use um espaço só para isso. Veja [como salvar o jogo](/gta-6/dicas/como-salvar-o-jogo/).\n- **Starlet Motel:** o Wyman, as cartas, as revistas e o colar da Lucia. O lugar de cada item está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).\n- **Sinuca no cabaré Delights**, depois da missão principal que acontece lá. O IGN Brasil diz que isso libera uma missão secundária mais tarde.\n- **Trabalhos do Kyle**, a partir do cartaz de piloto do motel. É dele o [morango que aumenta o fôlego para sempre](/gta-6/easter-eggs/kyle-morango/).\n- **Turistas desaparecidos:** siga os cartazes até o [Alvan West](/gta-6/easter-eggs/alvan-west/).\n- **Carro da Lucia:** depois de Breakfast Run, busque no [pátio de apreensão](/gta-6/veiculos/patio-de-apreensao/).\n\n## O que trava antes disso\n\n| O quê | O cuidado |\n|---|---|\n| Trabalhos do Kyle | Salve antes de Check Out McKittrick Farm. Se ele morrer ou o avião cair, o resto pode travar |\n| Apresentação da Vicki no Delights | Logo depois de Girls' Trip, entre 15h e 18h do jogo |\n| Colar da Lucia | Pague a Linda cedo: a conta sobe |\n\nSe o Kyle travar, a MetaForge sugere voltar à fazenda e roubar o avião: ele deve mandar mensagem com o próximo trabalho. A parte da Vicki é do TechTudo, que recomenda salvar antes de Girls' Trip.\n\n## O registro grátis da Lucia\n\nNa missão Moses, o primeiro carro da Lucia é registrado de graça. A MetaForge recomenda levar o mais valioso que você conseguir sem rastreador. Use o [WAiNK](/gta-6/dicas/waink/) para conferir antes.\n\n## O que pode ficar para depois\n\n- **Billy:** a história dele continua no Capítulo 3.\n- **Moses:** ele segue comprando carros.\n- **Buddy?**, o último trabalho do Kyle, costuma aparecer só no Capítulo 3.\n- **Roubos**, como o cofre do [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n\n## Durante a missão final\n\nEm Checking Out, pegue a escopeta **Gutterball Moreland 850** em cima da cama, antes de sair do quarto.\n\n## O que ainda não se sabe\n\n- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha.\n- Se dá para recuperar o colar depois da mudança.\n\n## Grau de certeza\n\n- Checking Out como ponto sem volta: TechTudo, Beebom, MetaForge, GTABase e Game Rant.\n- Dinheiro que fica: TechTudo, MetaForge e Game Rant. Carros: TechTudo e MetaForge.\n- Wyman: IGN Brasil, TechTudo, MetaForge, Beebom e GTABase.\n- Risco nos trabalhos do Kyle: MetaForge e Game Rant.\n- Escopeta em cima da cama: Beebom e Game Rant.\n- Sinuca no Delights: IGN Brasil e Game Rant. A missão que ela libera: só o IGN Brasil.\n- Apresentação da Vicki e o total de 27 missões: uma fonte só (TechTudo).\n\n## O próximo ponto sem volta\n\nVeja [o que fazer antes do fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).\n\n## Risco\n\nDepois de Checking Out, o que é do motel não volta sem um salvamento antigo.",
+  "body_md": "Este guia diz o que se perde, sem contar por quê.\n\n## Onde fica o ponto sem volta\n\nÉ a missão **Checking Out**, que aparece no mapa como **Move to Vice City**. Ela abre depois de Afternoon Delight, quando você junta US$ 15.000 para a mudança.\n\n## O que some e o que fica\n\n| Some | Passa adiante |\n|---|---|\n| Quarto do Starlet Motel como esconderijo | Dinheiro do bolso e do banco |\n| Encontro com o Wyman no estacionamento | Carros |\n| Cartas e revistas de dentro do motel | Missões do Billy e do Moses |\n| | Port Gellhorn e Kelly County |\n\nÉ bem mais leve que o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/), em que o dinheiro some.\n\n## Lista: faça antes de Checking Out\n\n- **Salve à parte.** Use um espaço só para isso. Veja [como salvar o jogo](/gta-6/dicas/como-salvar-o-jogo/).\n- **Starlet Motel:** o Wyman, as cartas, as revistas e o colar da Lucia. O lugar de cada item está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).\n- **Sinuca no cabaré Delights**, depois da missão principal que acontece lá. O IGN Brasil diz que isso libera uma missão secundária mais tarde.\n- **Trabalhos do Kyle**, a partir do cartaz de piloto do motel. É dele o [morango que aumenta o fôlego para sempre](/gta-6/easter-eggs/kyle-morango/).\n- **Turistas desaparecidos:** siga os cartazes até o [Alvan West](/gta-6/easter-eggs/alvan-west/).\n- **Carro da Lucia:** depois de Breakfast Run, busque no [pátio de apreensão](/gta-6/veiculos/patio-de-apreensao/).\n\n## O que trava antes disso\n\n| O quê | O cuidado |\n|---|---|\n| Trabalhos do Kyle | Salve antes de Check Out McKittrick Farm. Se ele morrer ou o avião cair, o resto pode travar |\n| Apresentação da Vicki no Delights | Logo depois de Girls' Trip, entre 15h e 18h do jogo |\n| Colar da Lucia | Pague a Linda cedo: a conta sobe. Depois da mudança, reaver é incerto |\n\nSe o Kyle travar, a MetaForge sugere voltar à fazenda e roubar o avião: ele deve mandar mensagem com o próximo trabalho. A parte da Vicki é do TechTudo, que recomenda salvar antes de Girls' Trip.\n\n## O registro grátis da Lucia\n\nNa missão Moses, o primeiro carro da Lucia é registrado de graça. A MetaForge recomenda levar o mais valioso que você conseguir sem rastreador. Use o [WAiNK](/gta-6/dicas/waink/) para conferir antes.\n\n## O que pode ficar para depois\n\n- **Billy:** a história dele continua no Capítulo 3.\n- **Moses:** ele segue comprando carros.\n- **Buddy?**, o último trabalho do Kyle, costuma aparecer só no Capítulo 3.\n- **Roubos**, como o cofre do [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n\n## Durante a missão final\n\nEm Checking Out, pegue a escopeta **Gutterball Moreland 850** em cima da cama, antes de sair do quarto.\n\n## O que ainda não se sabe\n\n- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha. A Insider Gaming diz que o quarto fecha de vez, mas dá para entrar escondido na recepção.\n- Se o colar da Lucia fica mesmo lá. Só a Insider Gaming diz que ele pode estar na caixa trancada do escritório, para quem não pagou a Linda. O passo a passo está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).\n\n## Grau de certeza\n\n- Checking Out como ponto sem volta: TechTudo, Beebom, MetaForge, GTABase e Game Rant.\n- Dinheiro que fica: TechTudo, MetaForge e Game Rant. Carros: TechTudo e MetaForge.\n- Wyman: IGN Brasil, TechTudo, MetaForge, Beebom e GTABase.\n- Risco nos trabalhos do Kyle: MetaForge e Game Rant.\n- Escopeta em cima da cama: Beebom e Game Rant.\n- Sinuca no Delights: IGN Brasil e Game Rant. A missão que ela libera: só o IGN Brasil.\n- Apresentação da Vicki e o total de 27 missões: uma fonte só (TechTudo).\n\n## O próximo ponto sem volta\n\nVeja [o que fazer antes do fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).\n\n## Risco\n\nDepois de Checking Out, o que é do motel não volta sem um salvamento antigo.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -6619,6 +6633,20 @@
     "tipo": "imprensa",
     "data": null,
     "nota": null
+   },
+   {
+    "nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2",
+    "url": "https://insider-gaming.com/starlet-motel-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2",
+    "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."
    }
   ],
   "tags": [],
