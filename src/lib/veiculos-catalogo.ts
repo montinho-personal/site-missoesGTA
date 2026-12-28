@@ -49,7 +49,7 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("lcc-monarch-avarus", "gta6-motoqueiros", "LCC Monarch Avarus", "LCC", "moto", { cores: ["roxo"], marcas: ["chopper"] }),
   v("pegassi-vitello", "gta6-vitello", "Pegassi Vitello", "Pegassi", "carro", { venda: um(17150, { para: "Randy" }), rastreador: "avancado" }),
   v("hauners-ridgway", "gta6-russo", "Hauners Ridgway", "Hauners", "militar", { marcas: ["blindado"] }),
-  v("canis-gunrunner-kamacho", "gta6-carrier", "Canis Gunrunner Kamacho", "Canis", "carro", { registro: { min: 6700, max: 9000 }, alarme: false, rastreador: "nao" }),
+  v("canis-gunrunner-kamacho", "gta6-carrier", "Canis Gunrunner Kamacho", "Canis", "carro", { registro: { min: 6700, max: 9000 }, venda: um(14825, { para: "Randy", umaFonte: true }), alarme: false, rastreador: "nao" }),
   v("anarchist-dominator", "gta6-dominator-anarchist", "Anarchist Dominator", "Vapid", "carro", { versaoDe: "Vapid Dominator 1965", marcas: ["melhorias modernas", "pintura fosca"] }),
   v("declasse-gin-tulip", "gta6-janjak", "Declasse Gin Tulip", "Declasse", "carro", { cores: ["rosa"] }),
   v("pegassi-charred-toros", "gta6-suv-la-perle", "Pegassi Charred Toros", "Pegassi", "carro", { estilo: "suv", cores: ["amarelo", "preto"], versaoDe: "Pegassi Toros", marcas: ["donk", "preto fosco", "neon amarelo", "placa GNG-5TA"], registro: { min: 8950, max: 14000 }, alarme: false, rastreador: "nao" }),
@@ -98,4 +98,10 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("firebug-dominator", "gta6-cascara", "Firebug Dominator", null, "carro", { registro: um(2950, { umaFonte: true }), venda: um(6950, { umaFonte: true }) }),
   v("vapid-truth-justice-caracara", "gta6-june-warehouse", "Vapid Truth & Justice Caracara", "Vapid", "carro", { estilo: "picape", alarme: false, rastreador: "nao", venda: um(5900, { para: "Moses", umaFonte: true }) }),
   v("classique-emancipator-stallion", "gta6-tunel-prisao", "Classique Emancipator Stallion", "Classique", "carro", { marcas: ["nitro"], registro: um(10650, { umaFonte: true }), venda: um(2900, { umaFonte: true }) }),
+  // Retrato do app de 28/12.
+  v("maibatsu-memorial-sanchez", "gta6-serial-killer-waning-sands", "Maibatsu Memorial Sanchez", "Maibatsu", "moto", { unico: true, cores: ["verde"], marcas: ["de trilha"], registro: um(1200, { umaFonte: true }), venda: um(2750, { umaFonte: true }), rastreador: "nao" }),
+  v("invetero-vice-vinyl-coquette", "gta6-vice-vinyl-coquette", "Invetero Vice Vinyl Coquette", "Invetero", "carro", { unico: true, cores: ["rosa"], versaoDe: "Coquette D10", marcas: ["pintura turquesa e rosa"], lembra: "o Chevrolet Corvette C8, segundo uma fonte", registro: um(28150, { umaFonte: true }), venda: um(8500, { umaFonte: true }), alarme: true, rastreador: "avancado" }),
+  v("ubermacht-pop-art-cypher", "gta6-pop-art-cypher", "Übermacht Pop Art Cypher", "Übermacht", "carro", { cores: ["verde"], versaoDe: "Cypher", marcas: ["painéis coloridos"], registro: um(23000, { umaFonte: true }), alarme: true, rastreador: "sim" }),
+  v("ubermacht-bareback-cypher", "gta6-bareback-cypher", "Übermacht Bareback Cypher", "Übermacht", "carro", { versaoDe: "Cypher", marcas: ["motor à mostra"] }),
+  v("benefactor-lagoon-schafter", "gta6-lagoon-schafter", "Benefactor Lagoon Schafter", "Benefactor", "carro", { unico: true, cores: ["verde"], versaoDe: "Schafter S", marcas: ["verde-água", "dentro de contêiner"] }),
 ];

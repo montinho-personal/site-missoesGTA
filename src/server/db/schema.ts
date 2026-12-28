@@ -1805,4 +1805,9 @@ update entries set body_md = replace(replace(body_md, '- Quanto do motel fica ab
 - Se dá para recuperar o colar depois da mudança.', '- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha. A Insider Gaming diz que o quarto fecha de vez, mas dá para entrar escondido na recepção.
 - Se o colar da Lucia fica mesmo lá. Só a Insider Gaming diz que ele pode estar na caixa trancada do escritório, para quem não pagou a Linda. O passo a passo está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).'), '| Colar da Lucia | Pague a Linda cedo: a conta sobe |', '| Colar da Lucia | Pague a Linda cedo: a conta sobe. Depois da mudança, reaver é incerto |'), sources = sources || '[{"nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2", "url": "https://insider-gaming.com/starlet-motel-gta-6/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2", "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/", "tipo": "imprensa", "data": null, "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."}]'::jsonb, last_verified_on = '2026-12-28', updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-2' and body_md not like '%Insider Gaming%';`,
   },
+  {
+    // Retrato do app de 28/12: 5 fichas novas e 10 alteradas (o seed relê os arquivos).
+    id: "168_retrato_do_app_28_12",
+    sql: `select 1;`,
+  },
 ];

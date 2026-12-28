@@ -34,7 +34,7 @@ const JA_NO_SITE: Record<string, string> = {
 };
 // Fichas que o app ainda vai corrigir: ficam fora do site até o retrato seguinte (o motivo vai ao lado).
 const ESPERAR: Record<string, string> = {
-  "tsunami-zorrusso": "fonte é Reel de conta que anuncia app concorrente; o app vai tirar (10/12/2026)",
+  "tsunami-zorrusso": "em 28/12/2026 ganhou fontes boas, mas ainda traz o Reel de conta que anuncia app concorrente e um truque de rastreador; espera o app tirar os dois",
 };
 const todas: Ficha[] = ler("segredos.json");
 for (const [id, motivo] of Object.entries(ESPERAR)) if (todas.some((f) => f.id === id)) console.warn(`Esperando: ${id} (${motivo}).`);
@@ -64,8 +64,11 @@ const regioes = meta.regioes.filter((r) => r !== "Sem local fixo").map((r, i) =>
   description: `Segredos de GTA 6 registrados em ${r}, com o lugar, o passo a passo e o selo de confiança de cada um.`, source_url: null, sort: i + 1,
 }));
 
+// O app cita outra ficha pelo id ("ficha relogio-argonaut"); no site o leitor vê o nome dela.
+const semId = (s: string) => s.replace(/\b(fichas? )([a-z0-9]+(?:-[a-z0-9]+)*)(?![\w-])/g, (m, ini: string, id: string) => (nomeDe.has(id) && (id.includes("-") || ini === "ficha ") ? `${ini}"${nomeDe.get(id)!.replace(/ \([^)]*\)$/, "")}"` : m));
 const usados = new Set<string>();
-const entradas = fichas.map((f) => {
+const entradas = fichas.map((bruta) => {
+  const f = JSON.parse(JSON.stringify(bruta), (k, v) => (typeof v === "string" && k !== "id" && k !== "depende" && k !== "u" ? semId(v) : v)) as Ficha;
   const partes: string[] = [];
   if (f.codigos?.length) partes.push("## Códigos\n\n" + f.codigos.map((c) => `- **${c.c}**: ${c.onde}`).join("\n") + "\n\nOs códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.");
   if (f.obs?.length) partes.push("## Bom saber\n\n" + f.obs.map((o) => `- ${o}`).join("\n"));

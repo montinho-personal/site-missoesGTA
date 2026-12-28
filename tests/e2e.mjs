@@ -552,7 +552,8 @@ if (PW) {
   await busca.fill(""); await page.waitForTimeout(300);
   await page.getByRole("tab", { name: /Que carro/ }).click();
   await page.getByRole("button", { name: "Rosa", exact: true }).click(); await page.waitForTimeout(300);
-  ok("identificador: fecha a lista, põe quem bate primeiro e mantém o que a ficha não diz", (await vis.count()) < total && (await primeiro()) === "pfister-growler-rosa" && (await page.getByText("pode ser ele, confira na ficha").count()) > 0);
+  const rosas = ["pfister-growler-rosa", "declasse-gin-tulip", "invetero-vice-vinyl-coquette"]; // todos os rosas do catálogo: empatam em primeiro
+  ok("identificador: fecha a lista, põe quem bate primeiro e mantém o que a ficha não diz", (await vis.count()) < total && rosas.includes(await primeiro()) && (await page.getByText("pode ser ele, confira na ficha").count()) > 0);
   await page.getByRole("tab", { name: /Caçada/ }).click();
   await page.getByRole("button", { name: "Para vender" }).click(); await page.waitForTimeout(300);
   ok("caçada para vender: só quem tem venda relatada, com o motivo", (await vis.count()) > 0 && (await vis.count()) < total && /Entrou porque tem valor de venda relatado/.test(await page.locator("li:not([hidden]) > [data-veiculo]").first().innerText()));
