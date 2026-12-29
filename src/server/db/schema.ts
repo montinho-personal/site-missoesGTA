@@ -1928,4 +1928,11 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "178_shorts_gato_e_casa_pintada",
     sql: `select 1;`,
   },
+  {
+    // Artigo do Batmóvel e link de volta em carros à prova de balas.
+    id: "179_artigo_batmovel",
+    sql: `
+      update entries set body_md = replace(body_md, 'vale pela velocidade, não pela proteção.', 'vale pela velocidade, não pela proteção. É também a base do [Batmóvel](/gta-6/veiculos/batmovel/).'), updated_at = now() where id = 'gta6-carros-a-prova-de-balas' and body_md not like '%/gta-6/veiculos/batmovel/%';
+    `,
+  },
 ];

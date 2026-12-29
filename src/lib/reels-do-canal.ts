@@ -8,6 +8,7 @@ export interface Reel { codigo: string; rotulo?: string }
 const r = (codigo: string, rotulo?: string): Reel => ({ codigo, rotulo });
 
 export const REELS_DO_CANAL: Record<string, Reel[]> = {
+  "gta6-batmovel": [r("DhgbtN9IloQ")],
   "gta6-ocean-view-trofeu": [r("DhiafTSpCRr")],
   "gta6-chapeu-arthur": [r("Dhgyi9eu1_i")],
   "gta6-portal-vice-city": [r("DhgGOq6FDAj")],
