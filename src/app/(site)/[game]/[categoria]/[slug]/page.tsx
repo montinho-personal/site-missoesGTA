@@ -8,6 +8,7 @@ import { Icon } from "@/components/Icon";
 import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, nearbyEntries, relatedEntries, toCard } from "@/server/content";
 import { TipVideos } from "@/components/TipVideos";
 import { VideoDoCanal } from "@/components/VideoDoCanal";
+import { QuadroDeGaragens } from "@/components/QuadroDeGaragens";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { campanhaDoTreino } from "@/lib/treino";
 import { ehProprio, videosFor } from "@/server/tips";
@@ -194,6 +195,9 @@ export default async function EntryPage({ params }: Props) {
 
             {/* O código é o que a pessoa veio buscar: fica logo abaixo da resposta, antes de qualquer convite. */}
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
+
+            {/* Só no artigo de garagens: todas elas, com filtros. */}
+            {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
             {doGuia && !entry.app_ref

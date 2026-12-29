@@ -191,6 +191,18 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   ok("filtro por tipo reduz a lista", after > 0 && after < before, `${before} → ${after}`);
   ok("filtro não muda a URL (nada de combinações indexáveis)", !page.url().includes("?"));
 
+  // filtros de garagem: nas listas e no artigo
+  await page.reload({ waitUntil: "networkidle" });
+  await page.getByRole("button", { name: /^Em garagem/ }).click();
+  const naGaragem = await page.locator("main article").count();
+  ok("filtro 'Em garagem' reduz a lista e não muda a URL", naGaragem > 30 && naGaragem < before && !page.url().includes("?"), `${before} → ${naGaragem}`);
+  await page.goto(BASE + "/gta-6/veiculos/garagens/", { waitUntil: "networkidle" });
+  const gar = page.locator("[data-garagem]"), totalGar = await gar.count();
+  await page.locator("[data-quadro-garagens]").getByRole("button", { name: /^De segredo/ }).click();
+  const deSegredo = await gar.count();
+  await page.locator("#garagem-regiao").selectOption("hamlet");
+  ok("quadro de garagens: 21 no total, 6 de segredo e só a McClane em Hamlet", totalGar === 21 && deSegredo === 6 && (await gar.count()) === 1 && (await gar.first().innerText()).includes("McClane") && !page.url().includes("?"), `${totalGar} ${deSegredo}`);
+
   // menu mobile por teclado
   await page.goto(BASE + "/", { waitUntil: "networkidle" });
   await page.keyboard.press("Tab");

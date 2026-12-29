@@ -21,6 +21,8 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
   const [sel, setSel] = useState<Partial<Record<Key, string>>>({});
   const [noSpoilers, setNoSpoilers] = useState(false);
   const [soRelogios, setSoRelogios] = useState(false);
+  const [soGaragem, setSoGaragem] = useState(false);
+  const emGaragem = entries.filter((e) => e.garagem).length;
   const comRelogio = entries.filter((e) => e.watch).length;
   const [open, setOpen] = useState(false);
 
@@ -42,6 +44,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
   const visible = entries.filter((e) => {
     if (noSpoilers && e.spoiler !== "nenhum") return false;
     if (soRelogios && !e.watch) return false;
+    if (soGaragem && !e.garagem) return false;
     if (tipo && !e.vtipos?.includes(tipo)) return false;
     for (const k of show) {
       const want = sel[k]; if (!want) continue;
@@ -51,7 +54,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
     return true;
   });
 
-  const active = Object.values(sel).filter(Boolean).length + (noSpoilers ? 1 : 0) + (soRelogios ? 1 : 0);
+  const active = Object.values(sel).filter(Boolean).length + (noSpoilers ? 1 : 0) + (soRelogios ? 1 : 0) + (soGaragem ? 1 : 0);
   const usable = show.filter((k) => facets[k].length > 1);
   const pick = (k: Key, v: string) => {
     setSel((s) => ({ ...s, [k]: s[k] === v ? undefined : v }));
@@ -84,6 +87,11 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
             <Icon name="clock" size={16} />Relógios<span className="opacity-60 text-xs">{comRelogio}</span>
           </button>
         )}
+        {emGaragem > 0 && (
+          <button type="button" className="chip" aria-pressed={soGaragem} onClick={() => { setSoGaragem(!soGaragem); track("filter_use", { filter: "em_garagem", value: String(!soGaragem) }); }}>
+            <Icon name="car" size={16} />Em garagem<span className="opacity-60 text-xs">{emGaragem}</span>
+          </button>
+        )}
         <SpoilerToggle compact />
         <p className="ml-auto text-sm text-fg-subtle" aria-live="polite">{visible.length} de {entries.length}</p>
       </div>
@@ -102,7 +110,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
               </div>
             </fieldset>
           ))}
-          {active > 0 && <button type="button" className="link self-start py-1" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); }}>Limpar filtros</button>}
+          {active > 0 && <button type="button" className="link self-start py-1" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); setSoGaragem(false); }}>Limpar filtros</button>}
         </div>
       )}
 
@@ -112,7 +120,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
         </ul>
       ) : entries.length > 0 ? (
         <EmptyState title="Deu ruim, parça: nada com esses filtros">
-          <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); }}>limpe todos</button>.</p>
+          <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); setSoGaragem(false); }}>limpe todos</button>.</p>
         </EmptyState>
       ) : (
         <EmptyState title="Esta pasta do arquivo ainda está vazia">

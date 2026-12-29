@@ -1853,4 +1853,32 @@ Elas abrem neste capítulo. Veja [onde ficam e como ganhar](/gta-6/dicas/corrida
 
 ## O próximo ponto sem volta'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%corridas-de-rua%';`,
   },
+  {
+    // Artigos dos 100% e da Status Auto Imports; artigo de garagens com a lista de 21 (29/12). O seed relê os arquivos.
+    id: "171_artigos_100_e_status_auto",
+    sql: `update entries set body_md = replace(body_md, 'o Kamacho vai melhor na terra.', 'o Kamacho vai melhor na terra. Veja [os cinco lado a lado](/gta-6/veiculos/carro-gratis-status-auto-imports/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%carro-gratis-status-auto-imports%';
+update entries set body_md = replace(body_md, '## Leia também
+', '## Leia também
+
+- [Como fazer 100%: a lista do que falta](/gta-6/dicas/como-fazer-100/)
+- [Qual carro grátis escolher na Status Auto Imports](/gta-6/veiculos/carro-gratis-status-auto-imports/)'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, 'As 42 de ouro são obrigatórias para os 100%.', 'As 42 de ouro são obrigatórias para [os 100%](/gta-6/dicas/como-fazer-100/).'), updated_at = now() where id = 'gta6-estande-de-tiro' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, 'contam nos Estilos Descobertos.', 'contam nos Estilos Descobertos. Veja [a lista dos 100%](/gta-6/dicas/como-fazer-100/).'), updated_at = now() where id = 'gta6-relogios-de-luxo' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, '## Risco', '## Para os 100%
+
+As 15 listas do Bret e 100 animais estudados entram na conta. Veja [a lista completa](/gta-6/dicas/como-fazer-100/).
+
+## Risco'), updated_at = now() where id = 'gta6-animais-do-snapmatic' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, '(/gta-6/veiculos/growler/)', '(/gta-6/veiculos/growler-rosa-da-vanessa/)'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%growler-rosa-da-vanessa%';
+update entries set body_md = replace(body_md, '| Company Cars, Capítulo 4 |', '| [Company Cars](/gta-6/veiculos/carro-gratis-status-auto-imports/), Capítulo 4 |'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%carro-gratis-status-auto-imports%';
+update entries set body_md = replace(body_md, '- Total de garagens no mapa: uma fonte diz 14, outra 15.', '- Total de garagens: a GTABase lista 21, com 25 vagas. Fontes mais antigas falavam em 14 ou 15.'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%a GTABase lista 21%';
+update entries set body_md = replace(body_md, '
+
+## Garagens de edições especiais', '
+- **Diablo Roofing Garage, em Salton:** prêmio de quem escaneia as 112 artes de rua Ahol com o [WAiNK](/gta-6/dicas/waink/). Traz o Ahol Blista e US$ 25.000. A última arte só abre no Capítulo 2, segundo a GTABase.
+
+## Garagens de edições especiais'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%Diablo Roofing%';
+update entries set faq = replace(faq::text, 'Oito à venda e quatro grátis da história. Somando as secretas e as de edições especiais, as fontes falam em 14 ou 15 no mapa.', 'São 21: oito à venda, quatro grátis da história, seis que vêm de segredos e três de edições especiais. Juntas, têm 25 vagas.')::jsonb, last_verified_on = '2026-12-29', updated_at = now() where id = 'gta6-garagens';
+update entries set sources = sources || '[{"nome": "GTABase: mapa das 21 garagens", "url": "https://www.gtabase.com/gta-6/map/?feature=garages", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb where id = 'gta6-garagens' and sources::text not like '%feature=garages%';`,
+  },
 ];
