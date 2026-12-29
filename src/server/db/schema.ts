@@ -1904,4 +1904,9 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "174_shorts_de_29_12",
     sql: `select 1;`,
   },
+  {
+    // Short do canal na ficha da casa dos recém-casados (29/12): só o seed relê tip-videos.json.
+    id: "175_short_recem_casados",
+    sql: `select 1;`,
+  },
 ];
