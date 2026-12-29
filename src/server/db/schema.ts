@@ -1914,4 +1914,13 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "176_retrato_do_app_29_12_tarde",
     sql: `select 1;`,
   },
+  {
+    // Artigos: cabelos e barbas; roupas secretas. Links de volta em três artigos já no banco.
+    id: "177_artigos_cabelos_e_roupas",
+    sql: `
+      update entries set body_md = replace(body_md, '(/gta-6/dicas/aplicativos-do-celular/).', '(/gta-6/dicas/aplicativos-do-celular/). Para mudar o visual, veja [como trocar cabelo e barba](/gta-6/dicas/cabelos-e-barbas/) e [as roupas secretas](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-como-fugir-da-policia' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
+      update entries set body_md = replace(body_md, '- O crédito da descoberta é disputado entre alguns criadores de vídeo.', '- O crédito da descoberta é disputado entre alguns criadores de vídeo.' || chr(10) || '- Tem mais peça escondida em [roupas secretas: onde achar cada uma](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-bones-mario' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
+      update entries set body_md = replace(body_md, '(/gta-6/dicas/antes-do-fim-do-capitulo-2/).', '(/gta-6/dicas/antes-do-fim-do-capitulo-2/). Para as peças que somem cedo, veja [as roupas secretas](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-1' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
+    `,
+  },
 ];
