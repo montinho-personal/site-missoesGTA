@@ -68,7 +68,7 @@ export default async function AppPage() {
       offers: { "@type": "Offer", price: sale.cents / 100, priceCurrency: "BRL", url: abs("/app/") } });
   }
   const primaryCta = selling
-    ? <a href="#avise-me" className="btn btn-app">Comprar por {sale.priceLabel}<Icon name="arrow" size={18} /></a>
+    ? <a href="#pagar" className="btn btn-app">Comprar por {sale.priceLabel}<Icon name="arrow" size={18} /></a>
     : <a href="#avise-me" className="btn btn-app">Quero ser avisado do lançamento<Icon name="arrow" size={18} /></a>;
 
   return (
@@ -183,7 +183,7 @@ export default async function AppPage() {
             <p className="mt-2 text-sm text-fg-muted">{sale.isLaunchPrice ? `Pagamento único, ${formas}. Sem mensalidade. É o preço de lançamento e pode subir no futuro, conforme o arquivo cresce; quem compra agora paga uma vez e não paga a diferença depois.` : `Pagamento único, ${formas}. Sem mensalidade.`}</p>
           </div>
           <div className="card p-5"><p className="label text-fg-subtle mb-2">Compatibilidade</p><p>{appConfig.platforms ? appConfig.platforms.join(", ") + "." : <span className="text-fg-muted">A anunciar.</span>}</p></div>
-          <div className="card p-5"><p className="label text-fg-subtle mb-2">Reembolso e suporte</p><p className="text-fg-muted">{selling ? "Você pode desistir em até 7 dias depois da compra e receber o valor de volta, como prevê o Código de Defesa do Consumidor." : "A política de cancelamento e reembolso será publicada junto com o preço."} {!appConfig.supportContact && <>Enquanto isso, fale com a gente pelo <Link className="link" href="/contato/">contato</Link>.</>}</p></div>
+          <div className="card p-5"><p className="label text-fg-subtle mb-2">Reembolso e suporte</p><p className="text-fg-muted">{selling ? "Você pode desistir em até 7 dias depois da compra e receber o valor de volta, como prevê o Código de Defesa do Consumidor." : "A política de cancelamento e reembolso será publicada junto com o preço."} {!appConfig.supportContact && <>{selling ? "Precisa de ajuda? Fale" : "Enquanto isso, fale"} com a gente pelo <Link className="link" href="/contato/">contato</Link>.</>}</p></div>
         </section>
 
         {/* "#comprar" é o endereço que o app usa no botão de compra; "#avise-me" fica pelos links antigos. */}
@@ -195,7 +195,7 @@ export default async function AppPage() {
               <h2 id="h-avise" className="text-3xl sm:text-4xl font-extrabold">Seu próximo segredo está esperando para ser descoberto.</h2>
               <p className="mt-3 text-fg-muted">{selling ? `${appStory.price} O app abre liberado na hora e a confirmação chega no seu e-mail. ${appStory.perks.short} ${piada420(sale.priceLabel, 7)} ${appStory.signature}` : "Deixe seu e-mail e a gente avisa no dia do lançamento. Um aviso só. Quem manda dez e-mails por semana é a seguradora."}</p>
             </div>
-            {selling ? <BuyForm priceLabel={sale.priceLabel!} priceCents={sale.cents} cartao={cartaoLigado()} /> : <WaitlistForm source="app_landing" />}
+            {selling ? <div id="pagar" className="scroll-mt-24"><BuyForm priceLabel={sale.priceLabel!} priceCents={sale.cents} cartao={cartaoLigado()} /></div> : <WaitlistForm source="app_landing" />}
           </div>
         </section>
 

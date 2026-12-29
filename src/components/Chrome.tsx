@@ -131,7 +131,7 @@ export function Consent() {
   if (!aberto) return null;
   const choose = (v: "granted" | "denied") => { setConsent(v); if (v === "granted") loadGtm(); setReopened(false); };
   return (
-    <div ref={caixa} role="region" aria-label="Privacidade" className="fixed inset-x-0 bottom-0 z-50 border-t border-ink-600 bg-ink-900 no-print">
+    <div ref={caixa} role="region" aria-label="Privacidade" className="aviso-privacidade fixed inset-x-0 bottom-0 z-50 border-t border-ink-600 bg-ink-900 no-print">
       <div className="wrap py-4 flex flex-col md:flex-row md:items-center gap-4">
         <p className="text-sm text-fg-muted grow">Usamos medição de audiência para saber quais guias ajudam de verdade. Ela só é ativada se você aceitar. <Link href="/privacidade/" className="link">Como tratamos seus dados</Link>.</p>
         <div className="flex gap-2.5 shrink-0">

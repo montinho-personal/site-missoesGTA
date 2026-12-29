@@ -51,7 +51,7 @@ ${o.kind === "compra" ? `<p style="margin:14px 0 0;font-size:13px;line-height:1.
 
 /**
  * Entrega o acesso de uma compra paga: manda o e-mail de confirmação uma vez só.
- * Se o envio falhar, o pedido fica como "acesso não entregue" no painel, com o motivo, para reenviar.
+ * Se o envio falhar, o pedido aparece no painel com o motivo e o botão de reenviar, e a conferência automática tenta de novo.
  */
 export async function deliverAccess(orderId: string, { force = false } = {}): Promise<{ ok: boolean; error?: string }> {
   const [o] = await q<{ id: string; email: string; amount_cents: number; paid_at: string; code: string | null; access_email_at: string | null }>(
@@ -59,7 +59,7 @@ export async function deliverAccess(orderId: string, { force = false } = {}): Pr
   if (!o?.code) return { ok: false, error: "Compra sem acesso gerado" };
   if (o.access_email_at && !force) return { ok: true };
   const mail = accessEmail({ link: accessLink(await appUrl(), o.code), kind: "compra", cents: o.amount_cents, paidAt: new Date(o.paid_at), orderId: o.id });
-  const sent = await sendEmail({ to: o.email, ...mail });
+  const sent = await sendEmail({ to: o.email, ...mail, ...(force ? {} : { idem: `compra-${o.id}` }) });
   if (sent.ok) await q(`update orders set access_email_at = now(), access_email_error = null where id = $1`, [o.id]);
   else await q(`update orders set access_email_error = $2 where id = $1`, [o.id, sent.error]);
   return sent.ok ? { ok: true } : { ok: false, error: sent.error };

@@ -11,7 +11,7 @@ export default function Privacidade() {
       <div className="prose text-fg-muted">
         <p className="text-sm">Última atualização: 25 de novembro de 2026.</p>
         <h2>O que fica só no seu aparelho</h2>
-        <p>Favoritos, preferência de spoilers, histórico de buscas (se você ativar) e a sua escolha de consentimento são guardados no armazenamento local do navegador. Esses dados não são enviados aos nossos servidores e somem se você limpar os dados do navegador.</p>
+        <p>Favoritos, preferência de spoilers, histórico de buscas (se você ativar) e a sua escolha de consentimento e, por até 30 minutos, o atalho para um Pix que você ainda não pagou são guardados no armazenamento local do navegador. Esses dados não são enviados aos nossos servidores e somem se você limpar os dados do navegador.</p>
         <h2>O que recebemos quando você envia algo</h2>
         <ul>
           <li><strong>Envio de descoberta, correção ou contato:</strong> o texto que você escreveu, o link de evidência e, se você informar, nome e e-mail. Usamos para apurar, responder e dar crédito. Base legal: seu consentimento e nosso legítimo interesse em manter a informação correta.</li>

@@ -44,11 +44,11 @@ Aceita o código com ou sem hífens, em qualquer caixa. A resposta nunca traz e-
 
 Testado com um **Mercado Pago simulado** (`tests/pagamento.mjs`, 18 verificações, em PostgreSQL real): venda desligada sem preço, preço definido pelo painel, preço na página, criação do pedido e da preferência, página sem código antes do pagamento, aviso com assinatura errada recusado, valor menor que o pedido não libera, aviso repetido não gera dois códigos, código exibido e validado, código inventado recusado, pedido inexistente não revela nada, cortesia, revogação e estorno.
 
-**Não testado:** nenhuma chamada ao Mercado Pago de verdade. A integração segue a documentação pública (preferência de Checkout Pro; assinatura `x-signature` com HMAC-SHA256 do manifesto `id:…;request-id:…;ts:…;`), mas só um pagamento real em modo de teste, com as credenciais do dono, confirma que os campos batem. **Faça uma compra de teste antes de divulgar.**
+**No ar:** o Pix vende desde dezembro de 2026. O cartão (página do Mercado Pago) foi ligado em 29/12/2026; até a primeira compra real no cartão, só a abertura do pagamento foi conferida com o Mercado Pago de verdade.
 
 ## Limites conhecidos
 
-- **Sem envio de e-mail.** O código aparece na tela depois do pagamento. Quem fechar a página e perder o endereço precisa pedir pelo contato; o dono acha o código pelo e-mail em `/admin/acessos/`. Vale ligar um serviço de e-mail transacional.
+- **E-mail de confirmação** pelo Resend. Se falhar, a conferência automática tenta de novo e o painel mostra o motivo.
 - **Código individual não é preso a um aparelho.** Pode ser compartilhado. O painel mostra o último uso, e o dono pode revogar.
 - **Código com vagas** (ex.: NINA-VIP para 50 pessoas): cada aparelho novo ocupa uma vaga; o mesmo aparelho continua valendo sempre. Quando acabam as vagas, aparelhos novos recebem `{"valido": false, "motivo": "esgotado"}`.
 
@@ -99,3 +99,13 @@ Pedido do Montinho: "cadastrar aluno, gerar campanha, gerar cupons", numa área 
 - Migração `051_cupons_de_desconto`. Regras puras em `src/lib/cupons.ts`, com testes em `tests/cupons.test.ts`.
 
 **Como foi testado (07/12/2026).** Num Postgres local, com um Mercado Pago falso (`MP_API_BASE` apontando para um servidor de teste que aprova tudo e anota o valor recebido): o NINA10 (10%) cobrou R$ 3,78; o FIXO (R$ 1,50) cobrou R$ 2,70; a compra sem cupom cobrou R$ 4,20. Os quatro pedidos foram pagos e liberados. Cupom inexistente, vencido, pausado e esgotado (limite de 2) foi recusado na tela e no servidor. A campanha somou 2 compras e R$ 7,56. Não foi testado contra o Mercado Pago de verdade: a primeira compra real com cupom deve ser conferida no painel.
+
+**Revisão do pagamento (29/12/2026)**
+
+- **Conferência automática:** a Vercel chama `/api/mercadopago/conferir/` a cada 10 minutos (`vercel.json`). O site procura no Mercado Pago os pedidos abertos dos últimos 3 dias, libera quem pagou e reenvia o e-mail que falhou.
+- **Aviso do Mercado Pago:** se a API ou o banco falhar, a resposta é 500, para o aviso ser repetido. O formato antigo, sem assinatura, também é aceito, porque o estado vem sempre da API.
+- **Painel (`/admin/acessos/`, seção Pedidos):** mostra os últimos pedidos e a hora do último aviso; tem conferir no Mercado Pago, reenviar (com correção do e-mail), zerar aparelhos e reativar. Pagamento repetido ou com valor menor aparece como alerta.
+- **Compra:** sem trava de tempo nem de relógio. Limite de 15 por hora por e-mail e 150 por conexão, porque a operadora junta muita gente na mesma.
+- **Senha:** sem acesso ativo, vale a senha digitada na última compra. Quem já comprou não paga de novo. Quem tem cortesia ou teste só cria senha pelo link do e-mail.
+- **Aparelhos:** numa compra com as 5 vagas cheias, o aparelho parado há 14 dias cede a vaga.
+- **Devolução:** se há outro pagamento aprovado no mesmo pedido, o acesso continua. Contestação ganha devolve o acesso.

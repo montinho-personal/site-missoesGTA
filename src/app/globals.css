@@ -235,4 +235,4 @@ dialog { color: inherit; }
 /* Botão flutuante do grupo: fica acima da barra do app e do aviso de privacidade, e sai da frente de quem está digitando. */
 .botao-flutuante { bottom: calc(max(var(--base-app, 0px), var(--base-aviso, 0px), env(safe-area-inset-bottom, 0px)) + 1rem); transition: bottom 0.3s; }
 @media (min-width: 640px) { .botao-flutuante { bottom: calc(max(var(--base-app, 0px), var(--base-aviso, 0px)) + 1.75rem); } }
-body:has(:is(textarea, input:not([type="checkbox"], [type="radio"], [type="range"])):focus) .botao-flutuante { display: none; }
+body:has(:is(textarea, input:not([type="checkbox"], [type="radio"], [type="range"])):focus) :is(.botao-flutuante, .aviso-privacidade) { display: none; }

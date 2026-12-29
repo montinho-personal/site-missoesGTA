@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { q } from "@/server/db";
-import { createCardPayment } from "@/server/mercadopago";
+import { cardPublicKey, createCardPayment } from "@/server/mercadopago";
 import { applyPayment } from "@/server/payments";
 import { clientKey, rateLimit } from "@/server/security";
 
@@ -31,8 +31,8 @@ const motivo: Record<string, string> = {
 
 /** Recebe o cartão já transformado em token pelo formulário do Mercado Pago e faz a cobrança. */
 export async function POST(req: Request) {
-  // Pagamento só por Pix (decisão de 27/11/2026): o cartão só volta com CARTAO_LIGADO=1 na hospedagem.
-  if (process.env.CARTAO_LIGADO !== "1") return Response.json({ ok: false, message: "Pagamento só por Pix." }, { status: 404 });
+  // Formulário próprio de cartão: só com CARTAO_LIGADO=1 e MP_PUBLIC_KEY. Sem a chave pública, o cartão vai pela página do Mercado Pago.
+  if (process.env.CARTAO_LIGADO !== "1" || !cardPublicKey()) return Response.json({ ok: false, message: "Indisponível." }, { status: 404 });
   if (!(await rateLimit("cartao", await clientKey(), 10, 3600))) return Response.json({ ok: false, message: "Muitas tentativas. Tente de novo mais tarde ou use o Pix." }, { status: 429 });
   const parsed = schema.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return Response.json({ ok: false, message: "Dados do pagamento incompletos. Revise e tente de novo." }, { status: 400 });

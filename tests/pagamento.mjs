@@ -12,11 +12,13 @@ const { chromium } = createRequire(import.meta.url)("playwright");
 const PORT = 3300, FAKE = 3399, BASE = `http://localhost:${PORT}`, SECRET = "segredo-de-teste", ADMIN = "senha-de-teste-123";
 const results = []; const ok = (n, p, d = "") => { results.push(p); console.log(`${p ? "PASS" : "FAIL"}  ${n}${d ? "  — " + d : ""}`); };
 
-const pagamentos = new Map(); let preferencia = null; let pix = null; let cartao = null; let pixCount = 0; const emails = [];
+const pagamentos = new Map(); let preferencia = null; let pix = null; let cartao = null; let pixCount = 0; const emails = []; const queda = { mp: 0, email: 0 }; // próximas N respostas com erro 500
 const PNG = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==";
 const fake = http.createServer((req, res) => {
   let body = ""; req.on("data", (c) => (body += c)); req.on("end", () => {
     res.setHeader("Content-Type", "application/json");
+    if (req.url === "/emails" && queda.email > 0) { queda.email--; res.statusCode = 500; return res.end("{}"); }
+    if (req.method === "GET" && queda.mp > 0) { queda.mp--; res.statusCode = 500; return res.end('{"message":"falhou"}'); }
     if (req.method === "POST" && req.url === "/emails") { emails.push({ ...JSON.parse(body), auth: req.headers.authorization }); return res.end(JSON.stringify({ id: "email-" + emails.length })); }
     if (req.method === "POST" && req.url === "/checkout/preferences") {
       preferencia = { ...JSON.parse(body), auth: req.headers.authorization };
@@ -47,8 +49,9 @@ const fake = http.createServer((req, res) => {
 }).listen(FAKE);
 
 const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "", CARTAO_LIGADO: "1", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
-const server = spawn("npx", ["next", "start", "-p", String(PORT)], { env, stdio: "ignore" });
-const fim = (code) => { server.kill(); fake.close(); process.exit(code); };
+const server = spawn("npx", ["next", "start", "-p", String(PORT)], { env, stdio: "ignore", detached: true });
+// Encerra o grupo inteiro: um servidor esquecido regrava páginas antigas por cima do próximo build.
+const fim = (code) => { try { process.kill(-server.pid); } catch {} fake.close(); process.exit(code); };
 for (let i = 0; i < 40; i++) { try { if ((await fetch(BASE + "/robots.txt")).ok) break; } catch {} await new Promise((r) => setTimeout(r, 500)); }
 
 const aviso = (id, { assinatura = true } = {}) => {
@@ -62,6 +65,7 @@ const valida = async (codigo) => (await (await fetch(`${BASE}/api/acesso/validar
 const confere = (chave, aparelho, key = "chave-app-teste") => fetch(`${BASE}/api/acesso/conferir/`, { method: "POST", headers: { "content-type": "application/json", ...(key ? { authorization: `Bearer ${key}` } : {}) }, body: JSON.stringify({ chave, aparelho }) });
 const compacto = (c) => c.replace(/[^A-Z0-9]/gi, "").toUpperCase();
 
+const sql = (await import("postgres")).default(process.env.DATABASE_URL, { max: 1, onnotice: () => {} });
 try {
   const browser = await chromium.launch();
   page = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -177,6 +181,96 @@ try {
   pagamentos.set("702", { ...pagamentos.get("702"), status: "charged_back" });
   await aviso("702");
   ok("contestação do cartão desativa o acesso", (await valida(codCartao)) === false);
+  // Contestação que volta atrás: o acesso volta junto
+  pagamentos.set("702", { ...pagamentos.get("702"), status: "approved" });
+  await aviso("702");
+  ok("contestação ganha devolve o acesso", (await valida(codCartao)) === true);
+  const pedAnalise = await compraNoCartao("analise@example.com");
+  pagamentos.set("710", { id: 710, status: "rejected", external_reference: pedAnalise, transaction_amount: 19.9, currency_id: "BRL" });
+  await aviso("710");
+  pagamentos.set("711", { id: 711, status: "in_process", external_reference: pedAnalise, transaction_amount: 19.9, currency_id: "BRL" });
+  await page.goto(`${BASE}/app/acesso/?pedido=${pedAnalise}`, { waitUntil: "load" });
+  ok("cartão em análise avisa para não pagar de novo, mesmo depois de uma recusa", /Não pague de novo/.test(await page.locator("main").innerText()) && !/não aprovou/.test(await page.locator("main").innerText()));
+
+  // O Mercado Pago falhou bem na hora do aviso: o site pede para repetir em vez de dar por entregue
+  const pedQueda = await compraNoCartao("queda@example.com");
+  await page.goto("about:blank");
+  pagamentos.set("712", { id: 712, status: "approved", external_reference: pedQueda, transaction_amount: 19.9, currency_id: "BRL" });
+  queda.mp = 2;
+  const r500 = (await aviso("712")).status, r200 = (await aviso("712")).status;
+  ok("falha do Mercado Pago no aviso responde 500 (ele repete), e o aviso repetido libera", r500 === 500 && r200 === 200 && emails.filter((e) => e.to[0] === "queda@example.com").length === 1, `${r500} ${r200}`);
+  // Formato antigo do aviso, sem assinatura
+  const pedAntigo = await compraNoCartao("antigo@example.com");
+  await page.goto("about:blank");
+  pagamentos.set("713", { id: 713, status: "approved", external_reference: pedAntigo, transaction_amount: 19.9, currency_id: "BRL" });
+  const antigo = await fetch(`${BASE}/api/mercadopago/webhook/?topic=payment&id=713`, { method: "POST" });
+  const ordem = await fetch(`${BASE}/api/mercadopago/webhook/?topic=merchant_order&id=1`, { method: "POST" });
+  ok("aviso no formato antigo confere na API e libera", antigo.status === 200 && ordem.status === 200 && emails.some((e) => e.to[0] === "antigo@example.com"));
+
+  // Aviso perdido, aba fechada e e-mail fora do ar: a conferência automática resolve
+  const pedPerdido = await compraNoCartao("perdido@example.com");
+  await page.goto("about:blank");
+  pagamentos.set("714", { id: 714, status: "approved", external_reference: pedPerdido, transaction_amount: 19.9, currency_id: "BRL" });
+  const conferir = async () => { await sql`delete from settings where key = 'mp_conferencia'`; await fetch(`${BASE}/api/mercadopago/conferir/`); };
+  await sql`update orders set created_at = now() - interval '10 minutes' where id = ${pedPerdido}`;
+  queda.email = 2;
+  await conferir();
+  const [semEmail] = await sql`select status, access_email_at, access_email_error from orders where id = ${pedPerdido}`;
+  await sql`update orders set paid_at = now() - interval '5 minutes' where id = ${pedPerdido}`;
+  await conferir();
+  const [comEmail] = await sql`select access_email_at, access_email_error from orders where id = ${pedPerdido}`;
+  ok("conferência automática libera quem pagou sem aviso e reenvia o e-mail que falhou", semEmail.status === "pago" && !semEmail.access_email_at && Boolean(semEmail.access_email_error) && Boolean(comEmail.access_email_at) && !comEmail.access_email_error && emails.filter((e) => e.to[0] === "perdido@example.com").length === 1);
+
+  // Compra: relógio errado, senha de uma tentativa abandonada, quem já comprou e e-mail de cortesia
+  const tenta = async (email, senha, pg = page) => {
+    await pg.goto(BASE + "/app/", { waitUntil: "load" });
+    await pg.getByLabel("Seu e-mail").fill(email);
+    await pg.getByLabel("Crie uma senha").fill(senha);
+    await pg.locator("#avise-me").getByRole("checkbox").check();
+    await pg.getByRole("button", { name: /no Pix/ }).click();
+    await Promise.race([pg.waitForURL(/\/app\/acesso\/\?pedido=/, { waitUntil: "domcontentloaded" }), pg.locator("#avise-me [role=alert]").waitFor()]);
+    return /pedido=/.test(pg.url());
+  };
+  const torto = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  await torto.addInitScript(() => { const agora = Date.now.bind(Date); Date.now = () => agora() + 3 * 3600_000; });
+  const pgTorto = await torto.newPage();
+  ok("celular com a hora adiantada compra, e sem esperar", await tenta("relogio@example.com", "senha-forte-1", pgTorto));
+  const idTorto = [...pagamentos.values()].at(-1); pagamentos.set(String(idTorto.id), { ...idTorto, status: "approved" });
+  await pgTorto.waitForFunction(() => /MS6-/.test(document.querySelector("main")?.innerText ?? ""), null, { timeout: 15000 }).catch(() => {});
+  ok("com a hora adiantada, a página do Pix também se atualiza sozinha", /MS6-/.test(await pgTorto.locator("main").innerText()));
+  await torto.close();
+  // Tela da compra: erros todos de uma vez, no campo, sem apagar a senha
+  await page.goto(BASE + "/app/", { waitUntil: "load" });
+  await page.getByLabel("Seu e-mail").fill("joao@gmial.com");
+  await page.getByLabel("Crie uma senha").fill("1234");
+  ok("e-mail com erro de digitação ganha sugestão", await page.getByRole("button", { name: "joao@gmail.com" }).waitFor({ timeout: 3000 }).then(() => true, () => false));
+  await page.getByRole("button", { name: "joao@gmail.com" }).click();
+  await page.getByRole("button", { name: /no Pix/ }).click();
+  await page.locator("#b-senha-erro").waitFor();
+  ok("erros aparecem juntos, cada um no seu campo, com o foco no primeiro", (await page.locator("#b-aceite-erro").count()) === 1 && (await page.getByLabel("Seu e-mail").inputValue()) === "joao@gmail.com" && (await page.getByLabel("Crie uma senha").inputValue()) === "1234" && (await page.evaluate(() => document.activeElement?.id)) === "b-senha");
+  await page.getByRole("button", { name: "Mostrar" }).click();
+  ok("dá para ver a senha", (await page.locator("#b-senha").getAttribute("type")) === "text");
+  ok("quem abandonou um Pix volta com outra senha e compra", (await tenta("voltou@example.com", "senha-antiga-1")) && (await tenta("voltou@example.com", "senha-nova-22")));
+  await page.goto(BASE + "/app/", { waitUntil: "load" });
+  ok("quem fechou a aba acha o Pix em aberto na página do app", await page.getByRole("link", { name: "Voltar para o pagamento" }).waitFor({ timeout: 4000 }).then(() => true, () => false));
+  await page.getByRole("link", { name: "Voltar para o pagamento" }).click();
+  await page.waitForURL(/pedido=/);
+  await page.evaluate(() => { Object.defineProperty(navigator, "clipboard", { value: undefined, configurable: true }); document.execCommand = () => false; });
+  await page.getByRole("button", { name: "Copiar código Pix" }).click();
+  ok("cópia negada pelo navegador: código selecionado e explicação na tela", await page.getByText(/toque e segure nele e escolha Copiar/).waitFor({ timeout: 3000 }).then(() => true, () => false) && (await page.evaluate(() => { const c = document.getElementById("pix-code"); return c.selectionEnd - c.selectionStart === c.value.length; })));
+  const repetida = await tenta("relogio@example.com", "senha-forte-1"), alertaTxt = await page.locator("#avise-me [role=alert]").innerText();
+  ok("quem já comprou não paga de novo e recebe o caminho para entrar", !repetida && /já comprou/.test(alertaTxt) && (await page.locator("#avise-me [role=alert] a").getAttribute("href")).endsWith("/acesso"), alertaTxt);
+  const esquecida = await tenta("relogio@example.com", "outra-senha-9");
+  ok("quem já comprou e errou a senha recebe o link para criar outra", !esquecida && (await page.locator("#avise-me [role=alert] a").getAttribute("href")).startsWith("/conta/esqueci-senha"));
+  await sql`insert into licenses (code, email, origin) values ('CORTESIA-DO-DONO', 'cortesia@example.com', 'cortesia')`;
+  await tenta("cortesia@example.com", "senha-do-esperto");
+  ok("abrir um pedido com o e-mail de quem ganhou cortesia não cria senha para ele", (await entra("cortesia@example.com", "senha-do-esperto")).valido === false && (await sql`select 1 from accounts where email = 'cortesia@example.com'`).length === 0);
+
+  // Aparelhos: só quem está parado há 14 dias cede a vaga
+  const cheio = (await c("cel-7-gggggggg")).valido;
+  await sql`update license_uses set last_at = now() - interval '20 days' where code = ${codigoPix} and device = 'cel-5-eeeeeeee'`;
+  ok("vaga de aparelho parado há 14 dias passa para o novo", cheio === false && (await c("cel-7-gggggggg")).valido === true && (await c("cel-8-hhhhhhhh")).valido === false);
+
   const pedBusca = await compraNoCartao("busca@example.com");
   pagamentos.set("705", { id: 705, status: "approved", external_reference: pedBusca, transaction_amount: 19.9, currency_id: "BRL" });
   await page.goto(`${BASE}/app/acesso/?pedido=${pedBusca}`, { waitUntil: "load" });
@@ -221,13 +315,19 @@ try {
   await page.goto(BASE + "/admin/acessos/");
   const painel = await page.locator("body").innerText();
   ok("painel mostra a venda paga e a receita", /Venda aberta/.test(painel) && /R\$\s19,90/.test(painel) && painel.includes(codigo));
+  ok("painel lista os pedidos e mostra que os avisos chegam", /Pago e entregue/.test(painel) && /Último aviso do Mercado Pago: \d/.test(painel));
+  await page.locator("#pedidos").getByLabel(/^E-mail do pedido/).first().fill("corrigido@example.com");
+  await page.locator("#pedidos").getByRole("button", { name: "Reenviar acesso" }).first().click();
+  await page.waitForURL(/pedido_aviso=/);
+  ok("dono corrige o e-mail e reenvia o acesso", /Acesso enviado para corrigido@example.com/.test(await page.locator("#pedidos").innerText()) && emails.at(-1).to[0] === "corrigido@example.com");
+  await page.goto(BASE + "/admin/acessos/");
   await page.getByLabel(/Endereço do aplicativo/).fill("https://app.exemplo.com.br/");
   await page.getByRole("button", { name: "Salvar endereço" }).click();
   await page.waitForTimeout(800);
   await page.goto(BASE + "/admin/acessos/");
   await page.getByLabel("Nome de quem recebe").fill("João Silva");
   await page.getByLabel(/WhatsApp da pessoa/).fill("(11) 98765-4321");
-  await page.getByLabel(/E-mail/).fill("amigo@example.com");
+  await page.getByLabel("E-mail (opcional)").fill("amigo@example.com");
   await page.getByLabel(/Anotação/).fill("Cortesia de teste");
   await gera();
   const cortesia = (await page.locator("#cortesia [role=status] strong").first().innerText()).trim();
@@ -271,4 +371,5 @@ try {
   await browser.close();
 } catch (e) { console.error(e); ok("execução sem exceção", false, String(e).slice(0, 200)); }
 console.log(`\n${results.filter(Boolean).length}/${results.length} verificações de pagamento passaram`);
+await sql.end();
 fim(results.every(Boolean) ? 0 : 1);
