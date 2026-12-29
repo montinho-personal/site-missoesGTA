@@ -1899,4 +1899,9 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "173_retrato_do_app_29_12",
     sql: `update entries set body_md = replace(body_md, '[relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/)', '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/), [relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/)'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%revistas-estilo%';`,
   },
+  {
+    // Seis Shorts do próprio canal ligados às fichas (29/12): só o seed relê tip-videos.json.
+    id: "174_shorts_de_29_12",
+    sql: `select 1;`,
+  },
 ];
