@@ -91,7 +91,7 @@ try {
   await page.waitForSelector("text=Venda aberta: R$");
   ok("dono troca o preço no painel e a página acompanha", true);
   // A página do app é atualizada em segundo plano depois da troca de preço: espera a versão nova.
-  for (let i = 0; i < 10; i++) { await page.goto(BASE + "/app/", { waitUntil: "load" }); if (await page.getByRole("button", { name: /Comprar por R\$\s19,90 no Pix/ }).count()) break; await page.waitForTimeout(700); }
+  for (let i = 0; i < 10; i++) { await page.goto(BASE + "/app/?utm_source=teste&utm_medium=bio&utm_campaign=origem-da-compra", { waitUntil: "load" }); if (await page.getByRole("button", { name: /Comprar por R\$\s19,90 no Pix/ }).count()) break; await page.waitForTimeout(700); }
   ok("página do app mostra o preço configurado", /R\$\s19,90/.test(await page.locator("main").innerText()));
   ok("botão de compra no lugar da lista de aviso", (await page.getByRole("button", { name: /Comprar por/ }).count()) === 1);
 
@@ -348,6 +348,11 @@ try {
   const ap = async (codigo, aparelho) => (await fetch(`${BASE}/api/acesso/validar/`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ codigo, aparelho }) })).json();
   const a1 = await ap("GRUPO-VIP", "aparelho-aaaa"), a2 = await ap("grupovip", "aparelho-bbbb"), a3 = await ap("GRUPO-VIP", "aparelho-cccc"), a1b = await ap("GRUPO-VIP", "aparelho-aaaa"), semAp = await ap("GRUPO-VIP", "");
   ok("código com 2 vagas: libera 2 aparelhos, recusa o 3º e continua valendo para quem já entrou", a1.valido && a2.valido && !a3.valido && a3.motivo === "esgotado" && a1b.valido && !semAp.valido && semAp.motivo === "aparelho", JSON.stringify([a1, a2, a3, a1b, semAp]));
+  // A origem da compra precisa ser legível pelo painel (o driver do Postgres grava texto dentro do jsonb se faltar o ::text::jsonb).
+  const [orig] = await sql`select count(*)::int as n, count(*) filter (where jsonb_typeof(attribution) = 'string')::int as ilegiveis from orders where attribution->'ultimo'->>'utm_campaign' = 'origem-da-compra' or jsonb_typeof(attribution) = 'string'`;
+  await page.goto(BASE + "/admin/campanhas/");
+  const linhaOrigem = await page.locator("li", { hasText: "origem-da-compra" }).first().innerText();
+  ok("compra com UTM aparece no painel, na linha do link", orig.n >= 1 && orig.ilegiveis === 0 && /Compras\s+[1-9]/i.test(linhaOrigem), JSON.stringify(orig) + " " + linhaOrigem.replace(/\s+/g, " "));
   await page.goto(BASE + "/admin/acessos/");
   ok("painel mostra quantas pessoas já usaram e que esgotou", /2 de 2 · esgotado/.test(await page.locator("tr", { hasText: "GRUPO-VIP" }).innerText()));
   // vários códigos de uma vez, numerados

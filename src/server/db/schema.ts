@@ -1935,4 +1935,11 @@ update entries set body_md = replace(body_md, '## Leia também
       update entries set body_md = replace(body_md, 'vale pela velocidade, não pela proteção.', 'vale pela velocidade, não pela proteção. É também a base do [Batmóvel](/gta-6/veiculos/batmovel/).'), updated_at = now() where id = 'gta6-carros-a-prova-de-balas' and body_md not like '%/gta-6/veiculos/batmovel/%';
     `,
   },
+  {
+    // A origem da compra era gravada como texto dentro do jsonb (faltava o ::text::jsonb) e o painel lia vazio. Recupera o que já existe.
+    id: "180_origem_da_compra_legivel",
+    sql: `
+      update orders set attribution = (attribution #>> '{}')::jsonb where jsonb_typeof(attribution) = 'string';
+    `,
+  },
 ];

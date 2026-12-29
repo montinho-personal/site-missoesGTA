@@ -122,7 +122,7 @@ export async function startCheckout(_prev: FormState, fd: FormData): Promise<For
       : { ok: false, message: "Este e-mail já comprou o app, não precisa pagar de novo. Se não lembra a senha, crie uma nova.", link: { href: "/conta/esqueci-senha/", label: "Criar uma senha nova" }, values };
   }
   if (!(await activeLicenseFor(email))) await setPassword(email, parsed.data.senha);
-  await q(`insert into orders (id, email, amount_cents, attribution, coupon_code, list_cents) values ($1, $2, $3, $4, $5, $6)`, [id, email, cents, parseOrigin(fd.get("origem")), couponCode, couponCode ? sale.cents : null]);
+  await q(`insert into orders (id, email, amount_cents, attribution, coupon_code, list_cents) values ($1, $2, $3, $4::text::jsonb, $5, $6)`, [id, email, cents, parseOrigin(fd.get("origem")), couponCode, couponCode ? sale.cents : null]);
   const fail = { ok: false as const, message: "Não foi possível abrir o pagamento agora. Nada foi cobrado. Tente de novo em instantes.", values };
   // Cartão ou conta do Mercado Pago (ligado pelo Montinho em 29/12/2026): a pessoa paga na página do Mercado Pago.
   if (parsed.data.metodo === "cartao" && cartaoLigado()) {
