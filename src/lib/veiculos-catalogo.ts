@@ -67,7 +67,7 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("progen-honeycomb-emerus", "gta6-emerus-honeycomb", "Progen Honeycomb Emerus", "Progen", "carro", { estilo: "supercarro", cores: ["amarelo", "preto"], marcas: ["Ultra-Luxe"], registro: um(59900), venda: um(19900), alarme: true, rastreador: "avancado" }),
   v("progen-seaspray-emerus", "gta6-emerus-seaspray", "Progen Seaspray Emerus", "Progen", "carro", { cores: ["azul"], marcas: ["Stock Car"], registro: um(59900), venda: um(19900, { umaFonte: true }), alarme: true, rastreador: "avancado" }),
   v("progen-black-widow-emerus", "gta6-emerus-black-widow", "Progen Black Widow Emerus", "Progen", "carro", { marcas: ["destrancado"], registro: um(29900, { umaFonte: true }), rastreador: "nao" }),
-  v("grotti-cheetah-1010", "gta6-murais-1010", "Grotti Cheetah '95", "Grotti", "carro", { marcas: ["pintura 1010"] }),
+  v("grotti-cheetah-1010", "gta6-murais-1010", "Grotti Cheetah '95", "Grotti", "carro", { marcas: ["pintura 1010"], registro: um(32750) }),
   v("pegassi-lustrous-toros", "gta6-casanova", "Pegassi Lustrous Toros", "Pegassi", "carro", { cores: ["dourado"], versaoDe: "Pegassi Toros", marcas: ["placa CASHTLKS"], registro: um(29900), alarme: true, rastreador: "avancado" }),
   v("grotti-itali-rsx", "gta6-rsx", "Grotti Itali RSX", "Grotti", "carro", { venda: um(16600, { para: "Randy", umaFonte: true }), registro: um(40650, { umaFonte: true }), alarme: true, rastreador: "avancado" }),
   v("elegy-anime-starfish", "gta6-starfish", "Elegy com pintura de anime", null, "carro", { marcas: ["pintura de anime exclusiva"] }),
@@ -104,4 +104,6 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("ubermacht-pop-art-cypher", "gta6-pop-art-cypher", "Übermacht Pop Art Cypher", "Übermacht", "carro", { cores: ["verde"], versaoDe: "Cypher", marcas: ["painéis coloridos"], registro: um(23000, { umaFonte: true }), alarme: true, rastreador: "sim" }),
   v("ubermacht-bareback-cypher", "gta6-bareback-cypher", "Übermacht Bareback Cypher", "Übermacht", "carro", { versaoDe: "Cypher", marcas: ["motor à mostra"] }),
   v("benefactor-lagoon-schafter", "gta6-lagoon-schafter", "Benefactor Lagoon Schafter", "Benefactor", "carro", { unico: true, cores: ["verde"], versaoDe: "Schafter S", marcas: ["verde-água", "dentro de contêiner"] }),
+  // Retrato do app de 29/12.
+  v("dinka-blista-liv-as1", "gta6-blista-liv", "Dinka Blista '85", "Dinka", "carro", { unico: true, cores: ["rosa", "roxo"], marcas: ["placa LIV AS1", "borboletas"] }),
 ];

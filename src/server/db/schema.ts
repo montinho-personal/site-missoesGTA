@@ -1894,4 +1894,9 @@ update entries set body_md = replace(body_md, '## Leia também
 
 - [Corridas de drone: os 14 locais e os tempos](/gta-6/dicas/corridas-de-drone/)'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%corridas-de-drone%';`,
   },
+  {
+    // Retrato do app de 29/12: 3 fichas novas e 40 alteradas (o seed relê os arquivos); o artigo dos 100% aponta para as revistas de estilo.
+    id: "173_retrato_do_app_29_12",
+    sql: `update entries set body_md = replace(body_md, '[relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/)', '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/), [relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/)'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%revistas-estilo%';`,
+  },
 ];

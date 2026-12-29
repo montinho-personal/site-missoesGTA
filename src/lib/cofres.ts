@@ -152,7 +152,7 @@ const SINONIMOS = [
   ["computador", "laptop", "notebook", "pc"],
   ["porta", "portao", "door", "gate", "alcapao"],
   ["abandonado", "abandonada", "vazio", "vazia", "ruina"],
-  ["escritorio", "office", "sala"],
+  ["escritorio", "office", "sala", "room"],
   ["rosa", "pink"], ["dourado", "dourada", "ouro", "gold", "golden"],
 ];
 const SIN = new Map<string, string[]>();
