@@ -36,13 +36,17 @@ const fake = http.createServer((req, res) => {
       pagamentos.set(id, { id: Number(id), status: "pending", external_reference: pix.external_reference, transaction_amount: pix.transaction_amount, currency_id: "BRL" });
       return res.end(JSON.stringify({ id: Number(id), status: "pending", point_of_interaction: { transaction_data: { qr_code: "00020126PIXCOPIAECOLA" + id, qr_code_base64: PNG } } }));
     }
+    if (req.url.startsWith("/v1/payments/search?")) {
+      const ref = new URL(req.url, "http://x").searchParams.get("external_reference");
+      return res.end(JSON.stringify({ results: [...pagamentos.values()].filter((p) => p.external_reference === ref) }));
+    }
     const m = /^\/v1\/payments\/(\d+)$/.exec(req.url);
     if (m && pagamentos.has(m[1])) return res.end(JSON.stringify(pagamentos.get(m[1])));
     res.statusCode = 404; res.end("{}");
   });
 }).listen(FAKE);
 
-const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "TEST-pk", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
+const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "", CARTAO_LIGADO: "1", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
 const server = spawn("npx", ["next", "start", "-p", String(PORT)], { env, stdio: "ignore" });
 const fim = (code) => { server.kill(); fake.close(); process.exit(code); };
 for (let i = 0; i < 40; i++) { try { if ((await fetch(BASE + "/robots.txt")).ok) break; } catch {} await new Promise((r) => setTimeout(r, 500)); }
@@ -146,10 +150,44 @@ try {
   const errado = await confirma(seis === "000000" ? "111111" : "000000"), semChave = await confirma(seis, "cel-2-bbbbbbbb", ""), certo = await confirma(seis), denovo = await confirma(seis);
   ok("iPhone: código de 6 dígitos do e-mail devolve a chave uma vez só", seis.length === 6 && errado.valido === false && semChave.status === 401 && certo.valido === true && certo.chave === compacto(codigoPix) && denovo.valido === false, JSON.stringify([seis, errado, certo, denovo]));
 
-  // Só Pix: nenhum botão de cartão, e a rota do cartão fica desligada
+  // Cartão ou conta do Mercado Pago: a pessoa vai para a página do Mercado Pago e volta com o número do pagamento
+  const compraNoCartao = async (email) => {
+    await page.goto(BASE + "/app/", { waitUntil: "load" });
+    await page.getByLabel("Seu e-mail").fill(email);
+    await page.getByLabel("Crie uma senha").fill("senha-forte-1");
+    await page.locator("#avise-me").getByRole("checkbox").check();
+    await page.waitForTimeout(2600);
+    await page.getByRole("button", { name: "Cartão ou Mercado Pago" }).click();
+    await page.waitForURL(/\/app\/acesso\/\?pedido=/, { waitUntil: "domcontentloaded" });
+    return new URL(page.url()).searchParams.get("pedido");
+  };
+  const pedCartao = await compraNoCartao("cartao@example.com");
+  ok("cartão abre a página do Mercado Pago com valor, pedido e aviso, sem boleto e à vista", preferencia?.items[0].unit_price === 19.9 && preferencia.external_reference === pedCartao && preferencia.notification_url.endsWith("/api/mercadopago/webhook/") && preferencia.payment_methods.installments === 1 && preferencia.payment_methods.excluded_payment_types[0].id === "ticket" && preferencia.auth === "Bearer TEST-token");
+  ok("voltar sem pagar não libera nada", /Aguardando a confirmação/.test(await page.locator("main").innerText()) && !/MS6-/.test(await page.locator("main").innerText()));
+  pagamentos.set("701", { id: 701, status: "rejected", external_reference: pedCartao, transaction_amount: 19.9, currency_id: "BRL" });
+  await page.goto(`${BASE}/app/acesso/?pedido=${pedCartao}&payment_id=701&status=approved`, { waitUntil: "load" });
+  ok("endereço dizendo 'approved' não libera um cartão recusado", /Pagamento não aprovado/.test(await page.locator("main").innerText()) && !/MS6-/.test(await page.locator("main").innerText()));
+  pagamentos.set("702", { id: 702, status: "approved", external_reference: pedCartao, transaction_amount: 19.9, currency_id: "BRL" });
+  await page.goto(`${BASE}/app/acesso/?pedido=${pedCartao}&payment_id=702`, { waitUntil: "load" });
+  const codCartao = /MS6-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}/.exec(await page.locator("main").innerText())?.[0];
+  ok("segunda tentativa aprovada libera na volta, mesmo sem o aviso", Boolean(codCartao) && (await valida(codCartao)) === true, codCartao ?? "");
+  pagamentos.set("703", { id: 703, status: "cancelled", external_reference: pedCartao, transaction_amount: 19.9, currency_id: "BRL" });
+  await aviso("703");
+  ok("tentativa abandonada que vence depois não tira o acesso de quem pagou", (await valida(codCartao)) === true);
+  pagamentos.set("702", { ...pagamentos.get("702"), status: "charged_back" });
+  await aviso("702");
+  ok("contestação do cartão desativa o acesso", (await valida(codCartao)) === false);
+  const pedBusca = await compraNoCartao("busca@example.com");
+  pagamentos.set("705", { id: 705, status: "approved", external_reference: pedBusca, transaction_amount: 19.9, currency_id: "BRL" });
+  await page.goto(`${BASE}/app/acesso/?pedido=${pedBusca}`, { waitUntil: "load" });
+  ok("pagou e o aviso não chegou: a página acha o pagamento pelo pedido", /MS6-/.test(await page.locator("main").innerText()));
+  const pedAviso = await compraNoCartao("aviso@example.com");
+  pagamentos.set("704", { id: 704, status: "approved", external_reference: pedAviso, transaction_amount: 19.9, currency_id: "BRL" });
+  await aviso("704");
+  await page.waitForFunction(() => /MS6-/.test(document.querySelector("main")?.innerText ?? ""), null, { timeout: 15000 }).catch(() => {});
+  ok("cartão aprovado pelo aviso: a página se atualiza sozinha e o e-mail sai", /MS6-/.test(await page.locator("main").innerText()) && emails.filter((e) => e.to[0] === "aviso@example.com").length === 1);
+
   await page.goto(BASE + "/app/", { waitUntil: "load" });
-  ok("compra só por Pix: não há botão de cartão", (await page.getByRole("button", { name: /cart[aã]o/i }).count()) === 0);
-  ok("rota do cartão desligada", (await fetch(`${BASE}/api/mercadopago/cartao/`, { method: "POST", headers: { "content-type": "application/json" }, body: "{}" })).status === 404);
   await page.getByLabel("Seu e-mail").fill("comprador@example.com");
   await page.getByLabel("Crie uma senha").fill("senha-forte-1");
   await page.locator("#avise-me").getByRole("checkbox").check();

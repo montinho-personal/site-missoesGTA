@@ -102,7 +102,7 @@ export function WaitlistForm({ source }: { source: string }) {
   );
 }
 
-export function BuyForm({ priceLabel, priceCents }: { priceLabel: string; priceCents: number }) {
+export function BuyForm({ priceLabel, priceCents, cartao = false }: { priceLabel: string; priceCents: number; cartao?: boolean }) {
   const [state, action, pending] = useActionState(startCheckout, null);
   const [cupom, conferir, conferindo] = useActionState(conferirCupom, null);
   // O campo é guardado aqui (e não no formulário), para nunca ser apagado depois de uma tentativa:
@@ -124,7 +124,9 @@ export function BuyForm({ priceLabel, priceCents }: { priceLabel: string; priceC
   // De onde a pessoa veio vai junto com o pedido: o que ela aceitou guardar ou, sem aceite, só a campanha desta visita.
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     const f = e.currentTarget.elements.namedItem("origem"); if (f instanceof HTMLInputElement) f.value = readOrigin();
-    track("begin_checkout", ecommerce(valendo?.cents ?? priceCents, { payment_type: "pix", placement: "app_landing", ...(valendo && { coupon: valendo.code }) }));
+    const botao = (e.nativeEvent as SubmitEvent).submitter;
+    const metodo = botao instanceof HTMLButtonElement && botao.value === "cartao" ? "cartao" : "pix";
+    track("begin_checkout", ecommerce(valendo?.cents ?? priceCents, { payment_type: metodo, placement: "app_landing", ...(valendo && { coupon: valendo.code }) }));
   };
   return (
     <form action={action} className="relative flex flex-col gap-3.5" noValidate onSubmit={onSubmit}>
@@ -153,8 +155,9 @@ export function BuyForm({ priceLabel, priceCents }: { priceLabel: string; priceC
       <label className="flex items-start gap-3 cursor-pointer"><input type="checkbox" name="consent" required defaultChecked={state?.values?.consent === "on"} className="mt-1 size-5 accent-[#a98bff]" />
         <span className="text-sm text-fg-muted">Li e aceito os <Link href="/termos/" className="link">termos de uso</Link> e a <Link href="/privacidade/" className="link">política de privacidade</Link>. Sei que posso desistir da compra em até 7 dias.</span></label>
       {state && !state.ok && <Status state={state} />}
-      <button className="btn btn-app" name="metodo" value="pix" disabled={pending}>{pending ? "Gerando o Pix…" : `Comprar por ${valendo?.priceLabel ?? priceLabel} no Pix`}</button>
-      <p className="text-sm text-fg-subtle">Pagamento só por Pix: o QR Code e o “copia e cola” aparecem aqui mesmo, e você paga pelo app do seu banco. Confirma em segundos.</p>
+      <button className="btn btn-app" name="metodo" value="pix" disabled={pending}>{pending ? "Gerando o pagamento…" : `Comprar por ${valendo?.priceLabel ?? priceLabel} no Pix`}</button>
+      {cartao && <button className="btn btn-ghost" name="metodo" value="cartao" disabled={pending}>Cartão ou Mercado Pago</button>}
+      <p className="text-sm text-fg-subtle">{cartao ? "No Pix, o QR Code e o “copia e cola” aparecem aqui mesmo e confirmam em segundos. No cartão, você paga na página do Mercado Pago e volta para cá: nenhum dado do cartão passa por este site." : "Pagamento só por Pix: o QR Code e o “copia e cola” aparecem aqui mesmo, e você paga pelo app do seu banco. Confirma em segundos."}</p>
     </form>
   );
 }

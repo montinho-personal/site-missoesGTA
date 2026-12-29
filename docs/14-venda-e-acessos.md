@@ -21,6 +21,7 @@ A venda fica **desligada** enquanto faltar qualquer um destes itens, e a página
 |---|---|
 | `DATABASE_URL` | Banco Postgres (Neon) |
 | `MP_ACCESS_TOKEN` | Mercado Pago > Suas integrações > sua aplicação > Credenciais de produção |
+| `CARTAO_LIGADO` | `1` liga o botão "Cartão ou Mercado Pago" (ligado em 29/12/2026, com o ok do Montinho). A pessoa paga na página do Mercado Pago (Checkout Pro), à vista e sem boleto. Para voltar a só Pix: apagar a variável e publicar de novo |
 | `MP_WEBHOOK_SECRET` | Mesma aplicação > Webhooks > assinatura secreta. URL do webhook: `https://missoessecretasgta.com.br/api/mercadopago/webhook/`, evento "Pagamentos" |
 | Preço | Definido pelo dono em `/admin/acessos/`, campo "Preço do aplicativo". Vale na hora, sem novo deploy. (A variável `APP_PRICE_BRL` continua aceita como reserva.) |
 

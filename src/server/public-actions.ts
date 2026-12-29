@@ -84,7 +84,7 @@ const buySchema = z.object({ email: z.email("Digite um e-mail válido.").max(160
  * onde o QR Code aparece, sem login no Mercado Pago. Cartão: manda para a página do Mercado Pago.
  */
 export async function startCheckout(_prev: FormState, fd: FormData): Promise<FormState> {
-  const { saleConfig, createPreference, createPixPayment, cardPublicKey } = await import("./mercadopago");
+  const { saleConfig, createPreference, createPixPayment, cardPublicKey, cartaoLigado } = await import("./mercadopago");
   const { newOrderId } = await import("./licenses");
   const values = keep(fd);
   if (looksAutomated(fd)) return { ok: false, message: BOT, values };
@@ -110,8 +110,8 @@ export async function startCheckout(_prev: FormState, fd: FormData): Promise<For
   } else await setPassword(email, parsed.data.senha);
   await q(`insert into orders (id, email, amount_cents, attribution, coupon_code, list_cents) values ($1, $2, $3, $4, $5, $6)`, [id, email, cents, parseOrigin(fd.get("origem")), couponCode, couponCode ? sale.cents : null]);
   const fail = { ok: false as const, message: "Não foi possível abrir o pagamento agora. Nada foi cobrado. Tente de novo em instantes.", values };
-  // Pagamento só por Pix (decisão do Montinho em 27/11/2026). O caminho do cartão fica no código, desligado.
-  if (parsed.data.metodo === "cartao" && process.env.CARTAO_LIGADO === "1") {
+  // Cartão ou conta do Mercado Pago (ligado pelo Montinho em 29/12/2026): a pessoa paga na página do Mercado Pago.
+  if (parsed.data.metodo === "cartao" && cartaoLigado()) {
     if (cardPublicKey()) redirect(`/app/cartao/?pedido=${id}`);
     let url: string;
     try { url = await createPreference({ id, email, cents }); } catch { return fail; }

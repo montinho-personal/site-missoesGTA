@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 import { q } from "@/server/db";
 import { ShareSheet } from "@/components/ShareSheet";
 import { abs } from "@/lib/site";
-import { refreshPayment } from "@/server/payments";
+import { refreshCardOrder, refreshPayment } from "@/server/payments";
 import { accessLink, appUrl } from "@/server/access";
 import { AutoRefresh, CopyPix, PurchaseTracker } from "@/components/client";
 
@@ -21,19 +21,23 @@ export default async function Acesso({ searchParams }: { searchParams: Promise<R
   const sp = await searchParams;
   const pedido = typeof sp.pedido === "string" && /^[a-f0-9]{32}$/.test(sp.pedido) ? sp.pedido : null;
   // O número do pedido é longo e aleatório: funciona como a chave desta página.
-  type Row = { email: string; amount_cents: number; access_email_at: string | null; status: string; code: string | null; lic: string | null; payment_id: string | null; pix_qr: string | null; pix_qr_b64: string | null; pix_expires_at: string | null; pix_valid: boolean | null };
+  type Row = { email: string; amount_cents: number; access_email_at: string | null; status: string; code: string | null; lic: string | null; payment_id: string | null; pix_qr: string | null; pix_qr_b64: string | null; pix_expires_at: string | null; pix_valid: boolean | null; criado: string; recente: boolean };
   const read = async () => pedido ? (await q<Row>(
-    `select o.email, o.amount_cents, o.access_email_at::text, o.status, l.code, l.status as lic, o.payment_id, o.pix_qr, o.pix_qr_b64, o.pix_expires_at, (o.pix_expires_at > now()) as pix_valid from orders o left join licenses l on l.order_id = o.id where o.id = $1`, [pedido]))[0] : undefined;
+    `select o.email, o.amount_cents, o.access_email_at::text, o.status, l.code, l.status as lic, o.payment_id, o.pix_qr, o.pix_qr_b64, o.pix_expires_at, (o.pix_expires_at > now()) as pix_valid, o.created_at::text as criado, (o.created_at > now() - interval '30 minutes') as recente from orders o left join licenses l on l.order_id = o.id where o.id = $1`, [pedido]))[0] : undefined;
   let row = await read();
   // Pix pendente: confere direto na API, para liberar o código mesmo se o aviso do Mercado Pago atrasar.
   if (row?.status === "pendente" && row.payment_id) { await refreshPayment(row.payment_id); row = await read(); }
+  // Cartão: o Mercado Pago devolve a pessoa com o número do pagamento no endereço. O estado vem sempre da API, nunca do endereço.
+  const pagamento = typeof sp.payment_id === "string" && /^\d{1,20}$/.test(sp.payment_id) ? sp.payment_id : null;
+  if (row && !row.pix_qr && (row.status === "pendente" || row.status === "recusado") && pagamento && pagamento !== row.payment_id) { await refreshPayment(pagamento); row = await read(); }
+  if (row && !row.pix_qr && row.recente && (row.status === "pendente" || row.status === "recusado")) { await refreshCardOrder(pedido!); row = await read(); }
   const pixAberto = row?.status === "pendente" && row.pix_qr && row.pix_qr_b64 && row.pix_expires_at && row.pix_valid;
   const link = row?.code ? accessLink(await appUrl(), row.code, "site") : null;
   const pixVencido = row?.status === "pendente" && row.pix_qr && !pixAberto;
   return (
     <Shell title="Seu acesso ao aplicativo" path="/app/acesso/">
       {!row && <Callout icon="info" title="Pedido não encontrado"><p>Confira o endereço que você recebeu depois do pagamento. Se precisar, <Link className="link" href="/contato/">fale com a gente</Link>.</p></Callout>}
-      {row?.status === "pago" && <PurchaseTracker orderId={pedido!} cents={row.amount_cents} />}
+      {row?.status === "pago" && <PurchaseTracker orderId={pedido!} cents={row.amount_cents} metodo={row.pix_qr ? "pix" : "cartao"} />}
       {row?.status === "pago" && row.code && row.lic === "ativa" && (
         <div className="card border-ok/60 p-6">
           <p className="label text-ok">Pagamento confirmado</p>
@@ -74,7 +78,10 @@ export default async function Acesso({ searchParams }: { searchParams: Promise<R
         </div>
       )}
       {pixVencido && <Callout icon="clock" title="Este Pix venceu"><p>Nada foi cobrado. <Link className="link" href="/app/#avise-me">Gere um Pix novo</Link> em um clique. Se você pagou e o código não apareceu, <Link className="link" href="/contato/">fale com a gente</Link> com o e-mail da compra.</p></Callout>}
-      {row?.status === "pendente" && !row.pix_qr && <Callout icon="clock" title="Aguardando a confirmação do pagamento"><p>Pix costuma confirmar em instantes; boleto e alguns cartões podem demorar mais. Atualize esta página em alguns minutos. Nada é liberado antes da confirmação.</p></Callout>}
+      {row?.status === "pendente" && !row.pix_qr && <>
+        {row.recente && <AutoRefresh until={new Date(new Date(row.criado).getTime() + 30 * 60_000).toISOString()} />}
+        <Callout icon="clock" title="Aguardando a confirmação do pagamento"><p>O cartão costuma confirmar em segundos, mas às vezes o Mercado Pago analisa a compra e demora mais. Esta página se atualiza sozinha, e o acesso também chega no seu e-mail. Voltou sem pagar? Nada foi cobrado: <Link className="link" href="/app/#avise-me">comece de novo</Link>.</p></Callout>
+      </>}
       {row?.status === "recusado" && <Callout icon="info" title="Pagamento não aprovado"><p>O Mercado Pago não aprovou este pagamento e nada foi cobrado. Você pode <Link className="link" href="/app/#avise-me">tentar de novo</Link> com outra forma de pagamento.</p></Callout>}
       {row?.status === "estornado" && <Callout icon="info" title="Compra cancelada"><p>Este pedido foi cancelado ou devolvido, e o código deixou de valer.</p></Callout>}
     </Shell>

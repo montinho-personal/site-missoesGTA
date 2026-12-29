@@ -42,6 +42,9 @@ export async function saleConfig() {
   return { enabled, ready, open, cents, isLaunchPrice, credentials, database, priceLabel: cents ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" }).format(cents / 100) : null };
 }
 
+/** Cartão ligado (Montinho, 29/12/2026): a pessoa paga na página do Mercado Pago. Sem CARTAO_LIGADO=1 a venda volta a ser só por Pix. */
+export const cartaoLigado = () => process.env.CARTAO_LIGADO === "1";
+
 export async function createPreference(order: { id: string; email: string; cents: number }): Promise<string> {
   const res = await fetch(`${API()}/checkout/preferences`, {
     method: "POST",
@@ -54,6 +57,8 @@ export async function createPreference(order: { id: string; email: string; cents
       auto_return: "approved",
       notification_url: `${site.url}/api/mercadopago/webhook/`,
       statement_descriptor: "MISSOESSECRETAS",
+      // Boleto fica de fora: leva dias, e a promessa é acesso na hora. À vista: o valor é pequeno.
+      payment_methods: { excluded_payment_types: [{ id: "ticket" }], installments: 1 },
     }),
   });
   if (!res.ok) throw new Error(`Mercado Pago recusou a preferência (${res.status})`);
@@ -146,4 +151,11 @@ export async function getPayment(id: string): Promise<MpPayment | null> {
   if (!/^\d+$/.test(id)) return null;
   const res = await fetch(`${API()}/v1/payments/${id}`, { headers: { Authorization: `Bearer ${process.env.MP_ACCESS_TOKEN}` }, cache: "no-store" });
   return res.ok ? ((await res.json()) as MpPayment) : null;
+}
+
+/** Pagamentos de um pedido, pelo número dele. Cobre quem pagou no cartão e voltou antes (ou no lugar) do aviso. */
+export async function paymentsOfOrder(orderId: string): Promise<MpPayment[]> {
+  if (!/^[a-f0-9]{32}$/.test(orderId)) return [];
+  const res = await fetch(`${API()}/v1/payments/search?external_reference=${orderId}&sort=date_created&criteria=desc`, { headers: { Authorization: `Bearer ${process.env.MP_ACCESS_TOKEN}` }, cache: "no-store" });
+  return res.ok ? (((await res.json()) as { results?: MpPayment[] }).results ?? []) : [];
 }

@@ -125,13 +125,13 @@ export function CopyText({ text, label = "Copiar mensagem", done = "Copiado" }: 
  * A compra confirmada vira o evento "purchase" do GA4, uma vez só por pedido (o GA4 também descarta repetidos
  * pelo transaction_id). Roda na página de acesso, no navegador de quem comprou: a origem da visita fica ligada à compra.
  */
-export function PurchaseTracker({ orderId, cents }: { orderId: string; cents: number }) {
+export function PurchaseTracker({ orderId, cents, metodo }: { orderId: string; cents: number; metodo: "pix" | "cartao" }) {
   useEffect(() => {
     const key = `gs:compra-medida:${orderId}`;
     try { if (localStorage.getItem(key)) return; } catch { return; }
     if (getConsent() !== "granted") return;
-    track("purchase", ecommerce(cents, { transaction_id: orderId, payment_type: "pix" }));
+    track("purchase", ecommerce(cents, { transaction_id: orderId, payment_type: metodo }));
     try { localStorage.setItem(key, "1"); } catch {}
-  }, [orderId, cents]);
+  }, [orderId, cents, metodo]);
   return null;
 }
