@@ -10,7 +10,7 @@ export function VideoDoGuia({ videoId, title, href, context, segundos }: { video
   return (
     <section aria-labelledby="h-video-guia" className="max-w-3xl">
       <a href={href} data-video-guia className="group flex items-stretch gap-4 rounded-2xl border border-pink/50 bg-gradient-to-br from-violet-strong/30 via-ink-900 to-ink-950 p-3 sm:p-4 no-underline transition-colors hover:border-pink">
-        <span className="relative block w-[42%] max-w-[13rem] shrink-0 overflow-hidden rounded-xl border border-violet/40 aspect-[9/16]">
+        <span className="relative block w-[42%] max-w-[13rem] shrink-0 self-center overflow-hidden rounded-xl border border-violet/40 aspect-[9/16]">
           <CapaDoYoutube id={videoId} />
           <span className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-ink-950/20" />
           <span aria-hidden="true" className="absolute inset-0 grid place-items-center">

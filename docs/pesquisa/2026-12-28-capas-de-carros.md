@@ -30,3 +30,5 @@ Pedido do Montinho: listar as imagens fracas. Foram olhadas uma a uma as 24 capa
 O site usa a capa `hqdefault` (480 x 360). Num Short, só 202 x 360 pontos dela são a capa de verdade, e o navegador estica. O YouTube oferece a mesma capa em pé, `oardefault`, com 1032 x 1834. Ela existe em 20 das 24; nas outras 4 (`status-rsx`, `casanova`, `comet-buttermilk`, `crimsonpalms`) dá 404 e é preciso manter a atual como reserva. Cuidado: `oardefault` pesa de 150 a 210 KB contra 12 a 16 KB, então medir o peso antes. Arquivos: `src/lib/video-url.ts` (`thumbUrl`), `CartaoDeVideo.tsx`, `PlayerDaCentral.tsx`.
 
 **Corrigido em 29/12/2026** com o ok do Montinho. Medidas nos 56 vídeos do canal: `maxresdefault` em WebP existe nos 56, mostra 405 x 720 pontos da capa e pesa 32 KB (mediana), contra 14 KB da padrão. A `oardefault` falta em 8 e pesa 61 KB mesmo em WebP, por isso ficou de fora.
+
+**29/12/2026:** capas próprias da McLaren Senna e do Porsche rosa no site e no app, aprovadas pelo Montinho. A do `rsx` espera uma imagem boa do carro.

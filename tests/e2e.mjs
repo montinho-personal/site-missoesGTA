@@ -27,6 +27,7 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   ok("vídeo do guia: a capa leva ao app com link rastreável e o vídeo não toca no site", /data-video-guia/.test(pg) && pg.includes("/s/caranguejo?utm_source=site&amp;utm_medium=video&amp;utm_campaign=caranguejo") && pg.includes("Assistir no app") && !pg.includes("youtube-nocookie.com/embed/Axy0qQu0sUI"));
   ok("capa do vídeo do guia em alta (maxresdefault), não a de 202 px de largura", /data-capa-youtube/.test(pg) && /vi_webp\/[\w-]+\/maxresdefault\.webp/.test(pg));
+  { const sn = await (await fetch(BASE + "/gta-6/veiculos/emerus-ocean-beach/")).text(); ok("capa própria do carro no lugar da do YouTube, e o arquivo existe", sn.includes("/arte/capas/emerus-ocean-beach.webp") && (await status("/arte/capas/emerus-ocean-beach.webp")) === 200 && (await status("/arte/capas/growler-vanessa.webp")) === 200); }
   {
     // Short do canal sem lugar no app: toca na própria página (dono, 11/12/2026), só depois do toque.
     const dica = await (await fetch(BASE + "/gta-6/dicas/comandos-ps5-xbox/")).text();

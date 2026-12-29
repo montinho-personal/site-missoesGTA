@@ -90,13 +90,13 @@ Vale para foto, vídeo, capa e imagem de carro (e moto, barco, picape) em tudo d
 - O veículo aparece inteiro, de frente ou em três quartos, com boa luz e em foco. Nada de quadro borrado, escuro, cortado, com gente na frente ou com o carro pequeno no fundo.
 - Capa ruim não entra calada: procure outro quadro ou outro vídeo antes de publicar; se não houver, avise o dono.
 - Quadro grande de vídeo usa `CapaDoYoutube` (capa em alta, com a padrão de reserva); miniatura de 64 px continua com `thumbUrl`.
-- As capas do site vêm do YouTube: a troca é feita no canal, não aqui. Não hospedar captura do jogo no site (vale a regra do mapa, abaixo).
+- As capas vêm do YouTube. Quando a de lá não mostra bem o carro, o site usa uma capa própria (`public/arte/capas/`, lista `CAPAS_PROPRIAS` em `src/lib/video-url.ts`), feita na sessão do app e aprovada pelo dono. O canal não muda. É exceção à regra do mapa, abaixo, só para essas capas (decisão do dono em 29/12/2026).
 - Trocar imagem já publicada: só depois de o dono ver a lista. A de 28/12 está em `docs/pesquisa/2026-12-28-capas-de-carros.md`.
 
 ## Mapa oficial de Leonida (decisão do dono em 23/12/2026)
 - O Montinho decidiu usar o mapa do jogo ("É decisão minha, pode fazer!"), avisado do risco de pedido de retirada. No app é a D-083.
 - No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.
-- Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento.
+- Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento (fora as capas próprias de carro, acima).
 - Se a Rockstar ou a Take-Two reclamar, tirar a imagem e o bloco da página na hora e avisar o app.
 
 ## Spoiler aberto para quem vem dos Stories (decisão do dono em 24/12/2026)
