@@ -344,6 +344,23 @@ export async function createCampaignAction(fd: FormData) {
   redirect(`/admin/campanhas/?nova=${encodeURIComponent(id)}#c-${id}`);
 }
 
+/** Anota quanto foi gasto num link, num período. Fica em settings, uma linha por lançamento. */
+export async function lancarGastoAction(fd: FormData) {
+  await requireAdmin();
+  const { gastoSchema, linkDaChave } = await import("@/lib/desempenho-links");
+  const r = gastoSchema.safeParse({ link: s(fd, "link"), valor: s(fd, "valor"), de: s(fd, "de"), ate: s(fd, "ate") });
+  if (!r.success) redirect(`/admin/campanhas/?${new URLSearchParams({ erroGasto: r.error.issues[0].message })}#gastos`);
+  const { link, valor, de, ate } = r.data;
+  await q(`insert into settings (key, value) values ($1, $2)`, [`gasto_link:${crypto.randomUUID()}`, JSON.stringify({ ...linkDaChave(link), de, ate, cents: valor })]);
+  redirect("/admin/campanhas/?gasto=salvo#gastos");
+}
+
+export async function apagarGastoAction(fd: FormData) {
+  await requireAdmin();
+  await q(`delete from settings where key = $1 and key like 'gasto\\_link:%'`, [`gasto_link:${s(fd, "id")}`]);
+  redirect("/admin/campanhas/?gasto=apagado#gastos");
+}
+
 /** Libera o app para uma pessoa pelo e-mail, sem compra. Ela entra pelo link do código ou cria a senha em "Esqueci a senha". */
 export async function liberarPessoaAction(fd: FormData) {
   await requireAdmin();

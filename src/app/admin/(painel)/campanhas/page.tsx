@@ -1,15 +1,14 @@
 import Link from "next/link";
 import { q } from "@/server/db";
-import { createCampaignAction } from "@/server/admin-actions";
+import { apagarGastoAction, createCampaignAction, lancarGastoAction } from "@/server/admin-actions";
 import { CANAIS, linkDaCampanha, nomeDoCanal, situacaoDaCampanha } from "@/lib/campanhas";
 import { formatDate } from "@/lib/labels";
 import { site } from "@/lib/site";
 import { CopyText } from "@/components/client";
-import { rotuloDaOrigem } from "@/lib/visitas";
+import { calcular, filtrar, INICIO_DO_CONTADOR, lerFiltros, lerGasto, type LinhaDeVisita, type Toques } from "@/lib/desempenho-links";
+import { DesempenhoDosLinks, GastosDosLinks } from "./Desempenho";
 
 export const metadata = { title: "Campanhas" };
-
-type Visitas = { utm_source: string; utm_medium: string; utm_campaign: string; landing: string; v7: number; v30: number; compras: number };
 
 type Linha = {
   id: string; name: string; channel: string | null; starts_on: string | null; ends_on: string | null; note: string | null; created_at: string;
@@ -36,43 +35,24 @@ export default async function Campanhas({ searchParams }: { searchParams: Promis
       (select coalesce(sum(o.amount_cents), 0) from orders o where o.status = 'pago' and (coalesce(o.attribution->'ultimo'->>'utm_campaign', o.attribution->'primeiro'->>'utm_campaign') = c.id or o.coupon_code in (select k.code from coupons k where k.campaign_id = c.id)))::int as receita
     from campaigns c order by c.created_at desc`);
   const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
-  const diasAtras = (n: number) => new Date(Date.parse(`${hoje}T12:00:00Z`) - n * 864e5).toISOString().slice(0, 10);
-  // Visitas por link rastreável nos últimos 30 dias (hoje incluído). Compras: as pagas no mesmo período com o utm_campaign do link.
-  const visitas = await q<Visitas>(`
-    select v.source as utm_source, v.medium as utm_medium, v.campaign as utm_campaign, v.landing,
-      coalesce(sum(v.visitas) filter (where v.dia >= $2::date), 0)::int as v7, sum(v.visitas)::int as v30,
-      (select count(*) from orders o where o.status = 'pago' and v.campaign <> '' and o.paid_at >= $1::date
-         and coalesce(o.attribution->'ultimo'->>'utm_campaign', o.attribution->'primeiro'->>'utm_campaign') = v.campaign)::int as compras
-    from link_visits v where v.dia >= $1::date
-    group by v.source, v.medium, v.campaign, v.landing order by v30 desc, v7 desc limit 100`, [diasAtras(29), diasAtras(6)]).catch(() => [] as Visitas[]);
+  const f = lerFiltros(sp, hoje);
+  const [visitas, compras, guardados, conhecidos] = await Promise.all([
+    q<LinhaDeVisita>(`select source, medium, campaign, landing, sum(visitas)::int as visitas from link_visits where dia between $1::date and $2::date group by 1, 2, 3, 4`, [f.de, f.ate]),
+    q<{ cents: number; attribution: Toques }>(`select amount_cents as cents, attribution from orders where status = 'pago' and (paid_at at time zone 'America/Sao_Paulo')::date between $1::date and $2::date`, [f.de, f.ate]),
+    q<{ key: string; value: string }>(`select key, value from settings where key like 'gasto\\_link:%' order by updated_at desc`),
+    q<{ source: string; medium: string; campaign: string }>(`select source, medium, campaign from link_visits group by 1, 2, 3 order by sum(visitas) desc limit 300`),
+  ]);
+  const gastos = guardados.map((g) => lerGasto(g.key.replace("gasto_link:", ""), g.value)).filter((g) => g !== null);
+  const { links, semLink } = calcular(visitas, compras, gastos, f.de, f.ate);
   return (
     <div className="flex flex-col gap-6">
       <div>
         <h1 className="text-3xl font-black">Campanhas</h1>
-        <p className="text-fg-muted mt-1 max-w-3xl">Uma campanha junta os códigos de uma mesma ação (um influenciador, um sorteio, uma turma de alunos) e mostra quantos usaram e quantos compraram. Escolha a campanha ao gerar uma cortesia em <Link className="link" href="/admin/acessos/#cortesia">Acessos e vendas</Link> ou ao liberar alguém em <Link className="link" href="/admin/pessoas/">Pessoas</Link>.</p>
+        <p className="text-fg-muted mt-1 max-w-3xl">Veja qual link vende e onde vale investir. Mais abaixo ficam as campanhas com códigos: cada uma junta os códigos de uma mesma ação (um influenciador, um sorteio, uma turma de alunos) e mostra quantos usaram e quantos compraram. Escolha a campanha ao gerar uma cortesia em <Link className="link" href="/admin/acessos/#cortesia">Acessos e vendas</Link> ou ao liberar alguém em <Link className="link" href="/admin/pessoas/">Pessoas</Link>.</p>
       </div>
 
-      <section className="card p-5" aria-labelledby="h-visitas">
-        <h2 id="h-visitas" className="text-xl font-bold">Visitas por link rastreável</h2>
-        <p className="text-fg-muted mt-1 max-w-3xl">Quantas pessoas chegaram ao site por cada link com UTM (o da descrição de um vídeo do YouTube, de uma campanha, do app), nos últimos 30 dias. Conta toda chegada, com ou sem o “Aceitar” da medição, desde 23/12/2026 (antes, só quem aceitava). Por isso o número aqui é maior que o do Google Analytics. Caminho que começa com “app:” é chegada no aplicativo.</p>
-        {visitas.length === 0 ? (
-          <p className="mt-4 rounded-lg border border-ink-600 p-3 text-fg-muted">Nenhuma visita por link rastreável nos últimos 30 dias. Exemplo de link: <span className="font-mono text-sm break-all">{`${site.url.replace(/\/$/, "")}/gta-6/dinheiro/caranguejo/?utm_source=youtube&utm_medium=video&utm_campaign=caranguejo`}</span></p>
-        ) : (
-          <ul className="mt-4 flex flex-col gap-3">
-            {visitas.map((v) => (
-              <li key={`${v.utm_source}|${v.utm_medium}|${v.utm_campaign}|${v.landing}`} className="rounded-lg border border-ink-600 p-3">
-                <p className="font-bold break-words">{v.utm_campaign || "sem campanha"} <span className="font-normal text-fg-subtle">· {rotuloDaOrigem(v)}</span></p>
-                <p className="text-sm break-all"><a className="link" href={v.landing} target="_blank" rel="noopener">{v.landing}</a></p>
-                <dl className="mt-2 grid grid-cols-3 gap-2">
-                  {([["7 dias", v.v7], ["30 dias", v.v30], ["Compras", v.utm_campaign ? v.compras : "–"]] as const).map(([l, n]) => (
-                    <div key={l}><dt className="label text-fg-subtle">{l}</dt><dd className="font-display text-xl font-black">{n}</dd></div>
-                  ))}
-                </dl>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+      <DesempenhoDosLinks f={f} links={filtrar(links, f)} todos={links} semLink={semLink} antesDoContador={f.de < INICIO_DO_CONTADOR} />
+      <GastosDosLinks gastos={gastos} conhecidos={conhecidos} hoje={hoje} salvar={lancarGastoAction} apagar={apagarGastoAction} erro={sp.erroGasto} aviso={sp.gasto} />
 
       <section className="card p-5" aria-labelledby="h-nova">
         <h2 id="h-nova" className="text-xl font-bold mb-4">Nova campanha</h2>
@@ -118,7 +98,7 @@ export default async function Campanhas({ searchParams }: { searchParams: Promis
                     <a className="btn btn-ghost" href={`/admin/cupons/?campanha=${encodeURIComponent(c.id)}#novo`}>Criar cupom desta campanha</a>
                   </div>
                 </div>
-                <p className="mt-3 text-sm text-fg-subtle">Criada em {formatDate(c.created_at, true)} · Compra com cupom da campanha sempre conta. Pelo link, só conta quando a pessoa aceita a medição do site.</p>
+                <p className="mt-3 text-sm text-fg-subtle">Criada em {formatDate(c.created_at, true)} · Compra com cupom da campanha sempre conta. Pelo link, conta a compra feita na mesma visita; em outra visita, só de quem aceitou a medição.</p>
               </li>
             );
           })}

@@ -352,7 +352,20 @@ try {
   const [orig] = await sql`select count(*)::int as n, count(*) filter (where jsonb_typeof(attribution) = 'string')::int as ilegiveis from orders where attribution->'ultimo'->>'utm_campaign' = 'origem-da-compra' or jsonb_typeof(attribution) = 'string'`;
   await page.goto(BASE + "/admin/campanhas/");
   const linhaOrigem = await page.locator("li", { hasText: "origem-da-compra" }).first().innerText();
-  ok("compra com UTM aparece no painel, na linha do link", orig.n >= 1 && orig.ilegiveis === 0 && /Compras\s+[1-9]/i.test(linhaOrigem), JSON.stringify(orig) + " " + linhaOrigem.replace(/\s+/g, " "));
+  ok("compra com UTM aparece no painel, na linha do link", orig.n >= 1 && orig.ilegiveis === 0 && /Vendas\s+[1-9]/i.test(linhaOrigem), JSON.stringify(orig) + " " + linhaOrigem.replace(/\s+/g, " "));
+  // Análise dos links: gasto anotado vira resultado, e o filtro esconde o que não interessa.
+  await page.getByLabel("Link", { exact: true }).selectOption("teste|bio|origem-da-compra");
+  await page.getByLabel(/Valor gasto/).fill("1.000,50");
+  await page.getByRole("button", { name: "Salvar gasto" }).click();
+  await page.getByText("Gasto salvo.").waitFor();
+  const comGasto = (await page.locator("#gastos").innerText()) + (await page.locator("section[aria-labelledby=h-visitas] li", { hasText: "origem-da-compra" }).first().innerText());
+  ok("gasto anotado entra na conta do link", /R\$\s1\.000,50/.test(comGasto) && /Dá prejuízo/i.test(comGasto) && /Cada venda custou/.test(comGasto), comGasto.replace(/\s+/g, " ").slice(-300));
+  await page.goto(BASE + "/admin/campanhas/?tipo=anuncio");
+  ok("filtro por tipo esconde link que não é anúncio", (await page.locator("section[aria-labelledby=h-visitas] li", { hasText: "origem-da-compra" }).count()) === 0 && (await page.getByLabel("Tipo").inputValue()) === "anuncio");
+  await page.goto(BASE + "/admin/campanhas/");
+  await page.getByRole("button", { name: /Apagar gasto/ }).click();
+  await page.getByText("Gasto apagado.").waitFor();
+  ok("gasto apagado sai da lista", (await page.getByRole("button", { name: /Apagar gasto/ }).count()) === 0);
   await page.goto(BASE + "/admin/acessos/");
   ok("painel mostra quantas pessoas já usaram e que esgotou", /2 de 2 · esgotado/.test(await page.locator("tr", { hasText: "GRUPO-VIP" }).innerText()));
   // vários códigos de uma vez, numerados
