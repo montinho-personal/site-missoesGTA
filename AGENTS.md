@@ -89,6 +89,7 @@ Vale para foto, vídeo, capa e imagem de carro (e moto, barco, picape) em tudo d
 
 - O veículo aparece inteiro, de frente ou em três quartos, com boa luz e em foco. Nada de quadro borrado, escuro, cortado, com gente na frente ou com o carro pequeno no fundo.
 - Capa ruim não entra calada: procure outro quadro ou outro vídeo antes de publicar; se não houver, avise o dono.
+- Quadro grande de vídeo usa `CapaDoYoutube` (capa em alta, com a padrão de reserva); miniatura de 64 px continua com `thumbUrl`.
 - As capas do site vêm do YouTube: a troca é feita no canal, não aqui. Não hospedar captura do jogo no site (vale a regra do mapa, abaixo).
 - Trocar imagem já publicada: só depois de o dono ver a lista. A de 28/12 está em `docs/pesquisa/2026-12-28-capas-de-carros.md`.
 

@@ -2,6 +2,7 @@
 // Player da página de vídeo (docs/29): o vídeo é o conteúdo principal. Só a capa carrega; o YouTube (sem cookies) abre no toque.
 import { useState } from "react";
 import { track } from "@/lib/analytics";
+import { CapaDoYoutube } from "./CapaDoYoutube";
 
 export function PlayerDaCentral({ videoId, titulo, slug }: { videoId: string; titulo: string; slug: string }) {
   const [on, setOn] = useState(false);
@@ -13,8 +14,7 @@ export function PlayerDaCentral({ videoId, titulo, slug }: { videoId: string; ti
       ) : (
         <button type="button" data-player-central-play className="group absolute inset-0 size-full cursor-pointer" aria-label={`Assistir: ${titulo}`}
           onClick={() => { setOn(true); track("video_play", { video_id: `youtube:${videoId}`, placement: "central_de_videos", context: slug }); }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`} alt="" fetchPriority="high" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />
+          <CapaDoYoutube id={videoId} prioridade />
           <span className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-ink-950/20" />
           <span aria-hidden="true" className="absolute inset-0 grid place-items-center">
             <span className="grid size-16 place-items-center rounded-full bg-gradient-to-br from-pink to-gold text-ink-950 shadow-[0_8px_30px_-6px_rgb(255_92_157/0.9)]">

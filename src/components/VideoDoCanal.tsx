@@ -4,7 +4,8 @@
 // Um vídeo: capa ao lado do título. Dois ou mais: lado a lado, cada um com o seu título.
 import { useState } from "react";
 import { track } from "@/lib/analytics";
-import { embedUrl, thumbUrl } from "@/lib/video-url";
+import { embedUrl } from "@/lib/video-url";
+import { CapaDoYoutube } from "./CapaDoYoutube";
 
 interface Video { videoId: string; title: string }
 
@@ -12,7 +13,6 @@ function Player({ v, context }: { v: Video; context: string }) {
   const [on, setOn] = useState(false);
   const ref = { platform: "youtube" as const, id: v.videoId };
   const src = embedUrl(ref);
-  const capa = thumbUrl(ref);
   return (
     <div className="relative w-full overflow-hidden rounded-xl border border-violet/40 aspect-[9/16] bg-ink-950">
       {on && src ? (
@@ -20,8 +20,7 @@ function Player({ v, context }: { v: Video; context: string }) {
       ) : (
         <button type="button" data-video-canal-play className="group absolute inset-0 size-full cursor-pointer" aria-label={`Assistir aqui: ${v.title}`}
           onClick={() => { setOn(true); track("video_play", { video_id: `youtube:${v.videoId}`, placement: "video_do_canal", context }); }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          {capa && <img src={capa} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />}
+          <CapaDoYoutube id={v.videoId} />
           <span className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-ink-950/20" />
           <span aria-hidden="true" className="absolute inset-0 grid place-items-center">
             <span className="grid size-14 place-items-center rounded-full bg-gradient-to-br from-pink to-gold text-ink-950 shadow-[0_8px_30px_-6px_rgb(255_92_157/0.9)]">

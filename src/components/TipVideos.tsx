@@ -3,7 +3,8 @@
 // e o crédito com link para o criador fica sempre visível. Instagram vira cartão com link.
 import { useState } from "react";
 import { track } from "@/lib/analytics";
-import { embedUrl, platformName, thumbUrl, type Platform } from "@/lib/video-url";
+import { CapaDoYoutube } from "./CapaDoYoutube";
+import { embedUrl, platformName, type Platform } from "@/lib/video-url";
 
 export interface PublicTipVideo { id: number; platform: Platform; video_id: string; url: string; title: string; creator_name: string; creator_url: string | null }
 
@@ -19,7 +20,6 @@ function OneVideo({ v, context }: { v: PublicTipVideo; context: string }) {
   const [on, setOn] = useState(false);
   const ref = { platform: v.platform, id: v.video_id };
   const src = embedUrl(ref);
-  const th = thumbUrl(ref);
   const who = v.creator_name;
   return (
     <figure className="flex flex-col">
@@ -29,8 +29,7 @@ function OneVideo({ v, context }: { v: PublicTipVideo; context: string }) {
         ) : src ? (
           <button type="button" className="group absolute inset-0 size-full cursor-pointer" aria-label={`Assistir: ${v.title || "vídeo"}, de ${who}, no ${platformName[v.platform]}`}
             onClick={() => { setOn(true); track("video_play", { video_id: `${v.platform}:${v.video_id}`, placement: "dica", context }); }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            {th && <img src={th} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-[1.04]" />}
+            {v.platform === "youtube" && <CapaDoYoutube id={v.video_id} className="opacity-90" />}
             <span className="absolute inset-0 bg-gradient-to-t from-ink-950/95 via-ink-950/10 to-ink-950/30" />
             <span className="absolute inset-0 grid place-items-center"><Play /></span>
             <span className="absolute left-3 top-3 rounded-full bg-ink-950/80 px-2.5 py-1 text-xs font-semibold text-fg">{platformName[v.platform]}</span>

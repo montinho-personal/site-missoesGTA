@@ -40,6 +40,9 @@ export function embedUrl(v: { platform: Platform; id: string }): string | null {
 /** Miniatura estável (o YouTube tem; a do TikTok expira, então o site usa um cartão próprio). */
 export const thumbUrl = (v: { platform: Platform; id: string }) => (v.platform === "youtube" ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : null);
 
+/** Capa em alta para os quadros grandes (o Short ocupa 405 x 720 dela, contra 202 x 360 da padrão). Pode faltar: use `CapaDoYoutube`. */
+export const capaNitida = (id: string) => `https://i.ytimg.com/vi_webp/${id}/maxresdefault.webp`;
+
 export const platformName: Record<Platform, string> = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" };
 
 /** Os temas do Treino de Leonida. Ficam como etiqueta "tema:<chave>" nas dicas. */
