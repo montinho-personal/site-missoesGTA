@@ -484,6 +484,20 @@ Divergências: MetaForge e Solo Jugadores dizem que os cofres dos bancos não se
 Ideias que apareceram: antes do fim do Capítulo 5, qual carro escolher na Status Auto Imports, missões do Pilot Pete, armas únicas do Capítulo 4, os 11 veículos da coleção Race Bikes.
 
 
+### Animais do Snapmatic e corridas de rua (29/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 16 consultas (6 para pauta, 10 para conferir).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/animais-do-snapmatic/` | TechTudo, Insider Gaming, Pizza Fria; em inglês IGN, PowerPyx, Push Square | Ordena por quanto paga, diz por que o bicho não aparece e quais dependem das listas |
+| `/gta-6/dicas/corridas-de-rua/` | GTABase, Pizza Fria, Critical Hits, Solo Jugadores | Quando cada grupo abre, que carro levar e como ganhar; explica o 40 contra 41 |
+
+Divergências: mínimo do crocodilo (14.250 ou 16.250); cervo por foto ou no carro; vencer ou só completar 30 corridas. A conta de 41 pontos da GTABase inclui a introdução de Gellhorn.
+
+Ideias que apareceram: as 15 listas de caça do Bret, os 13 desafios contra o relógio (ouro), corridas de drone (42 em 14 locais), missões do Yago.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

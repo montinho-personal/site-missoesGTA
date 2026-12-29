@@ -1829,4 +1829,28 @@ Veja as [melhores motos do GTA 6 e onde achar cada uma](/gta-6/veiculos/melhores
 
 ## O que ainda não se sabe'), updated_at = now() where id = 'gta6-bicicletas-pedal-power' and body_md not like '%melhores-motos%';`,
   },
+  {
+    // Artigos dos animais do Snapmatic e das corridas de rua (29/12): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "170_artigos_animais_e_corridas",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## Prefere caçar?
+
+Veja [onde achar os 9 animais do Snapmatic](/gta-6/dicas/animais-do-snapmatic/).
+
+## Risco'), updated_at = now() where id = 'gta6-pesca' and body_md not like '%animais-do-snapmatic%';
+update entries set body_md = replace(body_md, '## Risco', '## Foco na caça
+
+Ele mostra o rastro e o contorno dos bichos. Veja [onde achar os 9 animais do Snapmatic](/gta-6/dicas/animais-do-snapmatic/).
+
+## Risco'), updated_at = now() where id = 'gta6-modo-foco' and body_md not like '%animais-do-snapmatic%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Onde correr com ela
+
+Veja [onde ficam as corridas do GTA 6 e como liberar](/gta-6/dicas/corridas-de-rua/).
+
+## O que ainda não se sabe'), updated_at = now() where id = 'gta6-melhores-motos' and body_md not like '%corridas-de-rua%';
+update entries set body_md = replace(body_md, '## O próximo ponto sem volta', '## Corridas de rua
+
+Elas abrem neste capítulo. Veja [onde ficam e como ganhar](/gta-6/dicas/corridas-de-rua/).
+
+## O próximo ponto sem volta'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%corridas-de-rua%';`,
+  },
 ];
