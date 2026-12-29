@@ -8,6 +8,7 @@ import { Icon } from "@/components/Icon";
 import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, nearbyEntries, relatedEntries, toCard } from "@/server/content";
 import { TipVideos } from "@/components/TipVideos";
 import { VideoDoCanal } from "@/components/VideoDoCanal";
+import { VerNoInstagram } from "@/components/VerNoInstagram";
 import { QuadroDeGaragens } from "@/components/QuadroDeGaragens";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { campanhaDoTreino } from "@/lib/treino";
@@ -205,6 +206,9 @@ export default async function EntryPage({ params }: Props) {
               : doGuia && entry.app_ref
               ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} segundos={segundosDoVideo(doGuia.video_id)} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
+
+            {/* O mesmo assunto em Reel do nosso Instagram, quando existe. */}
+            <VerNoInstagram context={entry.id} />
 
             {/* Artigo (guia): o vídeo de apresentação do app toca aqui, logo depois da resposta. Nas fichas ele já vem no convite abaixo. */}
             {isGuideKind(entry) && <VideoDoApp slug={entry.slug} total={all.filter((x) => x.app_ref).length} context={entry.id} />}
