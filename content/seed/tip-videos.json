@@ -1532,5 +1532,31 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-vitello",
+  "platform": "youtube",
+  "video_id": "uc_igZ-zh8A",
+  "url": "https://www.youtube.com/watch?v=uc_igZ-zh8A",
+  "title": "Vitello de neon no GTA 6: como fazer o seu (pintura Cyber Lines)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-flusher",
+  "platform": "youtube",
+  "video_id": "iZy3Tn7nuzo",
+  "url": "https://www.youtube.com/watch?v=iZy3Tn7nuzo",
+  "title": "Bugatti único do GTA 6: os 10 grafites e a garagem",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]

@@ -4,7 +4,7 @@ import { CapaDoYoutube } from "./CapaDoYoutube";
 import { SeguirCanalLinha } from "./SeguirCanal";
 
 // Sem a duração conhecida, vale a dos Shorts do canal (menos de 1 minuto); o vídeo deitado passa disso e diz quanto dura.
-const duracao = (seg?: number) => !seg || seg <= 60 ? "Menos de 1 minuto" : seg < 120 ? "Pouco mais de 1 minuto" : `Uns ${Math.round(seg / 60)} minutos`;
+const duracao = (seg?: number) => !seg || seg <= 60 ? "Menos de 1 minuto" : seg <= 90 ? "Pouco mais de 1 minuto" : seg < 120 ? "Quase 2 minutos" : `Uns ${Math.round(seg / 60)} minutos`;
 
 export function VideoDoGuia({ videoId, title, href, context, segundos }: { videoId: string; title: string; href: string; context: string; segundos?: number }) {
   return (

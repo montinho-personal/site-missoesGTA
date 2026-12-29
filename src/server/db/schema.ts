@@ -1942,4 +1942,9 @@ update entries set body_md = replace(body_md, '## Leia também
       update orders set attribution = (attribution #>> '{}')::jsonb where jsonb_typeof(attribution) = 'string';
     `,
   },
+  {
+    // Shorts próprios nas fichas vitello e flusher: só o seed relê tip-videos.json.
+    id: "181_shorts_vitello_flusher",
+    sql: `select 1;`,
+  },
 ];
