@@ -13,3 +13,11 @@ Termos para virar apelidos (dependem da aprovação do Montinho na sessão do ap
 Ideias de artigo: todos os cabelos e cortes do Jason e da Lucia (pouco texto em português na busca); as revistas, livros e gibis que contam para os 100%.
 
 O `tsunami-zorrusso` continua fora: a ficha ainda traz o Reel de uma conta que anuncia app concorrente e um truque para o rastreador.
+
+## Tarde: retrato novo (1 ficha nova, 15 alteradas)
+
+| Ficha | Busca feita | O que apareceu |
+|---|---|---|
+| `m350-moonflower` | "GTA 6 Camp Moonflower M350 metralhadora" | Vídeos em inglês, Leonida Verse e GTA6Codes em português só sobre o acampamento. Nenhum texto em português sobre a arma |
+
+A `rsx` ganhou fonte escrita para o segundo ponto (Peacock Estates/Peacock Bay). Por isso o Reel dela, que mostra esse ponto, entrou com o rótulo "outro ponto, em Peacock Bay".

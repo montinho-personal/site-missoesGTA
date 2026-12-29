@@ -1909,4 +1909,9 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "175_short_recem_casados",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 29/12 (tarde): 1 ficha nova e 15 alteradas; só o seed relê os arquivos.
+    id: "176_retrato_do_app_29_12_tarde",
+    sql: `select 1;`,
+  },
 ];
