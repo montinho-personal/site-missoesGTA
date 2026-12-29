@@ -1,5 +1,5 @@
 // Reels do Instagram do próprio canal, por ficha ou artigo (pedido do dono em 29/12/2026).
-// Origem: a planilha que ele exportou do Meta Business Suite (Reels de 10 a 28/12/2026), ligados pela legenda.
+// Origem: a planilha que ele exportou do Meta Business Suite (Reels de 10 a 28/12/2026), ligados pela legenda; os seguintes, pelos links que ele manda.
 // Viram só um link que abre no Instagram: o player de lá pesa na página e às vezes pede login.
 // O da RSX mostra o segundo ponto da ficha (Peacock Bay), não o principal: por isso o rótulo.
 // Reel repetido da mesma missão: fica o mais visto (ou o mais novo, quando o antigo foi trocado). Reel sem ficha não entra.
@@ -8,6 +8,7 @@ export interface Reel { codigo: string; rotulo?: string }
 const r = (codigo: string, rotulo?: string): Reel => ({ codigo, rotulo });
 
 export const REELS_DO_CANAL: Record<string, Reel[]> = {
+  "gta6-ocean-view-trofeu": [r("DhiafTSpCRr")],
   "gta6-chapeu-arthur": [r("Dhgyi9eu1_i")],
   "gta6-portal-vice-city": [r("DhgGOq6FDAj")],
   "gta6-circulos-inferno": [r("DheKmYSh96Z")],

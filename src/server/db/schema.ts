@@ -1923,4 +1923,9 @@ update entries set body_md = replace(body_md, '## Leia também
       update entries set body_md = replace(body_md, '(/gta-6/dicas/antes-do-fim-do-capitulo-2/).', '(/gta-6/dicas/antes-do-fim-do-capitulo-2/). Para as peças que somem cedo, veja [as roupas secretas](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-1' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
     `,
   },
+  {
+    // Shorts do canal nas fichas do gato fantasma e da casa pintada; só o seed relê os arquivos.
+    id: "178_shorts_gato_e_casa_pintada",
+    sql: `select 1;`,
+  },
 ];

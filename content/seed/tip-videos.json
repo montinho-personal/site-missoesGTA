@@ -1506,5 +1506,31 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-gato-fantasma-grayson",
+  "platform": "youtube",
+  "video_id": "kuydBHsl9dw",
+  "url": "https://www.youtube.com/watch?v=kuydBHsl9dw",
+  "title": "O gato fantasma do GTA 6 (ele te leva a um cemitério secreto)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-casa-pintada-capri",
+  "platform": "youtube",
+  "video_id": "2GFPoTR-JYc",
+  "url": "https://www.youtube.com/watch?v=2GFPoTR-JYc",
+  "title": "O supercarro grafitado escondido numa casa de Capri no GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
