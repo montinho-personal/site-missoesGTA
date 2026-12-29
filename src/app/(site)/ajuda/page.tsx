@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ConviteGrupo } from "@/components/Grupo";
 import { Shell } from "@/components/Shell";
 import { FaqList, JsonLd } from "@/components/ui";
 import { SpoilerToggle } from "@/components/client";
@@ -24,6 +25,7 @@ export default function Ajuda() {
         <div className="mb-5"><SpoilerToggle /></div>
         <FaqList items={siteFaq} /></section>
       <section aria-labelledby="h2a" className="mt-12"><h2 id="h2a" className="text-2xl font-extrabold mb-4">Dúvidas sobre GTA 6</h2><FaqList items={homeFaq} /></section>
+      <div className="mt-10"><ConviteGrupo placement="ajuda" titulo="Dúvida do jogo? Pergunta no grupo" texto="No WhatsApp, a rapaziada se ajuda com missão, segredo e carro raro. É de graça." /></div>
       <p className="mt-10 text-fg-muted">Não achou o que procurava? Veja as <Link className="link" href="/gta-6/dicas/">dicas e tutoriais</Link> ou <Link className="link" href="/contato/">fale com a gente</Link>.</p>
     </Shell>
   );

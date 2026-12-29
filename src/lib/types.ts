@@ -47,6 +47,8 @@ export interface EntryCardData {
   updated: string; tags: string[];
   /** Tem relógio entre as recompensas (filtro "Relógios"). */
   watch?: boolean;
+  /** O achado está dentro de uma garagem (filtro "Em garagem"). */
+  garagem?: boolean;
   /** Só na categoria de veículos: carro, moto ou outro (filtro do topo, D-076 do app). */
   vtipos?: ("carro" | "moto" | "outro")[];
 }

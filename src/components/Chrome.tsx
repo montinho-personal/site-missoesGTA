@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Icon } from "./Icon";
+import { useBaseFixa } from "./useBaseFixa";
 import { captureOrigin, contarChegada, lembrarOrigemDaVisita } from "@/lib/attribution";
 import { chegouPelosStories } from "@/lib/visitas";
 import { hookFor } from "@/lib/app-story";
@@ -124,10 +125,13 @@ export function Consent() {
     window.addEventListener("gs:consent-open", reopen);
     return () => window.removeEventListener("gs:consent-open", reopen);
   }, [consent]);
-  if (!MEASURE || !(consent === "none" || reopened)) return null;
+  const aberto = Boolean(MEASURE) && (consent === "none" || reopened);
+  const caixa = useRef<HTMLDivElement>(null);
+  useBaseFixa("--base-aviso", caixa, aberto);
+  if (!aberto) return null;
   const choose = (v: "granted" | "denied") => { setConsent(v); if (v === "granted") loadGtm(); setReopened(false); };
   return (
-    <div role="region" aria-label="Privacidade" className="fixed inset-x-0 bottom-0 z-50 border-t border-ink-600 bg-ink-900 no-print">
+    <div ref={caixa} role="region" aria-label="Privacidade" className="fixed inset-x-0 bottom-0 z-50 border-t border-ink-600 bg-ink-900 no-print">
       <div className="wrap py-4 flex flex-col md:flex-row md:items-center gap-4">
         <p className="text-sm text-fg-muted grow">Usamos medição de audiência para saber quais guias ajudam de verdade. Ela só é ativada se você aceitar. <Link href="/privacidade/" className="link">Como tratamos seus dados</Link>.</p>
         <div className="flex gap-2.5 shrink-0">

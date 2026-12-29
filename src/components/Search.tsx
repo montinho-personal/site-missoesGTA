@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
+import { BotaoGrupo } from "./Grupo";
 import { Icon } from "./Icon";
 import { loadIndex, runSearch, type SearchHit } from "@/lib/search";
 import { history } from "@/lib/store";
@@ -155,6 +156,7 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
             <p className="text-fg-muted mt-1.5">E olha que ele ouve de tudo. Ainda não temos nada sobre isso, e preferimos dizer a inventar. Achou algo no jogo? Conta para a gente que a Nina investiga.</p>
             <div className="mt-4 flex flex-wrap gap-2.5">
               <Link href="/enviar-descoberta/" className="btn btn-primary btn-sm" onClick={() => onNavigate?.()}>Enviar uma descoberta</Link>
+              <BotaoGrupo placement="busca_sem_resultado" className="btn-sm">Perguntar no grupo</BotaoGrupo>
               <Link href="/gta-6/segredos/" className="btn btn-ghost btn-sm" onClick={() => onNavigate?.()}>Ver todos os segredos</Link>
             </div>
           </div>

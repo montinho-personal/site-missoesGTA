@@ -54,6 +54,12 @@ Padrão de todas as páginas de conteúdo. Página nova nasce assim, sem pergunt
 - **Central de vídeos (`/videos/`, docs/29, pedido de 23/12/2026):** cada vídeo do canal com data do YouTube tem página própria, e nela o vídeo toca (é a exceção: o Google só indexa vídeo que dá para assistir na página). Nas fichas, a regra acima não muda.
 - **Canal do YouTube (pedido do Renato, 10/12/2026):** convite para seguir o canal em três lugares: linha logo abaixo da capa do vídeo do guia, cartão `SeguirCanal` no fim de toda ficha e artigo (depois das perguntas frequentes) e botão "Siga no YouTube" no rodapé. O link é `canal.inscrever` (`src/lib/site.ts`), que abre o pedido de inscrição do YouTube. Sem número de inscritos inventado e sem promessa que o canal não cumpre.
 
+## Grupo de WhatsApp (pedido do dono em 28/12/2026)
+
+O convite mora em `grupo.url` (`src/lib/site.ts`) e a página é `/grupo/`. Aparece onde há dúvida (fim de artigo e ferramenta, junto do `SeguirCanal`; busca sem resultado; ajuda), no menu, no rodapé e depois da compra. Fica fora do miolo da página de venda `/app/`, do pagamento e da barra fixa, para não disputar com a compra. Motivos em `docs/pesquisa/2026-12-28-grupo-de-whatsapp.md`.
+
+**Botão flutuante** (`BotaoFlutuante.tsx`, pedido do dono no mesmo dia): em todas as páginas, menos `/app/*` e `/grupo/`, e abre direto o convite. Painel novo preso no pé da tela tem de chamar `useBaseFixa`, para o botão subir e não cobrir nada. Clique: `cta_key: whatsapp_grupo`, `placement: flutuante`.
+
 ## Publicação automática (regra do Renato, 08/12/2026)
 
 O Renato autorizou publicar no ar **sem pedir o "pode"** estas tarefas de rotina:
@@ -77,10 +83,20 @@ Antes de publicar, sempre:
 - Qualquer coisa que custe dinheiro.
 - Qualquer coisa que não tenha volta.
 
+## Carro sempre na melhor imagem (regra permanente do Montinho, 28/12/2026)
+
+Vale para foto, vídeo, capa e imagem de carro (e moto, barco, picape) em tudo do projeto: "pegar a melhor foto dele ou vídeo, que mostre bem o carro. Nítido... que dê vontade da pessoa ter." No app é a D-095.
+
+- O veículo aparece inteiro, de frente ou em três quartos, com boa luz e em foco. Nada de quadro borrado, escuro, cortado, com gente na frente ou com o carro pequeno no fundo.
+- Capa ruim não entra calada: procure outro quadro ou outro vídeo antes de publicar; se não houver, avise o dono.
+- Quadro grande de vídeo usa `CapaDoYoutube` (capa em alta, com a padrão de reserva); miniatura de 64 px continua com `thumbUrl`.
+- As capas vêm do YouTube. Quando a de lá não mostra bem o carro, o site usa uma capa própria (`public/arte/capas/`, lista `CAPAS_PROPRIAS` em `src/lib/video-url.ts`), feita na sessão do app e aprovada pelo dono. O canal não muda. É exceção à regra do mapa, abaixo, só para essas capas (decisão do dono em 29/12/2026).
+- Trocar imagem já publicada: só depois de o dono ver a lista. A de 28/12 está em `docs/pesquisa/2026-12-28-capas-de-carros.md`.
+
 ## Mapa oficial de Leonida (decisão do dono em 23/12/2026)
 - O Montinho decidiu usar o mapa do jogo ("É decisão minha, pode fazer!"), avisado do risco de pedido de retirada. No app é a D-083.
 - No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.
-- Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento.
+- Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento (fora as capas próprias de carro, acima).
 - Se a Rockstar ou a Take-Two reclamar, tirar a imagem e o bloco da página na hora e avisar o app.
 
 ## Spoiler aberto para quem vem dos Stories (decisão do dono em 24/12/2026)

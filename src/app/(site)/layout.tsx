@@ -2,6 +2,7 @@ import { Consent, Header } from "@/components/Chrome";
 import { Footer } from "@/components/Footer";
 import { getCategories } from "@/server/content";
 import { saleConfig } from "@/server/mercadopago";
+import { BotaoFlutuante } from "@/components/BotaoFlutuante";
 import { StickyAppBar } from "@/components/StickyAppBar";
 import { appSecretCount } from "@/server/app-count";
 
@@ -16,6 +17,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <main id="conteudo" tabIndex={-1} className="grow outline-none">{children}</main>
       <Footer categories={categories} />
       <StickyAppBar saleEnabled={sale.enabled} priceLabel={sale.priceLabel} secrets={secrets} />
+      <BotaoFlutuante />
       <Consent />
     </>
   );

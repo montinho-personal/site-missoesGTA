@@ -43,6 +43,7 @@ export function Footer({ categories }: { categories: Category[] }) {
           <p className="label text-fg-subtle mb-2">Ajuda</p>
           <Link className={a} href="/ajuda/">Central de ajuda</Link>
           <Link className={a} href="/enviar-descoberta/">Enviar uma descoberta</Link>
+          <Link className={a} href="/grupo/">Grupo de WhatsApp</Link>
           <Link className={a} href="/contato/">Contato</Link>
           <Link className={a} href="/privacidade/">Privacidade</Link>
           <Link className={a} href="/termos/">Termos de uso</Link>
@@ -50,7 +51,7 @@ export function Footer({ categories }: { categories: Category[] }) {
         </nav>
       </div>
       <div className="border-t border-ink-700">
-        <p className="wrap py-6 text-sm text-fg-subtle max-w-none">{site.independence}</p>
+        <p className="wrap pt-6 pb-24 text-sm text-fg-subtle max-w-none">{site.independence}</p>
       </div>
     </footer>
   );

@@ -1791,4 +1791,107 @@ Veja [o que fazer antes do fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capi
 ## Risco'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-2' and body_md not like '%antes-do-fim-do-capitulo-3%';
 update entries set body_md = replace(body_md, ' e os de avançar e parar o tempo.', ' e os de avançar e parar o tempo. As setas destes dois já aparecem na GTABase e no TechTudo, que não são fontes independentes: estão no artigo dos [relógios de luxo](/gta-6/armas-e-itens/relogios-de-luxo/), que liberam os dois.'), updated_at = now() where id = 'gta6-cheats-e-codigos' and body_md not like '%relogios-de-luxo%';`,
   },
+  {
+    // O colar da Lucia depois do Capítulo 2 (28/12): uma origem só, dita no texto.
+    id: "167_colar_da_lucia_no_capitulo_3",
+    sql: `update entries set body_md = replace(body_md, 'Nenhuma fonte que lemos diz que o colar se perde de vez se você não pagar.', '### Não pagou? Dá para tentar depois
+
+A Insider Gaming diz que o colar pode estar na recepção no Capítulo 3. É uma fonte só, então pagar a Linda antes ainda é o mais seguro.
+
+- A polícia ocupa o motel em quase todo o Capítulo 3. Entre na recepção sem ser visto.
+- Atrás do balcão, vá ao escritório e arrombe a caixa trancada.
+- Dentro há dinheiro e joias. Se você já pagou a dívida, as joias não são o colar.'), sources = sources || '[{"nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2", "url": "https://insider-gaming.com/starlet-motel-gta-6/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2", "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/", "tipo": "imprensa", "data": null, "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."}]'::jsonb, last_verified_on = '2026-12-28', updated_at = now() where id = 'gta6-starlet-motel-capitulo-2' and body_md not like '%Insider Gaming%';
+update entries set body_md = replace(replace(body_md, '- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha.
+- Se dá para recuperar o colar depois da mudança.', '- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha. A Insider Gaming diz que o quarto fecha de vez, mas dá para entrar escondido na recepção.
+- Se o colar da Lucia fica mesmo lá. Só a Insider Gaming diz que ele pode estar na caixa trancada do escritório, para quem não pagou a Linda. O passo a passo está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).'), '| Colar da Lucia | Pague a Linda cedo: a conta sobe |', '| Colar da Lucia | Pague a Linda cedo: a conta sobe. Depois da mudança, reaver é incerto |'), sources = sources || '[{"nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2", "url": "https://insider-gaming.com/starlet-motel-gta-6/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2", "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/", "tipo": "imprensa", "data": null, "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."}]'::jsonb, last_verified_on = '2026-12-28', updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-2' and body_md not like '%Insider Gaming%';`,
+  },
+  {
+    // Retrato do app de 28/12: 5 fichas novas e 10 alteradas (o seed relê os arquivos).
+    id: "168_retrato_do_app_28_12",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos do fim do Capítulo 4 e das melhores motos (28/12): o seed relê os arquivos; três páginas ganham os links.
+    id: "169_artigos_capitulo_4_e_motos",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## O próximo ponto sem volta
+
+Veja [o que fazer antes do fim do Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/).
+
+## Risco'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%antes-do-fim-do-capitulo-4%';
+update entries set body_md = replace(body_md, '## Risco', '## Até quando dá para fazer
+
+Antes de começar a missão Cabo de guerra (Power Play). Veja [tudo o que some no Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/).
+
+## Risco'), updated_at = now() where id = 'gta6-bad-driver-felipe' and body_md not like '%antes-do-fim-do-capitulo-4%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Quer motor?
+
+Veja as [melhores motos do GTA 6 e onde achar cada uma](/gta-6/veiculos/melhores-motos/).
+
+## O que ainda não se sabe'), updated_at = now() where id = 'gta6-bicicletas-pedal-power' and body_md not like '%melhores-motos%';`,
+  },
+  {
+    // Artigos dos animais do Snapmatic e das corridas de rua (29/12): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "170_artigos_animais_e_corridas",
+    sql: `update entries set body_md = replace(body_md, '## Risco', '## Prefere caçar?
+
+Veja [onde achar os 9 animais do Snapmatic](/gta-6/dicas/animais-do-snapmatic/).
+
+## Risco'), updated_at = now() where id = 'gta6-pesca' and body_md not like '%animais-do-snapmatic%';
+update entries set body_md = replace(body_md, '## Risco', '## Foco na caça
+
+Ele mostra o rastro e o contorno dos bichos. Veja [onde achar os 9 animais do Snapmatic](/gta-6/dicas/animais-do-snapmatic/).
+
+## Risco'), updated_at = now() where id = 'gta6-modo-foco' and body_md not like '%animais-do-snapmatic%';
+update entries set body_md = replace(body_md, '## O que ainda não se sabe', '## Onde correr com ela
+
+Veja [onde ficam as corridas do GTA 6 e como liberar](/gta-6/dicas/corridas-de-rua/).
+
+## O que ainda não se sabe'), updated_at = now() where id = 'gta6-melhores-motos' and body_md not like '%corridas-de-rua%';
+update entries set body_md = replace(body_md, '## O próximo ponto sem volta', '## Corridas de rua
+
+Elas abrem neste capítulo. Veja [onde ficam e como ganhar](/gta-6/dicas/corridas-de-rua/).
+
+## O próximo ponto sem volta'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%corridas-de-rua%';`,
+  },
+  {
+    // Artigos dos 100% e da Status Auto Imports; artigo de garagens com a lista de 21 (29/12). O seed relê os arquivos.
+    id: "171_artigos_100_e_status_auto",
+    sql: `update entries set body_md = replace(body_md, 'o Kamacho vai melhor na terra.', 'o Kamacho vai melhor na terra. Veja [os cinco lado a lado](/gta-6/veiculos/carro-gratis-status-auto-imports/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%carro-gratis-status-auto-imports%';
+update entries set body_md = replace(body_md, '## Leia também
+', '## Leia também
+
+- [Como fazer 100%: a lista do que falta](/gta-6/dicas/como-fazer-100/)
+- [Qual carro grátis escolher na Status Auto Imports](/gta-6/veiculos/carro-gratis-status-auto-imports/)'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, 'As 42 de ouro são obrigatórias para os 100%.', 'As 42 de ouro são obrigatórias para [os 100%](/gta-6/dicas/como-fazer-100/).'), updated_at = now() where id = 'gta6-estande-de-tiro' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, 'contam nos Estilos Descobertos.', 'contam nos Estilos Descobertos. Veja [a lista dos 100%](/gta-6/dicas/como-fazer-100/).'), updated_at = now() where id = 'gta6-relogios-de-luxo' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, '## Risco', '## Para os 100%
+
+As 15 listas do Bret e 100 animais estudados entram na conta. Veja [a lista completa](/gta-6/dicas/como-fazer-100/).
+
+## Risco'), updated_at = now() where id = 'gta6-animais-do-snapmatic' and body_md not like '%como-fazer-100%';
+update entries set body_md = replace(body_md, '(/gta-6/veiculos/growler/)', '(/gta-6/veiculos/growler-rosa-da-vanessa/)'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%growler-rosa-da-vanessa%';
+update entries set body_md = replace(body_md, '| Company Cars, Capítulo 4 |', '| [Company Cars](/gta-6/veiculos/carro-gratis-status-auto-imports/), Capítulo 4 |'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%carro-gratis-status-auto-imports%';
+update entries set body_md = replace(body_md, '- Total de garagens no mapa: uma fonte diz 14, outra 15.', '- Total de garagens: a GTABase lista 21, com 25 vagas. Fontes mais antigas falavam em 14 ou 15.'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%a GTABase lista 21%';
+update entries set body_md = replace(body_md, '
+
+## Garagens de edições especiais', '
+- **Diablo Roofing Garage, em Salton:** prêmio de quem escaneia as 112 artes de rua Ahol com o [WAiNK](/gta-6/dicas/waink/). Traz o Ahol Blista e US$ 25.000. A última arte só abre no Capítulo 2, segundo a GTABase.
+
+## Garagens de edições especiais'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%Diablo Roofing%';
+update entries set faq = replace(faq::text, 'Oito à venda e quatro grátis da história. Somando as secretas e as de edições especiais, as fontes falam em 14 ou 15 no mapa.', 'São 21: oito à venda, quatro grátis da história, seis que vêm de segredos e três de edições especiais. Juntas, têm 25 vagas.')::jsonb, last_verified_on = '2026-12-29', updated_at = now() where id = 'gta6-garagens';
+update entries set sources = sources || '[{"nome": "GTABase: mapa das 21 garagens", "url": "https://www.gtabase.com/gta-6/map/?feature=garages", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb where id = 'gta6-garagens' and sources::text not like '%feature=garages%';`,
+  },
+  {
+    // Artigos das corridas de drone e das artes Ahol (29/12): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "172_artigos_drones_e_ahol",
+    sql: `update entries set body_md = replace(body_md, '- as 42 medalhas de ouro no tiro e as 42 provas de drone;', '- as 42 medalhas de ouro no tiro e as 42 [provas de drone](/gta-6/dicas/corridas-de-drone/);'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%corridas-de-drone%';
+update entries set body_md = replace(body_md, 'dobrões de ouro e artes de rua Ahol', 'dobrões de ouro e [artes de rua Ahol](/gta-6/veiculos/artes-de-rua-ahol/)'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%artes-de-rua-ahol%';
+update entries set body_md = replace(body_md, 'prêmio de quem escaneia as 112 artes de rua Ahol com o [WAiNK](/gta-6/dicas/waink/).', 'prêmio de quem escaneia as [112 artes de rua Ahol](/gta-6/veiculos/artes-de-rua-ahol/) com o [WAiNK](/gta-6/dicas/waink/).'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%artes-de-rua-ahol%';
+update entries set body_md = replace(body_md, '- **No Flusher Tags:**', '- **Artes de rua Ahol:** são [112, por bairro](/gta-6/veiculos/artes-de-rua-ahol/), e dão um carro único. Têm contador próprio.
+- **No Flusher Tags:**'), updated_at = now() where id = 'gta6-waink' and body_md not like '%artes-de-rua-ahol%';
+update entries set body_md = replace(body_md, '## Leia também
+', '## Leia também
+
+- [Corridas de drone: os 14 locais e os tempos](/gta-6/dicas/corridas-de-drone/)'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%corridas-de-drone%';`,
+  },
 ];

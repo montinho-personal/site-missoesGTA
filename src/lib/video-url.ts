@@ -37,8 +37,17 @@ export function embedUrl(v: { platform: Platform; id: string }): string | null {
   return null;
 }
 
+/** Capa própria, quando a do YouTube não mostra bem o carro (decisão do dono em 29/12/2026; D-096 do app). A chave é o id do vídeo. */
+const CAPAS_PROPRIAS: Record<string, string> = {
+  "-4pBHi4uUK8": "/arte/capas/emerus-ocean-beach.webp",
+  "9EMKEiuGZW0": "/arte/capas/growler-vanessa.webp",
+};
+
 /** Miniatura estável (o YouTube tem; a do TikTok expira, então o site usa um cartão próprio). */
-export const thumbUrl = (v: { platform: Platform; id: string }) => (v.platform === "youtube" ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : null);
+export const thumbUrl = (v: { platform: Platform; id: string }) => (v.platform === "youtube" ? CAPAS_PROPRIAS[v.id] ?? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : null);
+
+/** Capa em alta para os quadros grandes (o Short ocupa 405 x 720 dela, contra 202 x 360 da padrão). Pode faltar: use `CapaDoYoutube`. */
+export const capaNitida = (id: string) => CAPAS_PROPRIAS[id] ?? `https://i.ytimg.com/vi_webp/${id}/maxresdefault.webp`;
 
 export const platformName: Record<Platform, string> = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" };
 

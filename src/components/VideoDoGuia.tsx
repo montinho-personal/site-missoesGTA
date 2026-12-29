@@ -1,19 +1,17 @@
 // Vídeo do próprio guia: no site ele não toca. A capa leva para a página da missão no app, onde o vídeo abre no alto
 // (pedido do dono em 10/12/2026). O quadro diz para onde leva: "Assistir no app".
-import { thumbUrl } from "@/lib/video-url";
+import { CapaDoYoutube } from "./CapaDoYoutube";
 import { SeguirCanalLinha } from "./SeguirCanal";
 
 // Sem a duração conhecida, vale a dos Shorts do canal (menos de 1 minuto); o vídeo deitado passa disso e diz quanto dura.
 const duracao = (seg?: number) => !seg || seg <= 60 ? "Menos de 1 minuto" : seg < 120 ? "Pouco mais de 1 minuto" : `Uns ${Math.round(seg / 60)} minutos`;
 
 export function VideoDoGuia({ videoId, title, href, context, segundos }: { videoId: string; title: string; href: string; context: string; segundos?: number }) {
-  const capa = thumbUrl({ platform: "youtube", id: videoId });
   return (
     <section aria-labelledby="h-video-guia" className="max-w-3xl">
       <a href={href} data-video-guia className="group flex items-stretch gap-4 rounded-2xl border border-pink/50 bg-gradient-to-br from-violet-strong/30 via-ink-900 to-ink-950 p-3 sm:p-4 no-underline transition-colors hover:border-pink">
-        <span className="relative block w-[42%] max-w-[13rem] shrink-0 overflow-hidden rounded-xl border border-violet/40 aspect-[9/16]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          {capa && <img src={capa} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" />}
+        <span className="relative block w-[42%] max-w-[13rem] shrink-0 self-center overflow-hidden rounded-xl border border-violet/40 aspect-[9/16]">
+          <CapaDoYoutube id={videoId} />
           <span className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-ink-950/20" />
           <span aria-hidden="true" className="absolute inset-0 grid place-items-center">
             <span className="grid size-14 place-items-center rounded-full bg-gradient-to-br from-pink to-gold text-ink-950 shadow-[0_8px_30px_-6px_rgb(255_92_157/0.9)]">

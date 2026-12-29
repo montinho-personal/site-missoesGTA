@@ -1596,7 +1596,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.000",
-  "last_verified_on": "2026-12-03",
+  "last_verified_on": "2026-12-28",
   "evidence_type": "relatos",
   "spoiler_level": "leve",
   "media": [],
@@ -1607,7 +1607,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-04T00:00:00Z",
   "created_at": "2026-12-04T00:00:00Z",
-  "updated_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-28T12:00:00Z",
   "summary": "",
   "_change_note": "Ficha criada em 04/12/2026 a partir de um vídeo enviado pelo dono, apurada em quatro fontes escritas.",
   "id": "gta6-starlet-motel-capitulo-2",
@@ -1625,7 +1625,7 @@
   ],
   "reward": "Foco extra para a Lucia e US$ 50 do Wyman (segundo uma fonte), três cartas colecionáveis e o colar da Lucia de volta",
   "reward_type": "item",
-  "body_md": "## O colar da Lucia\n\nA Linda, gerente do motel, fica com o colar como garantia do aluguel. Ele só existe se o Jason comprou o colar no Capítulo 1, na joalheria The Siren's Chest, em Key Lento (US$ 475, segundo uma fonte).\n\n- Se a Lucia falar com a Linda logo na chegada, a dívida é de US$ 900.\n- Se você for às compras antes e a Linda cobrar no quarto, sobe para US$ 1.080.\n- Uma fonte manda pagar antes da missão Slam Dunk.\n\nNenhuma fonte que lemos diz que o colar se perde de vez se você não pagar.\n\n## O Wyman e o carro\n\n- Uma fonte diz que a Lucia ganha 3% de foco e que o Wyman depois manda US$ 50 pelo BuckMe. As outras não falam de recompensa.\n- O carro muda de fonte para fonte: Dominator para duas, Mamba GT para outra.\n- Ele aparece nas listas do que se perde no Capítulo 2, mas nenhuma fonte diz com clareza que some depois.\n\n## As cartas\n\n- Só a da geladeira é perda certa: a cozinha fecha depois de Checking Out.\n- O banheiro da recepção continua aberto depois da mudança, segundo uma fonte. Então a carta Vicki provavelmente não se perde, ao contrário do que diz um vídeo que circula.\n\n## Dois livros de quebra\n\n- \"Help Me Help You Help Me\": na mesa da recepção.\n- \"Children of Wizard Wang\": no balcão do refeitório.\n\n## E no resto do capítulo?\n\nVeja [o que fazer antes do fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/): o que some, o que passa adiante e as missões que travam.\n\n## Risco\n\nNenhum: não há luta.",
+  "body_md": "## O colar da Lucia\n\nA Linda, gerente do motel, fica com o colar como garantia do aluguel. Ele só existe se o Jason comprou o colar no Capítulo 1, na joalheria The Siren's Chest, em Key Lento (US$ 475, segundo uma fonte).\n\n- Se a Lucia falar com a Linda logo na chegada, a dívida é de US$ 900.\n- Se você for às compras antes e a Linda cobrar no quarto, sobe para US$ 1.080.\n- Uma fonte manda pagar antes da missão Slam Dunk.\n\n### Não pagou? Dá para tentar depois\n\nA Insider Gaming diz que o colar pode estar na recepção no Capítulo 3. É uma fonte só, então pagar a Linda antes ainda é o mais seguro.\n\n- A polícia ocupa o motel em quase todo o Capítulo 3. Entre na recepção sem ser visto.\n- Atrás do balcão, vá ao escritório e arrombe a caixa trancada.\n- Dentro há dinheiro e joias. Se você já pagou a dívida, as joias não são o colar.\n\n## O Wyman e o carro\n\n- Uma fonte diz que a Lucia ganha 3% de foco e que o Wyman depois manda US$ 50 pelo BuckMe. As outras não falam de recompensa.\n- O carro muda de fonte para fonte: Dominator para duas, Mamba GT para outra.\n- Ele aparece nas listas do que se perde no Capítulo 2, mas nenhuma fonte diz com clareza que some depois.\n\n## As cartas\n\n- Só a da geladeira é perda certa: a cozinha fecha depois de Checking Out.\n- O banheiro da recepção continua aberto depois da mudança, segundo uma fonte. Então a carta Vicki provavelmente não se perde, ao contrário do que diz um vídeo que circula.\n\n## Dois livros de quebra\n\n- \"Help Me Help You Help Me\": na mesa da recepção.\n- \"Children of Wizard Wang\": no balcão do refeitório.\n\n## E no resto do capítulo?\n\nVeja [o que fazer antes do fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/): o que some, o que passa adiante e as missões que travam.\n\n## Risco\n\nNenhum: não há luta.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -1655,6 +1655,20 @@
     "tipo": "imprensa",
     "data": null,
     "nota": null
+   },
+   {
+    "nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2",
+    "url": "https://insider-gaming.com/starlet-motel-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2",
+    "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."
    }
   ],
   "tags": [
@@ -2044,7 +2058,7 @@
   ],
   "reward": "US$ 20.000 se matar; um Declasse Impaler '80 único se poupar",
   "reward_type": "veiculo",
-  "body_md": "## O que muda com a escolha\n\n- **Matar:** US$ 20.000 da Andrea. Uma fonte diz que isso agrada a gangue do Raul.\n- **Poupar:** nada na hora. Depois o Felipe agradece por mensagem e deixa o carro para você. Uma fonte diz que a Andrea aceita a decisão sem problema.\n\nNenhuma fonte fala de outra consequência na história.\n\n## O carro do Felipe\n\nÉ um Declasse Impaler '80 único. Uma fonte o descreve todo preto e com nitro já instalado. Outra diz que ele fica no cemitério Lost Heaven, em Millport, ao lado da capela. Ele não aparece como veículo de destaque nas fontes que lemos.\n\n## Quando a missão aparece\n\nEla só existe porque o Felipe fugiu com o caminhão no golpe do cartel, no fim do Capítulo 3. Uma fonte diz que, se o golpe sai perfeito, o Felipe não foge e esta missão não aparece.\n\n## Bom saber\n\n- Uma fonte chama o lugar de \"bar do interior\". Outra dá o nome: Jacob's Tavern, em Millport.\n- Escolha pelo que você quer: dinheiro na hora ou um carro que ninguém mais tem.\n\n## Risco\n\nBaixo: o Felipe tenta fugir pelos fundos, segundo relatos.",
+  "body_md": "## O que muda com a escolha\n\n- **Matar:** US$ 20.000 da Andrea. Uma fonte diz que isso agrada a gangue do Raul.\n- **Poupar:** nada na hora. Depois o Felipe agradece por mensagem e deixa o carro para você. Uma fonte diz que a Andrea aceita a decisão sem problema.\n\nNenhuma fonte fala de outra consequência na história.\n\n## O carro do Felipe\n\nÉ um Declasse Impaler '80 único. Uma fonte o descreve todo preto e com nitro já instalado. Outra diz que ele fica no cemitério Lost Heaven, em Millport, ao lado da capela. Ele não aparece como veículo de destaque nas fontes que lemos.\n\n## Quando a missão aparece\n\nEla só existe porque o Felipe fugiu com o caminhão no golpe do cartel, no fim do Capítulo 3. Uma fonte diz que, se o golpe sai perfeito, o Felipe não foge e esta missão não aparece.\n\n## Bom saber\n\n- Uma fonte chama o lugar de \"bar do interior\". Outra dá o nome: Jacob's Tavern, em Millport.\n- Escolha pelo que você quer: dinheiro na hora ou um carro que ninguém mais tem.\n\n## Até quando dá para fazer\n\nAntes de começar a missão Cabo de guerra (Power Play). Veja [tudo o que some no Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/).\n\n## Risco\n\nBaixo: o Felipe tenta fugir pelos fundos, segundo relatos.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -4291,7 +4305,7 @@
   ],
   "reward": "Informação do carro antes do roubo e registros nas coleções",
   "reward_type": "nenhuma",
-  "body_md": "## Como abrir e escanear\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Abrir o WAiNK direto | Segurar ↑ no direcional | Segurar ↑ no direcional |\n| Escanear | R1 | RB |\n| Voltar | Círculo | B |\n\nFunciona a pé, dentro e fora de prédios. Quando há algo para escanear por perto, o jogo avisa.\n\n## Antes de roubar um carro\n\nO scan mostra o que você vai enfrentar:\n\n- **Trava e ferramenta:** se o carro está trancado e o que abre. O Slim Jim, do Capítulo 2, abre carro trancado sem alarme; os de chave digital pedem o clonador de chaves, do Capítulo 3.\n- **Alarme.**\n- **Rastreador:** sem rastreador, comum ou avançado. É isso que decide onde dá para registrar.\n- **Valor de venda e custo de registro.**\n\nO WAiNK só informa: ele não destranca nada. O Game Overdrive diz que ele também avisa quando o modelo está na lista de pedidos do Randy.\n\nPara saber o que fazer com cada tipo de rastreador, veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/) e a [lista de desejos do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n\n## Ferramentas para usar junto com o scan\n\n- O scan mostrou o valor e o rastreador? A [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) diz quanto sobra depois dos custos.\n- Em dúvida entre dois carros? Use o [comparador de veículos](/gta-6/comparar-veiculos/).\n- Para saber onde aparecem os modelos difíceis, abra o [localizador de carros raros](/gta-6/carros-raros/).\n\n## Coleções que contam só de escanear\n\n- **Veículos de destaque:** basta escanear. É assim com os doze de [Key Lento](/gta-6/veiculos/key-lento-destaques/) e com os [carros dourados](/gta-6/veiculos/carros-dourados-colecao-blinged-up/).\n- **Bicicletas:** as [seis da coleção Pedal Power](/gta-6/veiculos/bicicletas-pedal-power/).\n- **Lugares:** marcos (31), curiosidades (35) e esculturas (23), segundo a All Things How. A [casa de Natal](/gta-6/easter-eggs/casa-natal/) é uma das curiosidades.\n- **No Flusher Tags:** aparecem na mesma tela de coleções.\n\nO progresso fica em Pausa, Progresso, Coleções, WAiNK Locations. Há também um desafio de Exploração que pede quatro scans de lugares.\n\n## QR codes\n\nO WAiNK lê QR code. O caso mais útil é o cartaz \"Stop! Don't Flush\" dos banheiros públicos, que abre a missão [The Final Flush](/gta-6/easter-eggs/final-flush/), a do fôlego permanente.\n\n## Quando o WAiNK não serve\n\nPara os [murais 1010](/gta-6/veiculos/murais-1010/), o jogo pede foto com a Câmera do celular. O scanner não conta.\n\n## Grau de certeza\n\n- O atalho e o botão de scan aparecem em três fontes do guia e na All Things How.\n- O que o scan de carro mostra aparece em mais de uma fonte escrita.\n- Os números das coleções vêm de uma fonte só (All Things How).\n- O aviso sobre a lista do Randy vem de uma fonte só (Game Overdrive).\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/) e o [guia do BuckMe](/gta-6/dinheiro/buckme/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o WAiNK na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-waink).\n\n## Risco\n\nNenhum: escanear não chama a polícia.",
+  "body_md": "## Como abrir e escanear\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Abrir o WAiNK direto | Segurar ↑ no direcional | Segurar ↑ no direcional |\n| Escanear | R1 | RB |\n| Voltar | Círculo | B |\n\nFunciona a pé, dentro e fora de prédios. Quando há algo para escanear por perto, o jogo avisa.\n\n## Antes de roubar um carro\n\nO scan mostra o que você vai enfrentar:\n\n- **Trava e ferramenta:** se o carro está trancado e o que abre. O Slim Jim, do Capítulo 2, abre carro trancado sem alarme; os de chave digital pedem o clonador de chaves, do Capítulo 3.\n- **Alarme.**\n- **Rastreador:** sem rastreador, comum ou avançado. É isso que decide onde dá para registrar.\n- **Valor de venda e custo de registro.**\n\nO WAiNK só informa: ele não destranca nada. O Game Overdrive diz que ele também avisa quando o modelo está na lista de pedidos do Randy.\n\nPara saber o que fazer com cada tipo de rastreador, veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/) e a [lista de desejos do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n\n## Ferramentas para usar junto com o scan\n\n- O scan mostrou o valor e o rastreador? A [calculadora de venda de carros](/gta-6/calculadora-de-venda-de-carros/) diz quanto sobra depois dos custos.\n- Em dúvida entre dois carros? Use o [comparador de veículos](/gta-6/comparar-veiculos/).\n- Para saber onde aparecem os modelos difíceis, abra o [localizador de carros raros](/gta-6/carros-raros/).\n\n## Coleções que contam só de escanear\n\n- **Veículos de destaque:** basta escanear. É assim com os doze de [Key Lento](/gta-6/veiculos/key-lento-destaques/) e com os [carros dourados](/gta-6/veiculos/carros-dourados-colecao-blinged-up/).\n- **Bicicletas:** as [seis da coleção Pedal Power](/gta-6/veiculos/bicicletas-pedal-power/).\n- **Lugares:** marcos (31), curiosidades (35) e esculturas (23), segundo a All Things How. A [casa de Natal](/gta-6/easter-eggs/casa-natal/) é uma das curiosidades.\n- **Artes de rua Ahol:** são [112, por bairro](/gta-6/veiculos/artes-de-rua-ahol/), e dão um carro único. Têm contador próprio.\n- **No Flusher Tags:** aparecem na mesma tela de coleções.\n\nO progresso fica em Pausa, Progresso, Coleções, WAiNK Locations. Há também um desafio de Exploração que pede quatro scans de lugares.\n\n## QR codes\n\nO WAiNK lê QR code. O caso mais útil é o cartaz \"Stop! Don't Flush\" dos banheiros públicos, que abre a missão [The Final Flush](/gta-6/easter-eggs/final-flush/), a do fôlego permanente.\n\n## Quando o WAiNK não serve\n\nPara os [murais 1010](/gta-6/veiculos/murais-1010/), o jogo pede foto com a Câmera do celular. O scanner não conta.\n\n## Grau de certeza\n\n- O atalho e o botão de scan aparecem em três fontes do guia e na All Things How.\n- O que o scan de carro mostra aparece em mais de uma fonte escrita.\n- Os números das coleções vêm de uma fonte só (All Things How).\n- O aviso sobre a lista do Randy vem de uma fonte só (Game Overdrive).\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/) e o [guia do BuckMe](/gta-6/dinheiro/buckme/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as dicas e todas as fichas que usam o WAiNK na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-waink).\n\n## Risco\n\nNenhum: escanear não chama a polícia.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -4344,14 +4358,14 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-26",
+  "last_verified_on": "2026-12-29",
   "evidence_type": "relatos",
   "spoiler_level": "leve",
   "media": [],
   "faq": [
    {
     "q": "Quantas garagens o GTA 6 tem?",
-    "a": "Oito à venda e quatro grátis da história. Somando as secretas e as de edições especiais, as fontes falam em 14 ou 15 no mapa."
+    "a": "São 21: oito à venda, quatro grátis da história, seis que vêm de segredos e três de edições especiais. Juntas, têm 25 vagas."
    },
    {
     "q": "Qual a garagem mais barata do GTA 6?",
@@ -4398,7 +4412,7 @@
   ],
   "reward": "Vagas para guardar carros registrados",
   "reward_type": "nenhuma",
-  "body_md": "## As 8 garagens à venda\n\n| Garagem | Onde fica | Preço cheio | Com 20% de desconto |\n|---|---|---|---|\n| Mitchell Auto Center | Port Gellhorn | US$ 5.000 | US$ 4.000 |\n| Persistence Road Garage | Belville | US$ 9.500 | US$ 7.600 |\n| 7th Avenue Garage | Salton | US$ 15.000 | US$ 12.000 |\n| Store n' Bolt | Ambrosia | US$ 21.000 | US$ 16.800 |\n| Wyatt Motors | Ambrosia | US$ 27.000 | US$ 21.600 |\n| Vela Rota Drive Garage | Capri | US$ 30.000 | US$ 24.000 |\n| Bonita Court Garage | Washington Beach | US$ 42.500 | US$ 34.000 |\n| Atlantic Court Garage | Ocean Beach | US$ 50.000 | US$ 40.000 |\n| **As oito** | | **US$ 200.000** | **US$ 160.000** |\n\nTodas têm uma vaga. Comprar as oito dá o troféu Little Boxes; as grátis e as secretas não contam para ele.\n\n## O desconto de 20%\n\nO desconto vem do [BuckMe](/gta-6/dinheiro/buckme/). Antes de ele valer, o aplicativo mostra o preço cheio; depois, só o preço menor.\n\nAs fontes divergem em como ele chega: a games.gg liga o desconto à conta Gold, do Capítulo 3; o KeenGamer, à meta de US$ 100.000 da poupança Family Savings. Na dúvida, compre só a mais barata no começo e deixe as caras para depois.\n\n## As garagens grátis da história\n\n| Garagem | Onde fica | Vagas | Como libera |\n|---|---|---|---|\n| Port Gellhorn Station Garage | Port Gellhorn | 1 | Daily Driver, Capítulo 2 |\n| Thompson Court Garage | Ocean Beach | 2 | Company Cars, Capítulo 4 |\n| NE 15th Street Garage | Stockyard | 2 | Operation Savage Glory, Capítulo 5 |\n| Pegassi Residences Garage | Tequesta Retreat | 3 | Operation Savage Glory, Capítulo 5 |\n\nSão oito vagas no total, sem gastar nada.\n\n## Garagens que vêm de segredos\n\n- **McClane Garage, em Hamlet:** fica sua ao pegar de volta o [Ganado do Jason](/gta-6/veiculos/ganado-mcclane/).\n- **Southside Storage, em Salton:** abre com os cinco [murais 1010](/gta-6/veiculos/murais-1010/) e guarda o Cheetah.\n- **Del Rio Boulevard Garage, em La Perle:** a do [Growler rosa da Vanessa](/gta-6/veiculos/growler/).\n- **Domestic Timbers, em Balsero:** prêmio da [lista de desejos do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n- **Scuttlebutt Drive Garage, em Key Lento:** prêmio dos desafios de pesca do Cal. O passo a passo está logo abaixo.\n\n## Garagens de edições especiais\n\n- **Shore Court Garage:** bônus de pré-venda (Vintage Vice City).\n- **Paradise Garage:** Ultimate Edition.\n- **Caledonia Boulevard Garage:** assinantes do GTA+.\n\nNão dá para comprar essas no jogo.\n\n## Como as vagas funcionam\n\n- Você usa um veículo pessoal por vez. Ao pegar outro, o anterior vai para uma das suas garagens.\n- Mais garagens significam mais carros registrados. Com tudo cheio, compre outra garagem ou venda um carro registrado.\n- Carro sem registro fica seguro enquanto está dentro da garagem, mas não é seu. Veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/).\n- Para trazer um carro da garagem até você, use o [Scooter Bros](/gta-6/veiculos/scooter-bros/).\n\n## Qual comprar primeiro\n\nComo todas têm uma vaga, a conta é simples: a Mitchell Auto Center custa um décimo da Atlantic Court e guarda o mesmo carro. O endereço só importa pela distância, e o Scooter Bros cobra por distância na entrega. O site não testou qual compensa mais em cada região.\n\n## Como liberar a garagem de Scuttlebutt Drive\n\n1. Jogue com o Jason e faça todos os desafios de pesca do Cal. Eles começam no Capítulo 1, com o desafio Catch a Bigger Fish.\n2. No último, pesque uma cobia de mais de 9,5 kg em Ocean Beach.\n3. Fale com o Joey na Coastal Auto Care, em Key Lento.\n\nO Joey entrega a garagem e o carro Blazin' Phoenix. A garagem fica atrás da loja Canoes and Kayaks e tem uma vaga. Ela não está à venda e não conta para o troféu Little Boxes. O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal. A lista dos cinco desafios está no [guia de pesca](/gta-6/dicas/pesca/), e o lugar no mapa, na [ficha do Blazin' Phoenix](/gta-6/veiculos/pesca-cal-phoenix/).\n\n## Grau de certeza\n\n- Nomes, preços e vagas das oito garagens batem em três fontes (KeenGamer, All Things How e Critical Hits).\n- As quatro grátis batem em duas (KeenGamer e Critical Hits).\n- Como o desconto de 20% é liberado: as fontes divergem.\n- Total de garagens no mapa: uma fonte diz 14, outra 15.\n- Garagem de Scuttlebutt Drive: duas fontes ligam à pesca do Cal; o passo a passo e o nome do carro vêm de uma (Critical Hits).\n- Se dá para vender garagem: nenhuma fonte diz.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as fichas ligadas a garagens na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-vice-city-real-estate).\n\n## Risco\n\nNenhum.",
+  "body_md": "## As 8 garagens à venda\n\n| Garagem | Onde fica | Preço cheio | Com 20% de desconto |\n|---|---|---|---|\n| Mitchell Auto Center | Port Gellhorn | US$ 5.000 | US$ 4.000 |\n| Persistence Road Garage | Belville | US$ 9.500 | US$ 7.600 |\n| 7th Avenue Garage | Salton | US$ 15.000 | US$ 12.000 |\n| Store n' Bolt | Ambrosia | US$ 21.000 | US$ 16.800 |\n| Wyatt Motors | Ambrosia | US$ 27.000 | US$ 21.600 |\n| Vela Rota Drive Garage | Capri | US$ 30.000 | US$ 24.000 |\n| Bonita Court Garage | Washington Beach | US$ 42.500 | US$ 34.000 |\n| Atlantic Court Garage | Ocean Beach | US$ 50.000 | US$ 40.000 |\n| **As oito** | | **US$ 200.000** | **US$ 160.000** |\n\nTodas têm uma vaga. Comprar as oito dá o troféu Little Boxes; as grátis e as secretas não contam para ele.\n\n## O desconto de 20%\n\nO desconto vem do [BuckMe](/gta-6/dinheiro/buckme/). Antes de ele valer, o aplicativo mostra o preço cheio; depois, só o preço menor.\n\nAs fontes divergem em como ele chega: a games.gg liga o desconto à conta Gold, do Capítulo 3; o KeenGamer, à meta de US$ 100.000 da poupança Family Savings. Na dúvida, compre só a mais barata no começo e deixe as caras para depois.\n\n## As garagens grátis da história\n\n| Garagem | Onde fica | Vagas | Como libera |\n|---|---|---|---|\n| Port Gellhorn Station Garage | Port Gellhorn | 1 | Daily Driver, Capítulo 2 |\n| Thompson Court Garage | Ocean Beach | 2 | [Company Cars](/gta-6/veiculos/carro-gratis-status-auto-imports/), Capítulo 4 |\n| NE 15th Street Garage | Stockyard | 2 | Operation Savage Glory, Capítulo 5 |\n| Pegassi Residences Garage | Tequesta Retreat | 3 | Operation Savage Glory, Capítulo 5 |\n\nSão oito vagas no total, sem gastar nada.\n\n## Garagens que vêm de segredos\n\n- **McClane Garage, em Hamlet:** fica sua ao pegar de volta o [Ganado do Jason](/gta-6/veiculos/ganado-mcclane/).\n- **Southside Storage, em Salton:** abre com os cinco [murais 1010](/gta-6/veiculos/murais-1010/) e guarda o Cheetah.\n- **Del Rio Boulevard Garage, em La Perle:** a do [Growler rosa da Vanessa](/gta-6/veiculos/growler-rosa-da-vanessa/).\n- **Domestic Timbers, em Balsero:** prêmio da [lista de desejos do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n- **Scuttlebutt Drive Garage, em Key Lento:** prêmio dos desafios de pesca do Cal. O passo a passo está logo abaixo.\n- **Diablo Roofing Garage, em Salton:** prêmio de quem escaneia as [112 artes de rua Ahol](/gta-6/veiculos/artes-de-rua-ahol/) com o [WAiNK](/gta-6/dicas/waink/). Traz o Ahol Blista e US$ 25.000. A última arte só abre no Capítulo 2, segundo a GTABase.\n\n## Garagens de edições especiais\n\n- **Shore Court Garage:** bônus de pré-venda (Vintage Vice City).\n- **Paradise Garage:** Ultimate Edition.\n- **Caledonia Boulevard Garage:** assinantes do GTA+.\n\nNão dá para comprar essas no jogo.\n\n## Como as vagas funcionam\n\n- Você usa um veículo pessoal por vez. Ao pegar outro, o anterior vai para uma das suas garagens.\n- Mais garagens significam mais carros registrados. Com tudo cheio, compre outra garagem ou venda um carro registrado.\n- Carro sem registro fica seguro enquanto está dentro da garagem, mas não é seu. Veja [como guardar carros roubados](/gta-6/dicas/como-guardar-carros-roubados/).\n- Para trazer um carro da garagem até você, use o [Scooter Bros](/gta-6/veiculos/scooter-bros/).\n\n## Qual comprar primeiro\n\nComo todas têm uma vaga, a conta é simples: a Mitchell Auto Center custa um décimo da Atlantic Court e guarda o mesmo carro. O endereço só importa pela distância, e o Scooter Bros cobra por distância na entrega. O site não testou qual compensa mais em cada região.\n\n## Como liberar a garagem de Scuttlebutt Drive\n\n1. Jogue com o Jason e faça todos os desafios de pesca do Cal. Eles começam no Capítulo 1, com o desafio Catch a Bigger Fish.\n2. No último, pesque uma cobia de mais de 9,5 kg em Ocean Beach.\n3. Fale com o Joey na Coastal Auto Care, em Key Lento.\n\nO Joey entrega a garagem e o carro Blazin' Phoenix. A garagem fica atrás da loja Canoes and Kayaks e tem uma vaga. Ela não está à venda e não conta para o troféu Little Boxes. O passo a passo é da Critical Hits, de 26/12; o KeenGamer já ligava a garagem à pesca do Cal. A lista dos cinco desafios está no [guia de pesca](/gta-6/dicas/pesca/), e o lugar no mapa, na [ficha do Blazin' Phoenix](/gta-6/veiculos/pesca-cal-phoenix/).\n\n## Grau de certeza\n\n- Nomes, preços e vagas das oito garagens batem em três fontes (KeenGamer, All Things How e Critical Hits).\n- As quatro grátis batem em duas (KeenGamer e Critical Hits).\n- Como o desconto de 20% é liberado: as fontes divergem.\n- Total de garagens: a GTABase lista 21, com 25 vagas. Fontes mais antigas falavam em 14 ou 15.\n- Garagem de Scuttlebutt Drive: duas fontes ligam à pesca do Cal; o passo a passo e o nome do carro vêm de uma (Critical Hits).\n- Se dá para vender garagem: nenhuma fonte diz.\n\n## Mais sobre o celular\n\nVeja [para que serve cada aplicativo](/gta-6/dicas/aplicativos-do-celular/).\n\n## No app\n\nQuem já tem o app Missões Secretas GTA 6 encontra as fichas ligadas a garagens na área [Aplicativos do celular](https://app.missoessecretasgta.com.br/app/aplicativos?utm_source=site&utm_medium=artigo&utm_campaign=aplicativos#app-vice-city-real-estate).\n\n## Risco\n\nNenhum.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -4439,6 +4453,13 @@
    {
     "nome": "Critical Hits: garagem de Scuttlebutt Drive",
     "url": "https://criticalhits.com.br/dicas/gta-6-como-desbloquear-a-garagem-scuttlebutt-drive/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: mapa das 21 garagens",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
     "tipo": "imprensa",
     "data": null,
     "nota": null
@@ -5471,7 +5492,7 @@
   ],
   "reward": "Imponte Blazin' Phoenix e a garagem de Scuttlebutt Drive, pelos 5 desafios do Cal",
   "reward_type": "veiculo",
-  "body_md": "## Os 5 desafios do Cal\n\nO Cal manda o primeiro por mensagem depois da missão Feng Shui, no Capítulo 1. Cada desafio aparece no mapa como um peixe numa área roxa. A lista bate na games.gg (atualizada em 24/12) e na Etalon Game (30/11), de onde vêm os nomes em português.\n\n| # | Peixe | Em inglês | Peso mínimo | Isca | Onde |\n|---|---|---|---|---|---|\n| 1 | Bodião-comum | Stoplight Parrotfish | 2 lb (0,9 kg) | Salgada pequena | Gambit Bay, a oeste de Key Lento |\n| 2 | Peixe-enxada | Atlantic Spadefish | 6 lb (2,7 kg) | Salgada média | Estreitos de Leonida, ao sul de Key Lento |\n| 3 | Bagre | Channel Catfish | 6 lb 2 oz (2,8 kg) | Doce média | Pântano Buckskin |\n| 4 | Sernambiguara | Permit | 20 lb 2 oz (9,1 kg) | Salgada grande | A leste da ponta sul de Catalan Key |\n| 5 | Bijupirá | Cobia | 21 lb 1 oz (9,6 kg) | Salgada grande | A leste de Vice Beach, em frente a Ocean Beach |\n\n- O primeiro desafio se chama Pegue um peixe maior.\n- No segundo, o Cal pede antes que você compre a isca salgada média e avise que comprou. Só então ele manda o lugar.\n- Na ficha do peixe, escolha enviar o resultado ao Cal. Se só aparecer a opção de soltar, o peso não bateu.\n- O jogo mostra o peso em libras (lb). Uma libra dá cerca de 0,45 kg.\n- Dá para continuar depois do Capítulo 1.\n- O primeiro desafio já dá o troféu Baited My Tackle.\n- A isca grande só aparece nas lojas a partir do Capítulo 3, então os dois últimos esperam até lá.\n\n## O prêmio: carro e garagem\n\nDepois da foto da cobia, o Cal liga e manda o Jason à Coastal Auto Care, em Key Lento. Fale com o Joey e pegue no pátio o **Imponte Blazin' Phoenix**. Junto vem a **garagem de Scuttlebutt Drive**, atrás da loja Canoes and Kayaks, com uma vaga. Veja [o lugar exato no mapa](/gta-6/veiculos/pesca-cal-phoenix/) e [todas as garagens](/gta-6/veiculos/garagens/).\n\n## As 6 iscas\n\n| Isca | Preço | Quando | Peixes |\n|---|---|---|---|\n| Doce pequena | Grátis | Desde o começo | 5 |\n| Salgada pequena | Grátis | Desde o começo | 7 |\n| Doce média | US$ 45 | Mais adiante na história | 4 |\n| Salgada média | US$ 56 | Capítulo 1 | 9 |\n| Salgada grande | US$ 125 | Capítulo 3 | 9 |\n| Bengala Doce | Grátis, escondida | Quando você achar | 1 |\n\n- **Onde comprar:** Chuck's Tackle & Shot, em Key Lento, e as Ammu-Nation com ícone de peixe no mapa.\n- **A escondida:** a [isca Bengala Doce](/gta-6/easter-eggs/isca-candy-cane/) é a única que pega o Peixe-Doce.\n\n## Comandos\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Equipar a vara | L1, aba Equipment | LB, aba Equipment |\n| Trocar a isca | Direcional ← ou → | Direcional ← ou → |\n| Segurar a vara | L2 | LT |\n| Lançar | Segure e solte R2 | Segure e solte RT |\n| Fisgar | R2 | RT |\n| Controlar o peixe | Analógico esquerdo | Analógico esquerdo |\n| Recolher | Gire o analógico direito | Gire o analógico direito |\n| Refazer o lance | Círculo | B |\n\nQuem não gosta de girar o analógico pode trocar em Configurações, Gameplay, Fishing: a opção Hold recolhe segurando um botão.\n\n## Onde pescar\n\n- **Perto de casa:** o píer do Jason e Gambit Bay.\n- **De barco:** solte a âncora pelo menu do veículo e lance. O modo Foco mostra manchas claras na água.\n- **Depois do Capítulo 1:** o barco do Jason some com a casa. Use os barcos do cais ao lado do Rusty Anchor.\n- **Pontos marcados:** a revista Off the Hook, na oficina sob a [casa do Jason](/gta-6/easter-eggs/casa-jason/), marca cinco pontos de pesca.\n\nO KeenGamer diz que o nascer e o pôr do sol rendem peixes maiores e que tempestade atrapalha. É uma fonte só.\n\n## Os 35 peixes e os desafios do menu\n\nSão 35 espécies. Os seus peixes ficam em Pausa, Progress, Animals, Fishing. Em Progress, Challenges, Survival há quatro desafios de pesca:\n\n- **Big Fish:** um peixe de 20 lb ou mais.\n- **Catch of the Day:** três peixes com cada tamanho de isca, doce e salgada, no mesmo dia de jogo.\n- **Angler:** quatro espécies diferentes em menos de seis minutos.\n- **Pro Angler:** as 35 espécies.\n\nPescar 100 peixes libera o filtro Fisheye, um dos códigos do jogo, depois do fim da história.\n\n## Para que serve pescar\n\n- **Foco:** pescar aumenta o Foco. Veja o [guia do Fitness](/gta-6/dicas/fitness/).\n- **Carro e garagem:** pelos desafios do Cal.\n- **Jantar:** dá para ficar com o peixe e grelhar na churrasqueira.\n- **Dinheiro:** nenhum. Peixe não se vende.\n\n## O que ainda não se sabe\n\n- Quanto de Foco cada peixe dá: a Beebom fala em cerca de 5%, sem dizer por qual peixe.\n- Se a Lucia pode pescar fora dos desafios do Cal.\n\n## Grau de certeza\n\n- Lista dos cinco desafios, com peso e isca: games.gg e Etalon Game batem.\n- Ficar com o peixe para grelhar: Solo Jugadores e Eurogamer.\n- Prêmio (carro e garagem): games.gg e Critical Hits. A Critical Hits põe a cobia em Ocean Beach e dá 9,5 kg; a games.gg, a leste de Vice Beach e 21 lb 1 oz. Os pesos são quase iguais.\n- Comandos: games.gg e KeenGamer.\n- As seis iscas, os preços e os desafios do menu: uma fonte só (games.gg).\n- Duas outras páginas não abriram nesta pesquisa.\n\n## Risco\n\nNenhum.",
+  "body_md": "## Os 5 desafios do Cal\n\nO Cal manda o primeiro por mensagem depois da missão Feng Shui, no Capítulo 1. Cada desafio aparece no mapa como um peixe numa área roxa. A lista bate na games.gg (atualizada em 24/12) e na Etalon Game (30/11), de onde vêm os nomes em português.\n\n| # | Peixe | Em inglês | Peso mínimo | Isca | Onde |\n|---|---|---|---|---|---|\n| 1 | Bodião-comum | Stoplight Parrotfish | 2 lb (0,9 kg) | Salgada pequena | Gambit Bay, a oeste de Key Lento |\n| 2 | Peixe-enxada | Atlantic Spadefish | 6 lb (2,7 kg) | Salgada média | Estreitos de Leonida, ao sul de Key Lento |\n| 3 | Bagre | Channel Catfish | 6 lb 2 oz (2,8 kg) | Doce média | Pântano Buckskin |\n| 4 | Sernambiguara | Permit | 20 lb 2 oz (9,1 kg) | Salgada grande | A leste da ponta sul de Catalan Key |\n| 5 | Bijupirá | Cobia | 21 lb 1 oz (9,6 kg) | Salgada grande | A leste de Vice Beach, em frente a Ocean Beach |\n\n- O primeiro desafio se chama Pegue um peixe maior.\n- No segundo, o Cal pede antes que você compre a isca salgada média e avise que comprou. Só então ele manda o lugar.\n- Na ficha do peixe, escolha enviar o resultado ao Cal. Se só aparecer a opção de soltar, o peso não bateu.\n- O jogo mostra o peso em libras (lb). Uma libra dá cerca de 0,45 kg.\n- Dá para continuar depois do Capítulo 1.\n- O primeiro desafio já dá o troféu Baited My Tackle.\n- A isca grande só aparece nas lojas a partir do Capítulo 3, então os dois últimos esperam até lá.\n\n## O prêmio: carro e garagem\n\nDepois da foto da cobia, o Cal liga e manda o Jason à Coastal Auto Care, em Key Lento. Fale com o Joey e pegue no pátio o **Imponte Blazin' Phoenix**. Junto vem a **garagem de Scuttlebutt Drive**, atrás da loja Canoes and Kayaks, com uma vaga. Veja [o lugar exato no mapa](/gta-6/veiculos/pesca-cal-phoenix/) e [todas as garagens](/gta-6/veiculos/garagens/).\n\n## As 6 iscas\n\n| Isca | Preço | Quando | Peixes |\n|---|---|---|---|\n| Doce pequena | Grátis | Desde o começo | 5 |\n| Salgada pequena | Grátis | Desde o começo | 7 |\n| Doce média | US$ 45 | Mais adiante na história | 4 |\n| Salgada média | US$ 56 | Capítulo 1 | 9 |\n| Salgada grande | US$ 125 | Capítulo 3 | 9 |\n| Bengala Doce | Grátis, escondida | Quando você achar | 1 |\n\n- **Onde comprar:** Chuck's Tackle & Shot, em Key Lento, e as Ammu-Nation com ícone de peixe no mapa.\n- **A escondida:** a [isca Bengala Doce](/gta-6/easter-eggs/isca-candy-cane/) é a única que pega o Peixe-Doce.\n\n## Comandos\n\n| Ação | PS5 | Xbox |\n|---|---|---|\n| Equipar a vara | L1, aba Equipment | LB, aba Equipment |\n| Trocar a isca | Direcional ← ou → | Direcional ← ou → |\n| Segurar a vara | L2 | LT |\n| Lançar | Segure e solte R2 | Segure e solte RT |\n| Fisgar | R2 | RT |\n| Controlar o peixe | Analógico esquerdo | Analógico esquerdo |\n| Recolher | Gire o analógico direito | Gire o analógico direito |\n| Refazer o lance | Círculo | B |\n\nQuem não gosta de girar o analógico pode trocar em Configurações, Gameplay, Fishing: a opção Hold recolhe segurando um botão.\n\n## Onde pescar\n\n- **Perto de casa:** o píer do Jason e Gambit Bay.\n- **De barco:** solte a âncora pelo menu do veículo e lance. O modo Foco mostra manchas claras na água.\n- **Depois do Capítulo 1:** o barco do Jason some com a casa. Use os barcos do cais ao lado do Rusty Anchor.\n- **Pontos marcados:** a revista Off the Hook, na oficina sob a [casa do Jason](/gta-6/easter-eggs/casa-jason/), marca cinco pontos de pesca.\n\nO KeenGamer diz que o nascer e o pôr do sol rendem peixes maiores e que tempestade atrapalha. É uma fonte só.\n\n## Os 35 peixes e os desafios do menu\n\nSão 35 espécies. Os seus peixes ficam em Pausa, Progress, Animals, Fishing. Em Progress, Challenges, Survival há quatro desafios de pesca:\n\n- **Big Fish:** um peixe de 20 lb ou mais.\n- **Catch of the Day:** três peixes com cada tamanho de isca, doce e salgada, no mesmo dia de jogo.\n- **Angler:** quatro espécies diferentes em menos de seis minutos.\n- **Pro Angler:** as 35 espécies.\n\nPescar 100 peixes libera o filtro Fisheye, um dos códigos do jogo, depois do fim da história.\n\n## Para que serve pescar\n\n- **Foco:** pescar aumenta o Foco. Veja o [guia do Fitness](/gta-6/dicas/fitness/).\n- **Carro e garagem:** pelos desafios do Cal.\n- **Jantar:** dá para ficar com o peixe e grelhar na churrasqueira.\n- **Dinheiro:** nenhum. Peixe não se vende.\n\n## O que ainda não se sabe\n\n- Quanto de Foco cada peixe dá: a Beebom fala em cerca de 5%, sem dizer por qual peixe.\n- Se a Lucia pode pescar fora dos desafios do Cal.\n\n## Grau de certeza\n\n- Lista dos cinco desafios, com peso e isca: games.gg e Etalon Game batem.\n- Ficar com o peixe para grelhar: Solo Jugadores e Eurogamer.\n- Prêmio (carro e garagem): games.gg e Critical Hits. A Critical Hits põe a cobia em Ocean Beach e dá 9,5 kg; a games.gg, a leste de Vice Beach e 21 lb 1 oz. Os pesos são quase iguais.\n- Comandos: games.gg e KeenGamer.\n- As seis iscas, os preços e os desafios do menu: uma fonte só (games.gg).\n- Duas outras páginas não abriram nesta pesquisa.\n\n## Prefere caçar?\n\nVeja [onde achar os 9 animais do Snapmatic](/gta-6/dicas/animais-do-snapmatic/).\n\n## Risco\n\nNenhum.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -5700,7 +5721,7 @@
   ],
   "reward": "Tempo mais lento no tiroteio e visão que destaca dinheiro, polícia e pistas",
   "reward_type": "nenhuma",
-  "body_md": "## Como ativar\n\n- **PS5:** L3 + R3 juntos.\n- **Xbox:** LS + RS juntos.\n- **Quando libera:** na missão Down to Earth, no Capítulo 1. Um tiroteio durante o voo abre o tutorial.\n\nA tela perde as cores, o tempo desacelera e o que importa ganha destaque. Jason e Lucia têm a mesma habilidade, com o mesmo efeito.\n\n## O que cada cor mostra\n\n| Cor | O que é |\n|---|---|\n| Verde | Dinheiro |\n| Roxo | Drogas |\n| Azul | Policiais |\n| Vermelho | Perigo: inimigos, alarmes, explosivos. Também armas no chão |\n| Branco | Outros pontos de interesse e eventos |\n\nA tabela é do TechTudo, que diz ter zerado o jogo.\n\n## Fora do combate\n\n- **Não gasta a barra.**\n- **Dura cerca de 30 segundos a pé.** Se acabar, espere alguns segundos. Se você desligar antes, religa na hora.\n- **Ao volante:** dura menos quanto mais rápido você vai. Ajuda nas fugas, de carro ou de barco.\n- **Sons:** um sinal branco pulsando mostra de onde vem um barulho e se é o começo de uma atividade.\n- **Perseguição:** o carro seguido deixa um rastro branco.\n- **Caça:** mostra as pegadas e a espécie. Escolhido o animal, a trilha fica na tela mesmo com o Foco desligado.\n- **Pesca:** mostra manchas claras na água, onde vale lançar. Veja o [guia de pesca](/gta-6/dicas/pesca/).\n- **Pistas:** destaca bilhetes com código e pacotes perdidos.\n\n## Foco de Combate\n\nMirar com o Foco ligado abre o Foco de Combate. Aqui a barra gasta.\n\n- **Inimigos em vermelho.**\n- **Mira amarela:** o tiro derruba sem matar. Vale para braços, pernas e mãos.\n- **Mira vermelha:** o tiro mata.\n- **Em veículo:** mirando, o Foco mostra os pontos fracos.\n\nO tiro amarelo é o que mantém o [perfil criminal](/gta-6/dicas/perfil-criminal/) em Profissional.\n\n## O que enche a barra\n\n- **Sozinha:** a barra volta depois que você para de usar.\n- **Pelo perfil criminal:** nos perfis Profissional e Hostil, derrubar sem matar recupera o Foco. Nos perfis Brutal e Psicopata, quem recupera é o tiro na cabeça.\n- **Bônus que passam:** café, chá e comida ou bebida com o ícone do Foco. Banho enche a barra e dá um bônus curto. Adrenalina enche a barra e reduz o gasto.\n\n## Como aumentar o Foco\n\nO Foco tem quatro níveis, e cada nível dá mais tempo de câmera lenta. O nível aparece no aplicativo [Fitness](/gta-6/dicas/fitness/), como um olho roxo, e na aba Jason & Lucia do menu.\n\n- **Os ganhos são permanentes.** Não há janela de treino nem limite por dia.\n- **Jason e Lucia sobem separados.**\n\n**O jeito mais rápido: estande de tiro**\n\n1. Vá ao [Rodgers Ranch & Shooting Range](/gta-6/dicas/estande-de-tiro/), em Kelly County, na ponta nordeste de Port Gellhorn.\n2. Compre o termo de responsabilidade com o atendente, por US$ 5.\n3. Faça o desafio iniciante. Ele dura poucos segundos e conta mesmo com nota ruim.\n4. Saia, recomece e repita até o nível 4.\n\n**Outras formas, mais lentas**\n\n- Pesca\n- Golfe\n- Sinuca\n- Basquete\n- [Meditação](/gta-6/dicas/meditacao/), nos 10 pontos de Leonida\n- Em combate, cada inimigo derrubado ou tiro na cabeça que conta para o seu perfil\n\n## Troféu\n\nO troféu Pontaria focada pede cinco inimigos eliminados numa única ativação do Foco de Combate, segundo o TechTudo.\n\n## O que ainda não se sabe\n\n- Quanto tempo de câmera lenta cada nível dá.\n- Quanto cada atividade vale: a Beebom dá percentuais aproximados, a games.gg não.\n\n## Grau de certeza\n\n- Como ativar: TechTudo, games.gg e Pizza Fria.\n- Cores, duração de 30 segundos, sons, rastros e o troféu: uma fonte só (TechTudo).\n- Mira amarela e vermelha: TechTudo e IGN Brasil.\n- Ganhos permanentes e o estande Rodgers Ranch por US$ 5: Pizza Fria e games.gg.\n- Quatro níveis, bônus de café, chá, banho e adrenalina, e a missão que libera: uma fonte só (games.gg).\n- A pesquisa de intenção foi feita no SerpApi em 26/12.\n\n## Risco\n\nNenhum.",
+  "body_md": "## Como ativar\n\n- **PS5:** L3 + R3 juntos.\n- **Xbox:** LS + RS juntos.\n- **Quando libera:** na missão Down to Earth, no Capítulo 1. Um tiroteio durante o voo abre o tutorial.\n\nA tela perde as cores, o tempo desacelera e o que importa ganha destaque. Jason e Lucia têm a mesma habilidade, com o mesmo efeito.\n\n## O que cada cor mostra\n\n| Cor | O que é |\n|---|---|\n| Verde | Dinheiro |\n| Roxo | Drogas |\n| Azul | Policiais |\n| Vermelho | Perigo: inimigos, alarmes, explosivos. Também armas no chão |\n| Branco | Outros pontos de interesse e eventos |\n\nA tabela é do TechTudo, que diz ter zerado o jogo.\n\n## Fora do combate\n\n- **Não gasta a barra.**\n- **Dura cerca de 30 segundos a pé.** Se acabar, espere alguns segundos. Se você desligar antes, religa na hora.\n- **Ao volante:** dura menos quanto mais rápido você vai. Ajuda nas fugas, de carro ou de barco.\n- **Sons:** um sinal branco pulsando mostra de onde vem um barulho e se é o começo de uma atividade.\n- **Perseguição:** o carro seguido deixa um rastro branco.\n- **Caça:** mostra as pegadas e a espécie. Escolhido o animal, a trilha fica na tela mesmo com o Foco desligado.\n- **Pesca:** mostra manchas claras na água, onde vale lançar. Veja o [guia de pesca](/gta-6/dicas/pesca/).\n- **Pistas:** destaca bilhetes com código e pacotes perdidos.\n\n## Foco de Combate\n\nMirar com o Foco ligado abre o Foco de Combate. Aqui a barra gasta.\n\n- **Inimigos em vermelho.**\n- **Mira amarela:** o tiro derruba sem matar. Vale para braços, pernas e mãos.\n- **Mira vermelha:** o tiro mata.\n- **Em veículo:** mirando, o Foco mostra os pontos fracos.\n\nO tiro amarelo é o que mantém o [perfil criminal](/gta-6/dicas/perfil-criminal/) em Profissional.\n\n## O que enche a barra\n\n- **Sozinha:** a barra volta depois que você para de usar.\n- **Pelo perfil criminal:** nos perfis Profissional e Hostil, derrubar sem matar recupera o Foco. Nos perfis Brutal e Psicopata, quem recupera é o tiro na cabeça.\n- **Bônus que passam:** café, chá e comida ou bebida com o ícone do Foco. Banho enche a barra e dá um bônus curto. Adrenalina enche a barra e reduz o gasto.\n\n## Como aumentar o Foco\n\nO Foco tem quatro níveis, e cada nível dá mais tempo de câmera lenta. O nível aparece no aplicativo [Fitness](/gta-6/dicas/fitness/), como um olho roxo, e na aba Jason & Lucia do menu.\n\n- **Os ganhos são permanentes.** Não há janela de treino nem limite por dia.\n- **Jason e Lucia sobem separados.**\n\n**O jeito mais rápido: estande de tiro**\n\n1. Vá ao [Rodgers Ranch & Shooting Range](/gta-6/dicas/estande-de-tiro/), em Kelly County, na ponta nordeste de Port Gellhorn.\n2. Compre o termo de responsabilidade com o atendente, por US$ 5.\n3. Faça o desafio iniciante. Ele dura poucos segundos e conta mesmo com nota ruim.\n4. Saia, recomece e repita até o nível 4.\n\n**Outras formas, mais lentas**\n\n- Pesca\n- Golfe\n- Sinuca\n- Basquete\n- [Meditação](/gta-6/dicas/meditacao/), nos 10 pontos de Leonida\n- Em combate, cada inimigo derrubado ou tiro na cabeça que conta para o seu perfil\n\n## Troféu\n\nO troféu Pontaria focada pede cinco inimigos eliminados numa única ativação do Foco de Combate, segundo o TechTudo.\n\n## O que ainda não se sabe\n\n- Quanto tempo de câmera lenta cada nível dá.\n- Quanto cada atividade vale: a Beebom dá percentuais aproximados, a games.gg não.\n\n## Grau de certeza\n\n- Como ativar: TechTudo, games.gg e Pizza Fria.\n- Cores, duração de 30 segundos, sons, rastros e o troféu: uma fonte só (TechTudo).\n- Mira amarela e vermelha: TechTudo e IGN Brasil.\n- Ganhos permanentes e o estande Rodgers Ranch por US$ 5: Pizza Fria e games.gg.\n- Quatro níveis, bônus de café, chá, banho e adrenalina, e a missão que libera: uma fonte só (games.gg).\n- A pesquisa de intenção foi feita no SerpApi em 26/12.\n\n## Foco na caça\n\nEle mostra o rastro e o contorno dos bichos. Veja [onde achar os 9 animais do Snapmatic](/gta-6/dicas/animais-do-snapmatic/).\n\n## Risco\n\nNenhum.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -6110,7 +6131,7 @@
   ],
   "reward": "Foco permanente, três códigos de munição, o fuzil Nightmare KZ-59 à venda e o troféu The Shootist",
   "reward_type": "conquista",
-  "body_md": "## Os dois estandes\n\n| | Griffin Shooting Range | Rodgers Ranch & Shooting Range |\n|---|---|---|\n| Onde | Noroeste de Vice City | Nordeste de Port Gellhorn, em Kelly County |\n| Desafios | 6 | 6 |\n| Medalhas de ouro | 18 (3 por desafio) | 24 (4 por desafio) |\n| O que vale | Tempo | Pontos, menos no Mercado, que é por tempo |\n| Melhor personagem | Lucia, que corre mais | Tanto faz |\n\nNos dois, o termo de responsabilidade custa **US$ 5** e o aluguel de cada arma, **US$ 10**.\n\n## O que as medalhas liberam\n\n| Prêmio | O que pede |\n|---|---|\n| Código Max Ammo | 25 medalhas de bronze ou melhores |\n| Código Infinite Ammo | 25 de prata ou melhores |\n| Código No Reload | 25 de ouro |\n| Fuzil Nightmare KZ-59 à venda | As 24 de ouro do Rodgers Ranch |\n| Troféu The Shootist | As 42 de ouro |\n\nMedalha de ouro conta também como prata e bronze. Os códigos estão na [lista de cheats](/gta-6/guia/cheats/). As 42 de ouro são obrigatórias para os 100%.\n\n**Foco:** todo desafio aumenta o Foco para sempre. Se é só isso que você quer, repita o Mercado iniciante. Veja o [guia do Modo Foco](/gta-6/dicas/modo-foco/).\n\n## Rodgers Ranch: a arma de cada desafio\n\n| Desafio | Iniciante | Intermediário | Avançado | Mestre |\n|---|---|---|---|---|\n| Mercado (Market) | Pistola | Pistola | Pistola | Pistola |\n| Policiais e Ladrões (Cops & Robbers) | Rifle de precisão | Rifle de precisão | Rifle de precisão | Rifle de precisão |\n| Caça (Hunter) | Pistola | Escopeta | Fuzil tático | Pistola |\n| Zumbis (Zombie) | Submetralhadora | Escopeta | Fuzil de assalto | Escopeta |\n| Alienígenas (Alien) | Pistola ou revólver | Pistola ou revólver | Submetralhadora ou fuzil de assalto | Pistola ou revólver |\n| Saloon | Revólver | Fuzil tático | Revólver | Fuzil tático |\n\n## Como tirar ouro no Rodgers Ranch\n\nO multiplicador vai até 5x e cai quando você erra. A regra geral: **dois tiros no corpo e um na cabeça** até chegar a 5x. Depois, só cabeça.\n\n- **Mercado:** ligue o Foco, atire em cada verdura, desligue quando a tela esvaziar. Acertar o centro vermelho dá tempo extra.\n- **Policiais e Ladrões:** o mais fácil dos seis por pontos. Os ladrões aparecem sempre nos mesmos lugares. Mire na cabeça e recarregue entre as levas.\n- **Caça:** cabeça nos animais pequenos. No urso, acerte o corpo algumas vezes antes.\n- **Zumbis:** com escopeta, alinhe dois ou mais alvos. Com submetralhadora, um toque por tiro.\n- **Alienígenas:** os alvos vêm de três lados. Um tom amarelado na borda da tela mostra de onde.\n- **Saloon:** o mais difícil. Com o revólver, espere a mira fechar antes do próximo tiro.\n\nNão acerte policiais nem os civis que aparecem entre os alvos.\n\n## Como tirar ouro no Griffin\n\nOs seis percursos são Três Pontos (3-Point), Gancho (Hook), Circuito (Loop), Labirinto (Maze), Complexo (Compound) e Mansão (Villa).\n\n- **Vá com a Lucia.** Ela se move mais rápido.\n- **Corra.** Acertar o centro desconta um segundo, mas velocidade pesa mais.\n- **Três Pontos:** guarde o Foco para a seção final, com o rifle.\n- **Gancho e Circuito:** ligue o Foco na roda de alvos vermelhos. No Circuito, recarregue assim que limpar a primeira leva da escopeta.\n- **Labirinto:** guarde o Foco para o fuzil de assalto, no fim. A munição é limitada.\n- **Complexo:** mire na cabeça.\n- **Mansão:** os alvos só aparecem quando você chega perto. Repita para decorar. Triângulo, mirando, troca para a escopeta.\n\n## Antes de começar\n\nAjuste a sensibilidade da mira nas configurações do controle. Horizontal mais alta ajuda, principalmente nos Alienígenas.\n\n## O que ainda não se sabe\n\n- A pontuação e o tempo exatos de cada medalha: as fontes lidas não dão a tabela.\n- Quanto custa o Nightmare KZ-59.\n\n## Grau de certeza\n\n- Dois estandes, 12 desafios, 42 medalhas: Pizza Fria, Insider Gaming, Critical Hits e GTABase.\n- Preços de US$ 5 e US$ 10: Pizza Fria e Insider Gaming.\n- Armas do Rodgers Ranch e o Nightmare KZ-59: Critical Hits e GTABase, que se parecem muito. Podem não ser fontes independentes.\n- Lucia no Griffin: Insider Gaming e Pizza Fria.\n- Dicas de cada percurso do Griffin: uma fonte só (Insider Gaming).\n- Erro no Rodgers Ranch: Critical Hits e GTABase dizem que zera o multiplicador; a Pizza Fria diz que só reduz.\n\n## Risco\n\nNenhum.",
+  "body_md": "## Os dois estandes\n\n| | Griffin Shooting Range | Rodgers Ranch & Shooting Range |\n|---|---|---|\n| Onde | Noroeste de Vice City | Nordeste de Port Gellhorn, em Kelly County |\n| Desafios | 6 | 6 |\n| Medalhas de ouro | 18 (3 por desafio) | 24 (4 por desafio) |\n| O que vale | Tempo | Pontos, menos no Mercado, que é por tempo |\n| Melhor personagem | Lucia, que corre mais | Tanto faz |\n\nNos dois, o termo de responsabilidade custa **US$ 5** e o aluguel de cada arma, **US$ 10**.\n\n## O que as medalhas liberam\n\n| Prêmio | O que pede |\n|---|---|\n| Código Max Ammo | 25 medalhas de bronze ou melhores |\n| Código Infinite Ammo | 25 de prata ou melhores |\n| Código No Reload | 25 de ouro |\n| Fuzil Nightmare KZ-59 à venda | As 24 de ouro do Rodgers Ranch |\n| Troféu The Shootist | As 42 de ouro |\n\nMedalha de ouro conta também como prata e bronze. Os códigos estão na [lista de cheats](/gta-6/guia/cheats/). As 42 de ouro são obrigatórias para [os 100%](/gta-6/dicas/como-fazer-100/).\n\n**Foco:** todo desafio aumenta o Foco para sempre. Se é só isso que você quer, repita o Mercado iniciante. Veja o [guia do Modo Foco](/gta-6/dicas/modo-foco/).\n\n## Rodgers Ranch: a arma de cada desafio\n\n| Desafio | Iniciante | Intermediário | Avançado | Mestre |\n|---|---|---|---|---|\n| Mercado (Market) | Pistola | Pistola | Pistola | Pistola |\n| Policiais e Ladrões (Cops & Robbers) | Rifle de precisão | Rifle de precisão | Rifle de precisão | Rifle de precisão |\n| Caça (Hunter) | Pistola | Escopeta | Fuzil tático | Pistola |\n| Zumbis (Zombie) | Submetralhadora | Escopeta | Fuzil de assalto | Escopeta |\n| Alienígenas (Alien) | Pistola ou revólver | Pistola ou revólver | Submetralhadora ou fuzil de assalto | Pistola ou revólver |\n| Saloon | Revólver | Fuzil tático | Revólver | Fuzil tático |\n\n## Como tirar ouro no Rodgers Ranch\n\nO multiplicador vai até 5x e cai quando você erra. A regra geral: **dois tiros no corpo e um na cabeça** até chegar a 5x. Depois, só cabeça.\n\n- **Mercado:** ligue o Foco, atire em cada verdura, desligue quando a tela esvaziar. Acertar o centro vermelho dá tempo extra.\n- **Policiais e Ladrões:** o mais fácil dos seis por pontos. Os ladrões aparecem sempre nos mesmos lugares. Mire na cabeça e recarregue entre as levas.\n- **Caça:** cabeça nos animais pequenos. No urso, acerte o corpo algumas vezes antes.\n- **Zumbis:** com escopeta, alinhe dois ou mais alvos. Com submetralhadora, um toque por tiro.\n- **Alienígenas:** os alvos vêm de três lados. Um tom amarelado na borda da tela mostra de onde.\n- **Saloon:** o mais difícil. Com o revólver, espere a mira fechar antes do próximo tiro.\n\nNão acerte policiais nem os civis que aparecem entre os alvos.\n\n## Como tirar ouro no Griffin\n\nOs seis percursos são Três Pontos (3-Point), Gancho (Hook), Circuito (Loop), Labirinto (Maze), Complexo (Compound) e Mansão (Villa).\n\n- **Vá com a Lucia.** Ela se move mais rápido.\n- **Corra.** Acertar o centro desconta um segundo, mas velocidade pesa mais.\n- **Três Pontos:** guarde o Foco para a seção final, com o rifle.\n- **Gancho e Circuito:** ligue o Foco na roda de alvos vermelhos. No Circuito, recarregue assim que limpar a primeira leva da escopeta.\n- **Labirinto:** guarde o Foco para o fuzil de assalto, no fim. A munição é limitada.\n- **Complexo:** mire na cabeça.\n- **Mansão:** os alvos só aparecem quando você chega perto. Repita para decorar. Triângulo, mirando, troca para a escopeta.\n\n## Antes de começar\n\nAjuste a sensibilidade da mira nas configurações do controle. Horizontal mais alta ajuda, principalmente nos Alienígenas.\n\n## O que ainda não se sabe\n\n- A pontuação e o tempo exatos de cada medalha: as fontes lidas não dão a tabela.\n- Quanto custa o Nightmare KZ-59.\n\n## Grau de certeza\n\n- Dois estandes, 12 desafios, 42 medalhas: Pizza Fria, Insider Gaming, Critical Hits e GTABase.\n- Preços de US$ 5 e US$ 10: Pizza Fria e Insider Gaming.\n- Armas do Rodgers Ranch e o Nightmare KZ-59: Critical Hits e GTABase, que se parecem muito. Podem não ser fontes independentes.\n- Lucia no Griffin: Insider Gaming e Pizza Fria.\n- Dicas de cada percurso do Griffin: uma fonte só (Insider Gaming).\n- Erro no Rodgers Ranch: Critical Hits e GTABase dizem que zera o multiplicador; a Pizza Fria diz que só reduz.\n\n## Risco\n\nNenhum.",
   "verification_status": "provavel",
   "sources": [
    {
@@ -6442,7 +6463,7 @@
   ],
   "reward": "As seis marcadas na coleção Pedal Power dos veículos de destaque",
   "reward_type": "nenhuma",
-  "body_md": "## Onde fica cada bicicleta\n\n| Bicicleta | Onde |\n|---|---|\n| Candyman Scorcher | Port Gellhorn, na frente da Sarena's Bargain Store |\n| Ghost Cruiser | Sul de Port Gellhorn, num memorial da I-404 |\n| Glacier Erode | Port Gellhorn, garagem atrás da loja de sapatos |\n| Immortal BMX | Norte de Hamlet, ao lado da pista de BMX |\n| Midsummer Erode | Sul de Bonanza, na mão do gigante de madeira |\n| Millionaire BMX | Little Cuba, garagem atrás da loja de empréstimos |\n\n## Como reconhecer cada uma\n\n- **Candyman Scorcher:** rosa e roxa, encostada na entrada da loja.\n- **Ghost Cruiser:** toda branca, ao lado das flores e velas do memorial, junto a uma coluna de concreto. Fica a sudeste do [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n- **Glacier Erode:** azul brilhante, atrás de uma porta de enrolar trancada. É preciso arrombar a fechadura para entrar.\n- **Immortal BMX:** branca, de guidão vermelho, deitada na grama alta, atrás do muro de madeira ao lado da piscina. Pode haver BMX comum por perto.\n- **Midsummer Erode:** verde, pendurada por cordas na mão do gigante, num morro dentro da floresta.\n- **Millionaire BMX:** dourada, no depósito da loja. Arrombe a porta de enrolar. A Game Rant encontrou dois guardas lá dentro.\n\n## Como marcar na coleção\n\nAponte o [WAiNK](/gta-6/dicas/waink/) para a bicicleta e escaneie. Para ver quais faltam, abra Progresso, Veículos, Destaque, Pedal Power.\n\nSe quiser descer a Midsummer Erode, a Game Rant diz para atirar nas cordas. Para a coleção não é preciso.\n\n## Comece pela Candyman Scorcher\n\nA Game Rant testou dois salvamentos: com 54% do jogo a bicicleta estava no lugar; com 70%, não estava mais. É um teste só, e a MetaForge não fala disso. Na dúvida, escaneie esta primeiro.\n\n## Aproveite a viagem\n\n- **Em Little Cuba:** a MetaForge aponta uma carta colecionável na beira do telhado, ao lado da escada, e um revólver Low Point Nipper .38 num duto de ventilação.\n- **Atrás da loja de sapatos:** há um cofre pequeno perto da Glacier Erode, segundo a MetaForge.\n- **Na frente da Sarena's:** outros dois veículos de destaque ficam por perto, o Partytime Caddy e o Fruit Outlet Walton.\n\n## Não confunda com a moto da árvore\n\nA moto pendurada numa árvore é a [Nagasaki Hung Carbon RS](/gta-6/veiculos/hung-carbon-rs/), perto de Ambrosia. Ela é de outra coleção e pode ser sua.\n\n## Outras coleções de escanear\n\nVeja os [carros dourados](/gta-6/veiculos/carros-dourados-colecao-blinged-up/) e os [doze destaques de Key Lento](/gta-6/veiculos/key-lento-destaques/).\n\n## O que ainda não se sabe\n\n- Em que ponto da história a Candyman Scorcher some, e se ela volta.\n- Se completar as seis dá algum prêmio.\n\n## Grau de certeza\n\n- As seis bicicletas e os lugares: Game Rant e MetaForge. A GTABase confirma cinco dos seis lugares.\n- Só escanear conta: Game Rant e MetaForge.\n- Não dá para registrar: Game Rant e GTABase.\n- Guardas em Little Cuba e o sumiço da Candyman: uma fonte só (Game Rant).\n- Carta, revólver e cofre por perto: uma fonte só (MetaForge).\n\n## Risco\n\nBaixo. O único lugar com inimigos citado é a garagem de Little Cuba.",
+  "body_md": "## Onde fica cada bicicleta\n\n| Bicicleta | Onde |\n|---|---|\n| Candyman Scorcher | Port Gellhorn, na frente da Sarena's Bargain Store |\n| Ghost Cruiser | Sul de Port Gellhorn, num memorial da I-404 |\n| Glacier Erode | Port Gellhorn, garagem atrás da loja de sapatos |\n| Immortal BMX | Norte de Hamlet, ao lado da pista de BMX |\n| Midsummer Erode | Sul de Bonanza, na mão do gigante de madeira |\n| Millionaire BMX | Little Cuba, garagem atrás da loja de empréstimos |\n\n## Como reconhecer cada uma\n\n- **Candyman Scorcher:** rosa e roxa, encostada na entrada da loja.\n- **Ghost Cruiser:** toda branca, ao lado das flores e velas do memorial, junto a uma coluna de concreto. Fica a sudeste do [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n- **Glacier Erode:** azul brilhante, atrás de uma porta de enrolar trancada. É preciso arrombar a fechadura para entrar.\n- **Immortal BMX:** branca, de guidão vermelho, deitada na grama alta, atrás do muro de madeira ao lado da piscina. Pode haver BMX comum por perto.\n- **Midsummer Erode:** verde, pendurada por cordas na mão do gigante, num morro dentro da floresta.\n- **Millionaire BMX:** dourada, no depósito da loja. Arrombe a porta de enrolar. A Game Rant encontrou dois guardas lá dentro.\n\n## Como marcar na coleção\n\nAponte o [WAiNK](/gta-6/dicas/waink/) para a bicicleta e escaneie. Para ver quais faltam, abra Progresso, Veículos, Destaque, Pedal Power.\n\nSe quiser descer a Midsummer Erode, a Game Rant diz para atirar nas cordas. Para a coleção não é preciso.\n\n## Comece pela Candyman Scorcher\n\nA Game Rant testou dois salvamentos: com 54% do jogo a bicicleta estava no lugar; com 70%, não estava mais. É um teste só, e a MetaForge não fala disso. Na dúvida, escaneie esta primeiro.\n\n## Aproveite a viagem\n\n- **Em Little Cuba:** a MetaForge aponta uma carta colecionável na beira do telhado, ao lado da escada, e um revólver Low Point Nipper .38 num duto de ventilação.\n- **Atrás da loja de sapatos:** há um cofre pequeno perto da Glacier Erode, segundo a MetaForge.\n- **Na frente da Sarena's:** outros dois veículos de destaque ficam por perto, o Partytime Caddy e o Fruit Outlet Walton.\n\n## Não confunda com a moto da árvore\n\nA moto pendurada numa árvore é a [Nagasaki Hung Carbon RS](/gta-6/veiculos/hung-carbon-rs/), perto de Ambrosia. Ela é de outra coleção e pode ser sua.\n\n## Outras coleções de escanear\n\nVeja os [carros dourados](/gta-6/veiculos/carros-dourados-colecao-blinged-up/) e os [doze destaques de Key Lento](/gta-6/veiculos/key-lento-destaques/).\n\n## Quer motor?\n\nVeja as [melhores motos do GTA 6 e onde achar cada uma](/gta-6/veiculos/melhores-motos/).\n\n## O que ainda não se sabe\n\n- Em que ponto da história a Candyman Scorcher some, e se ela volta.\n- Se completar as seis dá algum prêmio.\n\n## Grau de certeza\n\n- As seis bicicletas e os lugares: Game Rant e MetaForge. A GTABase confirma cinco dos seis lugares.\n- Só escanear conta: Game Rant e MetaForge.\n- Não dá para registrar: Game Rant e GTABase.\n- Guardas em Little Cuba e o sumiço da Candyman: uma fonte só (Game Rant).\n- Carta, revólver e cofre por perto: uma fonte só (MetaForge).\n\n## Risco\n\nBaixo. O único lugar com inimigos citado é a garagem de Little Cuba.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -6524,7 +6545,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.001",
-  "last_verified_on": "2026-12-27",
+  "last_verified_on": "2026-12-28",
   "evidence_type": "relatos",
   "spoiler_level": "leve",
   "media": [],
@@ -6556,7 +6577,7 @@
   "reviewed_by": null,
   "published_at": "2026-12-27T12:00:00Z",
   "created_at": "2026-12-27T12:00:00Z",
-  "updated_at": "2026-12-27T12:00:00Z",
+  "updated_at": "2026-12-28T12:00:00Z",
   "summary": "",
   "_change_note": "Artigo criado em 27/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. TechTudo, IGN Brasil, MetaForge, Beebom, Game Rant e GTABase; divergências e fonte única ditas.",
   "id": "gta6-antes-do-fim-do-capitulo-2",
@@ -6575,7 +6596,7 @@
   ],
   "reward": "Não perder as missões e os itens que só existem no Capítulo 2",
   "reward_type": "nenhuma",
-  "body_md": "Este guia diz o que se perde, sem contar por quê.\n\n## Onde fica o ponto sem volta\n\nÉ a missão **Checking Out**, que aparece no mapa como **Move to Vice City**. Ela abre depois de Afternoon Delight, quando você junta US$ 15.000 para a mudança.\n\n## O que some e o que fica\n\n| Some | Passa adiante |\n|---|---|\n| Quarto do Starlet Motel como esconderijo | Dinheiro do bolso e do banco |\n| Encontro com o Wyman no estacionamento | Carros |\n| Cartas e revistas de dentro do motel | Missões do Billy e do Moses |\n| | Port Gellhorn e Kelly County |\n\nÉ bem mais leve que o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/), em que o dinheiro some.\n\n## Lista: faça antes de Checking Out\n\n- **Salve à parte.** Use um espaço só para isso. Veja [como salvar o jogo](/gta-6/dicas/como-salvar-o-jogo/).\n- **Starlet Motel:** o Wyman, as cartas, as revistas e o colar da Lucia. O lugar de cada item está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).\n- **Sinuca no cabaré Delights**, depois da missão principal que acontece lá. O IGN Brasil diz que isso libera uma missão secundária mais tarde.\n- **Trabalhos do Kyle**, a partir do cartaz de piloto do motel. É dele o [morango que aumenta o fôlego para sempre](/gta-6/easter-eggs/kyle-morango/).\n- **Turistas desaparecidos:** siga os cartazes até o [Alvan West](/gta-6/easter-eggs/alvan-west/).\n- **Carro da Lucia:** depois de Breakfast Run, busque no [pátio de apreensão](/gta-6/veiculos/patio-de-apreensao/).\n\n## O que trava antes disso\n\n| O quê | O cuidado |\n|---|---|\n| Trabalhos do Kyle | Salve antes de Check Out McKittrick Farm. Se ele morrer ou o avião cair, o resto pode travar |\n| Apresentação da Vicki no Delights | Logo depois de Girls' Trip, entre 15h e 18h do jogo |\n| Colar da Lucia | Pague a Linda cedo: a conta sobe |\n\nSe o Kyle travar, a MetaForge sugere voltar à fazenda e roubar o avião: ele deve mandar mensagem com o próximo trabalho. A parte da Vicki é do TechTudo, que recomenda salvar antes de Girls' Trip.\n\n## O registro grátis da Lucia\n\nNa missão Moses, o primeiro carro da Lucia é registrado de graça. A MetaForge recomenda levar o mais valioso que você conseguir sem rastreador. Use o [WAiNK](/gta-6/dicas/waink/) para conferir antes.\n\n## O que pode ficar para depois\n\n- **Billy:** a história dele continua no Capítulo 3.\n- **Moses:** ele segue comprando carros.\n- **Buddy?**, o último trabalho do Kyle, costuma aparecer só no Capítulo 3.\n- **Roubos**, como o cofre do [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n\n## Durante a missão final\n\nEm Checking Out, pegue a escopeta **Gutterball Moreland 850** em cima da cama, antes de sair do quarto.\n\n## O que ainda não se sabe\n\n- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha.\n- Se dá para recuperar o colar depois da mudança.\n\n## Grau de certeza\n\n- Checking Out como ponto sem volta: TechTudo, Beebom, MetaForge, GTABase e Game Rant.\n- Dinheiro que fica: TechTudo, MetaForge e Game Rant. Carros: TechTudo e MetaForge.\n- Wyman: IGN Brasil, TechTudo, MetaForge, Beebom e GTABase.\n- Risco nos trabalhos do Kyle: MetaForge e Game Rant.\n- Escopeta em cima da cama: Beebom e Game Rant.\n- Sinuca no Delights: IGN Brasil e Game Rant. A missão que ela libera: só o IGN Brasil.\n- Apresentação da Vicki e o total de 27 missões: uma fonte só (TechTudo).\n\n## O próximo ponto sem volta\n\nVeja [o que fazer antes do fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).\n\n## Risco\n\nDepois de Checking Out, o que é do motel não volta sem um salvamento antigo.",
+  "body_md": "Este guia diz o que se perde, sem contar por quê.\n\n## Onde fica o ponto sem volta\n\nÉ a missão **Checking Out**, que aparece no mapa como **Move to Vice City**. Ela abre depois de Afternoon Delight, quando você junta US$ 15.000 para a mudança.\n\n## O que some e o que fica\n\n| Some | Passa adiante |\n|---|---|\n| Quarto do Starlet Motel como esconderijo | Dinheiro do bolso e do banco |\n| Encontro com o Wyman no estacionamento | Carros |\n| Cartas e revistas de dentro do motel | Missões do Billy e do Moses |\n| | Port Gellhorn e Kelly County |\n\nÉ bem mais leve que o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/), em que o dinheiro some.\n\n## Lista: faça antes de Checking Out\n\n- **Salve à parte.** Use um espaço só para isso. Veja [como salvar o jogo](/gta-6/dicas/como-salvar-o-jogo/).\n- **Starlet Motel:** o Wyman, as cartas, as revistas e o colar da Lucia. O lugar de cada item está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).\n- **Sinuca no cabaré Delights**, depois da missão principal que acontece lá. O IGN Brasil diz que isso libera uma missão secundária mais tarde.\n- **Trabalhos do Kyle**, a partir do cartaz de piloto do motel. É dele o [morango que aumenta o fôlego para sempre](/gta-6/easter-eggs/kyle-morango/).\n- **Turistas desaparecidos:** siga os cartazes até o [Alvan West](/gta-6/easter-eggs/alvan-west/).\n- **Carro da Lucia:** depois de Breakfast Run, busque no [pátio de apreensão](/gta-6/veiculos/patio-de-apreensao/).\n\n## O que trava antes disso\n\n| O quê | O cuidado |\n|---|---|\n| Trabalhos do Kyle | Salve antes de Check Out McKittrick Farm. Se ele morrer ou o avião cair, o resto pode travar |\n| Apresentação da Vicki no Delights | Logo depois de Girls' Trip, entre 15h e 18h do jogo |\n| Colar da Lucia | Pague a Linda cedo: a conta sobe. Depois da mudança, reaver é incerto |\n\nSe o Kyle travar, a MetaForge sugere voltar à fazenda e roubar o avião: ele deve mandar mensagem com o próximo trabalho. A parte da Vicki é do TechTudo, que recomenda salvar antes de Girls' Trip.\n\n## O registro grátis da Lucia\n\nNa missão Moses, o primeiro carro da Lucia é registrado de graça. A MetaForge recomenda levar o mais valioso que você conseguir sem rastreador. Use o [WAiNK](/gta-6/dicas/waink/) para conferir antes.\n\n## O que pode ficar para depois\n\n- **Billy:** a história dele continua no Capítulo 3.\n- **Moses:** ele segue comprando carros.\n- **Buddy?**, o último trabalho do Kyle, costuma aparecer só no Capítulo 3.\n- **Roubos**, como o cofre do [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n\n## Durante a missão final\n\nEm Checking Out, pegue a escopeta **Gutterball Moreland 850** em cima da cama, antes de sair do quarto.\n\n## O que ainda não se sabe\n\n- Quanto do motel fica aberto depois. O IGN Brasil diz que dá para visitar; a Beebom e a GTABase dizem que o interior fecha. A Insider Gaming diz que o quarto fecha de vez, mas dá para entrar escondido na recepção.\n- Se o colar da Lucia fica mesmo lá. Só a Insider Gaming diz que ele pode estar na caixa trancada do escritório, para quem não pagou a Linda. O passo a passo está no [guia do Starlet Motel](/gta-6/missoes-secretas/starlet-motel-o-que-fazer-antes-de-sair-capitulo-2/).\n\n## Grau de certeza\n\n- Checking Out como ponto sem volta: TechTudo, Beebom, MetaForge, GTABase e Game Rant.\n- Dinheiro que fica: TechTudo, MetaForge e Game Rant. Carros: TechTudo e MetaForge.\n- Wyman: IGN Brasil, TechTudo, MetaForge, Beebom e GTABase.\n- Risco nos trabalhos do Kyle: MetaForge e Game Rant.\n- Escopeta em cima da cama: Beebom e Game Rant.\n- Sinuca no Delights: IGN Brasil e Game Rant. A missão que ela libera: só o IGN Brasil.\n- Apresentação da Vicki e o total de 27 missões: uma fonte só (TechTudo).\n\n## O próximo ponto sem volta\n\nVeja [o que fazer antes do fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).\n\n## Risco\n\nDepois de Checking Out, o que é do motel não volta sem um salvamento antigo.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -6619,6 +6640,20 @@
     "tipo": "imprensa",
     "data": null,
     "nota": null
+   },
+   {
+    "nome": "Insider Gaming: voltar ao Starlet Motel depois do Capítulo 2",
+    "url": "https://insider-gaming.com/starlet-motel-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: voltar ao Starlet depois do Capítulo 2",
+    "url": "https://criticalhits.com.br/dicas/gta-6-o-que-acontece-ao-voltar-ao-starlet-hotel-depois-do-capitulo-2/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Repete a apuração da Insider Gaming; conta como a mesma origem."
    }
   ],
   "tags": [],
@@ -6701,7 +6736,7 @@
   ],
   "reward": "Não perder os carros, as armas e as missões que só existem no Capítulo 3",
   "reward_type": "nenhuma",
-  "body_md": "Este guia diz o que se perde, sem contar por quê.\n\n## Onde fica o ponto sem volta\n\nÉ a missão **O Assalto do Cartel** (The Cartel Heist). Ela só aparece quando as missões obrigatórias do capítulo acabam.\n\n## O que some e o que fica\n\n| Some | Passa adiante |\n|---|---|\n| Apartamento de Bayside e o laptop da Vanessa | Vice City inteira |\n| Post do 1010, que abre os murais | Lista do Randy |\n| Corrida contra o Yago | Trabalhos do Tyrone |\n| Partes 2 e 3 do Halifax, se você nunca ligar | Recuperar o avião do Pete |\n\n## Carros para garantir\n\n- **[Growler rosa da Vanessa](/gta-6/veiculos/growler-rosa-da-vanessa/):** a pista está no laptop do quarto e o carro numa garagem de La Perle.\n- **[Cheetah do 1010](/gta-6/veiculos/murais-1010/):** começa num post do Snapmatic, depois da missão Dealer's Choice. A GTABase fala em relatos de que o post some entre 46% e 55% do jogo. Faça cedo.\n- **[Hustler do Halifax](/gta-6/veiculos/hustler/):** vem no fim da história da estátua. Aceite a primeira oferta e ele ainda deixa um relógio Crowex com você.\n- **Elegy do Yago:** ele deixa o carro no último trabalho, Brother to Brother. A MetaForge avisa: guarde numa garagem, não na rua.\n- **Carros da porta do Y Hotel:** roube agora os que quiser. No Capítulo 4, isso deixa de ser possível. Confira antes quais estão na [lista do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n\n## Armas que passam uma vez só\n\n- **Pistola do Monty**, na missão Elo Perdido (The Missing Link).\n- **Kalinga .50 do Gil**, no cofre de treino da missão Palavra de Segurança (Safe Word). A MetaForge diz que dá para voltar e abrir antes do assalto.\n- **Taco da Bae-Luxe**, no fim da missão do clipe (Cooties).\n\n## Trabalhos com prazo\n\n| Trabalho | Com quem |\n|---|---|\n| Corrida contra o Yago | Jason. Vem depois de Bumper to Bumper |\n| Buscar a Shayna | Lucia. Ela liga no fim do capítulo |\n| Ligar para o Halifax | Só se você recusou a estátua |\n\nOs dois primeiros aparecem com uma ampulheta no mapa. Vá assim que ela surgir.\n\n## Revistas e livro\n\n- **Two Pricks in the Bush:** na mesa da sala do apartamento, em frente à TV.\n- **Passion B.C.:** no banheiro do apartamento, ao lado da banheira.\n- **Lethal By Design:** no esconderijo do Raul, em Stockyard, na mesa de comida. Pegue durante a missão Credit Check.\n\nA MetaForge diz que há outras cópias das duas revistas pelo mapa.\n\n## Antes do assalto em si\n\n- Na missão Bricked Up, pegue a **bolsa vermelha** antes de sair do primeiro cômodo: rende US$ 3.500.\n- Quanto mais [torres de celular](/gta-6/guia/hidden-charges-torres-de-celular/) você derrubar, mais tempo tem no banco.\n- O Solo Jugadores sugere vender antes o que você roubou, por precaução.\n\n## O que pode ficar para depois\n\n- **Randy e Tyrone:** as duas listas continuam até depois da história.\n- **Avião do Pete:** dá para fazer também no Capítulo 4.\n- **Joias do Yasmani:** nenhuma fonte diz que se perdem, mas vale [adiantar](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/).\n\n## O que ainda não se sabe\n\n- Se alguma parte do dinheiro ou dos carros muda na virada. As fontes que lemos não falam de perda, ao contrário do [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/).\n- O momento exato em que a volta se fecha. A MetaForge diz que há uma folga no fim do assalto; o Solo Jugadores, que tudo fecha ao começar a primeira missão do Capítulo 4.\n\n## Grau de certeza\n\n- O Assalto do Cartel como ponto sem volta: TechTudo, MetaForge e GTABase.\n- Growler, Yago e Halifax: TechTudo, MetaForge e GTABase.\n- Murais e carros do Y Hotel: MetaForge e GTABase.\n- Pistola do Monty: TechTudo, MetaForge e Solo Jugadores. O TechTudo e o Solo Jugadores escrevem 1992; a MetaForge, 1922.\n- Bolsa vermelha: MetaForge e Solo Jugadores.\n- Shayna, Elegy do Yago e Lethal By Design: uma fonte só (MetaForge).\n\n## Os outros capítulos\n\nVeja também o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/) e o [fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/).\n\n## Risco\n\nDepois do assalto, o que ficou no apartamento não volta sem um salvamento antigo.",
+  "body_md": "Este guia diz o que se perde, sem contar por quê.\n\n## Onde fica o ponto sem volta\n\nÉ a missão **O Assalto do Cartel** (The Cartel Heist). Ela só aparece quando as missões obrigatórias do capítulo acabam.\n\n## O que some e o que fica\n\n| Some | Passa adiante |\n|---|---|\n| Apartamento de Bayside e o laptop da Vanessa | Vice City inteira |\n| Post do 1010, que abre os murais | Lista do Randy |\n| Corrida contra o Yago | Trabalhos do Tyrone |\n| Partes 2 e 3 do Halifax, se você nunca ligar | Recuperar o avião do Pete |\n\n## Carros para garantir\n\n- **[Growler rosa da Vanessa](/gta-6/veiculos/growler-rosa-da-vanessa/):** a pista está no laptop do quarto e o carro numa garagem de La Perle.\n- **[Cheetah do 1010](/gta-6/veiculos/murais-1010/):** começa num post do Snapmatic, depois da missão Dealer's Choice. A GTABase fala em relatos de que o post some entre 46% e 55% do jogo. Faça cedo.\n- **[Hustler do Halifax](/gta-6/veiculos/hustler/):** vem no fim da história da estátua. Aceite a primeira oferta e ele ainda deixa um relógio Crowex com você.\n- **Elegy do Yago:** ele deixa o carro no último trabalho, Brother to Brother. A MetaForge avisa: guarde numa garagem, não na rua.\n- **Carros da porta do Y Hotel:** roube agora os que quiser. No Capítulo 4, isso deixa de ser possível. Confira antes quais estão na [lista do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/).\n\n## Armas que passam uma vez só\n\n- **Pistola do Monty**, na missão Elo Perdido (The Missing Link).\n- **Kalinga .50 do Gil**, no cofre de treino da missão Palavra de Segurança (Safe Word). A MetaForge diz que dá para voltar e abrir antes do assalto.\n- **Taco da Bae-Luxe**, no fim da missão do clipe (Cooties).\n\n## Trabalhos com prazo\n\n| Trabalho | Com quem |\n|---|---|\n| Corrida contra o Yago | Jason. Vem depois de Bumper to Bumper |\n| Buscar a Shayna | Lucia. Ela liga no fim do capítulo |\n| Ligar para o Halifax | Só se você recusou a estátua |\n\nOs dois primeiros aparecem com uma ampulheta no mapa. Vá assim que ela surgir.\n\n## Revistas e livro\n\n- **Two Pricks in the Bush:** na mesa da sala do apartamento, em frente à TV.\n- **Passion B.C.:** no banheiro do apartamento, ao lado da banheira.\n- **Lethal By Design:** no esconderijo do Raul, em Stockyard, na mesa de comida. Pegue durante a missão Credit Check.\n\nA MetaForge diz que há outras cópias das duas revistas pelo mapa.\n\n## Antes do assalto em si\n\n- Na missão Bricked Up, pegue a **bolsa vermelha** antes de sair do primeiro cômodo: rende US$ 3.500.\n- Quanto mais [torres de celular](/gta-6/guia/hidden-charges-torres-de-celular/) você derrubar, mais tempo tem no banco.\n- O Solo Jugadores sugere vender antes o que você roubou, por precaução.\n\n## O que pode ficar para depois\n\n- **Randy e Tyrone:** as duas listas continuam até depois da história.\n- **Avião do Pete:** dá para fazer também no Capítulo 4.\n- **Joias do Yasmani:** nenhuma fonte diz que se perdem, mas vale [adiantar](/gta-6/missoes-secretas/trabalhos-de-joalheria-do-yasmani/).\n\n## O que ainda não se sabe\n\n- Se alguma parte do dinheiro ou dos carros muda na virada. As fontes que lemos não falam de perda, ao contrário do [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/).\n- O momento exato em que a volta se fecha. A MetaForge diz que há uma folga no fim do assalto; o Solo Jugadores, que tudo fecha ao começar a primeira missão do Capítulo 4.\n\n## Grau de certeza\n\n- O Assalto do Cartel como ponto sem volta: TechTudo, MetaForge e GTABase.\n- Growler, Yago e Halifax: TechTudo, MetaForge e GTABase.\n- Murais e carros do Y Hotel: MetaForge e GTABase.\n- Pistola do Monty: TechTudo, MetaForge e Solo Jugadores. O TechTudo e o Solo Jugadores escrevem 1992; a MetaForge, 1922.\n- Bolsa vermelha: MetaForge e Solo Jugadores.\n- Shayna, Elegy do Yago e Lethal By Design: uma fonte só (MetaForge).\n\n## Os outros capítulos\n\nVeja também o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/) e o [fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/).\n\n## Corridas de rua\n\nElas abrem neste capítulo. Veja [onde ficam e como ganhar](/gta-6/dicas/corridas-de-rua/).\n\n## O próximo ponto sem volta\n\nVeja [o que fazer antes do fim do Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/).\n\n## Risco\n\nDepois do assalto, o que ficou no apartamento não volta sem um salvamento antigo.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -6815,7 +6850,7 @@
   ],
   "reward": "Relógios para usar, parte dos Estilos Descobertos dos 100% e dois códigos de tempo",
   "reward_type": "item",
-  "body_md": "## Para que servem\n\n- **Usar:** no guarda-roupa, em Acessórios, Relógios. Cada um só serve em um dos dois, Jason ou Lucia.\n- **100%:** contam nos Estilos Descobertos.\n- **10 relógios:** código que adianta a hora do jogo.\n- **20 relógios:** código que para a hora do jogo.\n\n## Os dez mais tranquilos para começar\n\nFicam em casas, terraços e no aeroporto. As fontes não citam gangue em nenhum deles.\n\n| Onde | Relógio | De quem |\n|---|---|---|\n| [Vespucci Island, casa do sudeste](/gta-6/armas-e-itens/relogio-bg-ark-royal-ashore-chrono-vespucci-island/) | Ark Royal Chrono | Lucia |\n| [Vespucci Island, casa do norte](/gta-6/armas-e-itens/relogio-crowex-ambassador-vespucci-island/) | Crowex Ambassador | Lucia |\n| [Casanova Island](/gta-6/armas-e-itens/relogio-crowex-octane-kaleidoscope-casanova-island/) | Octane Kaleidoscope | Jason |\n| Capri, Clovis Way | Argonaut | Jason |\n| Capri, casa branca da Coconut Cove | Crowex Ambassador | Jason |\n| Capri, casa ao lado, na Coconut Cove | Ark Royal Ashore | Lucia |\n| Capri, casa do sul, na Ravella Drive | Ark Royal Chrono | Lucia |\n| Ocean Beach, Luxx Artemis Heights | Submerge Ratface | Jason |\n| Ocean Beach, prédio Condatis | Haute Grandeur | Jason |\n| Aeroporto, achados e perdidos | Ark Royal Ashore | Jason |\n\nNas casas, o relógio fica no quarto de cima ou no principal. Em Ocean Beach, suba de elevador até o terraço e olhe junto aos sofás.\n\n## Outras casas e lugares\n\n- **Key Lento:** Novak Laurent Alcázar, da Lucia, na [casa da festa](/gta-6/veiculos/spiderweb-coquette-casa-da-festa-key-lento-codigo-garagem/).\n- **Catalan Key:** Argonaut, no [sofá azul da sacada da mansão do sul](/gta-6/armas-e-itens/relogio-novak-laurent-argonaut-catalan-key/). Desça pelo telhado.\n- **Waning Sands:** Ark Royal, da Lucia, numa casa da Mamey Circle.\n- **Leaf Links:** Ark Royal Quantum, do Jason, na garagem de uma mansão da Delamore Drive.\n- **Lake Tallaloko:** Ambassador Sprunk, do Jason, no andar de cima da cabana a oeste do lago.\n- **Perto do aeroporto:** Octane Plutus, da Lucia, no último andar de um prédio de apartamentos, no quarto.\n- **Porto:** Ambassador rosé, da Lucia, na [garagem do Terminal E](/gta-6/dinheiro/terminal-e-porto/).\n\n## Dentro de cofre\n\n| Onde | Como abrir |\n|---|---|\n| [Iate virado de Belpoint](/gta-6/dinheiro/iate-belpoint/) | Código 731997 |\n| [Marbelle Hotel, em Crosstown](/gta-6/dinheiro/maribel/) | Código 955214 |\n| Rockridge, Augie's Accounting | Arrombe o cofre |\n| Little Cuba, prédio da Farmacia Tu Salud | Arrombe o cofre |\n\nO do iate e os dois arrombados são do Jason. O do hotel é da Lucia.\n\n## Em esconderijo de gangue\n\nVá armado e com colete. O passo a passo está em cada ficha.\n\n- **Bobcat Key:** [Palmer Fishing Warehouse](/gta-6/dinheiro/palmer/).\n- **Watson Bay:** [mansão da La Polilla Negra](/gta-6/armas-e-itens/watson-mansao/).\n- **Port Gellhorn:** [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n- **Balsero:** [Leonida Carrier Warehouse](/gta-6/veiculos/carrier/) e [Saber Shipping Facility](/gta-6/armas-e-itens/saber-facility/).\n- **Little Cuba:** [Casa Guardia](/gta-6/dinheiro/casa-guardia/).\n- **Southside:** [Kamar Devon](/gta-6/armas-e-itens/kamar-devon/) e [Southside Trap House](/gta-6/dinheiro/southside-trap-house/).\n\n## Os que pedem um truque\n\n- **[Domestobot](/gta-6/easter-eggs/domestobot/):** mire no robô e xingue. O compartimento abre.\n- **[Gene, o pelado](/gta-6/missoes-secretas/gene/):** leve para casa, despiste quem persegue e acoberte a história dele.\n- **[Contêiner de Millport](/gta-6/armas-e-itens/conteineres-de-millport/):** fica no alto da pilha. Precisa da ferramenta de corte, que só vem no Capítulo 3.\n\n## Os dois que mudam de lugar\n\n- **Ark Royal Chrono branco, da Lucia:** aparece em acampamentos de praia. Todas as fontes citam Dalton Island; a MetaForge achou sete pontos, entre eles Waning Sands, Washington Beach e Ocean Beach. Se vir um cachorro na praia, siga.\n- **Ark Royal Quantum cinza, da Lucia:** no cofre da casa de um jogador de realidade virtual, que pode estar em Key Lento, Capri ou Ambrosia. Se ele não estiver, saia da área e volte.\n\n## Os dois códigos de tempo\n\n| Relógios | Setas |\n|---|---|\n| 10: adianta a hora | ↓ → ↑ ↓ → ↑ ↑ |\n| 20: para a hora | ↓ → ↑ ↓ → ↑ ← |\n\nSó valem depois do fim da história. Com código ligado, o jogo não salva e os troféus param. Veja [como usar os códigos](/gta-6/guia/cheats/).\n\n## E o relógio do Halifax?\n\nO Halifax, do [caso da estátua](/gta-6/veiculos/hustler/), deixa um Crowex Octane Bobby Ambrose com você no Capítulo 3. A Beebom o trata como o mesmo relógio do Palmer. A MetaForge e a GTABase listam no Palmer um modelo dourado e preto e não põem o Bobby Ambrose entre os 34. Na dúvida, pegue os dois.\n\n## Onde as fontes divergem\n\n- **Dois Argonaut trocados:** a Beebom põe o de safira em Catalan Key e o de diamante no Kamar Devon. A MetaForge diz o contrário. Indo aos dois lugares, você pega os dois.\n- **Relógio do Palmer:** do Jason para a Beebom, da Lucia para a MetaForge.\n- **Número de lugares:** são 34 relógios em 39 pontos, segundo a GTABase, porque alguns podem aparecer em mais de um.\n\n## Grau de certeza\n\n- Os 34 lugares: Beebom, TechTudo e MetaForge batem na região, com as divergências acima.\n- Não dá para vender: Beebom, TechTudo e GTABase.\n- Setas dos dois códigos: GTABase e TechTudo. O TechTudo cita a GTABase entre as fontes dele, então as duas não são independentes.\n- 70 de 79 Estilos Descobertos: uma fonte só (GTABase).\n\n## Risco\n\nMédio: invadir casa pode chamar a polícia, e os esconderijos têm guardas armados.",
+  "body_md": "## Para que servem\n\n- **Usar:** no guarda-roupa, em Acessórios, Relógios. Cada um só serve em um dos dois, Jason ou Lucia.\n- **100%:** contam nos Estilos Descobertos. Veja [a lista dos 100%](/gta-6/dicas/como-fazer-100/).\n- **10 relógios:** código que adianta a hora do jogo.\n- **20 relógios:** código que para a hora do jogo.\n\n## Os dez mais tranquilos para começar\n\nFicam em casas, terraços e no aeroporto. As fontes não citam gangue em nenhum deles.\n\n| Onde | Relógio | De quem |\n|---|---|---|\n| [Vespucci Island, casa do sudeste](/gta-6/armas-e-itens/relogio-bg-ark-royal-ashore-chrono-vespucci-island/) | Ark Royal Chrono | Lucia |\n| [Vespucci Island, casa do norte](/gta-6/armas-e-itens/relogio-crowex-ambassador-vespucci-island/) | Crowex Ambassador | Lucia |\n| [Casanova Island](/gta-6/armas-e-itens/relogio-crowex-octane-kaleidoscope-casanova-island/) | Octane Kaleidoscope | Jason |\n| Capri, Clovis Way | Argonaut | Jason |\n| Capri, casa branca da Coconut Cove | Crowex Ambassador | Jason |\n| Capri, casa ao lado, na Coconut Cove | Ark Royal Ashore | Lucia |\n| Capri, casa do sul, na Ravella Drive | Ark Royal Chrono | Lucia |\n| Ocean Beach, Luxx Artemis Heights | Submerge Ratface | Jason |\n| Ocean Beach, prédio Condatis | Haute Grandeur | Jason |\n| Aeroporto, achados e perdidos | Ark Royal Ashore | Jason |\n\nNas casas, o relógio fica no quarto de cima ou no principal. Em Ocean Beach, suba de elevador até o terraço e olhe junto aos sofás.\n\n## Outras casas e lugares\n\n- **Key Lento:** Novak Laurent Alcázar, da Lucia, na [casa da festa](/gta-6/veiculos/spiderweb-coquette-casa-da-festa-key-lento-codigo-garagem/).\n- **Catalan Key:** Argonaut, no [sofá azul da sacada da mansão do sul](/gta-6/armas-e-itens/relogio-novak-laurent-argonaut-catalan-key/). Desça pelo telhado.\n- **Waning Sands:** Ark Royal, da Lucia, numa casa da Mamey Circle.\n- **Leaf Links:** Ark Royal Quantum, do Jason, na garagem de uma mansão da Delamore Drive.\n- **Lake Tallaloko:** Ambassador Sprunk, do Jason, no andar de cima da cabana a oeste do lago.\n- **Perto do aeroporto:** Octane Plutus, da Lucia, no último andar de um prédio de apartamentos, no quarto.\n- **Porto:** Ambassador rosé, da Lucia, na [garagem do Terminal E](/gta-6/dinheiro/terminal-e-porto/).\n\n## Dentro de cofre\n\n| Onde | Como abrir |\n|---|---|\n| [Iate virado de Belpoint](/gta-6/dinheiro/iate-belpoint/) | Código 731997 |\n| [Marbelle Hotel, em Crosstown](/gta-6/dinheiro/maribel/) | Código 955214 |\n| Rockridge, Augie's Accounting | Arrombe o cofre |\n| Little Cuba, prédio da Farmacia Tu Salud | Arrombe o cofre |\n\nO do iate e os dois arrombados são do Jason. O do hotel é da Lucia.\n\n## Em esconderijo de gangue\n\nVá armado e com colete. O passo a passo está em cada ficha.\n\n- **Bobcat Key:** [Palmer Fishing Warehouse](/gta-6/dinheiro/palmer/).\n- **Watson Bay:** [mansão da La Polilla Negra](/gta-6/armas-e-itens/watson-mansao/).\n- **Port Gellhorn:** [boliche Kingpin](/gta-6/dinheiro/kingpin/).\n- **Balsero:** [Leonida Carrier Warehouse](/gta-6/veiculos/carrier/) e [Saber Shipping Facility](/gta-6/armas-e-itens/saber-facility/).\n- **Little Cuba:** [Casa Guardia](/gta-6/dinheiro/casa-guardia/).\n- **Southside:** [Kamar Devon](/gta-6/armas-e-itens/kamar-devon/) e [Southside Trap House](/gta-6/dinheiro/southside-trap-house/).\n\n## Os que pedem um truque\n\n- **[Domestobot](/gta-6/easter-eggs/domestobot/):** mire no robô e xingue. O compartimento abre.\n- **[Gene, o pelado](/gta-6/missoes-secretas/gene/):** leve para casa, despiste quem persegue e acoberte a história dele.\n- **[Contêiner de Millport](/gta-6/armas-e-itens/conteineres-de-millport/):** fica no alto da pilha. Precisa da ferramenta de corte, que só vem no Capítulo 3.\n\n## Os dois que mudam de lugar\n\n- **Ark Royal Chrono branco, da Lucia:** aparece em acampamentos de praia. Todas as fontes citam Dalton Island; a MetaForge achou sete pontos, entre eles Waning Sands, Washington Beach e Ocean Beach. Se vir um cachorro na praia, siga.\n- **Ark Royal Quantum cinza, da Lucia:** no cofre da casa de um jogador de realidade virtual, que pode estar em Key Lento, Capri ou Ambrosia. Se ele não estiver, saia da área e volte.\n\n## Os dois códigos de tempo\n\n| Relógios | Setas |\n|---|---|\n| 10: adianta a hora | ↓ → ↑ ↓ → ↑ ↑ |\n| 20: para a hora | ↓ → ↑ ↓ → ↑ ← |\n\nSó valem depois do fim da história. Com código ligado, o jogo não salva e os troféus param. Veja [como usar os códigos](/gta-6/guia/cheats/).\n\n## E o relógio do Halifax?\n\nO Halifax, do [caso da estátua](/gta-6/veiculos/hustler/), deixa um Crowex Octane Bobby Ambrose com você no Capítulo 3. A Beebom o trata como o mesmo relógio do Palmer. A MetaForge e a GTABase listam no Palmer um modelo dourado e preto e não põem o Bobby Ambrose entre os 34. Na dúvida, pegue os dois.\n\n## Onde as fontes divergem\n\n- **Dois Argonaut trocados:** a Beebom põe o de safira em Catalan Key e o de diamante no Kamar Devon. A MetaForge diz o contrário. Indo aos dois lugares, você pega os dois.\n- **Relógio do Palmer:** do Jason para a Beebom, da Lucia para a MetaForge.\n- **Número de lugares:** são 34 relógios em 39 pontos, segundo a GTABase, porque alguns podem aparecer em mais de um.\n\n## Grau de certeza\n\n- Os 34 lugares: Beebom, TechTudo e MetaForge batem na região, com as divergências acima.\n- Não dá para vender: Beebom, TechTudo e GTABase.\n- Setas dos dois códigos: GTABase e TechTudo. O TechTudo cita a GTABase entre as fontes dele, então as duas não são independentes.\n- 70 de 79 Estilos Descobertos: uma fonte só (GTABase).\n\n## Risco\n\nMédio: invadir casa pode chamar a polícia, e os esconderijos têm guardas armados.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -6857,5 +6892,1062 @@
   "tags": [],
   "seo_title": "Relógios de luxo no GTA 6: localização dos 34 e para que servem",
   "seo_description": "Onde achar os 34 relógios de luxo do GTA 6, região por região, com os códigos dos cofres. Veja quais dão para pegar sem briga e o que 10 e 20 liberam."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 4,
+  "progress_required": "Antes de pegar o bilhete na recepção do Y Hotel, que começa a missão Tarde (Sunset)",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não se aplica",
+  "common_mistakes": [
+   "Deixar Má conduta! para o fim do capítulo: ela some quando Cabo de guerra começa.",
+   "Ver a ampulheta da Shayna e ir fazer outra coisa: a missão falha e não volta.",
+   "Entrar na van do assalto sem olhar o chão: a arma do Francisco fica para trás.",
+   "Sair do clube no fim de Atrações principais (Headliners) sem pegar a pistola do DWNPLY.",
+   "Pegar o bilhete do Y Hotel com o dinheiro todo na conta."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-28",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Qual é a última missão do Capítulo 4 do GTA 6?",
+    "a": "Estaca zero (Starting From Zero). Ela começa direto depois de Tarde (Sunset), sem tempo livre no meio. Por isso o limite é antes de Tarde."
+   },
+   {
+    "q": "Dá para continuar livre depois do assalto ao aeroporto?",
+    "a": "Dá. Entre o assalto e o bilhete do Y Hotel você anda pelo mapa à vontade. É a hora de fechar o que faltou."
+   },
+   {
+    "q": "Os cofres dos grandes bancos se perdem?",
+    "a": "MetaForge e Solo Jugadores dizem que não: dá para fazer depois da história. O TechTudo os põe na lista de perdíveis. Na dúvida, faça pelo menos a primeira visita ao café antes do bilhete."
+   },
+   {
+    "q": "Quantas missões tem o Capítulo 4 do GTA 6?",
+    "a": "São 25 principais, segundo o TechTudo e o Solo Jugadores. A GTABase conta 27."
+   },
+   {
+    "q": "Perder essas missões atrapalha os 100%?",
+    "a": "Segundo a Beebom, não. O que se perde são as recompensas: dinheiro, um carro e armas únicas."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-28T12:00:00Z",
+  "created_at": "2026-12-28T12:00:00Z",
+  "updated_at": "2026-12-28T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 28/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. TechTudo, MetaForge, Solo Jugadores e Beebom; divergências e fonte única ditas.",
+  "id": "gta6-antes-do-fim-do-capitulo-4",
+  "category_id": "gta6-dicas",
+  "slug": "antes-do-fim-do-capitulo-4",
+  "title": "O que fazer antes do fim do Capítulo 4 do GTA 6",
+  "direct_answer": "O ponto sem volta do Capítulo 4 do GTA 6 é o bilhete no balcão da recepção do Y Hotel, que começa a missão Tarde (Sunset). Mas parte das coisas some antes: faça Má conduta! (Bad Driver!) antes de Cabo de guerra (Power Play), atenda a Shayna assim que ela ligar e pegue a LMG 6 do Francisco no assalto ao aeroporto. Antes do bilhete, salve num espaço separado e saque dinheiro.",
+  "location_text": null,
+  "steps": [
+   "Faça os encontros e as atividades de casal antes da missão Ganhando massa (Making Gainz).",
+   "Como Lucia, vá buscar a Shayna assim que a ampulheta aparecer no mapa.",
+   "Faça Má conduta! (Bad Driver!) antes de começar Cabo de guerra (Power Play).",
+   "Na primeira missão do Pete, pegue o KZ-59 e abra o cofre antes de subir no avião.",
+   "No fim do assalto ao aeroporto, pegue a LMG 6 do Francisco antes de entrar na van.",
+   "Saque dinheiro, encha colete e munição e salve num espaço separado. Só então pegue o bilhete no Y Hotel."
+  ],
+  "reward": "Não perder as missões e as armas que só existem no Capítulo 4",
+  "reward_type": "nenhuma",
+  "body_md": "Este guia diz o que se perde, sem contar o que acontece na história.\n\n## Onde fica o ponto sem volta\n\nÉ o **bilhete no balcão da recepção do Y Hotel**. Ele aparece depois do assalto ao aeroporto, a missão Turbulência no Aeroporto de Vice City (VCIA Takedown). Quem pega o bilhete começa **Tarde** (Sunset) e só volta a andar livre no Capítulo 5.\n\nNão confunda com o balcão do concierge Santino. É o da recepção.\n\n## O que some antes disso\n\n| O quê | Faça antes de |\n|---|---|\n| Atividades de casal | Ganhando massa (Making Gainz) |\n| Má conduta! (Bad Driver!) | Cabo de guerra (Power Play) |\n| Buscar a Shayna | A ampulheta do mapa acabar |\n| LMG 6 do Francisco | Entrar na van do assalto |\n| Barco da Edição Ultimate | O bilhete do Y Hotel |\n\n## As missões com prazo\n\n- **[Má conduta!](/gta-6/missoes-secretas/bad-driver-poupar-ou-matar-felipe/)** (Bad Driver!): a Andrea pede depois de Duro de festejar (Party Hard). Matar o Felipe rende US$ 20.000. Poupar rende um Impaler '80 preto, buscado depois em Millport. O Solo Jugadores sugere pegar o carro também antes de Cabo de guerra.\n- **A ligação da Shayna** (This Is a Free Call From...): só com a Lucia. A Beebom diz que ela liga quando você passa perto de Hamlet. Largue tudo e vá até a prisão.\n- **Atividades de casal:** de Ganhando massa até o assalto, Jason e Lucia só se encontram no quarto do hotel. Se você está subindo o [relacionamento](/gta-6/dicas/relacionamento-jason-e-lucia/), adiante os encontros.\n\n## Armas que passam uma vez só\n\n- **LMG 6 do Francisco:** no chão, perto da van de fuga, no fim do assalto ao aeroporto. Pegue com o Jason enquanto a Andrea carrega as bolsas.\n- **KZ-59 do Pete:** na sala dos fundos do hangar em Sundown, atrás da porta vermelha, na primeira missão dele no capítulo. Pegue antes de subir no avião. O cofre da mesma sala abre com **3718**.\n- **K17 do DWNPLY:** pistola branca e dourada, no camarim do Club VYB, na missão Atrações principais (Headliners). Quando o Dre'Quan perguntar, escolha ficar no clube e volte ao camarim.\n\n## Carros e moto para pegar\n\n- **Dois carros grátis:** em Carros da companhia (Company Cars), cada um dos dois escolhe um na Status Auto Imports, em Bayside. O Comet S2 é o mais rápido e o Kamacho vai melhor na terra. Veja [os cinco lado a lado](/gta-6/veiculos/carro-gratis-status-auto-imports/). Uma garagem em Thompson Court vem junto, segundo a MetaForge.\n- **KD's SFB 1000:** superesportiva deixada pelo Dre'Quan em La Perle, depois de Disparos fotográficos (Photo/Shoot). Está entre as [melhores motos do jogo](/gta-6/veiculos/melhores-motos/).\n- **[Lista do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/):** ganha carros novos no capítulo. Ela continua depois da história, então não precisa correr.\n- **Barco Squalo:** só para quem tem a Edição Ultimate. Fica em Washington Beach.\n\n## Antes de pegar o bilhete\n\n- **Dinheiro:** a conta fica congelada na última parte do capítulo. Gaste antes o que ia gastar e saque um pouco no caixa eletrônico. Veja [como funciona o BuckMe](/gta-6/dinheiro/buckme/).\n- **Colete e munição:** encha os dois. As próximas missões vêm em sequência.\n- **Coisas roubadas:** o Solo Jugadores sugere vender antes.\n- **Salvamento separado:** TechTudo e MetaForge avisam que as escolhas daqui para a frente contam para os [finais](/gta-6/guia/finais/).\n\n## O que pode ficar para depois\n\n- **Festa do Eddie Acosta:** só oferece um NFT de US$ 20.000 que não serve para nada. Pode recusar.\n- **Cofres dos oito grandes bancos:** abrem depois do assalto ao aeroporto. O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/).\n- **Entregas do Pete:** a Beebom e o Solo Jugadores sugerem fazer antes, mas nenhum dos dois mostra que elas se perdem.\n\n## O que ainda não se sabe\n\n- Quanto tempo a ampulheta da Shayna dura. Nenhuma fonte dá o número.\n- Se guardar dinheiro na poupança do BuckMe escapa do congelamento. Só a Beebom sugere isso.\n- Se o KZ-59 do Pete ainda está no hangar depois da missão.\n\n## Grau de certeza\n\n- Bilhete do Y Hotel e missão Tarde como ponto sem volta: MetaForge, Solo Jugadores e Beebom.\n- Má conduta! antes de Cabo de guerra e prazo da Shayna: as quatro fontes.\n- LMG 6 do Francisco e KZ-59 do Pete: MetaForge, Solo Jugadores e Beebom. O TechTudo diz que só missões e o barco se perdem.\n- Código 3718: MetaForge e Beebom.\n- K17 do DWNPLY: MetaForge e KeenGamer.\n- Momento da ligação da Shayna: as fontes divergem. A MetaForge a recebeu no fim do Capítulo 3; a Beebom, depois de Assistência jurídica (Lawyer Up).\n\n## Os outros capítulos\n\nVeja também o [fim do Capítulo 1](/gta-6/dicas/antes-do-fim-do-capitulo-1/), o [fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/) e o [fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).\n\n## Risco\n\nDepois do bilhete, só um salvamento antigo traz de volta o que ficou para trás.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "TechTudo: perdíveis do Capítulo 4",
+    "url": "https://www.techtudo.com.br/guia/2026/11/capitulo-4-de-gta-6-todos-os-itens-missoes-e-conteudos-perdiveis-edjogos.ghtml",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: perdíveis e ponto sem volta do Capítulo 4",
+    "url": "https://metaforge.app/gta-6/gta-6-chapter-4-missables-point-of-no-return",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Solo Jugadores: itens perdíveis do Capítulo 4",
+    "url": "https://www.solojugadores.com/pt/gta-vi-itens-perdiveis-capitulo-4/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Solo Jugadores: Capítulo 4 passo a passo",
+    "url": "https://www.solojugadores.com/pt/gta-vi-historia-capitulo-4-passo-a-passo/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Beebom: perdíveis do Capítulo 4",
+    "url": "https://beebom.com/gta-6-chapter-4-missables-items/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "GTA 6: o que fazer antes de ir para o Capítulo 5",
+  "seo_description": "O ponto sem volta do Capítulo 4 do GTA 6 é o bilhete no balcão do Y Hotel. Veja as missões, armas e carros que somem e o que preparar antes de pegar."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": "Depende da moto: três não citam missão, duas pedem a ferramenta de corte do Capítulo 3 e uma vem no Capítulo 4",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Nenhuma fonte diz que alguma se perde de vez",
+  "common_mistakes": [
+   "Levar superesportiva para a terra: todas as cinco mais rápidas têm nota 2,3 fora de estrada.",
+   "Achar a garagem da Alvino vazia e desistir: salve, recarregue ou volte mais tarde.",
+   "Largar a moto na rua sem registrar.",
+   "Ir atrás das motos de contêiner sem a ferramenta de corte."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-28",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Qual é a moto mais rápida do GTA 6?",
+    "a": "A Principe Burnished Alvino, com 7,6 de velocidade e 8,3 de aceleração. Fica numa garagem de mansão em Starfish Island."
+   },
+   {
+    "q": "Qual a melhor moto para trilha no GTA 6?",
+    "a": "A Sunset Sanchez tem a maior nota na terra, 8,1, mas é lenta: 3,9. A Sandblasted Cliffhanger tem 7,7 na terra e 5,3 de velocidade."
+   },
+   {
+    "q": "Como pegar a SFB 1000 do KD?",
+    "a": "Termine Disparos fotográficos (Photo/Shoot), no Capítulo 4, e espere a mensagem do Dre'Quan. A moto fica no pátio atrás da oficina de La Perle, ao lado do Pay 'n' Spray."
+   },
+   {
+    "q": "Tem moto grátis no GTA 6?",
+    "a": "Tem. Quase todas desta lista você acha no mapa. O que custa é o registro: de US$ 2.600 a US$ 9.150 nas mais rápidas."
+   },
+   {
+    "q": "Moto é mais rápida que carro no GTA 6?",
+    "a": "Depende do carro. Compare as notas lado a lado no nosso comparador de veículos."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-28T12:00:00Z",
+  "created_at": "2026-12-28T12:00:00Z",
+  "updated_at": "2026-12-28T12:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 28/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Notas do comparador do site; lugares da GTABase, Insider Gaming e MetaForge.",
+  "id": "gta6-melhores-motos",
+  "category_id": "gta6-veiculos",
+  "slug": "melhores-motos",
+  "title": "Melhores motos do GTA 6 e onde achar cada uma",
+  "direct_answer": "A moto mais rápida do GTA 6 é a Burnished Alvino, com nota 7,6 de velocidade, numa garagem de Starfish Island. Depois vêm a Emilio's Lectro (7,4), a KD's SFB 1000 (7,1) e a Smokescreen Carbon RS (7,0). Na terra, a maior nota é da Sunset Sanchez (8,1), mas a Sandblasted Cliffhanger corre mais. Para pegar cedo, vá na Hung Carbon RS, presa numa árvore perto de Belville: sai destrancada.",
+  "location_text": "Leonida inteira: as mais rápidas ficam em Vice City",
+  "steps": [
+   "Quer uma boa sem esperar a história? Derrube a Hung Carbon RS da árvore, perto de Belville.",
+   "Quer a mais rápida? Vá à garagem da Burnished Alvino, em Starfish Island.",
+   "No Capítulo 4, depois de Disparos fotográficos, busque a KD's SFB 1000 em La Perle.",
+   "Para trilha, procure a Sunset Sanchez em Grayson ou a Sandblasted Cliffhanger na Breakwater Quarry.",
+   "Registre a moto num Pay 'n' Spray para não perder."
+  ],
+  "reward": "Moto rápida para fuga, corrida ou trilha",
+  "reward_type": "veiculo",
+  "body_md": "## As cinco mais rápidas\n\n| Moto | Velocidade | Onde |\n|---|---|---|\n| [Burnished Alvino](/gta-6/veiculos/alvino-starfish/) | 7,6 | Starfish Island |\n| [Emilio's Lectro](/gta-6/veiculos/emilios-lectro/) | 7,4 | Rockridge |\n| KD's SFB 1000 | 7,1 | La Perle |\n| Smokescreen Carbon RS | 7,0 | Port Gellhorn |\n| Principe Alvino V1 | 6,9 | Na rua, sem ponto fixo |\n\nA nota vai de 0 a 10 e é a do jogo. Logo atrás vêm a Carbon RS comum e a [Hung Carbon RS](/gta-6/veiculos/hung-carbon-rs/), as duas com 6,7.\n\n## Como pegar cada uma\n\n- **[Burnished Alvino](/gta-6/veiculos/alvino-starfish/):** garagem de uma mansão na Sabal Circle, com guardas. Nem sempre está lá: se faltar, salve e recarregue. Registro: US$ 9.150.\n- **[Emilio's Lectro](/gta-6/veiculos/emilios-lectro/):** garagem trancada nos fundos da Emilio's Auto Center. Arrombe a porta. Registro: US$ 5.400.\n- **KD's SFB 1000:** presente do Dre'Quan no Capítulo 4. Depois de Disparos fotográficos (Photo/Shoot), espere a mensagem dele. Está destrancada no pátio atrás da oficina de La Perle. Registro: US$ 3.150.\n- **Smokescreen Carbon RS:** num contêiner SCOOP, num canteiro de obras perto de Port Gellhorn. Pede a ferramenta de corte, do Capítulo 3. Tire os canos de concreto da frente com o trator que fica ali. Registro: US$ 2.600.\n- **Alvino V1 comum:** aparece rodando pela cidade, segundo a Insider Gaming.\n\n## Qual escolher\n\n| Para quê | Moto |\n|---|---|\n| Correr no asfalto | Burnished Alvino |\n| Fazer curva | KD's SFB 1000 |\n| Andar na terra | Sunset Sanchez |\n| Terra com mais velocidade | Sandblasted Cliffhanger |\n| Um pouco de tudo | Thicc Esskey |\n| Pegar cedo | Hung Carbon RS |\n\nA KD's SFB 1000 perde para a Alvino em velocidade, mas tem a maior nota no asfalto: 8,1 contra 7,9.\n\n## As melhores na terra\n\n| Moto | Terra | Velocidade |\n|---|---|---|\n| Sunset Sanchez | 8,1 | 3,9 |\n| Sandblasted Cliffhanger | 7,7 | 5,3 |\n| Magma Cliffhanger | 7,7 | 4,9 |\n| Thicc Esskey | 7,1 | 5,6 |\n\n- **Sunset Sanchez:** do lado de fora de uma casa na costa de Grayson, perto da escada.\n- **Sandblasted Cliffhanger:** num contêiner no alto da pilha, na Breakwater Quarry. Pede a ferramenta de corte. A [picape Caliente Picador](/gta-6/veiculos/conteineres/) fica na mesma pedreira.\n- **Magma Cliffhanger:** do lado de fora de uma cabana na beira d'água, em Watson Bay.\n- **Thicc Esskey:** na garagem de uma loja de conveniência de Southside, pela porta do lado oeste. Se não estiver, afaste-se uns quarteirões, salve e recarregue.\n\nA Tropical Manchez também tem 7,7 na terra, mas é recompensa da Edição Ultimate.\n\n## Para pegar cedo\n\n- **[Hung Carbon RS](/gta-6/veiculos/hung-carbon-rs/):** a melhor escolha. Nenhuma fonte cita missão para ela, e a nota é 6,7. Atire nas correntes, não na moto.\n- **[Moto do Franklin](/gta-6/veiculos/moto-franklin/):** uma Western Sovereign em Key Lento, perto da casa do Jason. É lenta, 4,9, mas está do lado de casa.\n- **[Booty FCR 1000](/gta-6/veiculos/fcr-booty/):** num box do aeroporto. Velocidade 5,9 e sem rastreador.\n\n## Vale melhorar na oficina?\n\nVale. Na oficina de motos Two Wheel Fury, motor e admissão levam a Burnished Alvino de 7,6 para 8,0, segundo a VICE.\n\n## Compare com os carros\n\nPonha a moto ao lado de qualquer carro no [comparador de veículos](/gta-6/comparar-veiculos/).\n\n## Onde correr com ela\n\nVeja [onde ficam as corridas do GTA 6 e como liberar](/gta-6/dicas/corridas-de-rua/).\n\n## O que ainda não se sabe\n\n- Se as notas mudaram em alguma atualização: as nossas são de 09/12/2026.\n- A posição da SFB 1000 comum. A GTABase a põe entre as melhores no geral, mas não temos a nota dela conferida.\n\n## Grau de certeza\n\n- Ordem das quatro mais rápidas: Insider Gaming e GTABase.\n- Notas da Alvino, da Lectro, da Hung Carbon RS, da Magma e da Thicc Esskey: duas fontes.\n- Notas das outras: uma fonte só.\n- KD's SFB 1000 no Capítulo 4: MetaForge, GTABase, TechTudo e Solo Jugadores. A Insider Gaming diz Capítulo 3.\n- Lugar da Sunset Sanchez, da Magma e da Thicc Esskey: GTABase.\n\n## Risco\n\nMédio nas mansões e canteiros de obras, onde há guardas ou invasão. Baixo na Hung Carbon RS e na KD's SFB 1000.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "Insider Gaming: as motos mais rápidas",
+    "url": "https://insider-gaming.com/br/motos-mais-rapidas-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: melhores motos",
+    "url": "https://www.gtabase.com/pt/gta-6/veiculos/melhores-motos/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: a KD's SFB 1000 de graça",
+    "url": "https://metaforge.app/gta-6/gta-6-free-superbike-kds-sfb-1000-location",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: Smokescreen Carbon RS",
+    "url": "https://insider-gaming.com/nagasaki-smokescreen-carbon-rs-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Burnished Alvino",
+    "url": "https://www.gtabase.com/gta-6/vehicles/burnished-alvino",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Sandblasted Cliffhanger",
+    "url": "https://www.gtabase.com/gta-6/vehicles/sandblasted-cliffhanger",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Sunset Sanchez",
+    "url": "https://www.gtabase.com/gta-6/vehicles/sunset-sanchez",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Thicc Esskey",
+    "url": "https://www.gtabase.com/gta-6/vehicles/thicc-esskey",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Magma Cliffhanger",
+    "url": "https://www.gtabase.com/gta-6/vehicles/magma-cliffhanger",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Melhores motos do GTA 6: as mais rápidas e onde achar",
+  "seo_description": "A moto mais rápida do GTA 6 é a Burnished Alvino, em Starfish Island. Veja o top 5 em velocidade, a melhor para trilha e quais dá para pegar cedo."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason",
+  "requirements": null,
+  "chapter": 2,
+  "progress_required": "Concluir Veteranos de caça (Veteran Hunted) com o Jason, no Capítulo 2, e receber a pista do Bret",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não",
+  "missable": "Nenhuma fonte diz que se perde",
+  "common_mistakes": [
+   "Procurar antes de receber a pista do Bret.",
+   "Caçar na chuva.",
+   "Dar vários tiros: cada um baixa o valor, e peça arruinada o Bret não aceita.",
+   "Chegar perto da pantera, do urso ou do javali: os três atacam.",
+   "Mirar com arma grande demais no coiote e na raposa."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-29",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Por que o animal do Snapmatic não aparece?",
+    "a": "Os dois motivos mais comuns: o Bret ainda não mandou a pista daquele animal, ou está chovendo. Confira as mensagens do Jason e espere o tempo abrir."
+   },
+   {
+    "q": "Onde fica a pantera do Snapmatic no GTA 6?",
+    "a": "Na Belpoint Island, a oeste de Capri. Ela é o alvo da lista 13 do Bret, então só aparece depois das 12 primeiras."
+   },
+   {
+    "q": "Onde fica o coiote do Snapmatic?",
+    "a": "Nas fazendas ao norte de Belville, perto da vala com água. É o alvo da lista 14."
+   },
+   {
+    "q": "Preciso tirar foto do animal vivo?",
+    "a": "Não. A foto é do animal já abatido, para o Bret mandar buscar os que são grandes demais para carregar."
+   },
+   {
+    "q": "Qual animal paga mais no GTA 6?",
+    "a": "O crocodilo do Snapmatic, com até US$ 28.250 se a peça ficar impecável."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-29T03:00:00Z",
+  "created_at": "2026-12-29T03:00:00Z",
+  "updated_at": "2026-12-29T03:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 29/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Lugares em quatro fontes; divergências ditas.",
+  "id": "gta6-animais-do-snapmatic",
+  "category_id": "gta6-dicas",
+  "slug": "animais-do-snapmatic",
+  "title": "Animais do Snapmatic no GTA 6: onde achar os 9",
+  "direct_answer": "São 9 animais lendários do Snapmatic no GTA 6, e cada um só aparece depois que o Bret Vogel manda a pista por mensagem para o Jason. Os que mais pagam são o crocodilo, numa ilha a oeste do Cottonmouth Lake (até US$ 28.250), e o jacaré do campo de golfe Leaf Links (até US$ 25.000). Use o rifle SM-69 em sete deles e o Mediator no coiote e na raposa. Vá com tempo seco: na chuva eles somem.",
+  "location_text": "Leonida inteira, um animal por região",
+  "steps": [
+   "Com o Jason sozinho, termine Veteranos de caça (Veteran Hunted), no Capítulo 2.",
+   "Espere a pista do Bret nas mensagens. Sem ela, o animal não aparece.",
+   "Espere a chuva passar e vá ao lugar da pista.",
+   "Ligue o Foco (L3 + R3) para ver o rastro e o contorno vermelho.",
+   "De longe, acerte um tiro só na cabeça.",
+   "Bicho grande: tire uma foto e mande para o Bret. Bicho pequeno: leve no carro até a loja dele."
+  ],
+  "reward": "De US$ 6.400 a US$ 28.250 por animal, conforme o estado",
+  "reward_type": "dinheiro",
+  "body_md": "## Onde fica cada um\n\n| Animal | Onde procurar | Paga até |\n|---|---|---|\n| Crocodilo | Ilha a oeste do Cottonmouth Lake | US$ 28.250 |\n| Jacaré do golfe | Buraco 4 do Leaf Links | US$ 25.000 |\n| Javali | Wild Hog Point | US$ 18.250 |\n| Raposa-branca | Emerald Springs | US$ 18.250 |\n| Coiote | Fazendas ao norte de Belville | US$ 16.750 |\n| Pantera | Belpoint Island | US$ 15.000 |\n| Jacaré do pântano | Buckskin Swamp | US$ 13.750 |\n| Urso-negro | Sul de Hamlet | US$ 12.000 |\n| Cervo | Costa a nordeste de Grayson | US$ 11.250 |\n\nO valor cheio é para a peça **impecável**. Uma peça ruim paga pouco mais da metade.\n\n## Como liberar\n\n1. No Capítulo 2, depois de Pausa pro café (Coffee Break), o Bret chama o Jason para **Veteranos de caça** (Veteran Hunted). Vá sem a Lucia.\n2. A missão paga US$ 500 e dá o **SM-69 da Killtelligence**, o rifle que serve para sete dos nove animais.\n3. A partir daí chegam dois tipos de mensagem: as listas de caça e as pistas de animais raros.\n\nSeis animais vêm nas pistas soltas. **Pantera, coiote e raposa** são os alvos das listas 13, 14 e 15, então ficam para o fim.\n\nO mapa não marca a área. Você só tem a pista, e é aí que a tabela ajuda.\n\n## Dica para cada animal\n\n- **Crocodilo:** costuma ficar à vista, perto do mangue. É pesado: mande a foto.\n- **Jacaré do golfe:** é branco e fica em volta do lago do buraco 4. Vá de manhã cedo e com silenciador, porque a segurança reage a quem anda armado. Fotografe e saia.\n- **Javali:** listrado, com crina clara. Procure em volta da antiga estação de radar e no lado norte, perto da praia.\n- **Raposa-branca:** veja os laguinhos perto da Howe Dairy. Vá de Mediator com mira.\n- **Coiote:** anda perto de outros coiotes. Procure o de pelo mais cheio. Também é de Mediator.\n- **Pantera:** siga a estrada do meio da ilha. Ataca assim que te vê, então atire primeiro.\n- **Jacaré do pântano:** coberto de musgo, some no meio das plantas. Fica nas margens das ilhas do centro. Ande com o Foco ligado.\n- **Urso-negro:** tem uma corda vermelha no pescoço e um dardo nas costas. Procure na linha das árvores, logo ao sul da cidade.\n- **Cervo:** galhada enorme. É o primeiro que o Bret manda. Foge quando te nota, então atire de longe.\n\n## Foto ou carro?\n\n- **Foto:** crocodilo, os dois jacarés, urso e pantera. Fotografe o animal abatido, mande para o Bret e ele busca.\n- **Carro:** coiote e raposa. Leve até a Killtelligence Provisions, a loja do Bret, na região do Monte Kalaga.\n- **Os dois servem:** javali.\n- **Cervo:** a GTABase manda levar de carro. A PC Gamer diz que o Bret busca. Tente a foto primeiro.\n\n## Dois bichos raros fora da lista\n\nO Bret não dá pista destes, mas paga por eles:\n\n- **Karkinos, o caranguejo gigante:** numa ilha da Wetman Bay, ao norte de Key Lento. Vale de US$ 11.500 a US$ 20.250, com foto. Antes, passe no [posto de pesquisa do caranguejo](/gta-6/dinheiro/caranguejo/).\n- **Pantera de coleira** (Gang Panther): no sudeste das Frampton Islands, no extremo nordeste. Vale de US$ 7.400 a US$ 13.000 e precisa ser levada até o Bret.\n\n## Vale a pena?\n\nVale. Somando o máximo dos nove, dá **US$ 158.500**. Se o tempo for curto, vá primeiro no crocodilo e no jacaré do golfe: são US$ 53.250 em dois animais, e nenhum depende das listas.\n\nAo entregar a raposa, a última lista, você ganha a picape Rebel do Bret.\n\n## O que ainda não se sabe\n\n- Quanto tempo o Bret demora para mandar cada pista. Nenhuma fonte dá o número.\n- Quanto tempo o animal leva para voltar se você errar. O TechTudo fala em \"alguns dias\" do jogo.\n\n## Grau de certeza\n\n- Lugar dos nove animais: TechTudo, Insider Gaming, GTABase e Pizza Fria.\n- Pista do Bret antes de aparecer: as mesmas quatro e a IGN.\n- Sumir na chuva: Push Square, PowerPyx e GTABase.\n- Valores: iguais nas fontes, menos o mínimo do crocodilo. TechTudo e Insider Gaming dizem US$ 14.250; GTABase e Pizza Fria, US$ 16.250.\n- Karkinos e Pantera de coleira: GTABase e Pizza Fria.\n\n## Leia também\n\n- [Como pescar no GTA 6](/gta-6/dicas/pesca/)\n- [Como usar o Modo Foco](/gta-6/dicas/modo-foco/)\n\n## Para os 100%\n\nAs 15 listas do Bret e 100 animais estudados entram na conta. Veja [a lista completa](/gta-6/dicas/como-fazer-100/).\n\n## Risco\n\nMédio. Pantera, urso e javali atacam de perto, e no campo de golfe a segurança chama a polícia.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "TechTudo: animais notáveis do Snapmatic",
+    "url": "https://www.techtudo.com.br/guia/2026/11/gta-6-veja-localizacoes-dos-animais-notaveis-lendarios-do-snapmatic-edjogos.ghtml",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: animais Snapmatic",
+    "url": "https://insider-gaming.com/br/animais-snapmatic-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Snapmatic Animals",
+    "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Pizza Fria: os 11 animais lendários",
+    "url": "https://pizzafria.ig.com.br/artigos/gta-vi-encontrar-11-animais-lendarios/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Push Square: Snapmatic animals",
+    "url": "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PC Gamer: Unique Buck",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Solo Jugadores: caça e rifles do Bret",
+    "url": "https://www.solojugadores.com/pt/gta-vi-cacada-rifles-animais-bret/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Animais do Snapmatic no GTA 6: onde achar os 9 lendários",
+  "seo_description": "Pantera, coiote, crocodilo, cervo e mais: onde fica cada um dos 9 animais lendários do Snapmatic no GTA 6, com que arma ir, quanto paga e por que não aparece."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason na primeira corrida de rua",
+  "requirements": null,
+  "chapter": 2,
+  "progress_required": "Mud Club e Gellhorn: Capítulo 2. Corridas de rua de Vice City: Capítulo 3",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Sim",
+  "missable": "A corrida contra o Yago tem prazo",
+  "common_mistakes": [
+   "Procurar as corridas de rua antes do Capítulo 3.",
+   "Alugar o carro mais barato para economizar US$ 300.",
+   "Disparar na frente logo na largada: os rivais aceleram para te alcançar.",
+   "Levar carro de asfalto para o Mud Club.",
+   "Repetir a prova sem treino: a inscrição e o aluguel são cobrados de novo."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-29",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Quantas corridas tem no GTA 6?",
+    "a": "São 40 corridas. Alguns mapas mostram 41 pontos porque contam à parte a prova de introdução de Gellhorn. Além delas, há 13 desafios contra o relógio."
+   },
+   {
+    "q": "Onde fica a pista de corrida do GTA 6?",
+    "a": "O maior autódromo é o Gellhorn International Raceway, ao sul de Port Gellhorn, com 11 corridas. Há também o Boone Speedway, em Hamlet, e o Ambrosia Raceway, ao norte de Ambrosia."
+   },
+   {
+    "q": "Dá para usar o meu carro nas corridas?",
+    "a": "Dá, se ele estiver na faixa de nota que a prova aceita. Assim você economiza o aluguel."
+   },
+   {
+    "q": "Quantas corridas preciso ganhar para os 100%?",
+    "a": "Vencer 30 das 40, e conseguir ouro em 10 dos 13 desafios contra o relógio. O troféu de corridas pede 20 vitórias."
+   },
+   {
+    "q": "As corridas dão lucro?",
+    "a": "Só se você chegar na frente. A primeira de rua paga US$ 3.000 e o aluguel mais caro sai por US$ 900. Em posições ruins dá para sair no prejuízo."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-29T03:00:00Z",
+  "created_at": "2026-12-29T03:00:00Z",
+  "updated_at": "2026-12-29T03:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 29/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Divisão das 40 corridas em três fontes; divergências e fonte única ditas.",
+  "id": "gta6-corridas-de-rua",
+  "category_id": "gta6-dicas",
+  "slug": "corridas-de-rua",
+  "title": "Corridas de rua no GTA 6: onde ficam e como liberar",
+  "direct_answer": "As corridas de rua do GTA 6 abrem no Capítulo 3: depois de Dealer's Choice, o Manuel chama o Jason para a primeira, em Salton. São 9 em Vice City: 3 em Salton, 2 em La Perle, 2 em Ocean Beach e 2 em Gloriana Key. Contando autódromos e terra, o jogo tem 40 corridas. Dá para começar antes, no Capítulo 2, no Thrillbilly Mud Club. A primeira de rua paga US$ 3.000 ao vencedor.",
+  "location_text": "Vice City, Gellhorn, Hamlet, Ambrosia e os condados do norte",
+  "steps": [
+   "No Capítulo 2, faça a missão Caipiração (Thrillbillies) para abrir o Mud Club.",
+   "Ainda no Capítulo 2, corra a introdução do autódromo de Gellhorn.",
+   "No Capítulo 3, termine Dealer's Choice e espere a mensagem do Manuel.",
+   "Com o Jason, vá à marca em Salton e alugue o carro mais caro dos três.",
+   "Segure o 3º ou 4º lugar e passe todo mundo no fim da última volta.",
+   "Depois disso, vença uma prova para abrir a próxima no mesmo lugar."
+  ],
+  "reward": "Dinheiro por posição: US$ 3.000 no 1º lugar da primeira corrida de rua",
+  "reward_type": "dinheiro",
+  "body_md": "## Onde ficam as 40 corridas\n\n| Onde | Corridas | Tipo |\n|---|---|---|\n| Vice City (Hit 'N Run VC) | 9 | Rua |\n| Gellhorn Raceway | 11 | Circuito |\n| Thrillbilly Mud Club | 8 | Terra e oval |\n| Animal Crackers | 8 | Condados do norte |\n| Boone Speedway | 2 | Eliminação |\n| Ambrosia Raceway | 2 | Demolição |\n\nNo mapa, o ícone é azul e aparece quando você chega perto. Para ver as que já achou, abra **Mapa, Atividades, Corridas**.\n\n## Quando cada uma abre\n\n| Onde | Como abre |\n|---|---|\n| Mud Club | Capítulo 2, missão Caipiração |\n| Gellhorn | Capítulo 2, prova de introdução |\n| Vice City | Capítulo 3, convite do Manuel |\n| Animal Crackers | Chegando perto |\n| Boone e Ambrosia | Chegando perto |\n\nEm cada lugar, uma prova abre a seguinte. Por isso nem todas aparecem na primeira visita.\n\n## As corridas de rua de Vice City\n\n1. Termine **Dealer's Choice**, a missão do Capítulo 3 em que você vai ver o Dre'Quan.\n2. Minutos depois, o Manuel põe o Jason num grupo de mensagens.\n3. Aparece a marca **Join a Street Race** (participar de uma corrida de rua), em Salton. Vá com o Jason.\n4. Alugue um dos três carros, de US$ 600 a US$ 900. O mais caro é o melhor.\n\nQuem vence leva **US$ 3.000**. Depois abrem as outras: 3 em Salton, 2 em La Perle, 2 em Ocean Beach e 2 em Gloriana Key.\n\nEssa corrida também apresenta o Yago. A corrida contra ele aparece dias depois, **com prazo**, e paga até US$ 3.800. Corra assim que a ampulheta surgir: ela está na lista do que [some no fim do Capítulo 3](/gta-6/dicas/antes-do-fim-do-capitulo-3/).\n\n## Que carro levar\n\nCada prova aceita uma faixa de **nota de corrida**. Nas de Salton e nas primeiras de Gellhorn, ela vai de 500 a 780. Carro forte demais fica de fora.\n\n- **Rua e circuito:** o [Pegassi Vitello](/gta-6/veiculos/vitello/) e o [Grotti Itali RSX](/gta-6/veiculos/rsx/) são os indicados para as faixas mais baixas.\n- **Terra:** uma moto de trilha, como a Sanchez, ou uma picape pesada. Veja [as melhores motos](/gta-6/veiculos/melhores-motos/).\n- **Sem carro:** alugue. No Mud Club, a Sanchez acelera mais e a Dinka '72 Enduro faz melhor a curva.\n\nAntes de gastar em oficina, ponha dois carros lado a lado no [comparador de veículos](/gta-6/comparar-veiculos/).\n\n## Como ganhar mais vezes\n\nOs rivais aceleram quando você dispara na frente. O jeito que a GTABase indica:\n\n- Fique em **3º ou 4º** quase a corrida toda.\n- Passe no fim da última volta.\n- Freie antes da curva e faça por dentro.\n\nNo Mud Club muda: lá o conselho é tentar andar perto da ponta. De picape, use o nitro na largada e empurre as motos. De moto, solte o acelerador nas curvas e evite bater.\n\n## Quanto pagam\n\n| Prova | 1º lugar |\n|---|---|\n| Rua, a primeira de Salton | US$ 3.000 |\n| Corrida contra o Yago | até US$ 3.800 |\n| Mud Club, a primeira | até US$ 2.500 |\n| Gellhorn, a primeira da série Keep it PG | US$ 2.500 |\n\nO 3º lugar do Mud Club já cai para US$ 625. O valor sobe conforme o capítulo e a prova.\n\n## Para os 100%\n\n- Vença **30 das 40** corridas.\n- Pegue **ouro em 10 dos 13** desafios contra o relógio.\n- Com 20 vitórias você ganha o troféu de corridas (Earn Cash, Not Kudos).\n\nO caminho mais curto é juntar Gellhorn (11), Mud Club (8) e Vice City (9): são 28. Faltam só duas em qualquer outro lugar.\n\n## O que ainda não se sabe\n\n- A ordem exata em que La Perle, Ocean Beach e Gloriana Key abrem. As fontes só dizem que é depois da primeira.\n- A faixa de nota de cada uma das 40 provas. Confira na tela antes de pagar.\n\n## Grau de certeza\n\n- As 40 corridas e a divisão por lugar: GTABase, Pizza Fria e Solo Jugadores.\n- Abertura no Capítulo 3 depois de Dealer's Choice: as mesmas três.\n- Vencer 30 para os 100%: GTABase, Solo Jugadores e PowerPyx. O Pizza Fria fala em completar 30.\n- Animal Crackers, Boone e Ambrosia sem missão antes: só o Solo Jugadores. O Pizza Fria diz que não está confirmado.\n- Gellhorn já no Capítulo 2: uma fonte só, o MapGenie, que lista preço de inscrição para os Capítulos 1 e 2.\n- Faixa de 500 a 780: IGN para Gellhorn; uma fonte só para Salton.\n- Vitello e Itali RSX: uma fonte só, a PlayStationTrophies.\n\n## Leia também\n\n- [Corridas de drone: os 14 locais e os tempos](/gta-6/dicas/corridas-de-drone/)\n- [Como fazer 100%: a lista do que falta](/gta-6/dicas/como-fazer-100/)\n- [Qual carro grátis escolher na Status Auto Imports](/gta-6/veiculos/carro-gratis-status-auto-imports/)\n- [O que fazer antes do fim do Capítulo 2](/gta-6/dicas/antes-do-fim-do-capitulo-2/)\n- [Como fugir da polícia](/gta-6/dicas/como-fugir-da-policia/)\n\n## Risco\n\nBaixo. O que se perde é dinheiro: inscrição e aluguel não voltam.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: todos os locais de corrida",
+    "url": "https://www.gtabase.com/pt/gta-6/mapa/?feature=race",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: como entrar nas corridas de rua",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-participate-in-street-races-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: como ganhar mais corridas",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-win-races-more-often-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: corridas do Mud Club",
+    "url": "https://www.gtabase.com/gta-6/articles/how-to-win-the-thrillbilly-mud-club-races-in-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Pizza Fria: as 40 corridas",
+    "url": "https://pizzafria.ig.com.br/artigos/gta-vi-40-corridas-locais-desbloquear/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Solo Jugadores: corridas",
+    "url": "https://www.solojugadores.com/pt/gta-vi-corridas/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: corridas de rua",
+    "url": "https://criticalhits.com.br/dicas/gta-6-como-participar-das-corridas-de-rua/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "IGN: corridas de Gellhorn",
+    "url": "https://www.ign.com/wikis/gta-6/Gellhorn_Raceway_Races",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PlayStationTrophies: corridas e veículos",
+    "url": "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-unique-race-locations-what-vehicles-to-use-to-win-them",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MapGenie: corridas",
+    "url": "https://mapgenie.io/grand-theft-auto-6/guides/races",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Corridas de rua no GTA 6: onde ficam e como liberar as 40",
+  "seo_description": "As corridas de rua do GTA 6 abrem no Capítulo 3, em Salton. Veja onde ficam as 40 corridas, quanto pagam, que carro levar e como não perder na última volta."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason e Lucia",
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": "A lista aparece depois do fim da história",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não se aplica",
+  "missable": "Não: tudo o que a lista pede continua no jogo depois dos créditos",
+  "common_mistakes": [
+   "Tentar pegar todos os colecionáveis: quase toda linha deixa sobra.",
+   "Repetir a mesma loja ou a mesma cesta de basquete: só conta uma vez.",
+   "Comprar garagens ou caçar meteoritos pensando nos 100%: não contam.",
+   "Usar cheats durante a caça: eles desligam os troféus e o salvamento até reiniciar o jogo."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-29",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde vejo a porcentagem do GTA 6?",
+    "a": "No menu de pausa, em Progresso, Estatísticas, na linha 100% de Conclusão. Ela só aparece depois que a história acaba."
+   },
+   {
+    "q": "O que ganha com 100% no GTA 6?",
+    "a": "O troféu Uma Longa Estrada. Segundo a Antihype, não há cena extra, missão nova nem final secreto."
+   },
+   {
+    "q": "Quanto tempo leva para fazer 100% no GTA 6?",
+    "a": "As fontes divergem: a GTABase fala em 100 a 120 horas seguindo a lista; a Antihype, em 150 a 280. As duas contas incluem a história."
+   },
+   {
+    "q": "Dá para perder alguma coisa dos 100%?",
+    "a": "Não, segundo a GTABase e a Antihype. Algumas missões opcionais somem durante a história, mas sobram outras para chegar às 100."
+   },
+   {
+    "q": "100% é a mesma coisa que platina?",
+    "a": "Não. A platina pede todos os troféus, e alguns exigem mais que a lista, como fazer todas as sessões de meditação."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-29T03:00:00Z",
+  "created_at": "2026-12-29T03:00:00Z",
+  "updated_at": "2026-12-29T03:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 29/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Quantidades em três fontes; pesos e tempo ditos como fonte única ou divergentes.",
+  "id": "gta6-como-fazer-100",
+  "category_id": "gta6-dicas",
+  "slug": "como-fazer-100",
+  "title": "Como fazer 100% no GTA 6: a lista do que falta",
+  "direct_answer": "Para fazer 100% no GTA 6 você termina a história e cumpre mais 34 itens: 11 de tarefas e crimes, 20 de exploração e 3 de descoberta. Só a história já vale metade. A lista aparece depois dos créditos, em Progresso, Estatísticas, mas o que você fez antes conta. Quase tudo deixa sobra: dos 125 flamingos, por exemplo, bastam 100. Nada fica perdido para sempre. O prêmio é o troféu Uma Longa Estrada.",
+  "location_text": null,
+  "steps": [
+   "Jogue a história e escaneie com o WAiNK todo veículo novo que aparecer. Estude os animais com o binóculo.",
+   "Faça as missões opcionais quando surgirem: 100 delas entram na conta.",
+   "Nos Capítulos 2 a 4, faça cada tipo de roubo conforme abre.",
+   "Depois dos créditos, abra Progresso, Estatísticas, 100% de Conclusão e veja o que falta.",
+   "Limpe o mapa por região, juntando cartas, revistas, flamingos e lugares do WAiNK na mesma volta.",
+   "Deixe por último acrobacias, drones e desafios, e pule os piores."
+  ],
+  "reward": "Troféu Uma Longa Estrada (A Long Road)",
+  "reward_type": "nenhuma",
+  "body_md": "## Quanto vale cada parte\n\n| Parte | Itens | Vale |\n|---|---|---|\n| História | 1 | 50% |\n| Tarefas e crimes | 11 | 27% |\n| Exploração e atividades | 20 | 20% |\n| Descoberta | 3 | 3% |\n\nOs pesos são da GTABase. Na exploração e na descoberta, cada item vale 1%.\n\n## Tarefas e crimes\n\n| O que fazer | Pede | Existe |\n|---|---|---|\n| Tarefas opcionais | 100 | mais de 200 |\n| Operações de gangue | 39 | 39 |\n| Bancos | 22 | 22 |\n| Lojas de empréstimo | 7 | 7 |\n| Joalherias e penhores | 34 | 35 |\n| Assaltos a loja | 50 | 91 |\n| Caixas-fortes | 8 | 8 |\n| Drogas vendidas | US$ 100 mil | |\n| Joias vendidas | US$ 100 mil | |\n| Notas marcadas vendidas | US$ 250 mil | |\n| Veículos vendidos | US$ 200 mil | |\n\n- **Bancos e lojas de empréstimo** abrem no Capítulo 3, depois de Análise de crédito.\n- **Caixas-fortes** abrem no Capítulo 4, com a missão opcional That's Where the Money Is.\n- **Veículos:** a [lista de desejos do Randy](/gta-6/veiculos/lista-de-desejos-do-randy/) sozinha passa do valor, segundo a GTABase e a Antihype.\n\n## Exploração e atividades\n\n| O que fazer | Pede | Existe |\n|---|---|---|\n| Tesouros do Kenton | 5 | 7 |\n| Conjuntos de cartas | 15 | 18 |\n| Lugares do WAiNK | 100 | 108 |\n| Achados submarinos | 33 | 33 |\n| Revistas, livros e gibis | 30 | 34 |\n| Sessões de meditação | 15 | 18 |\n| Flamingos de cocaína | 100 | 125 |\n| Playlists únicas | 2 | 2 |\n| Estilos | 70 | 79 |\n| Corridas vencidas | 30 | 40 |\n| Ouro em desafio de corrida | 10 | 13 |\n| Ouro no estande de tiro | 42 | 42 |\n| Videogames | 4 | 4 |\n| Rivais de sinuca | 5 | 7 |\n| Campos de minigolfe | 2 | 3 |\n| Cestas de basquete | 90 | 100 |\n| Provas de drone | 42 | 42 |\n| Acrobacias | 300 | 397 |\n| Desafios | 70 | 80 |\n| Listas de caça do Bret | 15 | 15 |\n\nJá temos o passo a passo destes: [WAiNK](/gta-6/dicas/waink/), [meditação](/gta-6/dicas/meditacao/), [relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/), [corridas de rua](/gta-6/dicas/corridas-de-rua/), [estande de tiro](/gta-6/dicas/estande-de-tiro/) e [animais do Snapmatic, com a caça do Bret](/gta-6/dicas/animais-do-snapmatic/).\n\n## Descoberta\n\n| O que fazer | Pede | Existe |\n|---|---|---|\n| Veículos escaneados | 200 | 277 |\n| Armas de linha | 50 | 66 |\n| Animais estudados | 100 | 255 |\n\n- Barco e aeronave também contam como veículo.\n- A arma só precisa passar pela sua mão uma vez.\n- Para o animal, basta o binóculo. Não precisa caçar.\n\n## O que não deixa sobra\n\nEstes itens pedem tudo. Se sobrar um, a conta não fecha:\n\n- as 39 operações de gangue, os 22 bancos, as 7 lojas de empréstimo e as 8 caixas-fortes;\n- os 33 achados submarinos, que saem dos 7 naufrágios do Kenton. Por isso, na prática, faça os 7 e não só 5;\n- as 42 medalhas de ouro no tiro e as 42 [provas de drone](/gta-6/dicas/corridas-de-drone/);\n- as 15 listas do Bret, as 2 playlists e os 4 videogames, em que basta começar a partida.\n\n## O que não conta\n\n- Meteoritos, dobrões de ouro e [artes de rua Ahol](/gta-6/veiculos/artes-de-rua-ahol/)\n- [Murais 1010](/gta-6/veiculos/murais-1010/) e armas únicas\n- Carros de destaque, os de lugar fixo: só os de linha contam\n- [Garagens compradas](/gta-6/veiculos/garagens/)\n- Golfe de campo grande: só o minigolfe entra\n\nEles valem pelo prêmio, não pela porcentagem.\n\n## A ordem que poupa tempo\n\n1. **Durante a história:** veículos, animais e missões opcionais. São coisas que passam na sua frente.\n2. **Capítulos 2 a 4:** cada tipo de roubo conforme abre. Salve à mão antes de cada banco.\n3. **Depois dos créditos:** o mapa por região. O Kenton e o fundo do mar saem no mesmo barco.\n4. **Antes do estande de tiro:** medite. Cada sessão aumenta o [Foco](/gta-6/dicas/modo-foco/), que deixa a mira lenta.\n5. **No fim:** acrobacias, drones e desafios. Passar debaixo de ponte é a acrobacia mais rápida.\n\n## O que ainda não se sabe\n\n- O tempo certo: 100 a 120 horas (GTABase) ou 150 a 280 (Antihype).\n- Se os lugares do WAiNK são mesmo 108: só a Antihype dá o total.\n\n## Grau de certeza\n\n- Os 35 itens e as quantidades: GTABase, TechTudo e Antihype.\n- Nada é perdível: GTABase e Antihype.\n- Os pesos em porcentagem: só a GTABase.\n- O que não conta: a lista é da Antihype. A GTABase confirma os carros de destaque e o golfe.\n- O site não fechou os 100% para conferir.\n\n## Leia também\n\n- [O que some durante a história](/gta-6/perdiveis/)\n- [Missões que aumentam vida, fôlego e foco](/gta-6/missoes-secretas/missoes-que-aumentam-atributos/)\n\n## No app\n\nO app Missões Secretas GTA 6 guarda os segredos que a gente já mapeou e deixa marcar o que você já fez.\n\n## Risco\n\nBaixo. Os roubos dão polícia: veja [como fugir](/gta-6/dicas/como-fugir-da-policia/).",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: guia e lista dos 100%",
+    "url": "https://www.gtabase.com/pt/artigos/gta-6/guia-interativo-para-completar-100-do-gta-6",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "TechTudo: como fazer 100%",
+    "url": "https://www.techtudo.com.br/guia/2026/11/gta-6-100percent-edjogos.ghtml",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Antihype: colecionáveis e 100%",
+    "url": "https://antihype.com.br/jogos/gta-6/100-por-cento/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Como fazer 100% no GTA 6: lista completa e o que pular",
+  "seo_description": "Os 35 itens dos 100% do GTA 6: o que pede tudo, o que dá para pular, o que não conta e a melhor ordem para fechar a lista sem perder tempo."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason e Lucia, um carro para cada",
+  "requirements": null,
+  "chapter": 4,
+  "progress_required": "Capítulo 4, depois de Dia na Piscina",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: a escolha acontece uma vez",
+  "missable": "Não: a missão é obrigatória da história",
+  "common_mistakes": [
+   "Levar dois esportivos sem pensar: na terra, os três têm nota 4,0 ou menos.",
+   "Correr com medo de perder o carro: perder a corrida ou bater não faz a missão falhar.",
+   "Achar que o carro da loja é o único do tipo: os cinco modelos também rodam pela cidade."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-29",
+  "evidence_type": "relatos",
+  "spoiler_level": "leve",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde fica a Status Auto Imports?",
+    "a": "Em Bayside, Vice City. Na missão, um motorista leva vocês do Y Hotel até lá."
+   },
+   {
+    "q": "Preciso ganhar a corrida até o hotel?",
+    "a": "Não. Quem perde só paga as bebidas, e os dois carros continuam seus."
+   },
+   {
+    "q": "Dá para vender os carros grátis?",
+    "a": "Dá. Segundo a MetaForge, a Valentina manda uma mensagem se você vender um deles."
+   },
+   {
+    "q": "Dá para trocar a escolha depois?",
+    "a": "Nenhuma das fontes lidas fala em troca. Para mudar de ideia na hora, salve à mão antes de falar com o Santino."
+   },
+   {
+    "q": "Dá para ter os outros três carros depois?",
+    "a": "Dá: eles aparecem na rua. Aí você precisa roubar e pagar o registro, de US$ 22.250 a US$ 34.250."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-29T03:00:00Z",
+  "created_at": "2026-12-29T03:00:00Z",
+  "updated_at": "2026-12-29T03:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 29/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Notas em duas fontes; preços de uma.",
+  "id": "gta6-carro-gratis-status-auto-imports",
+  "category_id": "gta6-veiculos",
+  "slug": "carro-gratis-status-auto-imports",
+  "title": "Status Auto Imports no GTA 6: qual carro grátis escolher",
+  "direct_answer": "Na Status Auto Imports, escolha o Pfister Comet S2 para a Lucia e o Canis Kamacho para o Jason. O Comet é o mais rápido dos cinco e o melhor no asfalto; o Kamacho é o melhor na terra. Assim você fica com um carro para cada tipo de chão. A escolha acontece na missão Carros da companhia (Company Cars), no Capítulo 4, e os dois carros são de graça. Se pensa em vender, os que mais valem são o '88 Comet e o Comet S2.",
+  "location_text": "Status Auto Imports, concessionária em Bayside, Vice City",
+  "steps": [
+   "Termine Ocean Beach, Em outra vida (Another Life) e Dia na Piscina (Pool Day).",
+   "No saguão do Y Hotel, fale com o Santino e escolha ir à concessionária.",
+   "Na Status Auto Imports, fale com o Rob, o vendedor, e vá com ele até os cinco carros.",
+   "Escolha o carro do Jason: sente no banco do motorista e confirme com X no PlayStation ou A no Xbox.",
+   "Faça o mesmo com a Lucia.",
+   "Volte ao Y Hotel. A corrida até lá não precisa ser vencida."
+  ],
+  "reward": "Dois carros grátis, um para cada personagem, e a garagem de Thompson Court",
+  "reward_type": "veiculo",
+  "body_md": "## Qual par levar\n\n| O que você quer | Lucia | Jason |\n|---|---|---|\n| Asfalto e terra | Comet S2 | Kamacho |\n| Só velocidade | Comet S2 | Carbonizzare |\n| Mais valor de venda | Comet S2 | '88 Comet |\n\nO primeiro par é o conselho da MetaForge, do KeenGamer, da games.gg e da Critical Hits. Os nomes podem trocar de lado: o que importa é levar um de cada.\n\n## Os cinco no asfalto\n\n| Carro | Velocidade | Curva no asfalto |\n|---|---|---|\n| **Pfister Comet S2** | 7,7 | 7,6 |\n| Grotti Carbonizzare | 6,3 | 6,0 |\n| Pfister '88 Comet | 6,1 | 6,5 |\n| Gallivanter Baller ST-D | 5,3 | 4,2 |\n| Canis Kamacho | 3,7 | 3,4 |\n\n## Na terra e na arrancada\n\n| Carro | Terra | Aceleração |\n|---|---|---|\n| **Canis Kamacho** | 6,7 | 4,7 |\n| Gallivanter Baller ST-D | 5,0 | 6,4 |\n| Pfister '88 Comet | 4,0 | 6,4 |\n| Pfister Comet S2 | 3,6 | 8,0 |\n| Grotti Carbonizzare | 3,6 | 7,1 |\n\nAs notas vão até 10 e são do carro sem peças. Compare [Comet S2, Kamacho e Carbonizzare lado a lado](/gta-6/comparar-veiculos/?c=pfister-comet-s2,canis-kamacho,grotti-carbonizzare).\n\n## Quanto você economiza\n\n| Carro | Registro | Venda roubado |\n|---|---|---|\n| '88 Comet | US$ 34.250 | até US$ 24.000 |\n| Comet S2 | US$ 31.250 | até US$ 21.900 |\n| Carbonizzare | US$ 28.300 | até US$ 19.800 |\n| Baller ST-D | US$ 27.600 | até US$ 19.300 |\n| Kamacho | US$ 22.250 | até US$ 15.550 |\n\nO registro é o que você pagaria para ficar com um igual achado na rua. O valor de venda é o do carro roubado e inteiro. O seu, da loja, pode valer menos: a MetaForge viu US$ 8.950 na Carbonizzare do Jason.\n\n## Por que não o Baller\n\nEle fica no meio em tudo: o Kamacho ganha na terra e os três esportivos ganham no asfalto. Só vale se você quer um SUV fechado. E não o guarde para o Randy: ele [pede um Baller ST-D na lista](/gta-6/veiculos/lista-de-desejos-do-randy/), mas não achamos fonte que diga se ele aceita o da loja.\n\n## Como funciona a missão\n\n- **Ordem:** primeiro o Jason escolhe, depois a Lucia.\n- **Corrida:** são cerca de 2,7 km (1,7 milha) até o Y Hotel. Perder não muda nada.\n- **Batida:** o estado do carro não conta para a missão.\n- **Depois:** a Valentina avisa da garagem de Thompson Court, em Ocean Beach, com duas vagas. Ela é grátis. Veja [todas as garagens](/gta-6/veiculos/garagens/).\n\n## O que ainda não se sabe\n\n- Se dá para trocar o carro depois.\n- Se os carros da loja servem para os pedidos do Randy.\n- Quanto rende vender cada um dos cinco: só há valor publicado da Carbonizzare.\n\n## Grau de certeza\n\n- Os cinco carros, a ordem e a corrida: MetaForge, KeenGamer e games.gg.\n- O par Comet S2 e Kamacho: as três e a Critical Hits.\n- As notas: GTABase e Dexerto.\n- Registro e venda: só a GTABase.\n- Valor da Carbonizzare e mensagem da Valentina: só a MetaForge.\n\n## Leia também\n\n- [O que fazer antes do fim do Capítulo 4](/gta-6/dicas/antes-do-fim-do-capitulo-4/)\n- [Corridas de rua: onde usar o mais rápido](/gta-6/dicas/corridas-de-rua/)\n\n## Risco\n\nNenhum. A missão não tem polícia nem prazo.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "MetaForge: missão Company Cars",
+    "url": "https://metaforge.app/gta-6/gta-6-company-cars-walkthrough",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "KeenGamer: melhores carros para Jason e Lucia",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-company-cars-walkthrough-best-cars-to-pick-for-jason-and-lucia/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "games.gg: qual carro escolher",
+    "url": "https://games.gg/pt-BR/grand-theft-auto-vi/guides/grand-theft-auto-6-miss%C3%A3o-company-cars-e-quais-carros-escolher/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Critical Hits: quais carros escolher",
+    "url": "https://criticalhits.com.br/dicas/gta-6-quais-carros-escolher-na-missao-carros-da-companhia-no-capitulo-4/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Comet S2",
+    "url": "https://www.gtabase.com/gta-6/vehicles/comet-s2-cabrio",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Comet '88",
+    "url": "https://www.gtabase.com/gta-6/vehicles/comet-retro-custom",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Carbonizzare",
+    "url": "https://www.gtabase.com/gta-6/vehicles/carbonizzare",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Kamacho",
+    "url": "https://www.gtabase.com/vehicles/gta-6/kamacho",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Baller ST-D",
+    "url": "https://www.gtabase.com/vehicles/gta-6/baller-st-d",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Dexerto: notas do Comet S2",
+    "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/pfister-comet-s2/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Status Auto Imports no GTA 6: qual carro grátis escolher",
+  "seo_description": "Carros da companhia, no Capítulo 4 do GTA 6: os cinco carros grátis da Status Auto Imports lado a lado e o melhor par para Jason e Lucia."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": "US$ 250 de inscrição por local",
+  "chapter": 0,
+  "progress_required": "Não achamos fonte que diga o capítulo em que abrem",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Sim: dá para reiniciar a prova na hora",
+  "missable": "Não",
+  "common_mistakes": [
+   "Sofrer para bater o tempo da terceira prova: para o 100%, basta terminar.",
+   "Ir embora depois da vitória que dá o troféu e esquecer as outras duas provas do local.",
+   "Mexer o analógico esquerdo para os lados: o drone perde a estabilidade.",
+   "Mirar no centro do anel: passar perto da borda já vale."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-29",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Quantas corridas de drone tem no GTA 6?",
+    "a": "São 42: 14 locais da Top Fun com três provas cada."
+   },
+   {
+    "q": "Precisa bater o tempo das 42 corridas?",
+    "a": "Não. São 28 tempos: as duas primeiras provas de cada local. A terceira só precisa ser concluída."
+   },
+   {
+    "q": "Como ganhar o troféu Top Fun?",
+    "a": "Vença uma corrida de drone em cada um dos 14 locais. Três vitórias no mesmo lugar contam como um local só."
+   },
+   {
+    "q": "Quanto paga cada corrida de drone?",
+    "a": "Segundo a Insider Gaming, US$ 750 na primeira, US$ 1.500 na segunda e US$ 3.000 na terceira, com inscrição de US$ 250 por local."
+   },
+   {
+    "q": "Como chegar à corrida de Dalton Island?",
+    "a": "De barco, aeronave ou balsa. A balsa sai de Waxman Island e custa US$ 50, segundo o site jeu.video. O táxi não chega à ilha."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-29T03:00:00Z",
+  "created_at": "2026-12-29T03:00:00Z",
+  "updated_at": "2026-12-29T03:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 29/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Tempos de uma fonte, com amostra conferida em outra.",
+  "id": "gta6-corridas-de-drone",
+  "category_id": "gta6-dicas",
+  "slug": "corridas-de-drone",
+  "title": "Corridas de drone no GTA 6: os 14 locais e os tempos",
+  "direct_answer": "O GTA 6 tem 42 corridas de drone da Top Fun, em 14 locais com três provas cada. Bata o tempo nas duas primeiras de cada lugar para abrir a terceira, que só precisa terminar. Na prática, são 28 tempos para bater. As 42 contam para os 100%; o troféu Top Fun pede só uma vitória em cada local. Antes de começar, baixe a sensibilidade da câmera para 4 ou menos e vire só com o analógico direito.",
+  "location_text": "14 locais espalhados por Leonida",
+  "steps": [
+   "Em Opções, Configurações, Controle, baixe a sensibilidade horizontal e vertical para 4 ou menos.",
+   "Vá até um dos 14 locais. O ícone azul aparece no mapa a cerca de 100 metros.",
+   "Faça a primeira prova sem pressa, só para decorar os anéis.",
+   "Segure o analógico esquerdo sempre para a frente e vire só com o direito.",
+   "Bata o tempo da primeira e da segunda prova.",
+   "Termine a terceira, mesmo fora do tempo, antes de ir embora."
+  ],
+  "reward": "US$ 750, US$ 1.500 e US$ 3.000 por local, e o troféu Top Fun",
+  "reward_type": "dinheiro",
+  "body_md": "## Os tempos de cada local\n\n| Local | 1ª | 2ª | 3ª |\n|---|---|---|---|\n| Moreau Sawmill | 1:03 | 1:21 | 0:59 |\n| Port Gellhorn | 1:28 | 1:12 | 1:39 |\n| Balsero | 1:29 | 1:27 | 1:08 |\n| Hamlet | 1:31 | 1:26 | 2:04 |\n| Watson Bay | 1:27 | 1:34 | 1:17 |\n| Buckskin Swamp | 1:24 | 1:40 | 1:48 |\n| Dalton Island | 1:53 | 1:16 | 1:42 |\n| Vice Beach | 1:30 | 1:41 | 2:00 |\n| Draper Island | 1:49 | 1:44 | 1:51 |\n| Waning Sands | 1:39 | 1:57 | 1:52 |\n| Millport | 1:31 | 2:08 | 2:05 |\n| Capri | 1:50 | 1:51 | 2:01 |\n| Downtown | 1:47 | 2:01 | 1:30 |\n| Ambrosia | 2:03 | 2:02 | 1:55 |\n\nA 1ª e a 2ª você precisa bater. Na 3ª, o tempo é só referência: basta cruzar a chegada.\n\nA lista vai do menor para o maior, somando as duas que contam. Começar pelo topo é treinar nos voos mais curtos, não uma medida de dificuldade.\n\n## Onde começa cada uma\n\n- **Moreau Sawmill:** pátio de terra embaixo da esteira de madeira, no norte.\n- **Port Gellhorn:** morros a leste da cidade, no estacionamento com um abrigo pequeno.\n- **Balsero:** estacionamento grande, entre as barracas da feira.\n- **Hamlet:** gramado no fim da rua, ao lado do galpão amarelo.\n- **Watson Bay:** terreno de terra ao lado da pista de carrinhos (RC).\n- **Buckskin Swamp:** estacionamento na beira do pântano, junto da grade amarela.\n- **Dalton Island:** perto da água, na borda da ilha.\n- **Vice Beach:** estacionamento na beira da água, ao lado do prédio verde.\n- **Draper Island:** gramado ao lado da estrada, entre o pátio de trens e a ponte.\n- **Waning Sands:** terra ao lado da antena de rádio, em frente ao parque de telhado vermelho.\n- **Millport:** gramado ao lado da pista de terra.\n- **Capri:** estacionamento da estação de trem.\n- **Downtown:** calçadão da água, embaixo da roda-gigante.\n- **Ambrosia:** terreno de terra na beira do canal, em frente à placa da Allied Crystal.\n\nO táxi chega a todos, menos Dalton Island. Para pular de um para outro, use o [RydeMe](/gta-6/dicas/rydeme/).\n\n## O ajuste que muda tudo\n\n- **Sensibilidade:** 4 ou menos na horizontal e na vertical. Quem escreveu o guia da Insider Gaming usa 3.\n- **Analógico esquerdo:** só para a frente, o tempo todo.\n- **Analógico direito:** só ele faz a curva.\n- **Câmera:** teste a primeira pessoa. Ajuda uns a passar em vão apertado, mas esconde os lados.\n\nLembre de voltar a sensibilidade ao normal depois. Ela vale para o jogo inteiro.\n\n## Como ganhar segundos\n\n1. Voe baixo e reto. Subir e descer muito custa tempo.\n2. Procure o próximo anel antes de passar pelo atual.\n3. Faça curva aberta. Bater na parede custa mais que o caminho maior.\n4. Passe pela borda do anel quando ela for o caminho mais curto.\n5. Errou feio? Se perdeu mais de 3 segundos, segure **Quadrado** no PS5 ou **X** no Xbox para recomeçar.\n\n## Troféu ou 100%?\n\n| Objetivo | O que fazer |\n|---|---|\n| Troféu Top Fun | 1 vitória em cada um dos 14 locais |\n| 100% | As 42: 28 no tempo e 14 só terminadas |\n\nSe quer os dois, feche as três provas antes de sair do lugar. Veja [a lista completa dos 100%](/gta-6/dicas/como-fazer-100/).\n\n## Quanto rende\n\nCada local paga até US$ 5.250 e cobra US$ 250 de entrada. Sobram até US$ 5.000 por local, ou US$ 70.000 nos 14. A conta é nossa e só vale batendo o tempo das três provas, inclusive a última.\n\n## O que ainda não se sabe\n\n- Em que capítulo as provas abrem.\n- Se a terceira paga os US$ 3.000 quando você só termina, sem bater o tempo.\n\n## Grau de certeza\n\n- 42 provas, 14 locais e a regra da terceira: GTABase, MetaForge, Insider Gaming e jeu.video.\n- Os tempos: a tabela inteira é do jeu.video. Conferimos os de Vice Beach com a PowerPyx e bateram.\n- Onde começa cada uma: MetaForge.\n- Prêmio, inscrição e sensibilidade: Insider Gaming.\n- Balsa para Dalton Island: só o jeu.video. A GTABase e a MetaForge citam barco ou aeronave.\n- O site não voou as provas para conferir.\n\n## Leia também\n\n- [Corridas de rua](/gta-6/dicas/corridas-de-rua/)\n- [Estande de tiro: as 42 medalhas](/gta-6/dicas/estande-de-tiro/)\n\n## Risco\n\nNenhum. Bater o drone só custa tempo.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "jeu.video: tempos das 42 corridas",
+    "url": "https://jeu.video/pt-br/guide/gta-6-tempos-42-corridas-de-drones",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: mapa das corridas de drone",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=drone-race",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: os 14 locais",
+    "url": "https://metaforge.app/gta-6/drone-races-top-fun",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Insider Gaming: como vencer",
+    "url": "https://insider-gaming.com/drone-races-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PowerPyx: tempos das provas",
+    "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Corridas de drone no GTA 6: 14 locais, tempos e como vencer",
+  "seo_description": "Onde ficam as 42 corridas de drone Top Fun do GTA 6, o tempo a bater em cada uma, quais só precisa terminar e o ajuste que deixa o drone fácil."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": null,
+  "author_id": "redacao",
+  "kind": "guia",
+  "coords": null,
+  "character_req": "Jason ou Lucia",
+  "requirements": "Aplicativo WAiNK no celular",
+  "chapter": 0,
+  "progress_required": "111 desde o Capítulo 1; a última abre no Capítulo 2",
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Não: cada arte conta uma vez",
+  "missable": "Não achamos fonte que diga que alguma se perde",
+  "common_mistakes": [
+   "Procurar de novo uma arte que sumiu: depois de recarregar o jogo, a que você já escaneou sai do lugar.",
+   "Confundir com os murais 1010, que são pinturas grandes de parede e pedem foto.",
+   "Caçar as artes para fechar os 100%: elas não entram na conta.",
+   "Procurar longe de Vice City: não há nenhuma em Gellhorn nem nas Keys."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": "1.003.001",
+  "last_verified_on": "2026-12-29",
+  "evidence_type": "relatos",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "O que ganha com as 112 artes Ahol?",
+    "a": "O Ahol Blista, que é um carro único, a garagem Diablo Roofing, em Salton, e US$ 25.000, segundo a GTABase."
+   },
+   {
+    "q": "As artes Ahol contam para os 100%?",
+    "a": "Não. Os 100% pedem 100 lugares do WAiNK, que é outro contador."
+   },
+   {
+    "q": "Dá para pegar todas no Capítulo 1?",
+    "a": "Quase. Segundo a GTABase, 111 já dão para escanear no Capítulo 1 e a última abre no Capítulo 2."
+   },
+   {
+    "q": "Por que a arte não está no lugar?",
+    "a": "O mais provável é que você já escaneou. A GTABase diz que a peça sai do lugar depois que o jogo recarrega."
+   },
+   {
+    "q": "Quem é Ahol Sniffs Glue?",
+    "a": "É o nome artístico de David Anasagasti, artista de rua de Miami. A coleção no jogo se chama Geographies of Trash, ou Geografias do Lixo."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-29T03:00:00Z",
+  "created_at": "2026-12-29T03:00:00Z",
+  "updated_at": "2026-12-29T03:00:00Z",
+  "summary": "",
+  "_change_note": "Artigo criado em 29/12/2026 a pedido do dono, com pesquisa de intenção no SerpApi. Números das 112 peças batem em duas fontes; bairros de uma.",
+  "id": "gta6-artes-de-rua-ahol",
+  "category_id": "gta6-veiculos",
+  "slug": "artes-de-rua-ahol",
+  "title": "Artes de rua Ahol no GTA 6: onde ficam as 112",
+  "direct_answer": "As 112 artes de rua Ahol ficam em Vice City e nas praias, pintadas em lixo: colchões, geladeiras, pneus, cones. Escaneie cada uma com o WAiNK. Quem fecha as 112 ganha o Ahol Blista, um carro único, a garagem Diablo Roofing, em Salton, e US$ 25.000. Comece por Ocean Beach, que tem 27. Elas não contam para os 100% do jogo.",
+  "location_text": "Vice City e praias, em becos, fundos de loja e perto de caçambas",
+  "steps": [
+   "Vá a pé a um dos bairros da lista e procure em becos, fundos de loja e perto de caçambas.",
+   "Quando o jogo avisar que há algo para escanear, segure ↑ no direcional para abrir o WAiNK.",
+   "Enquadre o objeto e aperte R1 no PS5 ou RB no Xbox.",
+   "Confira o nome e o número que aparecem e marque na lista.",
+   "Veja o total em Progresso, Coleções, Arte de rua do Ahol.",
+   "Com 112 de 112, vá à garagem Diablo Roofing, em Salton, buscar o Blista."
+  ],
+  "reward": "Ahol Blista, garagem Diablo Roofing e US$ 25.000",
+  "reward_type": "veiculo",
+  "body_md": "## Onde estão, bairro por bairro\n\n| Bairro | Artes |\n|---|---|\n| Ocean Beach | 27 |\n| Downtown | 13 |\n| La Perle | 12 |\n| Crosstown | 7 |\n| Washington Beach | 7 |\n| Tequesta | 6 |\n| Bayside | 5 |\n| Decor District | 5 |\n| Little Cuba | 5 |\n| Peacock Bay | 5 |\n| Rockridge | 5 |\n| Salton | 5 |\n| Southside | 4 |\n| Balsero | 2 |\n| Outros quatro | 4 |\n\nOcean Beach, Washington Beach e Vice Beach somam 35, quase um terço. Dá para fazer as três na mesma volta.\n\n## A lista das 112\n\nO número é o que aparece no jogo quando você escaneia. Use para riscar as que já fez.\n\n### Ocean Beach: 27\n\n- Colchões 62 e 74\n- Geladeiras 25, 53 e 207\n- Poltronas 11, 205 e 251\n- TVs 240 e 458\n- Contêineres 23, 259, 290 e 313\n- Cones 162 e 344\n- Baldes 195, 271, 274 e 310\n- Paletes 113, 134, 234, 253, 328 e 434\n- Cadeira 145\n\n### Downtown: 13\n\n- Pneus 311\n- Roda 379\n- Geladeira 319\n- Contêineres 451 e 453\n- Cones 12, 29, 200 e 492\n- Paletes 307 e 353\n- Cadeiras 135 e 169\n\n### La Perle: 12\n\n- Colchões 181 e 318\n- Pneus 51 e 460\n- Rodas 71 e 296\n- Geladeira 136\n- TV 317\n- Contêiner 97\n- Cone 183\n- Baldes 314\n- Cadeira 98\n\n### Crosstown: 7\n\n- Pneus 262\n- Rodas 78 e 114\n- Geladeira 442\n- Cone 246\n- Palete 346\n- Cadeira 436\n\n### Washington Beach: 7\n\n- TVs 121 e 170\n- Contêineres 211, 241 e 474\n- Baldes 437\n- Cadeira 99\n\n### Tequesta: 6\n\n- Colchão 72\n- Pneus 44\n- TV 422\n- Contêiner 54\n- Baldes 394\n- Cadeira 286\n\n### Bayside: 5\n\n- Colchão 168\n- Poltronas 295 e 489\n- TV 355\n- Contêiner 73\n\n### Decor District: 5\n\n- TV 367\n- Contêiner 410\n- Cone 435\n- Baldes 212\n- Cadeira 337\n\n### Little Cuba: 5\n\n- Colchão 292\n- Rodas 468 e 498\n- Poltrona 215\n- Contêiner 415\n\n### Peacock Bay: 5\n\n- Geladeiras 187 e 199\n- Baldes 129\n- Palete 432\n- Cadeira 370\n\n### Rockridge: 5\n\n- Pneus 186\n- Rodas 216 e 429\n- Poltrona 487\n- Cone 399\n\n### Salton: 5\n\n- Colchão 252\n- Cone 163\n- Baldes 171 e 304\n- Palete 108\n\n### Southside: 4\n\n- Colchão 133\n- Cone 395\n- Paletes 50 e 154\n\n### Balsero: 2\n\n- Colchão 433\n- Geladeira 49\n\n### Bairros com uma só\n\n- Condado de Vice-Dale: Pneus 140\n- Estaleiro: Contêiner 338\n- Starfish Island: Cone 293\n- Vice Beach: Pneus 188\n\n## Como achar mais rápido\n\n- **Vá a pé nos becos.** O aviso de escaneamento só aparece de perto.\n- **Olhe as caçambas.** Muitas ficam encostadas em lixeira, atrás de loja ou em estacionamento.\n- **Procure os olhos.** O desenho do artista são olhos meio fechados, em objetos coloridos.\n- **Feche um bairro por vez.** As de tipos diferentes ficam juntas.\n\nO passo a passo do aplicativo está no [guia do WAiNK](/gta-6/dicas/waink/).\n\n## O que você ganha\n\n| Prêmio | Detalhe |\n|---|---|\n| Ahol Blista | Blista '85 com pintura única |\n| Diablo Roofing | Garagem em Salton, 1 vaga |\n| Dinheiro | US$ 25.000 |\n\nO carro vale pela raridade, não pela corrida: aceleração 6,0 e só 3,9 no asfalto. A garagem fica a leste da pista de cima do aeroporto e o Blista está lá dentro. Ela não conta para o troféu Little Boxes. Veja [todas as garagens](/gta-6/veiculos/garagens/).\n\n## Vale a pena?\n\nVale se você quer o carro ou mais uma vaga. Para os 100%, gaste o tempo com [o que entra na conta](/gta-6/dicas/como-fazer-100/). Já os [murais 1010](/gta-6/veiculos/murais-1010/) são só cinco e também dão carro e garagem: comece por eles.\n\n## O que ainda não se sabe\n\n- Qual das 112 é a que só abre no Capítulo 2.\n- Por quanto o Ahol Blista é vendido: não achamos valor confirmado.\n\n## Grau de certeza\n\n- As 112 e os números de cada peça: GTABase e Etalongame, conferidos um a um.\n- Em que bairro fica cada uma: Etalongame. O TechTudo descreve muitos dos pontos.\n- O Ahol Blista como prêmio: GTABase, Etalongame e MetaForge.\n- A garagem, os US$ 25.000 e a última no Capítulo 2: só a GTABase.\n- Não conta para os 100%: Antihype e Etalongame, que separa os dois contadores.\n- O site não escaneou as 112 para conferir.\n\n## Risco\n\nNenhum. Escanear não chama a polícia.",
+  "verification_status": "confirmado",
+  "sources": [
+   {
+    "nome": "GTABase: mapa das 112 artes",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=ahol-street-art",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Etalongame: as 112 obras por conjunto",
+    "url": "https://etalongame.com/pt/gta-6-ahol-street-art-locations/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "TechTudo: onde encontrar todas as peças",
+    "url": "https://www.techtudo.com.br/guia/2026/12/artes-de-rua-do-ahol-em-gta-6-onde-encontrar-todas-as-pecas-de-arte-edjogos.ghtml",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: garagem Diablo Roofing",
+    "url": "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTABase: Ahol Blista",
+    "url": "https://www.gtabase.com/gta-6/vehicles/ahol-blista",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: Ahol Blista",
+    "url": "https://metaforge.app/gta-6/database/vehicles/dinka-ahol-blista",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Antihype: o que conta para os 100%",
+    "url": "https://antihype.com.br/jogos/gta-6/100-por-cento/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   }
+  ],
+  "tags": [],
+  "seo_title": "Artes de rua Ahol no GTA 6: as 112 por bairro e o prêmio",
+  "seo_description": "As 112 artes de rua Ahol do GTA 6 separadas por bairro, como escanear com o WAiNK e o prêmio: Ahol Blista, garagem grátis e dinheiro."
  }
 ]

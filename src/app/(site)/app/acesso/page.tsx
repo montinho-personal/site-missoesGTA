@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ConviteGrupo } from "@/components/Grupo";
 import { Shell } from "@/components/Shell";
 import { Callout } from "@/components/ui";
 import { Icon } from "@/components/Icon";
@@ -45,6 +46,7 @@ export default async function Acesso({ searchParams }: { searchParams: Promise<R
             <li>Para ter o ícone na tela: no Android (Chrome), três pontinhos ⋮ e <strong className="text-fg">Instalar app</strong>. No iPhone (Safari), <strong className="text-fg">Compartilhar</strong> e <strong className="text-fg">Adicionar à Tela de Início</strong>.</li>
           </ol>
           <p className="mt-3"><Link href="/app/como-baixar-e-usar/#instalar" className="link">Passo a passo com mais detalhes</Link></p>
+          <div className="mt-6"><ConviteGrupo placement="pos_compra" titulo="Agora cola no grupo da rapaziada" texto="No WhatsApp, o pessoal troca dúvida, segredo novo e carro raro. É de graça e opcional." /></div>
           <div className="mt-6 border-t border-ink-600 pt-5">
             <p className="font-display text-lg font-bold">Caçar sozinho é mais lento. Chama o parceiro.</p>
             <div className="mt-3"><ShareSheet ctx={{ kind: "acesso", url: abs("/app/") }} storyPath="/app/story/" /></div>

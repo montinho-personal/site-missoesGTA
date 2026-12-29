@@ -18,7 +18,7 @@ const status = async (p, opts) => (await fetch(BASE + p, { redirect: "manual", .
 const ENTRY = "/gta-6/easter-eggs/skunk-ape/";
 
 // 1. Rotas e códigos HTTP
-for (const p of ["/", "/gta-6/", "/gta-6/segredos/", "/gta-6/perdiveis/", "/gta-6/dinheiro/", "/gta-6/mapa/", "/gta-6/mapa/vice-city/", ENTRY, "/app/", "/app/como-baixar-e-usar/", "/sobre/", "/metodologia/", "/radar/", "/ajuda/", "/contato/", "/enviar-descoberta/", "/privacidade/", "/termos/", "/busca/", "/favoritos/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/search-index.json"])
+for (const p of ["/", "/gta-6/", "/gta-6/segredos/", "/gta-6/perdiveis/", "/gta-6/dinheiro/", "/gta-6/mapa/", "/gta-6/mapa/vice-city/", ENTRY, "/app/", "/app/como-baixar-e-usar/", "/sobre/", "/metodologia/", "/radar/", "/ajuda/", "/grupo/", "/contato/", "/enviar-descoberta/", "/privacidade/", "/termos/", "/busca/", "/favoritos/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/search-index.json"])
   ok(`200 ${p}`, (await status(p)) === 200);
 for (const p of ["/gta-6/missoes-secretas/nao-existe/", "/gta-6/misterios/", "/gta-6/categoria-falsa/", "/gta-5/", "/qualquer/coisa/muito/funda/"]) ok(`404 real em ${p}`, (await status(p)) === 404);
 ok("admin exige login", [302, 303, 307].includes(await status("/admin/")));
@@ -26,6 +26,8 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
 {
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   ok("vídeo do guia: a capa leva ao app com link rastreável e o vídeo não toca no site", /data-video-guia/.test(pg) && pg.includes("/s/caranguejo?utm_source=site&amp;utm_medium=video&amp;utm_campaign=caranguejo") && pg.includes("Assistir no app") && !pg.includes("youtube-nocookie.com/embed/Axy0qQu0sUI"));
+  ok("capa do vídeo do guia em alta (maxresdefault), não a de 202 px de largura", /data-capa-youtube/.test(pg) && /vi_webp\/[\w-]+\/maxresdefault\.webp/.test(pg));
+  { const sn = await (await fetch(BASE + "/gta-6/veiculos/emerus-ocean-beach/")).text(); ok("capa própria do carro no lugar da do YouTube, e o arquivo existe", sn.includes("/arte/capas/emerus-ocean-beach.webp") && (await status("/arte/capas/emerus-ocean-beach.webp")) === 200 && (await status("/arte/capas/growler-vanessa.webp")) === 200); }
   {
     // Short do canal sem lugar no app: toca na própria página (dono, 11/12/2026), só depois do toque.
     const dica = await (await fetch(BASE + "/gta-6/dicas/comandos-ps5-xbox/")).text();
@@ -52,6 +54,11 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
   ok("canal do YouTube: convite no fim do artigo, abaixo do vídeo do guia e no rodapé, com o pedido de inscrição", /data-seguir-canal/.test(pg) && (pg.match(/sub_confirmation=1/g) ?? []).length >= 3 && home.includes("Siga o canal no YouTube") && /data-seguir-canal/.test(home) && /data-seguir-canal/.test(await (await fetch(BASE + "/gta-6/veiculos/")).text()) && home.includes("sub_confirmation=1") && home.includes('"sameAs":["https://www.youtube.com/@missoessecretasgta","https://www.instagram.com/missoessecretasgta/"]'));
   { const v = await (await fetch(BASE + "/gta-6/veiculos/")).text(); ok("veículos: filtro Carros, Motos e Barcos no topo da lista", /data-filtro-tipo/.test(v) && v.includes("Motos") && v.includes("Barcos e outros")); }
   ok("Instagram junto do YouTube: no fim do artigo, no rodapé, na home e nas ferramentas", /data-seguir-redes/.test(pg) && (pg.match(/instagram\.com\/missoessecretasgta\//g) ?? []).length >= 2 && (home.match(/instagram\.com\/missoessecretasgta\//g) ?? []).length >= 2 && /data-seguir-redes/.test(await (await fetch(BASE + "/gta-6/codigos-de-cofres/")).text()));
+  // Grupo de WhatsApp (28/12/2026): onde há dúvida, nunca no miolo da página de venda.
+  const miolo = async (p) => (await (await fetch(BASE + p)).text()).split("<footer")[0].split("<main")[1] ?? "";
+  const GRUPO = /href="https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+"/;
+  ok("grupo de WhatsApp: no fim do artigo, na ferramenta, na ajuda, na página própria e no rodapé", GRUPO.test(await miolo(ENTRY)) && GRUPO.test(await miolo("/gta-6/codigos-de-cofres/")) && GRUPO.test(await miolo("/ajuda/")) && GRUPO.test(await miolo("/grupo/")) && GRUPO.test(home.split("<footer")[1]));
+  ok("grupo de WhatsApp fora do miolo da página de venda", !/chat\.whatsapp\.com/.test(await miolo("/app/")));
 }
 const visita = (b) => status("/api/visita/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
 ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({ utm_source: "e2e", utm_medium: "teste", utm_campaign: "e2e", landing: "/" })) === 204 && (await visita("lixo")) === 204 && (await visita({ utm_source: "<x>", landing: "/" })) === 204);
@@ -184,6 +191,18 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   ok("filtro por tipo reduz a lista", after > 0 && after < before, `${before} → ${after}`);
   ok("filtro não muda a URL (nada de combinações indexáveis)", !page.url().includes("?"));
 
+  // filtros de garagem: nas listas e no artigo
+  await page.reload({ waitUntil: "networkidle" });
+  await page.getByRole("button", { name: /^Em garagem/ }).click();
+  const naGaragem = await page.locator("main article").count();
+  ok("filtro 'Em garagem' reduz a lista e não muda a URL", naGaragem > 30 && naGaragem < before && !page.url().includes("?"), `${before} → ${naGaragem}`);
+  await page.goto(BASE + "/gta-6/veiculos/garagens/", { waitUntil: "networkidle" });
+  const gar = page.locator("[data-garagem]"), totalGar = await gar.count();
+  await page.locator("[data-quadro-garagens]").getByRole("button", { name: /^De segredo/ }).click();
+  const deSegredo = await gar.count();
+  await page.locator("#garagem-regiao").selectOption("hamlet");
+  ok("quadro de garagens: 21 no total, 6 de segredo e só a McClane em Hamlet", totalGar === 21 && deSegredo === 6 && (await gar.count()) === 1 && (await gar.first().innerText()).includes("McClane") && !page.url().includes("?"), `${totalGar} ${deSegredo}`);
+
   // menu mobile por teclado
   await page.goto(BASE + "/", { waitUntil: "networkidle" });
   await page.keyboard.press("Tab");
@@ -207,12 +226,18 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   ok("barra do app escondida no topo da página", (await bar.getAttribute("aria-hidden")) === "true");
   await page.mouse.wheel(0, 900); await page.waitForTimeout(500);
   ok("barra do app sobe depois de rolar, com o texto da categoria", (await bar.getAttribute("aria-hidden")) === "false" && /meio assalto/.test(await bar.innerText()));
+  // Botão flutuante do grupo: abre o convite direto, sobe com a barra do app e desce quando ela fecha.
+  const flut = page.locator("[data-grupo-flutuante]");
+  await page.waitForTimeout(400);
+  { const f = await flut.boundingBox(); const b = await bar.boundingBox();
+    ok("botão flutuante do grupo: convite direto, na tela e acima da barra do app", /^https:\/\/chat\.whatsapp\.com\//.test(await flut.getAttribute("href")) && f.width >= 44 && f.y + f.height <= b.y); }
   await bar.getByRole("button", { name: /Fechar a chamada/ }).click();
   await page.waitForTimeout(400);
   await page.goto(BASE + "/gta-6/veiculos/", { waitUntil: "networkidle" }); await page.mouse.wheel(0, 900); await page.waitForTimeout(500);
   ok("depois de fechada, a barra não volta em outra página", (await page.locator("[role=region][aria-label=Aplicativo]").getAttribute("aria-hidden")) === "true");
   await page.evaluate(() => localStorage.removeItem("gs:sticky-off-until"));
   await page.goto(BASE + "/app/", { waitUntil: "networkidle" }); await page.mouse.wheel(0, 900); await page.waitForTimeout(400);
+  ok("botão flutuante do grupo fora da página de venda", (await page.locator("[data-grupo-flutuante]").count()) === 0);
   ok("barra não aparece na própria página do app", (await page.locator("[role=region][aria-label=Aplicativo]").count()) === 0);
 
   // envio da comunidade
@@ -552,7 +577,8 @@ if (PW) {
   await busca.fill(""); await page.waitForTimeout(300);
   await page.getByRole("tab", { name: /Que carro/ }).click();
   await page.getByRole("button", { name: "Rosa", exact: true }).click(); await page.waitForTimeout(300);
-  ok("identificador: fecha a lista, põe quem bate primeiro e mantém o que a ficha não diz", (await vis.count()) < total && (await primeiro()) === "pfister-growler-rosa" && (await page.getByText("pode ser ele, confira na ficha").count()) > 0);
+  const rosas = ["pfister-growler-rosa", "declasse-gin-tulip", "invetero-vice-vinyl-coquette"]; // todos os rosas do catálogo: empatam em primeiro
+  ok("identificador: fecha a lista, põe quem bate primeiro e mantém o que a ficha não diz", (await vis.count()) < total && rosas.includes(await primeiro()) && (await page.getByText("pode ser ele, confira na ficha").count()) > 0);
   await page.getByRole("tab", { name: /Caçada/ }).click();
   await page.getByRole("button", { name: "Para vender" }).click(); await page.waitForTimeout(300);
   ok("caçada para vender: só quem tem venda relatada, com o motivo", (await vis.count()) > 0 && (await vis.count()) < total && /Entrou porque tem valor de venda relatado/.test(await page.locator("li:not([hidden]) > [data-veiculo]").first().innerText()));

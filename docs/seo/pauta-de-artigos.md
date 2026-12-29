@@ -470,6 +470,65 @@ Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 8 consultas (4 par
 Ideias que apareceram: o que fazer antes do fim do Capítulo 4 (TechTudo, MetaForge e GTABase têm), "quantos capítulos tem GTA 6" (muita concorrência), melhores motos, corridas do Yago, onde vender o que rouba.
 
 
+### Fim do Capítulo 4 e melhores motos (28/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 18 consultas (12 para pauta e concorrência, 6 para conferir onde fica cada moto).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-4/` | TechTudo, Solo Jugadores, GTABase; em inglês MetaForge, Beebom, VICE | Separa o que some antes do ponto sem volta do que some nele; sem contar a história |
+| `/gta-6/veiculos/melhores-motos/` | Insider Gaming, GTABase; em inglês VICE, Dexerto, Game8 | Diz qual pegar para cada uso, com as notas do comparador e o capítulo de cada uma |
+
+Divergências: MetaForge e Solo Jugadores dizem que os cofres dos bancos não se perdem, o TechTudo os lista como perdíveis; a Insider Gaming põe a KD's SFB 1000 no Capítulo 3, quatro fontes no 4; o TechTudo diz que nenhuma arma se perde no capítulo, três fontes dizem que sim.
+
+Ideias que apareceram: antes do fim do Capítulo 5, qual carro escolher na Status Auto Imports, missões do Pilot Pete, armas únicas do Capítulo 4, os 11 veículos da coleção Race Bikes.
+
+
+### Animais do Snapmatic e corridas de rua (29/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 16 consultas (6 para pauta, 10 para conferir).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/animais-do-snapmatic/` | TechTudo, Insider Gaming, Pizza Fria; em inglês IGN, PowerPyx, Push Square | Ordena por quanto paga, diz por que o bicho não aparece e quais dependem das listas |
+| `/gta-6/dicas/corridas-de-rua/` | GTABase, Pizza Fria, Critical Hits, Solo Jugadores | Quando cada grupo abre, que carro levar e como ganhar; explica o 40 contra 41 |
+
+Divergências: mínimo do crocodilo (14.250 ou 16.250); cervo por foto ou no carro; vencer ou só completar 30 corridas. A conta de 41 pontos da GTABase inclui a introdução de Gellhorn.
+
+Ideias que apareceram: as 15 listas de caça do Bret, os 13 desafios contra o relógio (ouro), corridas de drone (42 em 14 locais), missões do Yago.
+
+
+### Os 100%, Status Auto Imports e filtros de garagens (29/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos. E quero também que tenha filtros no site e no app sobre as garagens"). SerpApi: 18 consultas (12 para pauta e pesquisa, 6 para conferir notas e garagens).
+
+| Página | Quem aparece na busca | Por que a nossa vale |
+|---|---|---|
+| `/gta-6/dicas/como-fazer-100/` | GTABase, Antihype, TechTudo | Separa o que pede tudo do que deixa sobra, diz o que não conta e a ordem que poupa tempo |
+| `/gta-6/veiculos/carro-gratis-status-auto-imports/` | games.gg, Critical Hits, MetaForge | Os cinco lado a lado com nota, registro e venda, e o par certo por objetivo |
+| `/gta-6/veiculos/garagens/` | GTABase, Etalongame, TechTudo | Quadro com as 21 e filtros (como consegue, região, vagas) |
+
+Botão "Em garagem" nas listas: 45 fichas conferidas uma a uma (`src/lib/garagens.ts`). Edifício-garagem ficou de fora.
+
+Divergências: horas para os 100% (100 a 120 ou 150 a 280). A GTABase mostra a Store n' Bolt a US$ 16.800, que é o preço com desconto; a soma dela só fecha com US$ 21.000.
+
+Ideias que apareceram: 112 artes Ahol e a Diablo Roofing, edifícios-garagem com carro raro.
+
+
+### Corridas de drone e artes Ahol (29/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 12 consultas (3 para pauta, 9 para conferir).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/corridas-de-drone/` | Em português, quase só vídeo, Reddit e tradução automática; em inglês IGN, PowerPyx, MetaForge | Tabela dos 42 tempos, onde começa cada uma e o que só precisa terminar |
+| `/gta-6/veiculos/artes-de-rua-ahol/` | GTABase, TechTudo, Etalongame | As 112 por bairro (os outros listam por tipo de objeto), com o prêmio no começo |
+
+Divergência: a GTABase e a MetaForge dizem que Dalton Island pede barco ou aeronave; o jeu.video cita uma balsa de US$ 50 em Waxman Island.
+
+Ideias que apareceram: playlists escondidas (cinco cartazes), voos de faca, minigolfe.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

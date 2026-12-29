@@ -28,6 +28,7 @@ const FIXAS: Record<string, Omit<OgCard, "cta"> & { cta?: string }> = {
   "/ajuda/": { eyebrow: "Central de ajuda", title: "Travou? A gente destrava, mano." },
   "/app/como-baixar-e-usar/": { eyebrow: "Manual do comparsa", title: "Do Pix ao primeiro pino no mapa em minutos.", glyph: "R$" },
   "/enviar-descoberta/": { eyebrow: "Achou um segredo?", title: "Manda pra gente. Se for real, vira ficha." },
+  "/grupo/": { eyebrow: "Grupo de WhatsApp", title: "Travou no GTA 6? Pergunta pra rapaziada.", chips: ["De graça", "Dúvidas", "Segredos"], cta: "Entrar no grupo" },
   "/contato/": { eyebrow: "Contato", title: "Fala com a gente." },
 };
 
