@@ -515,6 +515,20 @@ Divergências: horas para os 100% (100 a 120 ou 150 a 280). A GTABase mostra a S
 Ideias que apareceram: 112 artes Ahol e a Diablo Roofing, edifícios-garagem com carro raro.
 
 
+### Corridas de drone e artes Ahol (29/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 12 consultas (3 para pauta, 9 para conferir).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/corridas-de-drone/` | Em português, quase só vídeo, Reddit e tradução automática; em inglês IGN, PowerPyx, MetaForge | Tabela dos 42 tempos, onde começa cada uma e o que só precisa terminar |
+| `/gta-6/veiculos/artes-de-rua-ahol/` | GTABase, TechTudo, Etalongame | As 112 por bairro (os outros listam por tipo de objeto), com o prêmio no começo |
+
+Divergência: a GTABase e a MetaForge dizem que Dalton Island pede barco ou aeronave; o jeu.video cita uma balsa de US$ 50 em Waxman Island.
+
+Ideias que apareceram: playlists escondidas (cinco cartazes), voos de faca, minigolfe.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

@@ -1881,4 +1881,17 @@ update entries set body_md = replace(body_md, '
 update entries set faq = replace(faq::text, 'Oito à venda e quatro grátis da história. Somando as secretas e as de edições especiais, as fontes falam em 14 ou 15 no mapa.', 'São 21: oito à venda, quatro grátis da história, seis que vêm de segredos e três de edições especiais. Juntas, têm 25 vagas.')::jsonb, last_verified_on = '2026-12-29', updated_at = now() where id = 'gta6-garagens';
 update entries set sources = sources || '[{"nome": "GTABase: mapa das 21 garagens", "url": "https://www.gtabase.com/gta-6/map/?feature=garages", "tipo": "imprensa", "data": null, "nota": null}]'::jsonb where id = 'gta6-garagens' and sources::text not like '%feature=garages%';`,
   },
+  {
+    // Artigos das corridas de drone e das artes Ahol (29/12): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "172_artigos_drones_e_ahol",
+    sql: `update entries set body_md = replace(body_md, '- as 42 medalhas de ouro no tiro e as 42 provas de drone;', '- as 42 medalhas de ouro no tiro e as 42 [provas de drone](/gta-6/dicas/corridas-de-drone/);'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%corridas-de-drone%';
+update entries set body_md = replace(body_md, 'dobrões de ouro e artes de rua Ahol', 'dobrões de ouro e [artes de rua Ahol](/gta-6/veiculos/artes-de-rua-ahol/)'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%artes-de-rua-ahol%';
+update entries set body_md = replace(body_md, 'prêmio de quem escaneia as 112 artes de rua Ahol com o [WAiNK](/gta-6/dicas/waink/).', 'prêmio de quem escaneia as [112 artes de rua Ahol](/gta-6/veiculos/artes-de-rua-ahol/) com o [WAiNK](/gta-6/dicas/waink/).'), updated_at = now() where id = 'gta6-garagens' and body_md not like '%artes-de-rua-ahol%';
+update entries set body_md = replace(body_md, '- **No Flusher Tags:**', '- **Artes de rua Ahol:** são [112, por bairro](/gta-6/veiculos/artes-de-rua-ahol/), e dão um carro único. Têm contador próprio.
+- **No Flusher Tags:**'), updated_at = now() where id = 'gta6-waink' and body_md not like '%artes-de-rua-ahol%';
+update entries set body_md = replace(body_md, '## Leia também
+', '## Leia também
+
+- [Corridas de drone: os 14 locais e os tempos](/gta-6/dicas/corridas-de-drone/)'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%corridas-de-drone%';`,
+  },
 ];
