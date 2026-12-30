@@ -1,3 +1,4 @@
+import { fotoDoCarro } from "@/lib/premios";
 import { arteDoArtigo, caminhoDaArte, maisNova } from "@/lib/artes-resumo";
 import { getEstatisticas } from "@/server/estatisticas";
 import { getCentralDeVideos } from "@/server/central-de-videos";
@@ -77,8 +78,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // região vazia fica fora do sitemap (e com noindex) até ter conteúdo
     for (const r of regions) if ((r.entry_count ?? 0) > 0) out.push({ url: abs(`/${g.slug}/mapa/${r.slug}/`), lastModified: latest(entries.filter((e) => e.region_id === r.id).map((e) => e.updated_at)) });
     for (const e of entries) {
-      const arte = arteDoArtigo(e.id);
-      const images = [...(arte ? [abs(caminhoDaArte(arte))] : []), ...e.media.filter((m) => m.tipo === "imagem").map((m) => m.url)];
+      const arte = arteDoArtigo(e.id), carro = fotoDoCarro(e.app_ref);
+      const images = [...(arte ? [abs(caminhoDaArte(arte))] : []), ...(carro ? [abs(carro.src)] : []), ...e.media.filter((m) => m.tipo === "imagem").map((m) => m.url)];
       out.push({ url: abs(entryUrl(e)), lastModified: new Date(maisNova(e.updated_at, arte)), ...(images.length ? { images } : {}) });
     }
   }

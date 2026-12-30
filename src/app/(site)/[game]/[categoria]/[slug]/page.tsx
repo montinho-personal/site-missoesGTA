@@ -31,7 +31,7 @@ import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, s
 import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { CarroNaVidaReal, QualENaVidaReal } from "@/components/CarroReal";
-import { fotoDoPremio } from "@/lib/premios";
+import { fotoDoCarro, fotoDoPremio } from "@/lib/premios";
 import { faqDoCarroReal, reaisDaPagina } from "@/lib/carro-real";
 import { comCarroReal, getArmasReais, getCarrosReais, getRelogiosReais, custosDaFicha, notasDoReal, precoDoReal } from "@/server/carro-real";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
@@ -120,7 +120,9 @@ export default async function EntryPage({ params }: Props) {
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
   const notasReais = Object.fromEntries(reais.principais.map((c) => [c.id, notasDoReal(`${entry.title} . ${entry.reward ?? ""}`, c)]));
-  const foto = fotoDoPremio(entry.app_ref);
+  const carroGrande = fotoDoCarro(entry.app_ref);
+  // Com a foto grande no alto, o círculo do prêmio seria a mesma imagem duas vezes.
+  const foto = carroGrande ? null : fotoDoPremio(entry.app_ref);
   const temReal = reais.principais.length + reais.citados.length > 0;
   const naEntrada = !isGuide || entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens";
   // Relógio, carta e faca não são assunto do tradutor de armas: só quem tem arma no Arsenal recebe o convite.
@@ -156,6 +158,7 @@ export default async function EntryPage({ params }: Props) {
       imagemLd({ url: caminhoDaArte(arte), largura: LADO, altura: LADO, alt: arte.alt, legenda: arte.legenda }),
       imagemLd({ url: caminhoDeCompartilhar(arte), largura: LADO, altura: ALTURA_COMPARTILHAR, alt: arte.alt }),
     ] : []),
+    ...(carroGrande ? [abs(carroGrande.src)] : []), // só o endereço: a imagem é do jogo, não nossa
     ...entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url),
   ];
   const ld = {
@@ -209,6 +212,13 @@ export default async function EntryPage({ params }: Props) {
 
         <div className="spoiler-content grid gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
           <div className="min-w-0 flex flex-col gap-10">
+            {carroGrande && (
+              <figure data-foto-do-carro className="max-w-3xl">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={carroGrande.src} alt={carroGrande.alt} width={1080} height={810} fetchPriority="high" decoding="async" className="w-full h-auto rounded-2xl border border-ink-600 bg-ink-900" />
+                <figcaption className="mt-2 text-sm text-fg-subtle">{carroGrande.nome}. Imagem do jogo: Rockstar Games.</figcaption>
+              </figure>
+            )}
             {/* Resposta primeiro */}
             <section aria-labelledby="h-resposta" className="card border-pink/50 p-5 sm:p-6 max-w-3xl">
               <h2 id="h-resposta" className="label text-pink mb-2">Resposta rápida</h2>
