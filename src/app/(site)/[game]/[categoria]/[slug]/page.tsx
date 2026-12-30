@@ -31,6 +31,7 @@ import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, s
 import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { CarroNaVidaReal, QualENaVidaReal } from "@/components/CarroReal";
+import { fotoDoPremio } from "@/lib/premios";
 import { faqDoCarroReal, reaisDaPagina } from "@/lib/carro-real";
 import { comCarroReal, getArmasReais, getCarrosReais, getRelogiosReais, custosDaFicha, notasDoReal, precoDoReal } from "@/server/carro-real";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
@@ -119,6 +120,7 @@ export default async function EntryPage({ params }: Props) {
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
   const notasReais = Object.fromEntries(reais.principais.map((c) => [c.id, notasDoReal(`${entry.title} . ${entry.reward ?? ""}`, c)]));
+  const foto = fotoDoPremio(entry.app_ref);
   const temReal = reais.principais.length + reais.citados.length > 0;
   const naEntrada = !isGuide || entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens";
   // Relógio, carta e faca não são assunto do tradutor de armas: só quem tem arma no Arsenal recebe o convite.
@@ -211,6 +213,13 @@ export default async function EntryPage({ params }: Props) {
             <section aria-labelledby="h-resposta" className="card border-pink/50 p-5 sm:p-6 max-w-3xl">
               <h2 id="h-resposta" className="label text-pink mb-2">Resposta rápida</h2>
               <p className="text-lg sm:text-xl leading-relaxed">{entry.direct_answer || entry.summary}</p>
+              {foto && (
+                <div data-premio-foto className="mt-4 flex items-center gap-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={foto} alt={`Foto do prêmio: ${entry.reward ?? entry.title}`} width={400} height={400} decoding="async" className="size-28 sm:size-32 shrink-0 rounded-full border-[3px] border-gold object-cover bg-ink-900" />
+                  <p className="min-w-0"><span className="block text-sm text-fg-subtle">Prêmio</span><strong className="text-gold leading-snug line-clamp-4">{entry.reward ?? entry.title}</strong></p>
+                </div>
+              )}
               <div className="mt-4 flex flex-wrap gap-2.5 no-print">
                 <FavButton id={entry.id} title={entry.title} withLabel />
               </div>

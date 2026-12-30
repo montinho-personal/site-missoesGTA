@@ -112,7 +112,7 @@ Artigo sem foto ganha uma imagem nossa com os números dele. "Pensa sempre nela 
 - O Montinho decidiu usar o mapa do jogo ("É decisão minha, pode fazer!"), avisado do risco de pedido de retirada. No app é a D-083.
 - No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.
 - Exceção aprovada pelo dono em 30/12/2026: os cartões de novidades da home mostram um recorte pequeno do mapa em volta do pino (`src/lib/mapa-recorte.ts`, ladrilhos em `public/arte/mapa/2/`), com o mesmo crédito. Se a Rockstar reclamar, sai junto com o mapa.
-- Outra exceção de 30/12/2026 (D-102 no app): foto do prêmio num círculo nesses mesmos cartões (`src/lib/premios.ts`, arquivos em `public/arte/premios/`). As fotos vêm da sessão do app, em lotes; ao receber um lote, copiar os `.webp` de `public/premios/v1/` do ramo do app, olhar cada uma e acrescentar à lista. Ficha sem foto segue só com o selo.
+- Outra exceção de 30/12/2026 (D-102 no app): foto do prêmio num círculo nesses mesmos cartões e, desde o "pode" do mesmo dia, na página da missão e nos cartões das listas (`src/lib/premios.ts`, arquivos em `public/arte/premios/`). As fotos vêm da sessão do app, em lotes; ao receber um lote, copiar os `.webp` de `public/premios/v1/` do ramo do app, olhar cada uma e acrescentar à lista. Ficha sem foto segue só com o selo.
 - Continua valendo para o resto: nenhuma outra imagem, logotipo ou captura da Rockstar no site nem nas imagens de compartilhamento (fora as capas próprias de carro, acima).
 - Se a Rockstar ou a Take-Two reclamar, tirar a imagem e o bloco da página na hora e avisar o app.
 
