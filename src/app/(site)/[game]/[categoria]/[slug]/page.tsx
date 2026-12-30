@@ -32,7 +32,7 @@ import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
 import { CarroNaVidaReal, QualENaVidaReal } from "@/components/CarroReal";
 import { faqDoCarroReal, reaisDaPagina } from "@/lib/carro-real";
-import { comCarroReal, getArmasReais, getCarrosReais, notasDoReal } from "@/server/carro-real";
+import { comCarroReal, getArmasReais, getCarrosReais, getRelogiosReais, custosDaFicha, notasDoReal, precoDoReal } from "@/server/carro-real";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
 import { achadoDaFicha, montarAchados, regioesComPaginaDeAchados } from "@/lib/grana";
@@ -98,7 +98,7 @@ export default async function EntryPage({ params }: Props) {
   // Radar de carros raros: a ficha com veículo catalogado mostra o quadro dele; guia ou ficha de veículo sem registro leva o convite.
   const veiculos = comCarroReal(montarVeiculos(all).filter((v) => v.ficha === entry.id));
   // Carro real que cada carro citado lembra: na ficha, o dela em destaque; no artigo, a lista dos citados.
-  const reais = entry.verification_status !== "desmentido" ? reaisDaPagina(entry, getCarrosReais(game), getArmasReais(game), entry.category_slug === "armas-e-itens") : { principais: [], citados: [] };
+  const reais = entry.verification_status !== "desmentido" ? reaisDaPagina(entry, getCarrosReais(game), getArmasReais(game), entry.category_slug === "armas-e-itens", getRelogiosReais(game)) : { principais: [], citados: [] };
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
   const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
@@ -118,6 +118,7 @@ export default async function EntryPage({ params }: Props) {
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
+  const notasReais = Object.fromEntries(reais.principais.map((c) => [c.id, notasDoReal(`${entry.title} . ${entry.reward ?? ""}`, c)]));
   const temReal = reais.principais.length + reais.citados.length > 0;
   const naEntrada = !isGuide || entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens";
   // Relógio, carta e faca não são assunto do tradutor de armas: só quem tem arma no Arsenal recebe o convite.
@@ -126,7 +127,8 @@ export default async function EntryPage({ params }: Props) {
   const url = abs(path);
   const shareCtx = { kind: "ficha" as const, url, title: entry.title, category: categoria, spoiler: entry.spoiler_level };
 
-  const faq = [...entryFaq(entry), ...faqDoCarroReal(reais.principais, entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens")];
+  const faq = [...entryFaq(entry), ...faqDoCarroReal(reais.principais, entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens"),
+    ...(entry.id === "gta6-relogios-de-luxo" ? [{ q: "Os relógios do GTA 6 imitam marcas de verdade?", a: "Lembram, sim. Crowex lembra a Rolex, Novak Laurent lembra a Patek Philippe e B&G Ark Royal lembra a Audemars Piguet, segundo The Tab, Man of Many e GIGA. A Rockstar não confirma." }] : [])];
   const toc = [
     codigos.length > 0 && { id: "codigos", label: codigos.length === 1 ? "Código" : "Códigos" },
     temReal && naEntrada && { id: "vida-real", label: "Na vida real" },
@@ -227,7 +229,7 @@ export default async function EntryPage({ params }: Props) {
             {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}
 
             {/* Página de carro ou de arma: o nome real logo na entrada (dono, 30/12/2026). Sem nenhum citado, entra o convite do tradutor. */}
-            {naEntrada && (temReal ? <CarroNaVidaReal notas={Object.fromEntries(reais.principais.map((c) => [c.id, notasDoReal(`${entry.title} . ${entry.reward ?? ""}`, c)]))} principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />
+            {naEntrada && (temReal ? <CarroNaVidaReal notas={notasReais} custos={custosDaFicha(entry)} precos={Object.fromEntries(reais.principais.map((c) => [c.id, precoDoReal(c, notasReais[c.id]?.item ?? null)]))} leve={entry.requirements?.includes("US$") ? entry.requirements : null} unica={/[úu]nic[ao]/i.test(entry.reward ?? "")} principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />
               : convidaReal && <div className="max-w-3xl"><QualENaVidaReal tipo={convidaReal} game={game} placement="entrada_do_guia" /></div>)}
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}

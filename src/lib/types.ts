@@ -55,4 +55,6 @@ export interface EntryCardData {
   vtipos?: ("carro" | "moto" | "outro")[];
   /** O carro de verdade que o veículo da ficha lembra, já com o aviso "(em verificação)" (docs/27, seção 7). */
   real?: string | null;
+  /** Registro e venda do carro da ficha, já com "a" quando as fontes divergem. */
+  custo?: string | null;
 }

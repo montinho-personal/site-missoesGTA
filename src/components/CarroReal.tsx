@@ -2,8 +2,9 @@
 import Link from "next/link";
 import { Icon } from "./Icon";
 import { TrackLink } from "./client";
-import { linkDaLista, nomeReal, realDe, type CarroReal, type Leitura, type NotasDaPagina } from "@/lib/carro-real";
+import { linkDaLista, nomeReal, realDe, TIPO_REAL, type CarroReal, type Leitura, type NotasDaPagina } from "@/lib/carro-real";
 import { ESTATISTICAS, conferenciaNome, fmtNota, type TipoComparavel } from "@/lib/comparador";
+import { custoAviso, custoTexto, usd, venderOuFicar, type Custo, type CustosDoCarro, type precoDaArma } from "@/lib/custos";
 import type { FonteVR } from "@/lib/vida-real";
 
 const juntar = (i: number, n: number) => (i === 0 ? "" : i === n - 1 ? " e " : ", ");
@@ -38,7 +39,44 @@ function Notas({ n, tipo, game, context }: { n: NotasDaPagina; tipo: TipoCompara
   );
 }
 
-function Principal({ c, n, game, context }: { c: CarroReal; n: NotasDaPagina | null; game: string; context: string }) {
+/** Quanto custa ficar com o prêmio: registro, venda e o aviso de certeza de cada valor. */
+function CustoDoCarro({ c, leve }: { c: CustosDoCarro; leve: string | null }) {
+  const veredito = venderOuFicar(c);
+  const linha = (rotulo: string, x: Custo, extra: string) => <div><dt className="text-sm text-fg-subtle">{rotulo}</dt><dd><strong className="text-lg text-gold">{custoTexto(x)}</strong><span className="block text-sm text-fg-subtle">{extra} {custoAviso(x)}</span></dd></div>;
+  return (
+    <div data-custos className="mt-3.5 border-t border-ink-600 pt-3">
+      <p className="font-semibold">Quanto custa ficar com ele</p>
+      <dl className="mt-1.5 grid gap-2.5 sm:grid-cols-2">
+        {c.registro && linha("Registro, para ser seu", c.registro, "")}
+        {c.venda && linha("Se preferir vender", c.venda, "Muda com o estado do carro.")}
+      </dl>
+      {!c.registro && <p className="mt-1.5 text-sm text-fg-subtle">Ainda não achamos fonte com o valor do registro.</p>}
+      {veredito && <p className="mt-2 text-[0.95rem] text-fg-muted">{veredito}</p>}
+      {leve && <p className="mt-2 text-[0.95rem] text-fg-muted">{leve}</p>}
+    </div>
+  );
+}
+
+/** Relógio de luxo não se compra nem se vende (ficha dos 34 relógios: Beebom, TechTudo e GTABase). */
+const CustoDoRelogio = () => (
+  <div data-custos className="mt-3.5 border-t border-ink-600 pt-3">
+    <p className="font-semibold">Quanto custa ficar com ele</p>
+    <p className="mt-1 text-[0.95rem] text-fg-muted"><strong className="text-lg text-gold">Nada.</strong> É pegar no lugar e ele vai para o guarda-roupa. Não dá para vender, segundo <Fontes fontes={[{ nome: "Beebom", url: "https://beebom.com/gta-6-sell-watches/" }, { nome: "GTABase", url: "https://www.gtabase.com/pt/gta-6/articles/can-you-sell-luxury-watches-in-gta-6" }]} />.</p>
+  </div>
+);
+
+function PrecoDaArma({ p, unica }: { p: { proprio: number | null; comum: { nome: string; valor: number } | null }; unica: boolean }) {
+  return (
+    <div data-custos className="mt-3.5 border-t border-ink-600 pt-3">
+      <p className="font-semibold">Quanto custa ficar com ela</p>
+      {p.proprio ? <p className="mt-1"><strong className="text-lg text-gold">{usd(p.proprio)}</strong> <span className="text-sm text-fg-subtle">na loja, segundo a tabela das fontes.</span></p>
+        : <p className="mt-1 text-[0.95rem] text-fg-muted">{unica ? "Achando a sua, você não paga nada. " : ""}As fontes não dão preço de loja para esta versão.{p.comum && <> A comum mais barata, {p.comum.nome}, custa <strong className="text-gold">{usd(p.comum.valor)}</strong>.</>}</p>}
+      <p className="mt-1 text-sm text-fg-subtle">Arma não tem registro. Ainda não achamos fonte com valor de venda.</p>
+    </div>
+  );
+}
+
+function Principal({ c, n, custos, preco, leve, unica, game, context }: { c: CarroReal; n: NotasDaPagina | null; custos: CustosDoCarro | null; preco: ReturnType<typeof precoDaArma> | null; leve: string | null; unica: boolean; game: string; context: string }) {
   const divergem = c.leituras.length > 1;
   return (
     <li data-carro-real={c.id} data-estado={c.estado} className="rounded-xl border border-ink-600 bg-ink-900/60 p-3.5 sm:p-4">
@@ -52,41 +90,45 @@ function Principal({ c, n, game, context }: { c: CarroReal; n: NotasDaPagina | n
       {c.estado === "conferido" && <p className="mt-2.5 text-sm text-fg-subtle">Fontes que concordam: <Fontes fontes={c.leituras[0].fontes} />.{c.tipo === "arma" && c.nota ? ` ${c.nota}` : ""}</p>}
       {c.estado === "verificando" && <div className="mt-2.5"><SeloVerificando />
         {divergem ? <><p className="mt-2 text-[0.95rem] text-fg-muted">As fontes não concordam:</p><Leituras leituras={c.leituras} /></>
-          : <p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? "Por enquanto, só uma origem aponta esse carro."} Quem diz: <Fontes fontes={c.leituras[0].fontes} />.</p>}
+          : <p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? `Por enquanto, só uma origem aponta ${c.tipo === "arma" ? "essa arma" : `esse ${TIPO_REAL[c.tipo].o}`}.`} Quem diz: <Fontes fontes={c.leituras[0].fontes} />.</p>}
       </div>}
       {c.estado === "sem-fonte" && <div className="mt-2.5"><SeloVerificando /><p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? "Ainda não achamos fonte que diga qual é o carro de verdade."}</p></div>}
       {c.tambem && <p className="mt-1.5 text-sm text-fg-subtle">Também citam: {c.tambem}.</p>}
+      {custos && <CustoDoCarro c={custos} leve={leve} />}
+      {preco && (preco.proprio || preco.comum) && <PrecoDaArma p={preco} unica={unica} />}
+      {c.tipo === "relogio" && <CustoDoRelogio />}
       {n && <Notas n={n} tipo={c.tipo === "arma" ? "armas" : "veiculos"} game={game} context={context} />}
     </li>
   );
 }
 
-function Citado({ c, game }: { c: CarroReal; game: string }) {
+function Citado({ c, game, semLink }: { c: CarroReal; game: string; semLink: boolean }) {
   return (
     <li data-carro-real={c.id} data-estado={c.estado} className="py-2.5">
       <span className="font-semibold">{c.nome}</span>{" "}
-      {c.leituras.length > 0 ? <><span className="text-fg-subtle">lembra</span> <Link href={linkDaLista(game, c, c.tipo)} className="link">{realDe(c)}</Link></> : <span className="text-fg-subtle">ainda sem fonte do carro real</span>}
+      {c.leituras.length > 0 ? <><span className="text-fg-subtle">lembra</span> {semLink ? <strong className="text-cyan">{realDe(c)}</strong> : <Link href={linkDaLista(game, c, c.tipo)} className="link">{realDe(c)}</Link>}</> : <span className="text-fg-subtle">ainda sem fonte do carro real</span>}
       {c.estado === "verificando" && <span className="block text-sm text-fg-subtle">Em verificação: {c.leituras.map((l, i) => <span key={nomeReal(l)}>{i > 0 && "; "}{c.leituras.length > 1 && `${nomeReal(l)}, segundo `}<Fontes fontes={l.fontes} /></span>)}.</span>}
     </li>
   );
 }
 
 /** Na ficha e no artigo. O carro da ficha vem grande; os outros citados vêm em lista. */
-export function CarroNaVidaReal({ principais, citados, notas = {}, game, context }: { notas?: Record<string, NotasDaPagina | null>; principais: CarroReal[]; citados: CarroReal[]; game: string; context: string }) {
+export function CarroNaVidaReal({ principais, citados, notas = {}, custos = {}, precos = {}, leve = null, unica = false, game, context }: { notas?: Record<string, NotasDaPagina | null>; custos?: Record<string, CustosDoCarro>; precos?: Record<string, ReturnType<typeof precoDaArma> | null>; leve?: string | null; unica?: boolean; principais: CarroReal[]; citados: CarroReal[]; game: string; context: string }) {
   if (principais.length + citados.length === 0) return null;
   const abertos = citados.slice(0, principais.length ? 3 : 5), resto = citados.slice(abertos.length);
   const todos = [...principais, ...citados], um = todos.length === 1;
+  const naCasa = context === "gta6-relogios-de-luxo"; // o artigo dos relógios não aponta para ele mesmo
   const tipos = [...new Set(todos.map((c) => c.tipo))];
   return (
     <section id="vida-real" data-vida-real aria-labelledby="h-vida-real" className="card border-cyan/50 p-5 sm:p-6 max-w-3xl scroll-mt-24">
-      <h2 id="h-vida-real" className="label text-cyan inline-flex items-center gap-2"><Icon name={tipos[0] === "arma" ? "target" : "car"} size={16} />{um ? "Qual é na vida real?" : "Quais são na vida real?"}</h2>
-      {principais.length > 0 && <ul className="mt-3 flex flex-col gap-3">{principais.map((c) => <Principal key={c.id} c={c} n={notas[c.id] ?? null} game={game} context={context} />)}</ul>}
+      <h2 id="h-vida-real" className="label text-cyan inline-flex items-center gap-2"><Icon name={TIPO_REAL[tipos[0]].icone} size={16} />{um ? "Qual é na vida real?" : "Quais são na vida real?"}</h2>
+      {principais.length > 0 && <ul className="mt-3 flex flex-col gap-3">{principais.map((c) => <Principal key={c.id} c={c} n={notas[c.id] ?? null} custos={custos[c.id] ?? null} preco={precos[c.id] ?? null} leve={leve} unica={unica} game={game} context={context} />)}</ul>}
       {citados.length > 0 && <>
         {principais.length > 0 && <p className="mt-4 text-sm text-fg-subtle">Também citados aqui:</p>}
-        <ul className="mt-1 divide-y divide-ink-600">{abertos.map((c) => <Citado key={c.id} c={c} game={game} />)}</ul>
-        {resto.length > 0 && <details><summary className="cursor-pointer py-2.5 font-semibold text-cyan">Ver mais {resto.length}</summary><ul className="divide-y divide-ink-600">{resto.map((c) => <Citado key={c.id} c={c} game={game} />)}</ul></details>}
+        <ul className="mt-1 divide-y divide-ink-600">{abertos.map((c) => <Citado key={c.id} c={c} game={game} semLink={naCasa && c.tipo === "relogio"} />)}</ul>
+        {resto.length > 0 && <details><summary className="cursor-pointer py-2.5 font-semibold text-cyan">Ver mais {resto.length}</summary><ul className="divide-y divide-ink-600">{resto.map((c) => <Citado key={c.id} c={c} game={game} semLink={naCasa && c.tipo === "relogio"} />)}</ul></details>}
       </>}
-      <div className="mt-3 flex flex-wrap gap-x-6">{tipos.map((t) => <TrackLink key={t} href={linkDaLista(game, principais.find((c) => c.tipo === t), t)} className="link inline-flex items-center gap-1.5 py-1.5 font-semibold" event="article_tool_cta_clicked" params={{ tool: t === "arma" ? "vida-real-armas" : "vida-real", placement: "ficha_vida_real", context }}>{t === "arma" ? "Ver todas as armas" : "Ver todos os carros"} e o nome real<Icon name="arrow" size={15} /></TrackLink>)}</div>
+      <div className="mt-3 flex flex-wrap gap-x-6">{tipos.filter((t) => !(naCasa && t === "relogio")).map((t) => <TrackLink key={t} href={linkDaLista(game, principais.find((c) => c.tipo === t), t)} className="link inline-flex items-center gap-1.5 py-1.5 font-semibold" event="article_tool_cta_clicked" params={{ tool: TIPO_REAL[t].tool, placement: "ficha_vida_real", context }}>{TIPO_REAL[t].todos}<Icon name="arrow" size={15} /></TrackLink>)}</div>
       <p className="text-sm text-fg-subtle">É semelhança apontada pela imprensa, não licença oficial.</p>
     </section>
   );

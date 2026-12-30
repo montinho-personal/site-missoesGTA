@@ -20,7 +20,7 @@ const TOOL: Record<TipoComparavel, string> = { veiculos: "comparador_veiculos", 
 type Vagas = (string | null)[];
 const VAZIAS: Vagas = Array(MAX_COMPARAR).fill(null);
 
-export function Comparador({ tipo, itens, ligacoes = {}, exemplos, sugestoesIniciais }: { tipo: TipoComparavel; ligacoes?: Record<string, { real: string | null; lista: string; ficha: { url: string; titulo: string } | null }>; itens: ItemComparavel[]; exemplos: string[]; sugestoesIniciais: string[] }) {
+export function Comparador({ tipo, itens, ligacoes = {}, exemplos, sugestoesIniciais }: { tipo: TipoComparavel; ligacoes?: Record<string, { real: string | null; custo: string | null; lista: string; ficha: { url: string; titulo: string } | null }>; itens: ItemComparavel[]; exemplos: string[]; sugestoesIniciais: string[] }) {
   const id = useId();
   const estats = ESTATISTICAS[tipo];
   const porId = useMemo(() => new Map(itens.map((i) => [i.id, i])), [itens]);
@@ -224,6 +224,7 @@ export function Comparador({ tipo, itens, ligacoes = {}, exemplos, sugestoesInic
                 <li key={it.id} className="rounded-xl border border-ink-600 p-3.5">
                   <p className={`font-semibold leading-tight ${cor(it.id).texto}`}>{it.nome}</p>
                   {l.real && <p className="mt-1 text-sm text-fg-muted">Na vida real, lembra: <Link className="link font-semibold" href={l.lista} onClick={() => track("real_car_result_clicked", { tool: TOOL[tipo], item_id: it.id, placement: "comparador" })}>{l.real}</Link></p>}
+                  {l.custo && <p className="mt-1 text-sm text-gold">{l.custo}</p>}
                   {l.ficha && <p className="mt-1.5 text-sm"><Link className="link inline-flex items-start gap-1.5" href={l.ficha.url}><Icon name="pin" size={15} /><span>Onde achar: {l.ficha.titulo}</span></Link></p>}
                 </li>); })}
             </ul>

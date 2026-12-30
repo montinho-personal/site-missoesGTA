@@ -12,7 +12,7 @@ import { thumbUrl } from "@/lib/video-url";
 import { categoryArt } from "@/lib/art";
 import { QUADRO, recorteDoMapa } from "@/lib/mapa-recorte";
 import { fotoDoPremio } from "@/lib/premios";
-import { realDaFicha } from "@/server/carro-real";
+import { custoDoCartao, realDaFicha } from "@/server/carro-real";
 import { Icon } from "./Icon";
 import { TrackLink } from "./client";
 
@@ -74,6 +74,7 @@ export async function NovidadesDoApp({ entries }: { entries: Entry[] }) {
                     <span className="text-xs text-fg-subtle">{e.category_name}</span>
                     <span className="font-display text-lg font-bold leading-snug text-fg group-hover:text-pink">{e.title}</span>
                     {!historia && realDaFicha(e) && <span data-real className="text-sm font-semibold text-cyan"><span className="font-normal text-fg-subtle">Na vida real, lembra:</span> {realDaFicha(e)}</span>}
+                    {!historia && custoDoCartao(e) && <span data-custo className="text-sm font-semibold text-gold">{custoDoCartao(e)}</span>}
                     {historia ? null : e.reward
                       ? <span data-novidade-premio className="mt-1 flex gap-2 text-sm font-bold text-gold"><span aria-hidden="true">🏆</span><span className="line-clamp-2"><span className="sr-only">Prêmio: </span>{e.reward}</span></span>
                       : <span className="text-sm text-fg-muted line-clamp-2">{e.direct_answer || e.summary}</span>}

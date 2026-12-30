@@ -7,9 +7,10 @@ import { ancoraDaMarca, casaSinonimo, casaTermo, limparVR, termosDaPergunta, typ
 
 export interface Leitura { marca: string; modelo: string | null; fontes: FonteVR[] }
 export interface ModeloBruto { id: string; nome: string; classe?: string; achar: string[]; leituras: Leitura[]; ref?: string; nota?: string; tambem?: string }
+export type TipoReal = "carro" | "arma" | "relogio";
 export type EstadoReal = "conferido" | "verificando" | "sem-fonte";
 export interface CarroReal {
-  tipo: "carro" | "arma";
+  tipo: TipoReal;
   id: string; nome: string; classe: string; achar: string[]; leituras: Leitura[]; estado: EstadoReal;
   nota: string | null; tambem: string | null;
   /** Id do comparador, quando este modelo já está no tradutor por marca. */
@@ -44,6 +45,16 @@ export const montarArmas = (modelos: ModeloArmaVR[]): CarroReal[] => modelos.map
   tipo: "arma" as const, id: `arma-${ancoraDaMarca(m.modelo)}`, nome: m.modelo, classe: m.classe, achar: ARMA_COMPLETA[m.modelo] ?? [m.modelo],
   leituras: [{ marca: m.marcaReal, modelo: m.modeloReal, fontes: m.fontes }], estado: "conferido" as const, nota: m.divergencia ?? null, tambem: m.tambem ?? null, ref: null,
 }));
+
+/** Relógios de luxo (relogios.json): mesmas regras do carro, com a marca que cada um imita. */
+export const montarRelogios = (brutos: ModeloBruto[]): CarroReal[] => montarCarros(brutos, []).map((c) => ({ ...c, tipo: "relogio" as const }));
+
+/** Como a tela chama cada tipo e para onde manda. O relógio não tem lista própria: a casa dele é o artigo dos 34. */
+export const TIPO_REAL: Record<TipoReal, { icone: "car" | "target" | "clock"; o: string; todos: string; rota: string; buscaNaLista: boolean; tool: string }> = {
+  carro: { icone: "car", o: "carro", todos: "Ver todos os carros e o nome real", rota: "carros-da-vida-real", buscaNaLista: true, tool: "vida-real" },
+  arma: { icone: "target", o: "arma", todos: "Ver todas as armas e o nome real", rota: "armas-da-vida-real", buscaNaLista: true, tool: "vida-real-armas" },
+  relogio: { icone: "clock", o: "relógio", todos: "Onde achar os 34 relógios", rota: "armas-e-itens/relogios-de-luxo", buscaNaLista: false, tool: "vida-real-relogios" },
+};
 
 /** "Ferrari SF90 Stradale"; com fontes que discordam, "Dodge Charger R/T 1970 ou Dodge Challenger de primeira geração". */
 export const realDe = (c: CarroReal) => c.leituras.map(nomeReal).join(" ou ");
@@ -86,7 +97,7 @@ export function realDoCartao(e: TextosDaFicha, carros: CarroReal[]): string | nu
 }
 
 /** O que a busca do site baixa: só o que mostra. */
-export interface CarroNaBusca { tipo: "carro" | "arma"; id: string; nome: string; real: string | null; marcas: string[]; estado: EstadoReal; chaves: string[]; url: string | null; titulo: string | null; mais: number }
+export interface CarroNaBusca { tipo: TipoReal; id: string; nome: string; real: string | null; marcas: string[]; estado: EstadoReal; chaves: string[]; url: string | null; titulo: string | null; mais: number }
 export function paraBusca(c: CarroReal, fichas: { url: string; title: string }[]): CarroNaBusca {
   return { tipo: c.tipo, id: c.id, nome: c.nome, real: c.leituras.length ? realDe(c) : null, marcas: [...new Set(c.leituras.map((l) => l.marca))], estado: c.estado, chaves: c.achar,
     url: fichas[0]?.url ?? null, titulo: fichas[0]?.title ?? null, mais: Math.max(0, fichas.length - 1) };
@@ -102,7 +113,7 @@ export function quaseIgual(a: string, b: string): boolean {
   return fa - i <= 0 && fb - i <= 0;
 }
 
-const ENCHIMENTO = new Set(["onde", "achar", "encontrar", "encontro", "fica", "ficam", "como", "pegar", "conseguir", "localizacao", "local", "real", "reais", "vida", "nome", "qual", "quais", "que", "e", "na", "em", "um", "uma", "pra", "para", "gta6", "jogo", "verdade", "carros", "motos", "veiculo", "tem", "chama", "chamado", "lembra", "parece", "missao", "missoes", "ficha", "segredo"]);
+const ENCHIMENTO = new Set(["onde", "achar", "encontrar", "encontro", "fica", "ficam", "como", "pegar", "conseguir", "localizacao", "local", "real", "reais", "vida", "nome", "qual", "quais", "que", "e", "na", "em", "um", "uma", "pra", "para", "gta6", "jogo", "verdade", "carros", "motos", "veiculo", "tem", "chama", "chamado", "lembra", "parece", "missao", "missoes", "ficha", "segredo", "relogio", "relogios"]);
 
 /**
  * Procura pelo nome do jogo ou da vida real. Todas as palavras têm de casar com o MESMO carro, senão não é busca de carro:
@@ -143,7 +154,7 @@ export function linhasDosCarros(carros: CarroReal[], fichasDe: (c: CarroReal) =>
 }
 
 /** O endereço da lista já no carro ou na marca. */
-export const linkDaLista = (game: string, c?: { leituras: Leitura[] } | null, tipo: "carro" | "arma" = "carro") => `/${game}/${tipo === "arma" ? "armas" : "carros"}-da-vida-real/${c?.leituras[0] ? `#${ancoraDaMarca(c.leituras[0].marca)}` : ""}`;
+export const linkDaLista = (game: string, c?: { leituras: Leitura[] } | null, tipo: TipoReal = "carro") => `/${game}/${TIPO_REAL[tipo].rota}/${c?.leituras[0] && TIPO_REAL[tipo].buscaNaLista ? `#${ancoraDaMarca(c.leituras[0].marca)}` : ""}`;
 
 /** Pergunta que muita gente faz, respondida na ficha do carro. Quando as fontes divergem, a resposta cita as duas e avisa. */
 export function faqDoCarroReal(principais: CarroReal[], ehVeiculo: boolean): { q: string; a: string }[] {
@@ -153,24 +164,23 @@ export function faqDoCarroReal(principais: CarroReal[], ehVeiculo: boolean): { q
     const a = c.estado === "conferido" ? `Lembra: ${realDe(c)}, segundo mais de uma fonte. É semelhança apontada pela imprensa: a Rockstar não confirma.`
       : c.leituras.length > 1 ? `As fontes não concordam: ${c.leituras.map((l) => `${nomeReal(l)} (${quem(l)})`).join(" ou ")}. Ainda estamos verificando.`
       : `Por enquanto, a indicação é ${realDe(c)} (${quem(c.leituras[0])}). Ainda estamos verificando.`;
-    return { q: c.tipo === "arma" ? `Qual é a arma ${c.nome} na vida real?` : `Qual é o ${c.nome} na vida real?`, a };
+    return { q: c.tipo === "arma" ? `Qual é a arma ${c.nome} na vida real?` : c.tipo === "relogio" ? `Qual é o relógio ${c.nome} na vida real?` : `Qual é o ${c.nome} na vida real?`, a };
   });
 }
 
 /** A ficha que a busca abre: a do próprio carro (nome no título, categoria Carros) antes da que só dá o carro de prêmio. */
 export function melhorPrimeiro<T extends { url: string; title: string }>(c: CarroReal, fichas: T[]): T[] {
-  const casa = c.tipo === "arma" ? "/armas-e-itens/" : "/veiculos/";
+  const casa = c.tipo !== "carro" ? "/armas-e-itens/" : "/veiculos/";
   const nota = (f: T) => (carrosDoTexto(f.title, [c]).length > 0 ? 2 : 0) + (f.url.includes(casa) ? 1 : 0);
   return [...fichas].sort((a, b) => nota(b) - nota(a));
 }
 
 /** O quadro da página: carros e armas juntos. Arma de ficha que não é de arma só entra quando é o prêmio. No máximo 3 em destaque. */
-export function reaisDaPagina(e: TextosDaFicha, carros: CarroReal[], armas: CarroReal[], paginaDeArmas: boolean): { principais: CarroReal[]; citados: CarroReal[] } {
-  const c = carrosDaFicha(e, carros), a = carrosDaFicha(e, armas);
+export function reaisDaPagina(e: TextosDaFicha, carros: CarroReal[], armas: CarroReal[], paginaDeArmas: boolean, relogios: CarroReal[] = []): { principais: CarroReal[]; citados: CarroReal[] } {
+  const c = carrosDaFicha(e, carros), a = carrosDaFicha(e, armas), r = carrosDaFicha(e, relogios);
   const [p1, p2] = paginaDeArmas ? [a, c] : [c, a];
-  const principais = [...p1.principais, ...p2.principais];
-  const armasCitadas = paginaDeArmas ? a.citados : [];
-  return { principais: principais.slice(0, 3), citados: [...principais.slice(3), ...(paginaDeArmas ? [...armasCitadas, ...c.citados] : c.citados)] };
+  const principais = [...p1.principais, ...p2.principais, ...r.principais];
+    return { principais: principais.slice(0, 3), citados: [...principais.slice(3), ...(paginaDeArmas ? [...a.citados, ...c.citados, ...r.citados] : c.citados)] };
 }
 
 // ---------- Ligação com o comparador (dono, 30/12/2026): do carro real para as notas, e das notas para o carro real ----------
@@ -208,5 +218,5 @@ export function notasDaPagina(titulo: string, c: CarroReal, itens: ItemComparave
   const rivais = minha === null ? [] : [...mapa.entries()].filter(([id]) => id !== c.id && (porId.get(id)?.leituras.length ?? 0) > 0)
     .map(([id, l]) => ({ m: porId.get(id)!, i: l[0], d: Math.abs((media(l[0], tipo) ?? 99) - minha) })).filter((x) => x.i.classe === item.classe)
     .sort((a, b) => a.d - b.d || a.i.nome.localeCompare(b.i.nome, "pt-BR"));
-  return { item, rival: rivais[0] ? { id: rivais[0].i.id, nome: rivais[0].i.nome, real: realCurto(rivais[0].m) } : null };
+  return { item, rival: rivais[0] ? { id: rivais[0].i.id, nome: rivais[0].i.nome, real: realDe(rivais[0].m) } : null };
 }
