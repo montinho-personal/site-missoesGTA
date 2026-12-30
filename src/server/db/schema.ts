@@ -2050,4 +2050,9 @@ Médio: guardas armados e polícia se o alarme tocar.$s$, seo_description = $s$C
     id: "192_shorts_proprios_freddie_e_flusher",
     sql: `select 1;`,
   },
+  {
+    // Ficha nova da Van Canarinho (pedido do dono em 30/12/2026) com o Short do canal: o seed relê os arquivos.
+    id: "193_van_canarinho",
+    sql: `select 1;`,
+  },
 ];

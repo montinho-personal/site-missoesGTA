@@ -109,4 +109,5 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   // Retrato do app de 30/12.
   v("ocelot-bloodless-jugular", "gta6-bloodless-jugular", "Ocelot Bloodless Jugular", "Ocelot", "carro", { versaoDe: "Ocelot Jugular", marcas: ["pintura branca", "preparado para corrida"], registro: um(28550), venda: um(5005, { umaFonte: true }), rastreador: "sim" }),
   v("nagasaki-smokescreen-carbon-rs", "gta6-smokescreen-carbon-rs", "Nagasaki Smokescreen Carbon RS", "Nagasaki", "moto", { unico: true, versaoDe: "Nagasaki Carbon RS", registro: um(2600), venda: um(6150), rastreador: "nao" }),
+  v("bravado-youga-xl-canarinho", "gta6-van-canarinho", "Bravado Youga XL '79", "Bravado", "carro", { cores: ["amarelo", "verde"], marcas: ["van", "faixas verdes", "teto verde-escuro"], lembra: "Dodge Ram Van de segunda geração", registro: um(10650), alarme: false, rastreador: "nao" }), // venda nula: o painel deu US$ 2.800 com a carga e a GTABase só dá a faixa do modelo
 ];

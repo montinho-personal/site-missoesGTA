@@ -8605,5 +8605,104 @@
   "tags": [],
   "seo_title": "Como fazer 100% no GTA 6: lista completa e o que pular",
   "seo_description": "Os 35 itens dos 100% do GTA 6: o que pede tudo, o que dá para pular, o que não conta e a melhor ordem para fechar a lista sem perder tempo."
+ },
+ {
+  "app_ref": null,
+  "game_id": "gta6",
+  "region_id": "gta6-vice-beach",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": null,
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Ainda não sabemos se a van volta a aparecer depois de levada",
+  "missable": null,
+  "common_mistakes": [
+   "Procurar na avenida da praia: a van fica no beco atrás das lojas, ao lado da Ferruccio Tucci.",
+   "Vender sem pensar: o registro custa US$ 10.650 e a venda rende bem menos. Se quer a van, registre e guarde na garagem."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": null,
+  "last_verified_on": "2026-12-30",
+  "evidence_type": "teste_direto",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde fica a van verde e amarela do GTA 6?",
+    "a": "No beco da Atlantic Court, em Ocean Beach (Vice Beach), atrás das lojas e ao lado da Ferruccio Tucci, em frente a uma garagem aberta. Achamos ali em 30/12/2026; ainda não sabemos se aparece sempre."
+   },
+   {
+    "q": "Quanto custa registrar a Van Canarinho?",
+    "a": "US$ 10.650, pelo painel do jogo e pela GTABase. Na venda, o painel mostrou US$ 2.800 com a carga."
+   },
+   {
+    "q": "A van tem alarme ou rastreador?",
+    "a": "Não. No nosso teste, o painel mostrou a van destrancada, sem alarme e sem rastreador."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-30T00:00:00Z",
+  "created_at": "2026-12-30T00:00:00Z",
+  "updated_at": "2026-12-30T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 30/12/2026 a pedido do dono, a partir do teste no jogo dele (prints do painel e do mapa) e da ficha do modelo na GTABase.",
+  "id": "gta6-van-canarinho",
+  "category_id": "gta6-veiculos",
+  "slug": "van-canarinho-verde-e-amarela-ocean-beach",
+  "title": "Operação Van Canarinho: a van verde e amarela",
+  "direct_answer": "A van verde e amarela fica num beco da Atlantic Court, em Ocean Beach (Vice Beach), ao lado da loja Ferruccio Tucci. É uma Bravado Youga XL '79, destrancada, sem alarme e sem rastreador. O registro custa US$ 10.650.",
+  "location_text": "Beco da Atlantic Court, em Ocean Beach (Vice Beach), atrás das lojas e ao lado da Ferruccio Tucci. A van fica em frente a uma garagem aberta",
+  "steps": [
+   "Vá para Ocean Beach, no lado leste de Vice Beach, perto da praia.",
+   "Procure a loja de roupas Ferruccio Tucci e entre no beco da Atlantic Court, atrás das lojas.",
+   "A van amarela com faixas verdes fica parada em frente a uma garagem aberta.",
+   "Ela está destrancada, sem alarme e sem rastreador: é só entrar e sair dirigindo.",
+   "Para ficar com ela, registre por US$ 10.650 e guarde na garagem. Se preferir vender, o painel mostrou US$ 2.800 com a carga."
+  ],
+  "reward": "Bravado Youga XL '79 amarela com faixas verdes e teto verde-escuro (registro de US$ 10.650; venda de US$ 2.800 com a carga, no nosso teste)",
+  "reward_type": "veiculo",
+  "body_md": "## O que é\n\n\"Operação Van Canarinho\" é o apelido que a gente deu: o jogo não usa esse nome. No painel, ela aparece como **Bravado Youga XL '79**. A pintura é amarela, com faixas verdes e teto verde-escuro. Até o momento, é o único veículo com as cores do Brasil que a gente encontrou em Leonida.\n\n## Qual carro é na vida real\n\nA Youga XL '79 lembra a **Dodge Ram Van de segunda geração**, segundo a GTABase. É a única fonte que temos para essa comparação, e é semelhança apontada, não marca oficial.\n\n## Quanto custa ficar com ela\n\n- **Registro: US$ 10.650.** O painel do nosso jogo e a GTABase dão o mesmo valor.\n- **Venda: US$ 2.800** foi o que o painel mostrou no nosso teste, somando a van e a carga. A GTABase dá de US$ 1.350 a US$ 7.450 para a Youga XL '79, conforme o estado do veículo.\n- **Sem alarme e sem rastreador**, pelo painel do jogo. A GTABase também diz que o modelo não tem rastreador.\n\nFicar com a van custa bem mais do que ela rende na venda. Vale registrar se você quer a van na garagem, não pelo dinheiro.\n\n## O que tem dentro\n\nNo nosso teste havia um pouco de dinheiro e um pouco de cocaína. Não anotamos as quantias, e não sabemos se a carga é sempre a mesma.\n\n## O que ainda falta conferir\n\n- Se a van aparece sempre nesse beco ou só às vezes. Achamos uma vez, em 30/12/2026.\n- Se ela volta a aparecer depois que você leva.\n- Se existe outra igual pelo mapa. Um leitor da GTABase diz ter visto uma Youga verde-limão numa garagem atrás do Yuma's Tacos, em Vice Beach. Pode ser a mesma van, mas não conferimos.\n- Nas versões de destaque da Youga que a GTABase lista (Acid, Circles of Hell, DriveShaft, Elven Queen e Tropic Dawn), nenhuma é verde e amarela.\n\n## Risco\n\nBaixo: no nosso teste, a van estava destrancada e ninguém reagiu.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "Nosso teste no jogo: Short do canal",
+    "url": "https://www.youtube.com/shorts/_0lojmaiIZU",
+    "tipo": "video",
+    "data": "2026-12-30",
+    "nota": "Gravado no nosso jogo em 30/12/2026. O lugar vem só deste teste"
+   },
+   {
+    "nome": "GTABase: Bravado Youga XL '79",
+    "url": "https://www.gtabase.com/gta-6/vehicles/youga-xl-79",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Registro, rastreador, faixa de venda e o carro real"
+   }
+  ],
+  "tags": [
+   "van canarinho",
+   "operação van canarinho",
+   "van verde e amarela",
+   "van do brasil",
+   "cores do brasil",
+   "youga",
+   "bravado youga xl",
+   "youga xl 79",
+   "ocean beach",
+   "vice beach",
+   "ferruccio tucci",
+   "dodge ram van"
+  ],
+  "seo_title": "Van verde e amarela do GTA 6: onde achar a Van Canarinho",
+  "seo_description": "A van com as cores do Brasil fica num beco de Ocean Beach, ao lado da Ferruccio Tucci. Veja o caminho, o registro de US$ 10.650 e quanto rende na venda."
  }
 ]

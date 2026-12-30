@@ -1662,5 +1662,18 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app. Passou na frente do iZy3Tn7nuzo em 30/12/2026, como no app.",
   "sort": -2,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-van-canarinho",
+  "platform": "youtube",
+  "video_id": "_0lojmaiIZU",
+  "url": "https://www.youtube.com/watch?v=_0lojmaiIZU",
+  "title": "Operação Van Canarinho: a van verde e amarela do GTA 6 (cores do Brasil)",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). A ficha ainda não existe no app: toca direto na página.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
