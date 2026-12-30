@@ -1957,4 +1957,13 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "183_short_proprio_russo",
     sql: `select 1;`,
   },
+  {
+    // Artigos das tatuagens secretas e dos saltos BASE, com links de volta em cabelos e barbas e em como fazer 100%.
+    id: "184_artigos_tatuagens_e_base_jump",
+    sql: `
+      update entries set body_md = replace(body_md, '- [Roupas secretas: onde achar cada uma](/gta-6/dicas/roupas-secretas/)', '- [Tatuagens secretas: as 17 revistas](/gta-6/dicas/tatuagens-secretas/)' || chr(10) || '- [Roupas secretas: onde achar cada uma](/gta-6/dicas/roupas-secretas/)'), updated_at = now() where id = 'gta6-cabelos-e-barbas' and body_md not like '%/gta-6/dicas/tatuagens-secretas/%';
+      update entries set body_md = replace(body_md, '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/),', '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/), [revistas de tatuagem](/gta-6/dicas/tatuagens-secretas/),'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/gta-6/dicas/tatuagens-secretas/%';
+      update entries set body_md = replace(body_md, '5. **No fim:** acrobacias, drones e desafios.', '5. **No fim:** acrobacias, como os [25 saltos BASE](/gta-6/dicas/base-jump/), drones e desafios.'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/gta-6/dicas/base-jump/%';
+    `,
+  },
 ];
