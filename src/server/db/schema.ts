@@ -1997,4 +1997,14 @@ create table if not exists funil_app (
     id: "188_short_proprio_revista_1159",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 30/12: 6 fichas novas e 49 alteradas, sem anotação interna no texto; só o seed relê os arquivos.
+    id: "189_retrato_do_app_30_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha delegacia-hamlet: só o seed relê tip-videos.json.
+    id: "190_short_proprio_delegacia_hamlet",
+    sql: `select 1;`,
+  },
 ];

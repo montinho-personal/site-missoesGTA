@@ -71,7 +71,7 @@ describe("carro real: fichas", () => {
 describe("arma real: fichas", () => {
   const nomes = (id: string, pag = true) => { const r = reaisDaPagina(ficha(id), C, A, pag); return { p: r.principais.map((c) => c.id), c: r.citados.map((c) => c.id) }; };
   test("a ficha da arma mostra a dela, e gente chamada Morgan não vira revólver", () => {
-    expect(nomes("gta6-ej-k17").p).toEqual(["arma-k17"]);
+    expect(nomes("gta6-ej-k17").p).toEqual(["arma-k17", "maibatsu-sanchez"]); // desde 30/12 a ficha entrega também a moto do EJ
     expect(nomes("gta6-laperle-trap").p).toEqual(["toros"]);
     expect(carrosDoTexto("Dexter Morgan e John Morgan", A)).toEqual([]);
     expect(realDoCartao(ficha("gta6-drug-mule"), A)).toBe("AK-47");
