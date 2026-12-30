@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import { EntryCard, EmptyState } from "./ui";
 import { SpoilerToggle } from "./client";
 import { Icon } from "./Icon";
@@ -7,7 +7,10 @@ import { statusInfo, rewardTypeLabel } from "@/lib/labels";
 import { track } from "@/lib/analytics";
 import type { EntryCardData } from "@/lib/types";
 import Link from "next/link";
+import { ANCORA_ANIMAIS } from "@/lib/animais";
 import { TIPOS_VEICULO, type TipoVeiculo } from "@/lib/tipo-veiculo";
+
+const ouvirAncora = (f: () => void) => { window.addEventListener("hashchange", f); return () => window.removeEventListener("hashchange", f); };
 
 type Key = "cat" | "status" | "region" | "rewardType" | "character";
 const LABELS: Record<Key, string> = { cat: "Tipo de descoberta", status: "Verificação", region: "Região", rewardType: "Recompensa", character: "Personagem" };
@@ -22,6 +25,11 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
   const [noSpoilers, setNoSpoilers] = useState(false);
   const [soRelogios, setSoRelogios] = useState(false);
   const [soGaragem, setSoGaragem] = useState(false);
+  // Quem chega por um link com #animais já vê a lista filtrada; o toque no botão passa a valer no lugar.
+  const pelaAncora = useSyncExternalStore(ouvirAncora, () => window.location.hash === `#${ANCORA_ANIMAIS}`, () => false);
+  const [toqueAnimais, setSoAnimais] = useState<boolean | null>(null);
+  const deAnimal = entries.filter((e) => e.animal).length;
+  const soAnimais = deAnimal > 0 && (toqueAnimais ?? pelaAncora);
   const emGaragem = entries.filter((e) => e.garagem).length;
   const comRelogio = entries.filter((e) => e.watch).length;
   const [open, setOpen] = useState(false);
@@ -45,6 +53,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
     if (noSpoilers && e.spoiler !== "nenhum") return false;
     if (soRelogios && !e.watch) return false;
     if (soGaragem && !e.garagem) return false;
+    if (soAnimais && !e.animal) return false;
     if (tipo && !e.vtipos?.includes(tipo)) return false;
     for (const k of show) {
       const want = sel[k]; if (!want) continue;
@@ -54,7 +63,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
     return true;
   });
 
-  const active = Object.values(sel).filter(Boolean).length + (noSpoilers ? 1 : 0) + (soRelogios ? 1 : 0) + (soGaragem ? 1 : 0);
+  const active = Object.values(sel).filter(Boolean).length + (noSpoilers ? 1 : 0) + (soRelogios ? 1 : 0) + (soGaragem ? 1 : 0) + (soAnimais ? 1 : 0);
   const usable = show.filter((k) => facets[k].length > 1);
   const pick = (k: Key, v: string) => {
     setSel((s) => ({ ...s, [k]: s[k] === v ? undefined : v }));
@@ -73,7 +82,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
           ))}
         </div>
       )}
-      <div className="flex flex-wrap items-center gap-2.5 mb-4">
+      <div id={ANCORA_ANIMAIS} className="flex flex-wrap items-center gap-2.5 mb-4 scroll-mt-24">
         {usable.length > 0 && (
           <button type="button" className="chip" aria-expanded={open} aria-controls="filtros" onClick={() => setOpen(!open)}>
             <Icon name="grid" size={16} />Filtros{active > 0 && <span className="rounded-full bg-pink-strong text-white text-xs font-bold px-1.5">{active}</span>}
@@ -90,6 +99,11 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
         {emGaragem > 0 && (
           <button type="button" className="chip" aria-pressed={soGaragem} onClick={() => { setSoGaragem(!soGaragem); track("filter_use", { filter: "em_garagem", value: String(!soGaragem) }); }}>
             <Icon name="car" size={16} />Em garagem<span className="opacity-60 text-xs">{emGaragem}</span>
+          </button>
+        )}
+        {deAnimal > 0 && (
+          <button type="button" className="chip" aria-pressed={soAnimais} onClick={() => { setSoAnimais(!soAnimais); track("filter_use", { filter: "animais", value: String(!soAnimais) }); }}>
+            <Icon name="paw" size={16} />Animais<span className="opacity-60 text-xs">{deAnimal}</span>
           </button>
         )}
         <SpoilerToggle compact />
@@ -110,7 +124,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
               </div>
             </fieldset>
           ))}
-          {active > 0 && <button type="button" className="link self-start py-1" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); setSoGaragem(false); }}>Limpar filtros</button>}
+          {active > 0 && <button type="button" className="link self-start py-1" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); setSoGaragem(false); setSoAnimais(false); }}>Limpar filtros</button>}
         </div>
       )}
 
@@ -120,7 +134,7 @@ export function Explorer({ entries, show, tiposVeiculo = false }: { entries: Ent
         </ul>
       ) : entries.length > 0 ? (
         <EmptyState title="Deu ruim, parça: nada com esses filtros">
-          <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); setSoGaragem(false); }}>limpe todos</button>.</p>
+          <p>Tire um filtro ou <button type="button" className="link" onClick={() => { setSel({}); setNoSpoilers(false); setSoRelogios(false); setSoGaragem(false); setSoAnimais(false); }}>limpe todos</button>.</p>
         </EmptyState>
       ) : (
         <EmptyState title="Esta pasta do arquivo ainda está vazia">

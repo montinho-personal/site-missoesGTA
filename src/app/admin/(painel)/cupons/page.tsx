@@ -20,7 +20,7 @@ export default async function Cupons({ searchParams }: { searchParams: Promise<R
     q<Linha>(`select k.code, k.kind, k.value, k.starts_on::text, k.ends_on::text, k.max_uses, k.active, k.note, k.created_at::text,
         k.campaign_id as campanha_id, c.name as campanha,
         (select count(*) from orders o where o.coupon_code = k.code and o.status = 'pago')::int as pagos,
-        (select count(*) from orders o where o.coupon_code = k.code and o.status = 'pendente' and o.pix_expires_at > now())::int as abertos,
+        (select count(*) from orders o where o.coupon_code = k.code and o.status = 'pendente' and coalesce(o.pix_expires_at, o.created_at + interval '30 minutes') > now())::int as abertos,
         (select coalesce(sum(o.amount_cents), 0) from orders o where o.coupon_code = k.code and o.status = 'pago')::int as receita
       from coupons k left join campaigns c on c.id = k.campaign_id order by k.created_at desc`),
   ]);
@@ -29,7 +29,7 @@ export default async function Cupons({ searchParams }: { searchParams: Promise<R
     <div className="flex flex-col gap-6">
       <div>
         <h1 className="text-3xl font-black">Cupons de desconto</h1>
-        <p className="text-fg-muted mt-1 max-w-3xl">Quem tem o cupom digita na hora de comprar e paga menos no Pix. O preço de agora é {sale.priceLabel ?? "não definido"}. Para dar o app de graça, use a cortesia em Acessos e vendas ou Pessoas: o cupom nunca deixa a compra abaixo de {brl(PRECO_MINIMO_CENTS)}.</p>
+        <p className="text-fg-muted mt-1 max-w-3xl">Quem tem o cupom digita na hora de comprar e paga menos. O preço de agora é {sale.priceLabel ?? "não definido"}. Para dar o app de graça, use a cortesia em Acessos e vendas ou Pessoas: o cupom nunca deixa a compra abaixo de {brl(PRECO_MINIMO_CENTS)}.</p>
       </div>
 
       <section id="novo" className="card p-5" aria-labelledby="h-novo">
@@ -73,7 +73,7 @@ export default async function Cupons({ searchParams }: { searchParams: Promise<R
                 </div>
                 <p className="mt-1 text-fg-muted">
                   {k.starts_on || k.ends_on ? `De ${k.starts_on ? formatDate(k.starts_on) : "agora"} até ${k.ends_on ? formatDate(k.ends_on) : "sem fim"}. ` : "Sem prazo. "}
-                  {k.max_uses ? `Usado ${k.pagos} de ${k.max_uses.toLocaleString("pt-BR")} vezes${k.abertos ? ` (mais ${k.abertos} com Pix aberto)` : ""}.` : `Usado ${k.pagos} ${k.pagos === 1 ? "vez" : "vezes"}${k.abertos ? ` (mais ${k.abertos} com Pix aberto)` : ""}.`}
+                  {k.max_uses ? `Usado ${k.pagos} de ${k.max_uses.toLocaleString("pt-BR")} vezes${k.abertos ? ` (mais ${k.abertos} com pagamento aberto)` : ""}.` : `Usado ${k.pagos} ${k.pagos === 1 ? "vez" : "vezes"}${k.abertos ? ` (mais ${k.abertos} com pagamento aberto)` : ""}.`}
                   {` Receita: ${brl(k.receita)}.`}
                 </p>
                 {k.note && <p className="mt-1 text-sm text-fg-subtle">{k.note}</p>}

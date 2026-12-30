@@ -1,10 +1,11 @@
 "use server";
+import { createHash } from "node:crypto";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { canWrite, q } from "./db";
 import { clientKey, rateLimit } from "./security";
 
-export type FormState = { ok: boolean; message: string; errors?: Record<string, string>; values?: Record<string, string> } | null;
+export type FormState = { ok: boolean; message: string; errors?: Record<string, string>; values?: Record<string, string>; link?: { href: string; label: string } } | null;
 
 const text = (max: number) => z.string().trim().max(max);
 const BOT = "Não foi possível enviar. Tente novamente em instantes.";
@@ -12,8 +13,8 @@ const BOT = "Não foi possível enviar. Tente novamente em instantes.";
 /** Armadilhas simples contra robôs: campo isca e tempo mínimo de preenchimento. */
 function looksAutomated(fd: FormData): boolean {
   if (String(fd.get("website") ?? "") !== "") return true;
-  const started = Number(fd.get("t") ?? 0);
-  return !started || Date.now() - started < 2500;
+  // A página avisa que já passou o tempo mínimo. Não se compara relógio: celular com a hora errada não pode ser barrado.
+  return fd.get("t") !== "ok";
 }
 
 const submissionSchema = z.object({
@@ -84,43 +85,56 @@ const buySchema = z.object({ email: z.email("Digite um e-mail válido.").max(160
  * onde o QR Code aparece, sem login no Mercado Pago. Cartão: manda para a página do Mercado Pago.
  */
 export async function startCheckout(_prev: FormState, fd: FormData): Promise<FormState> {
-  const { saleConfig, createPreference, createPixPayment, cardPublicKey } = await import("./mercadopago");
+  const { saleConfig, createPreference, createPixPayment, cardPublicKey, cartaoLigado } = await import("./mercadopago");
   const { newOrderId } = await import("./licenses");
   const values = keep(fd);
-  if (looksAutomated(fd)) return { ok: false, message: BOT, values };
+  // Sem armadilha de robô aqui: um falso alarme custa uma venda, e um robô só geraria um Pix que ninguém paga. Bastam os limites abaixo.
   const sale = await saleConfig();
   if (!sale.enabled) return { ok: false, message: "A venda ainda não está aberta.", values };
   const parsed = buySchema.safeParse(Object.fromEntries(fd));
-  if (!parsed.success) return { ok: false, message: parsed.error.issues[0].message, values };
-  if (!(await rateLimit("checkout", await clientKey(), 8, 3600))) return { ok: false, message: "Muitas tentativas. Tente de novo mais tarde.", values };
+  if (!parsed.success) {
+    // Todos os erros de uma vez, na ordem da tela, cada um no seu campo.
+    const achados: Record<string, string> = {};
+    for (const i of parsed.error.issues) achados[String(i.path[0])] ??= i.message;
+    const errors = Object.fromEntries(["email", "senha", "cupom", "consent"].filter((k) => achados[k]).map((k) => [k, achados[k]]));
+    return { ok: false, message: Object.keys(errors).length ? "Falta corrigir o que está marcado acima. Nada foi cobrado." : parsed.error.issues[0].message, errors, values };
+  }
+  const email = parsed.data.email.toLowerCase();
+  // No celular, muita gente sai pela mesma conexão da operadora: o limite por endereço é folgado, e o apertado é por e-mail.
+  const muitas = { ok: false as const, message: "Muitas tentativas em pouco tempo. Nada foi cobrado. Espere alguns minutos e tente de novo.", values };
+  if (!(await rateLimit("checkout-email", createHash("sha256").update(email).digest("hex"), 15, 3600)) || !(await rateLimit("checkout", await clientKey(), 150, 3600))) { console.warn("[compra] limite de tentativas"); return muitas; }
   // Cupom: o preço sai sempre daqui, conferido no banco, nunca do que a tela mandou.
   let cents = sale.cents, couponCode: string | null = null;
   if (parsed.data.cupom.trim()) {
     const { avaliarCupom } = await import("./cupons");
     const c = await avaliarCupom(parsed.data.cupom, sale.cents);
-    if (!c.ok) return { ok: false, message: c.message, values };
+    if (!c.ok) return { ok: false, message: c.message, errors: { cupom: c.message }, values };
     cents = c.cents; couponCode = c.code;
   }
   const id = newOrderId();
-  const email = parsed.data.email.toLowerCase();
-  // Conta: e-mail novo cria a conta com a senha; e-mail que já tem conta precisa da mesma senha.
-  const { accountExists, setPassword, verifyLogin } = await import("./accounts");
-  if (await accountExists(email)) {
-    if (!(await verifyLogin(email, parsed.data.senha))) return { ok: false, message: "Este e-mail já tem conta. Use a mesma senha de antes, ou recupere em “Esqueci a senha”, no app.", values };
-  } else await setPassword(email, parsed.data.senha);
-  await q(`insert into orders (id, email, amount_cents, attribution, coupon_code, list_cents) values ($1, $2, $3, $4, $5, $6)`, [id, email, cents, parseOrigin(fd.get("origem")), couponCode, couponCode ? sale.cents : null]);
+  // Conta. Quem já comprou não paga de novo. Quem tem cortesia ou teste segue comprando, mas a senha dele só muda pelo
+  // link do e-mail (senão, qualquer um abriria um pedido com o e-mail alheio e entraria no app). Sem nenhum acesso, vale a
+  // senha digitada agora, mesmo que a pessoa tenha criado outra numa compra que não terminou.
+  const { activeLicenseFor, hasActivePurchase, setPassword, verifyLogin } = await import("./accounts");
+  if (await hasActivePurchase(email)) {
+    return (await verifyLogin(email, parsed.data.senha))
+      ? { ok: false, message: "Este e-mail já comprou o app, não precisa pagar de novo. Entre com o e-mail e a senha. Quer dar de presente? Use o e-mail da outra pessoa.", link: { href: `${await (await import("./access")).appUrl()}/acesso`, label: "Entrar no app" }, values }
+      : { ok: false, message: "Este e-mail já comprou o app, não precisa pagar de novo. Se não lembra a senha, crie uma nova.", link: { href: "/conta/esqueci-senha/", label: "Criar uma senha nova" }, values };
+  }
+  if (!(await activeLicenseFor(email))) await setPassword(email, parsed.data.senha);
+  await q(`insert into orders (id, email, amount_cents, attribution, coupon_code, list_cents) values ($1, $2, $3, $4::text::jsonb, $5, $6)`, [id, email, cents, parseOrigin(fd.get("origem")), couponCode, couponCode ? sale.cents : null]);
   const fail = { ok: false as const, message: "Não foi possível abrir o pagamento agora. Nada foi cobrado. Tente de novo em instantes.", values };
-  // Pagamento só por Pix (decisão do Montinho em 27/11/2026). O caminho do cartão fica no código, desligado.
-  if (parsed.data.metodo === "cartao" && process.env.CARTAO_LIGADO === "1") {
+  // Cartão ou conta do Mercado Pago (ligado pelo Montinho em 29/12/2026): a pessoa paga na página do Mercado Pago.
+  if (parsed.data.metodo === "cartao" && cartaoLigado()) {
     if (cardPublicKey()) redirect(`/app/cartao/?pedido=${id}`);
     let url: string;
-    try { url = await createPreference({ id, email, cents }); } catch { return fail; }
+    try { url = await createPreference({ id, email, cents }); } catch (e) { console.error(`[compra] cartão não abriu, pedido ${id}: ${(e as Error).message}`); return fail; }
     redirect(url);
   }
   try {
     const pix = await createPixPayment({ id, email, cents });
     await q(`update orders set payment_id = $2, pix_qr = $3, pix_qr_b64 = $4, pix_expires_at = $5 where id = $1`, [id, pix.paymentId, pix.qr, pix.qrB64, pix.expiresAt]);
-  } catch { return fail; }
+  } catch (e) { console.error(`[compra] Pix não abriu, pedido ${id}: ${(e as Error).message}`); return fail; }
   redirect(`/app/acesso/?pedido=${id}`);
 }
 
@@ -133,7 +147,7 @@ export async function forgotPassword(_prev: FormState, fd: FormData): Promise<Fo
   const parsed = forgotSchema.safeParse(Object.fromEntries(fd));
   if (!parsed.success) return { ok: false, message: parsed.error.issues[0].message, values };
   const email = parsed.data.email.toLowerCase();
-  if (!(await rateLimit("esqueci", await clientKey(), 6, 3600))) return { ok: false, message: "Muitos pedidos. Tente de novo daqui a pouco.", values };
+  if (!(await rateLimit("esqueci", await clientKey(), 40, 3600)) || !(await rateLimit("esqueci-email", createHash("sha256").update(email).digest("hex"), 5, 3600))) return { ok: false, message: "Muitos pedidos. Tente de novo daqui a pouco.", values };
   const { accountExists, activeLicenseFor, newResetToken } = await import("./accounts");
   if ((await accountExists(email)) || (await activeLicenseFor(email))) {
     const { resetEmail } = await import("./access");
@@ -163,7 +177,7 @@ export type CupomPreview = { ok: true; code: string; cents: number; priceLabel: 
 export async function conferirCupom(_prev: CupomPreview, fd: FormData): Promise<CupomPreview> {
   const raw = String(fd.get("cupom") ?? "").slice(0, 40);
   if (!raw.trim()) return null;
-  if (!(await rateLimit("cupom", await clientKey(), 30, 3600))) return { ok: false, message: "Muitas tentativas. Tente de novo mais tarde." };
+  if (!(await rateLimit("cupom", await clientKey(), 150, 3600))) return { ok: false, message: "Muitas tentativas. Tente de novo mais tarde." };
   const { saleConfig } = await import("./mercadopago");
   const sale = await saleConfig();
   if (!sale.enabled) return { ok: false, message: "A venda ainda não está aberta." };

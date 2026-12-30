@@ -49,6 +49,8 @@ export interface EntryCardData {
   watch?: boolean;
   /** O achado está dentro de uma garagem (filtro "Em garagem"). */
   garagem?: boolean;
+  /** Um bicho ou criatura é o assunto (filtro "Animais"). */
+  animal?: boolean;
   /** Só na categoria de veículos: carro, moto ou outro (filtro do topo, D-076 do app). */
   vtipos?: ("carro" | "moto" | "outro")[];
 }

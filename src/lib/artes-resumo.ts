@@ -1,0 +1,152 @@
+// Arte-resumo dos artigos (pedido do dono em 30/12/2026): uma imagem nossa com os números do artigo.
+// Cada uma sai em dois arquivos, feitos por scripts/artes-resumo.ts a partir dos dados daqui:
+//   <arquivo>.webp              1200×1200, aparece no artigo, no sitemap de imagens e no schema
+//   <arquivo>-compartilhar.jpg  1200×630, é a imagem do link no WhatsApp, Instagram, Facebook e X
+// Só ilustração nossa (arte-fontes/ e public/arte/), nada da Rockstar. Todo número tem de estar no texto do artigo:
+// mudou o artigo, muda aqui, roda o script de novo e sobe a "versao" (os aplicativos guardam a imagem antiga pelo endereço).
+export interface ItemDaArte { n: string; t: string; /** Detalhe, só na arte de dentro do artigo. */ d: string; cor?: string }
+export interface ArteResumo {
+  /** Nome do arquivo, sem extensão: é lido pela busca de imagens. */
+  arquivo: string; versao: number; data: string;
+  /** Ilustração de fundo, a partir da raiz do projeto. */
+  fundo: string; posicao?: string;
+  titulo: string; sub: string; itens: ItemDaArte[];
+  /** Os três dados da imagem do link: ali a letra tem de ser grande. */
+  link: [string, string, string?][];
+  /** O que a imagem mostra, para quem não vê. */
+  alt: string; legenda: string;
+}
+
+const ROSA = "#ff5c9d";
+export const COR_PADRAO = ROSA;
+const data = "2026-12-30";
+
+export const ARTES_RESUMO: Record<string, ArteResumo> = {
+  "gta6-base-jump": {
+    arquivo: "base-jump-gta-6-onde-ficam-25-saltos", versao: 1, data, fundo: "public/arte/easter-eggs.webp", posicao: "50% 30%",
+    titulo: "Os 25 saltos de paraquedas", sub: "Onde ficam os BASE jumps do GTA 6",
+    itens: [
+      { n: "7", t: "Tequesta", d: "Três são em torres vizinhas" }, { n: "7", t: "Downtown", d: "Quatro saem de heliponto" },
+      { n: "3", t: "Bayside", d: "No alto dos prédios" }, { n: "4", t: "Praias e Little Cuba", d: "La Villette é o mais baixo dos prédios" },
+      { n: "4", t: "Fora de Vice City", d: "2 antenas e 2 penhascos. O mais alto: 400 metros" },
+    ],
+    link: [["21", "Em Vice City"], ["2", "Em antenas"], ["2", "Em penhascos"]],
+    alt: "Resumo dos 25 saltos BASE do GTA 6 por região: 7 em Tequesta, 7 em Downtown, 3 em Bayside, 4 nas praias e em Little Cuba e 4 fora de Vice City.",
+    legenda: "Os 25 saltos de paraquedas, por região.",
+  },
+  "gta6-tatuagens-secretas": {
+    arquivo: "tatuagens-secretas-gta-6-17-revistas", versao: 1, data, fundo: "public/arte/armas-e-itens.webp", posicao: "50% 55%",
+    titulo: "As 17 revistas de tatuagem", sub: "Onde ficam as tatuagens secretas do GTA 6",
+    itens: [
+      { n: "7", t: "Condado de Kelly", d: "A mais barata está em Port Gellhorn" }, { n: "6", t: "Condado de Lummox", d: "Duas ficam no Mount Kalaga" },
+      { n: "4", t: "Vice City, Hamlet e Keys", d: "Uma delas numa festa na praia" }, { n: "23", t: "Tatuagens", d: "Seis revistas liberam duas" },
+      { n: "US$", t: "De 410 a 2.410", d: "Preço de cada uma, em qualquer dos 11 estúdios" },
+    ],
+    link: [["7", "Em Kelly"], ["6", "Em Lummox"], ["4", "Vice City e Keys"]],
+    alt: "Resumo das 17 revistas de tatuagem do GTA 6: 7 no Condado de Kelly, 6 em Lummox e 4 em Vice City, Hamlet e Keys. Liberam 23 tatuagens, de US$ 410 a US$ 2.410.",
+    legenda: "As 17 revistas de tatuagem, por região.",
+  },
+  "gta6-cabelos-e-barbas": {
+    arquivo: "cabelos-e-barbas-secretos-gta-6", versao: 1, data, fundo: "public/arte/hero.webp", posicao: "88% 30%",
+    titulo: "Cabelos e barbas secretos", sub: "28 revistas de estilo escondidas no GTA 6",
+    itens: [
+      { n: "7", t: "Cabelos do Jason", d: "De US$ 65 a US$ 245" }, { n: "6", t: "Barbas do Jason", d: "De US$ 45 a US$ 90" },
+      { n: "7", t: "Cabelos da Lucia", d: "De US$ 55 a US$ 156" }, { n: "8", t: "Maquiagens da Lucia", d: "De US$ 60 a US$ 160" },
+      { n: "18", t: "Salões no mapa", d: "Encurtar a barba no espelho é de graça" },
+    ],
+    link: [["14", "Cabelos"], ["6", "Barbas"], ["8", "Maquiagens"]],
+    alt: "Resumo dos estilos secretos do GTA 6: 7 cabelos e 6 barbas do Jason, 7 cabelos e 8 maquiagens da Lucia, com a faixa de preço de cada grupo, e 18 salões no mapa.",
+    legenda: "Os 28 estilos secretos do Jason e da Lucia.",
+  },
+  "gta6-garagens": {
+    arquivo: "garagens-gta-6-quantas-sao-e-precos", versao: 1, data, fundo: "public/arte/veiculos.webp", posicao: "50% 40%",
+    titulo: "Todas as 21 garagens", sub: "Quantas são e como conseguir no GTA 6",
+    itens: [
+      { n: "8", t: "À venda", d: "De US$ 5.000 a US$ 50.000" }, { n: "4", t: "Grátis na história", d: "Capítulos 2, 4 e 5" },
+      { n: "6", t: "Prêmio de segredos", d: "Murais, pesca, lista do Randy" }, { n: "3", t: "Edições especiais", d: "Pré-venda, Ultimate e GTA+" },
+      { n: "20%", t: "De desconto", d: "As oito: de US$ 200.000 para US$ 160.000" },
+    ],
+    link: [["8", "À venda"], ["4", "Grátis na história"], ["6", "Prêmio de segredos"]],
+    alt: "Resumo das 21 garagens do GTA 6: 8 à venda, de US$ 5.000 a US$ 50.000, 4 grátis na história, 6 que são prêmio de segredos e 3 de edições especiais.",
+    legenda: "As 21 garagens, pelo jeito de conseguir.",
+  },
+  "gta6-pesca": {
+    arquivo: "pesca-gta-6-5-desafios-do-cal", versao: 1, data, fundo: "arte-fontes/segredo.jpg", posicao: "60% 40%",
+    titulo: "Os 5 desafios de pesca", sub: "Qual peixe o Cal pede e onde, no GTA 6",
+    itens: [
+      { n: "1", t: "Bodião-comum", d: "2 lb (0,9 kg). Gambit Bay" }, { n: "2", t: "Peixe-enxada", d: "6 lb (2,7 kg). Ao sul de Key Lento" },
+      { n: "3", t: "Bagre", d: "6 lb 2 oz (2,8 kg). Pântano Buckskin" }, { n: "4", t: "Sernambiguara", d: "20 lb 2 oz (9,1 kg). Catalan Key" },
+      { n: "5", t: "Bijupirá", d: "21 lb 1 oz (9,6 kg). A leste de Vice Beach" },
+    ],
+    link: [["5", "Peixes, na ordem"], ["6", "Iscas"], ["1", "Carro de prêmio"]],
+    alt: "Os 5 desafios de pesca do Cal no GTA 6, na ordem: bodião-comum, peixe-enxada, bagre, sernambiguara e bijupirá, com o peso mínimo e o lugar de cada peixe.",
+    legenda: "Os 5 desafios do Cal, com peso mínimo e lugar.",
+  },
+  "gta6-como-fazer-100": {
+    arquivo: "como-fazer-100-gta-6-quanto-vale-cada-parte", versao: 1, data, fundo: "public/arte/dicas.webp", posicao: "50% 35%",
+    titulo: "Como fechar os 100%", sub: "Quanto vale cada parte do GTA 6",
+    itens: [
+      { n: "50%", t: "História", d: "Terminar já dá metade" }, { n: "27%", t: "Tarefas e crimes", d: "11 itens" },
+      { n: "20%", t: "Exploração", d: "20 itens" }, { n: "3%", t: "Descoberta", d: "3 itens" },
+      { n: "35", t: "Itens no total", d: "Nada fica perdido para sempre" },
+    ],
+    link: [["50%", "História"], ["27%", "Crimes"], ["20%", "Explorar"]],
+    alt: "Quanto vale cada parte dos 100% do GTA 6: história 50%, tarefas e crimes 27%, exploração e atividades 20% e descoberta 3%, em 35 itens.",
+    legenda: "Quanto vale cada parte dos 100%.",
+  },
+  "gta6-relogios-de-luxo": {
+    arquivo: "relogios-de-luxo-gta-6-onde-ficam-os-34", versao: 1, data, fundo: "public/arte/dinheiro.webp", posicao: "50% 35%",
+    titulo: "Os 34 relógios de luxo", sub: "Onde ficam no GTA 6: 17 do Jason e 17 da Lucia",
+    itens: [
+      { n: "10", t: "Os mais tranquilos", d: "Casas, terraços e aeroporto" }, { n: "7", t: "Outros lugares", d: "De Key Lento até o porto" },
+      { n: "4", t: "Dentro de cofre", d: "Dois abrem com código" }, { n: "8", t: "Com gangue", d: "Vá armado e com colete" },
+      { n: "3", t: "Pedem um truque", d: "Um deles é xingar o robô" }, { n: "2", t: "Mudam de lugar", d: "Um aparece em praias" },
+    ],
+    link: [["17", "Do Jason"], ["17", "Da Lucia"], ["4", "Dentro de cofre"]],
+    alt: "Onde ficam os 34 relógios de luxo do GTA 6: 10 em lugares tranquilos, 7 em outras casas e lugares, 4 em cofres, 8 em esconderijos de gangue, 3 que pedem um truque e 2 que mudam de lugar.",
+    legenda: "Os 34 relógios, pelo tipo de lugar.",
+  },
+  "gta6-meditacao": {
+    arquivo: "meditacao-gta-6-10-pontos", versao: 1, data, fundo: "arte-fontes/vila.jpg", posicao: "60% 50%",
+    titulo: "Os 10 pontos de meditação", sub: "O que saber antes de meditar no GTA 6",
+    itens: [
+      { n: "10", t: "Pontos no mapa", d: "De Key Lento ao Mount Kalaga" }, { n: "18", t: "Meditações", d: "Oito pontos valem em dobro" },
+      { n: "15", t: "Para o troféu", d: "Não precisa fazer as 18" }, { n: "1", t: "Dá para perder", d: "Faça antes de Tourist Trap" },
+      { n: "L2", t: "Com R2: inspirar", d: "Solte os dois para expirar. No Xbox, LT e RT" },
+    ],
+    link: [["18", "Sessões"], ["15", "Para o troféu"], ["1", "Dá para perder"]],
+    alt: "Resumo da meditação no GTA 6: 10 pontos no mapa, 18 meditações, 15 bastam para o troféu, 1 ponto dá para perder e o comando é segurar L2 e R2.",
+    legenda: "A meditação em números.",
+  },
+  "gta6-corridas-de-drone": {
+    arquivo: "corridas-de-drone-gta-6-14-locais", versao: 1, data, fundo: "public/arte/hero.webp", posicao: "48% 40%",
+    titulo: "As 42 corridas de drone", sub: "O que fazer para vencer a Top Fun no GTA 6",
+    itens: [
+      { n: "14", t: "Locais", d: "Três provas cada" }, { n: "28", t: "Contra o tempo", d: "A 1ª e a 2ª de cada local" },
+      { n: "14", t: "Só terminar", d: "A 3ª de cada local" }, { n: "4", t: "De sensibilidade", d: "Ou menos. O drone fica fácil" },
+      { n: "US$", t: "5.250 por local", d: "É o máximo. A entrada custa US$ 250" },
+    ],
+    link: [["14", "Locais"], ["28", "Contra o tempo"], ["14", "Só terminar"]],
+    alt: "Resumo das 42 corridas de drone do GTA 6: 14 locais com três provas, 28 contra o tempo, 14 em que só precisa terminar, sensibilidade 4 ou menos e até US$ 5.250 por local.",
+    legenda: "As 42 corridas de drone em números.",
+  },
+  "gta6-perfil-criminal": {
+    arquivo: "perfil-criminal-gta-6-5-niveis", versao: 1, data, fundo: "public/arte/missoes-secretas.webp", posicao: "50% 40%",
+    titulo: "Os 5 níveis do perfil criminal", sub: "Do mais limpo ao que não tem volta, no GTA 6",
+    itens: [
+      { n: "1", t: "Profissional", d: "Derruba sem matar", cor: "#ffd34d" }, { n: "2", t: "Hostil", d: "Usa a força com frequência", cor: "#ff9a4d" },
+      { n: "3", t: "Brutal", d: "Mata sem necessidade", cor: "#c79bff" }, { n: "4", t: "Psicopata", d: "Não dá mais para se render", cor: "#c9c9d4" },
+      { n: "5", t: "Irremediável", d: "É permanente e não tem bônus de Foco", cor: "#ffffff" },
+    ],
+    link: [["1", "Profissional", "#ffd34d"], ["3", "Brutal", "#c79bff"], ["5", "Irremediável", "#ffffff"]],
+    alt: "Os 5 níveis do perfil criminal do GTA 6, do melhor ao pior: Profissional, Hostil, Brutal, Psicopata e Irremediável, que é permanente.",
+    legenda: "Os 5 níveis, do mais limpo ao que não tem volta.",
+  },
+};
+
+export const LADO = 1200, ALTURA_COMPARTILHAR = 630;
+export const arteDoArtigo = (id: string): ArteResumo | null => ARTES_RESUMO[id] ?? null;
+export const caminhoDaArte = (a: ArteResumo) => `/arte/artigos/${a.arquivo}.webp${a.versao > 1 ? `?v=${a.versao}` : ""}`;
+export const caminhoDeCompartilhar = (a: ArteResumo) => `/arte/artigos/${a.arquivo}-compartilhar.jpg${a.versao > 1 ? `?v=${a.versao}` : ""}`;
+/** A página mudou quando ganhou a arte: vale a data mais nova. */
+export const maisNova = (atualizado: string, a: ArteResumo | null) => (a && a.data > new Date(atualizado).toISOString().slice(0, 10) ? a.data : atualizado);

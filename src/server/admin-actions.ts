@@ -213,6 +213,50 @@ export async function revokeLicense(fd: FormData) {
   revalidatePath("/admin/campanhas");
 }
 
+/** Botões da seção "Pedidos" do painel. Nenhum mexe em dinheiro: só releem o Mercado Pago ou refazem a entrega. */
+export async function cuidarDoPedido(fd: FormData) {
+  await requireAdmin();
+  const acao = s(fd, "acao"), id = s(fd, "id");
+  const volta = (aviso: string): never => redirect(`/admin/acessos/?${new URLSearchParams({ pedido_aviso: aviso })}#pedidos`);
+  const pay = await import("./payments");
+  if (acao === "conferir-todos") {
+    const r = await pay.conferirPendentes({ todos: true });
+    volta(`${r.conferidos} pedidos conferidos no Mercado Pago: ${r.liberados} liberados agora${r.falhas ? `, ${r.falhas} sem resposta (tente de novo)` : ""}.`);
+  }
+  if (acao === "alerta-visto") { await q(`delete from settings where key = $1 and key like 'alerta_pagamento:%'`, [id]); volta("Aviso retirado da lista."); }
+  if (!/^[a-f0-9]{32}$/.test(id)) volta("Pedido não encontrado.");
+  if (acao === "conferir") {
+    const r = await pay.refreshCardOrder(id);
+    volta(r === "pago" ? "Pagamento encontrado: acesso liberado e e-mail enviado." : r === "analise" ? "O Mercado Pago ainda está analisando este pagamento." : "Nenhum pagamento aprovado para este pedido no Mercado Pago.");
+  }
+  if (acao === "reenviar") {
+    const [o] = await q<{ email: string; status: string }>(`select email, status from orders where id = $1`, [id]);
+    if (o?.status !== "pago") volta("Só dá para reenviar o acesso de um pedido pago.");
+    const email = s(fd, "email").toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) volta("Confira o e-mail digitado.");
+    if (email !== o!.email) {
+      await q(`update orders set email = $2 where id = $1`, [id, email]);
+      await q(`update licenses set email = $2 where order_id = $1`, [id, email]);
+    }
+    await (await import("./licenses")).licenseForPaidOrder(id, email);
+    const r = await (await import("./access")).deliverAccess(id, { force: true });
+    volta(r.ok ? `Acesso enviado para ${email}.` : `O e-mail não saiu: ${r.error}.`);
+  }
+}
+
+/** Libera as vagas de aparelho de um código: quem está usando ocupa a vaga de novo sozinho. */
+export async function zerarAparelhos(fd: FormData) {
+  await requireAdmin();
+  await q(`delete from license_uses where code = $1`, [s(fd, "code")]);
+  revalidatePath("/admin/acessos");
+}
+
+export async function reativarLicenca(fd: FormData) {
+  await requireAdmin();
+  await q(`update licenses set status = 'ativa', revoked_at = null where code = $1`, [s(fd, "code")]);
+  for (const p of ["/admin/acessos", "/admin/pessoas", "/admin/campanhas"]) revalidatePath(p);
+}
+
 /** Endereço público do aplicativo, usado nas mensagens de cortesia. Vazio = manda para o passo a passo do site. */
 export async function saveAppUrl(fd: FormData) {
   await requireAdmin();
@@ -298,6 +342,23 @@ export async function createCampaignAction(fd: FormData) {
   for (let i = 2; (await q(`select 1 from campaigns where id = $1`, [id])).length; i++) id = `${base}-${i}`;
   await q(`insert into campaigns (id, name, channel, starts_on, ends_on, note) values ($1, $2, $3, $4, $5, $6)`, [id, c.nome, c.canal, c.inicio, c.fim, nul(c.anotacao)]);
   redirect(`/admin/campanhas/?nova=${encodeURIComponent(id)}#c-${id}`);
+}
+
+/** Anota quanto foi gasto num link, num período. Fica em settings, uma linha por lançamento. */
+export async function lancarGastoAction(fd: FormData) {
+  await requireAdmin();
+  const { gastoSchema, linkDaChave } = await import("@/lib/desempenho-links");
+  const r = gastoSchema.safeParse({ link: s(fd, "link"), valor: s(fd, "valor"), de: s(fd, "de"), ate: s(fd, "ate") });
+  if (!r.success) redirect(`/admin/campanhas/?${new URLSearchParams({ erroGasto: r.error.issues[0].message })}#gastos`);
+  const { link, valor, de, ate } = r.data;
+  await q(`insert into settings (key, value) values ($1, $2)`, [`gasto_link:${crypto.randomUUID()}`, JSON.stringify({ ...linkDaChave(link), de, ate, cents: valor })]);
+  redirect("/admin/campanhas/?gasto=salvo#gastos");
+}
+
+export async function apagarGastoAction(fd: FormData) {
+  await requireAdmin();
+  await q(`delete from settings where key = $1 and key like 'gasto\\_link:%'`, [`gasto_link:${s(fd, "id")}`]);
+  redirect("/admin/campanhas/?gasto=apagado#gastos");
 }
 
 /** Libera o app para uma pessoa pelo e-mail, sem compra. Ela entra pelo link do código ou cria a senha em "Esqueci a senha". */

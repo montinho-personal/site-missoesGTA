@@ -6,12 +6,12 @@ import { codigoDoCupom, MENSAGEM_RECUSA, precoComCupom, type Cupom } from "@/lib
 export const hojeEmBrasilia = () => new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
 
 /**
- * Usos de um cupom: compras pagas mais Pix ainda dentro do prazo (30 minutos).
+ * Usos de um cupom: compras pagas mais as abertas nos últimos 30 minutos (Pix no prazo ou cartão em andamento).
  * Assim, um cupom "para os primeiros 50" não passa de 50 por gente pagando ao mesmo tempo.
  */
 export async function usosDoCupom(code: string): Promise<number> {
   const [r] = await q<{ n: number }>(
-    `select count(*)::int as n from orders where coupon_code = $1 and (status = 'pago' or (status = 'pendente' and pix_expires_at > now()))`, [code]);
+    `select count(*)::int as n from orders where coupon_code = $1 and (status = 'pago' or (status = 'pendente' and coalesce(pix_expires_at, created_at + interval '30 minutes') > now()))`, [code]);
   return r?.n ?? 0;
 }
 

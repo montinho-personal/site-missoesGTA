@@ -5,7 +5,7 @@ import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { appStory } from "@/lib/app-story";
 import { piada420 } from "@/lib/preco-420";
-import { saleConfig } from "@/server/mercadopago";
+import { cartaoLigado, saleConfig } from "@/server/mercadopago";
 import { TrailerCompact } from "@/components/TrailerVideo";
 
 export const revalidate = 600;
@@ -103,7 +103,7 @@ export default async function ComoBaixarEUsar() {
               <Passos itens={[
                 <>Abra a <Link href="/app/" className="link">página do aplicativo</Link> e desça até o formulário de compra.</>,
                 <>Digite seu <B>e-mail</B>, <B>crie uma senha</B>, aceite os termos e toque em <B>Comprar</B>. É com esse e-mail e essa senha que você entra no app, em qualquer celular.</>,
-                <>O pagamento é por <B>Pix</B>: o QR Code e o “copia e cola” aparecem na própria página. Pague pelo app do seu banco.</>,
+                cartaoLigado() ? <>Escolha <B>Pix</B> (o QR Code e o “copia e cola” aparecem na própria página) ou <B>cartão ou Mercado Pago</B> (você paga na página do Mercado Pago e volta).</> : <>O pagamento é por <B>Pix</B>: o QR Code e o “copia e cola” aparecem na própria página. Pague pelo app do seu banco.</>,
                 <>Pix costuma confirmar em segundos, e a página muda sozinha para <B>Pagamento confirmado</B>. Cartão aprovado vai direto para ela.</>,
                 <>Toque em <B>Abrir o app</B>: ele abre já liberado, sem digitar nada. Na mesma hora chega o <B>e-mail de confirmação</B>, com o mesmo botão, para usar em outro celular (até 3 aparelhos).</>,
               ]} />

@@ -1894,4 +1894,102 @@ update entries set body_md = replace(body_md, '## Leia também
 
 - [Corridas de drone: os 14 locais e os tempos](/gta-6/dicas/corridas-de-drone/)'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%corridas-de-drone%';`,
   },
+  {
+    // Retrato do app de 29/12: 3 fichas novas e 40 alteradas (o seed relê os arquivos); o artigo dos 100% aponta para as revistas de estilo.
+    id: "173_retrato_do_app_29_12",
+    sql: `update entries set body_md = replace(body_md, '[relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/)', '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/), [relógios de luxo, que contam como estilos](/gta-6/armas-e-itens/relogios-de-luxo/)'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%revistas-estilo%';`,
+  },
+  {
+    // Seis Shorts do próprio canal ligados às fichas (29/12): só o seed relê tip-videos.json.
+    id: "174_shorts_de_29_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do canal na ficha da casa dos recém-casados (29/12): só o seed relê tip-videos.json.
+    id: "175_short_recem_casados",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app de 29/12 (tarde): 1 ficha nova e 15 alteradas; só o seed relê os arquivos.
+    id: "176_retrato_do_app_29_12_tarde",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos: cabelos e barbas; roupas secretas. Links de volta em três artigos já no banco.
+    id: "177_artigos_cabelos_e_roupas",
+    sql: `
+      update entries set body_md = replace(body_md, '(/gta-6/dicas/aplicativos-do-celular/).', '(/gta-6/dicas/aplicativos-do-celular/). Para mudar o visual, veja [como trocar cabelo e barba](/gta-6/dicas/cabelos-e-barbas/) e [as roupas secretas](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-como-fugir-da-policia' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
+      update entries set body_md = replace(body_md, '- O crédito da descoberta é disputado entre alguns criadores de vídeo.', '- O crédito da descoberta é disputado entre alguns criadores de vídeo.' || chr(10) || '- Tem mais peça escondida em [roupas secretas: onde achar cada uma](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-bones-mario' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
+      update entries set body_md = replace(body_md, '(/gta-6/dicas/antes-do-fim-do-capitulo-2/).', '(/gta-6/dicas/antes-do-fim-do-capitulo-2/). Para as peças que somem cedo, veja [as roupas secretas](/gta-6/dicas/roupas-secretas/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-1' and body_md not like '%/gta-6/dicas/roupas-secretas/%';
+    `,
+  },
+  {
+    // Shorts do canal nas fichas do gato fantasma e da casa pintada; só o seed relê os arquivos.
+    id: "178_shorts_gato_e_casa_pintada",
+    sql: `select 1;`,
+  },
+  {
+    // Artigo do Batmóvel e link de volta em carros à prova de balas.
+    id: "179_artigo_batmovel",
+    sql: `
+      update entries set body_md = replace(body_md, 'vale pela velocidade, não pela proteção.', 'vale pela velocidade, não pela proteção. É também a base do [Batmóvel](/gta-6/veiculos/batmovel/).'), updated_at = now() where id = 'gta6-carros-a-prova-de-balas' and body_md not like '%/gta-6/veiculos/batmovel/%';
+    `,
+  },
+  {
+    // A origem da compra era gravada como texto dentro do jsonb (faltava o ::text::jsonb) e o painel lia vazio. Recupera o que já existe.
+    id: "180_origem_da_compra_legivel",
+    sql: `
+      update orders set attribution = (attribution #>> '{}')::jsonb where jsonb_typeof(attribution) = 'string';
+    `,
+  },
+  {
+    // Shorts próprios nas fichas vitello e flusher: só o seed relê tip-videos.json.
+    id: "181_shorts_vitello_flusher",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha animais-mutantes: só o seed relê tip-videos.json.
+    id: "182_short_proprio_animais_mutantes",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha russo: só o seed relê tip-videos.json.
+    id: "183_short_proprio_russo",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos das tatuagens secretas e dos saltos BASE, com links de volta em cabelos e barbas e em como fazer 100%.
+    id: "184_artigos_tatuagens_e_base_jump",
+    sql: `
+      update entries set body_md = replace(body_md, '- [Roupas secretas: onde achar cada uma](/gta-6/dicas/roupas-secretas/)', '- [Tatuagens secretas: as 17 revistas](/gta-6/dicas/tatuagens-secretas/)' || chr(10) || '- [Roupas secretas: onde achar cada uma](/gta-6/dicas/roupas-secretas/)'), updated_at = now() where id = 'gta6-cabelos-e-barbas' and body_md not like '%/gta-6/dicas/tatuagens-secretas/%';
+      update entries set body_md = replace(body_md, '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/),', '[revistas de estilo](/gta-6/easter-eggs/revistas-estilo/), [revistas de tatuagem](/gta-6/dicas/tatuagens-secretas/),'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/gta-6/dicas/tatuagens-secretas/%';
+      update entries set body_md = replace(body_md, '5. **No fim:** acrobacias, drones e desafios.', '5. **No fim:** acrobacias, como os [25 saltos BASE](/gta-6/dicas/base-jump/), drones e desafios.'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/gta-6/dicas/base-jump/%';
+    `,
+  },
+  {
+    // Short do próprio canal na ficha brooks: só o seed relê tip-videos.json.
+    id: "185_short_proprio_brooks",
+    sql: `select 1;`,
+  },
+  {
+    // Conversão da página do app, pedido do dono em 30/12/2026. Só a contagem por dia, etapa e origem; "criado_em" diz quando a conta começou.
+    id: "186_conversao_do_app",
+    sql: `
+create table if not exists funil_app (
+  dia date not null,
+  etapa text not null check (etapa in ('visita','formulario','comprar')),
+  source text not null default '',
+  medium text not null default '',
+  campaign text not null default '',
+  total int not null default 0,
+  criado_em timestamptz not null default now(),
+  primary key (dia, etapa, source, medium, campaign)
+);
+`,
+  },
+  {
+    // Short do próprio canal na ficha ej-k17: só o seed relê tip-videos.json.
+    id: "187_short_proprio_ej_k17",
+    sql: `select 1;`,
+  },
 ];

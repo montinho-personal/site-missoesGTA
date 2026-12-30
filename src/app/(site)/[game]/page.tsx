@@ -62,6 +62,7 @@ export default async function GamePage({ params }: PageProps<"/[game]">) {
       <section className="mt-14" aria-labelledby="h-cats">
         <SectionHead id="h-cats" title="Categorias" />
         <ul className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">{categories.map((c) => <li key={c.id}><CategoryCard c={c} gameSlug={g.slug} /></li>)}</ul>
+        {isGta6 && <p className="mt-4 flex flex-wrap items-center gap-2.5"><span className="text-fg-muted">Procura um bicho?</span><Link href={`/${g.slug}/segredos/#animais`} className="chip"><Icon name="paw" size={16} />Animais</Link></p>}
       </section>
 
       {guides.length > 0 && (

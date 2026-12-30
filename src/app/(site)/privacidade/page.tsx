@@ -9,9 +9,9 @@ export default function Privacidade() {
   return (
     <Shell title="Política de privacidade" path="/privacidade/" lead="Resumo honesto: dá para usar o portal inteiro sem cadastro, e a medição de audiência só liga se você aceitar.">
       <div className="prose text-fg-muted">
-        <p className="text-sm">Última atualização: 25 de novembro de 2026.</p>
+        <p className="text-sm">Última atualização: 30 de dezembro de 2026.</p>
         <h2>O que fica só no seu aparelho</h2>
-        <p>Favoritos, preferência de spoilers, histórico de buscas (se você ativar) e a sua escolha de consentimento são guardados no armazenamento local do navegador. Esses dados não são enviados aos nossos servidores e somem se você limpar os dados do navegador.</p>
+        <p>Favoritos, preferência de spoilers, histórico de buscas (se você ativar) e a sua escolha de consentimento e, por até 30 minutos, o atalho para um Pix que você ainda não pagou são guardados no armazenamento local do navegador. Esses dados não são enviados aos nossos servidores e somem se você limpar os dados do navegador.</p>
         <h2>O que recebemos quando você envia algo</h2>
         <ul>
           <li><strong>Envio de descoberta, correção ou contato:</strong> o texto que você escreveu, o link de evidência e, se você informar, nome e e-mail. Usamos para apurar, responder e dar crédito. Base legal: seu consentimento e nosso legítimo interesse em manter a informação correta.</li>
@@ -22,6 +22,7 @@ export default function Privacidade() {
         <h2>Medição de audiência</h2>
         <p>Se você aceitar no aviso de consentimento, carregamos o Google Analytics 4 para entender quais páginas ajudam mais: buscas feitas no site, páginas vistas, cliques em botões, vídeos assistidos e compras concluídas. A mesma medição vale para o aplicativo, que fica em app.missoessecretasgta.com.br. Com o aceite, também guardamos neste navegador de onde você chegou (por exemplo, um link do Instagram ou uma busca no Google); se você comprar, essa origem fica registrada junto com o pedido, para sabermos quais divulgações funcionam. Se você recusar, a medição não é carregada e nada é guardado no navegador. Você pode mudar de ideia em “Preferências de privacidade”, no rodapé.</p>
         <p>Uma coisa vale com ou sem aceite: quando alguém chega por um link de divulgação (de um anúncio ou de um vídeo, por exemplo), somamos 1 à contagem daquela divulgação. É só um número por dia, por link e por página. Não usa cookie, não grava nada no seu aparelho e não guarda nada que identifique você.</p>
+        <p>Na página do aplicativo fazemos o mesmo, com ou sem aceite: somamos 1 quando alguém abre a página, começa a preencher a compra ou toca em comprar. Também é só um número por dia e por origem, sem cookie, sem gravar nada no seu aparelho e sem o que foi digitado. Serve para sabermos se a página funciona.</p>
         <p>Outra coisa vale com ou sem aceite: se você chegar por um link de divulgação e comprar o aplicativo na mesma visita, o pedido leva junto de qual divulgação você veio (por exemplo, “Instagram, link da bio”) e a página por onde entrou. Isso também não usa cookie nem grava nada no seu aparelho: a informação existe só enquanto a página está aberta e fica guardada apenas com o pedido, para sabermos quais divulgações funcionam.</p>
         <h2>Com quem compartilhamos</h2>
         <p>Com os fornecedores que operam o site (hospedagem, banco de dados e, com seu consentimento, medição de audiência). Não vendemos dados pessoais.</p>

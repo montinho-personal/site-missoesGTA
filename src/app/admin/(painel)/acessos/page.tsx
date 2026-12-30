@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { q } from "@/server/db";
-import { createCourtesyAction, revokeLicense, saveAppUrl, savePrice, setSaleOpen } from "@/server/admin-actions";
+import { createCourtesyAction, cuidarDoPedido, reativarLicenca, revokeLicense, zerarAparelhos, saveAppUrl, savePrice, setSaleOpen } from "@/server/admin-actions";
 import { saleConfig } from "@/server/mercadopago";
 import { formatDate } from "@/lib/labels";
 import { courtesyMessage, whatsappLink } from "@/lib/share-copy";
@@ -31,6 +31,11 @@ export default async function Acessos({ searchParams }: { searchParams: Promise<
   // De onde veio cada compra (o mesmo dado vai para o Google Analytics quando a pessoa aceita a medição).
   const compras = await q<{ id: string; email: string; amount_cents: number; paid_at: string; attribution: { ultimo?: Origin; primeiro?: Origin } | null }>(
     `select id, email, amount_cents, paid_at::text, attribution from orders where status = 'pago' order by paid_at desc nulls last limit 50`).catch(() => []);
+  const pedidos = await q<{ id: string; email: string; amount_cents: number; status: string; quando: string; pix: boolean; code: string | null; entregue: boolean; erro: string | null }>(
+    `select o.id, o.email, o.amount_cents, o.status, o.created_at::text as quando, (o.pix_qr is not null) as pix, l.code, (o.access_email_at is not null) as entregue, o.access_email_error as erro from orders o left join licenses l on l.order_id = o.id order by (o.status = 'pago' and o.access_email_at is null and o.paid_at > now() - interval '30 days') desc, o.created_at desc limit 40`);
+  const avisosMp = await q<{ key: string; updated_at: string }>(`select key, updated_at::text from settings where key in ('mp_aviso_ok', 'mp_aviso_recusado', 'mp_conferencia')`);
+  const ultimo = (k: string) => { const r = avisosMp.find((a) => a.key === k); return r ? formatDate(r.updated_at, true) : "nenhum desde 29/12/2026"; };
+  const alertas = await q<{ key: string; value: string; updated_at: string }>(`select key, value, updated_at::text from settings where key like 'alerta_pagamento:%' order by updated_at desc limit 20`);
   const porOrigem = new Map<string, { n: number; cents: number }>();
   for (const c of compras) { const k = originLabel(c.attribution?.ultimo ?? c.attribution?.primeiro); const v = porOrigem.get(k) ?? { n: 0, cents: 0 }; porOrigem.set(k, { n: v.n + 1, cents: v.cents + c.amount_cents }); }
   const brl = (cents: number) => (cents / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -68,6 +73,36 @@ export default async function Acessos({ searchParams }: { searchParams: Promise<
           <div key={String(l)} className="card p-4"><p className="label text-fg-subtle">{l}</p><p className="font-display text-3xl font-black mt-1">{v}</p></div>
         ))}
       </div>
+
+      <section id="pedidos" className="card p-5">
+        <h2 className="text-xl font-bold">Pedidos</h2>
+        <p className="mt-1 text-fg-muted">A cada 10 minutos o site confere sozinho quem pagou e não recebeu. Aqui você vê e resolve na hora.</p>
+        <p className="mt-2 text-sm text-fg-subtle">Último aviso do Mercado Pago: {ultimo("mp_aviso_ok")}. Último aviso recusado: {ultimo("mp_aviso_recusado")}. Última conferência automática: {ultimo("mp_conferencia")}.</p>
+        {sp.pedido_aviso && <p role="status" className="mt-3 rounded-lg border border-ok/60 p-3">{sp.pedido_aviso}</p>}
+        {alertas.map((a) => { const v = JSON.parse(a.value) as { motivo: string; pedido: string; valor: number }; return (
+          <form key={a.key} action={cuidarDoPedido} className="mt-3 rounded-lg border border-orange/60 p-3"><input type="hidden" name="acao" value="alerta-visto" /><input type="hidden" name="id" value={a.key} />
+            <p><strong>{v.motivo}</strong>: {brl(Math.round(v.valor * 100))}, pagamento nº {a.key.split(":")[1]} no Mercado Pago, pedido {v.pedido.slice(0, 8).toUpperCase()}. Confira lá se é caso de devolver.</p>
+            <button className="link text-sm mt-1">Já resolvi, tirar da lista</button></form>); })}
+        <form action={cuidarDoPedido} className="mt-4"><input type="hidden" name="acao" value="conferir-todos" /><button className="btn btn-ghost">Conferir todos no Mercado Pago</button></form>
+        <div className="mt-4 overflow-x-auto"><table className="w-full text-left text-sm">
+          <thead><tr className="text-fg-subtle"><th className="py-2 pr-3">Data</th><th className="py-2 pr-3">E-mail</th><th className="py-2 pr-3">Valor</th><th className="py-2 pr-3">Situação</th><th className="py-2">O que fazer</th></tr></thead>
+          <tbody>
+            {pedidos.length === 0 && <tr><td colSpan={5} className="py-3 text-fg-muted">Nenhum pedido ainda.</td></tr>}
+            {pedidos.map((p) => (
+              <tr key={p.id} className="border-t border-ink-700 align-top">
+                <td className="py-2 pr-3 whitespace-nowrap">{formatDate(p.quando, true)}</td>
+                <td className="py-2 pr-3">{p.email}<span className="block text-fg-subtle font-mono">{p.id.slice(0, 8).toUpperCase()}</span></td>
+                <td className="py-2 pr-3 whitespace-nowrap">{brl(p.amount_cents)}<span className="block text-fg-subtle">{p.pix ? "Pix" : "Cartão ou MP"}</span></td>
+                <td className="py-2 pr-3">{p.status === "pago" ? (p.entregue ? "Pago e entregue" : <strong className="text-orange">Pago, e-mail não enviado{p.erro ? `: ${p.erro}` : ""}</strong>) : p.status === "pendente" ? "Não pagou" : p.status === "recusado" ? "Recusado" : "Devolvido"}</td>
+                <td className="py-2"><form action={cuidarDoPedido} className="flex flex-wrap items-center gap-2"><input type="hidden" name="id" value={p.id} />
+                  {p.status === "pago"
+                    ? <><input type="hidden" name="acao" value="reenviar" /><input name="email" type="email" defaultValue={p.email} aria-label={`E-mail do pedido ${p.id.slice(0, 8)}`} className="field max-w-60 text-sm" /><button className="link text-sm">Reenviar acesso</button></>
+                    : <><input type="hidden" name="acao" value="conferir" /><button className="link text-sm">Conferir no Mercado Pago</button></>}
+                </form></td>
+              </tr>))}
+          </tbody>
+        </table></div>
+      </section>
 
       <section id="cortesia" className="card p-5">
         <h2 className="text-xl font-bold">Liberar acesso de graça (cortesia)</h2>
@@ -145,8 +180,9 @@ export default async function Acessos({ searchParams }: { searchParams: Promise<
                   <div className="flex flex-col gap-1.5">
                     {l.origin === "cortesia" && <a className="link text-sm whitespace-nowrap" target="_blank" rel="noopener" href={whatsappLink(courtesyMessage(l.code, /^Para: ([^·]+)/.exec(l.note ?? "")?.[1]?.trim(), site.url, l.max_uses, appUrl, trialOf(l.trial_hours)))}>Enviar no WhatsApp</a>}
                     <form action={revokeLicense}><input type="hidden" name="code" value={l.code} /><button className="link text-sm">Revogar</button></form>
+                    {l.max_uses && l.usados > 0 && <form action={zerarAparelhos}><input type="hidden" name="code" value={l.code} /><button className="link text-sm whitespace-nowrap">Zerar aparelhos</button></form>}
                   </div>
-                ) : <span className="badge tone-red">Revogado</span>}</td>
+                ) : <div className="flex flex-col gap-1.5"><span className="badge tone-red">Revogado</span><form action={reativarLicenca}><input type="hidden" name="code" value={l.code} /><button className="link text-sm">Reativar</button></form></div>}</td>
               </tr>
             ))}
           </tbody>

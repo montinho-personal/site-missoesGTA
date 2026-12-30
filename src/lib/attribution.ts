@@ -2,6 +2,7 @@
 // da compra feita na mesma visita e a contagem anônima de chegadas). Fica neste navegador e segue com o pedido,
 // para o painel mostrar a origem de cada compra sem depender do Google Analytics.
 // Primeiro toque: a primeira origem conhecida (90 dias). Último toque: a visita que trouxe a pessoa agora.
+import { origemDoFunil, type EtapaContada } from "./funil-app";
 import { chaveDaVisita, visitaDoEndereco } from "./visitas";
 
 const FIRST = "gs:origem-primeira";
@@ -93,5 +94,28 @@ export function contarChegada() {
     if (contadas.has(k)) return;
     contadas.add(k);
     navigator.sendBeacon("/api/visita/", new Blob([JSON.stringify(v)], { type: "application/json" }));
+  } catch {}
+}
+
+const DONO = "gs:aparelho-do-dono";
+/** Chamado no painel: as visitas deste aparelho à página do app não entram na conversão. */
+export function marcarAparelhoDoDono() { try { localStorage.setItem(DONO, "1"); } catch {} }
+
+/**
+ * Conversão da página do app (pedido do dono em 30/12/2026): soma 1 à etapa, sem esperar o "Aceitar".
+ * Não usa cookie, não grava nada no aparelho e só manda a etapa e a origem. Cada etapa conta uma vez por visita.
+ */
+const etapas = new Set<EtapaContada>();
+export function avisarFunil(etapa: EtapaContada) {
+  try {
+    if (etapas.has(etapa)) return;
+    etapas.add(etapa);
+    try { if (localStorage.getItem(DONO)) return; } catch {}
+    // Recarregou ou voltou do pagamento: é a mesma visita.
+    const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+    if (etapa === "visita" && nav && nav.type !== "navigate" && new URL(nav.name).pathname === window.location.pathname) return;
+    const guardada = JSON.parse(readOrigin() || "null") as { ultimo?: Origin; primeiro?: Origin } | null;
+    const o = origemDoFunil(daVisita ? { ...guardada, ultimo: daVisita } : guardada);
+    navigator.sendBeacon("/api/funil/", new Blob([JSON.stringify({ etapa, ...o })], { type: "application/json" }));
   } catch {}
 }

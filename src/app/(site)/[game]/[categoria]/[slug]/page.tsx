@@ -8,6 +8,9 @@ import { Icon } from "@/components/Icon";
 import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, nearbyEntries, relatedEntries, toCard } from "@/server/content";
 import { TipVideos } from "@/components/TipVideos";
 import { VideoDoCanal } from "@/components/VideoDoCanal";
+import { VerNoInstagram } from "@/components/VerNoInstagram";
+import { ArteDoArtigo } from "@/components/ArteDoArtigo";
+import { ALTURA_COMPARTILHAR, arteDoArtigo, caminhoDaArte, caminhoDeCompartilhar, LADO, maisNova } from "@/lib/artes-resumo";
 import { QuadroDeGaragens } from "@/components/QuadroDeGaragens";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { campanhaDoTreino } from "@/lib/treino";
@@ -22,7 +25,7 @@ import { saleConfig } from "@/server/mercadopago";
 import { AppPitch } from "@/components/AppPitch";
 import { AppQuickPitch } from "@/components/AppQuickPitch";
 import { notFoundOrRedirect } from "@/server/route-helpers";
-import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
+import { breadcrumbLd, faqLd, imagemLd, pageMeta } from "@/lib/seo";
 import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/seo-entry";
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, canal, site } from "@/lib/site";
@@ -50,9 +53,11 @@ export async function generateMetadata({ params }: Props) {
   const { game, categoria, slug } = await params;
   const e = await getEntry(game, categoria, slug);
   if (!e) return {};
+  const arte = arteDoArtigo(e.id);
   return pageMeta({
     title: withBrand(entrySeoTitle(e)), absoluteTitle: true, description: entrySeoDescription(e),
-    path: entryUrl(e), type: "article", published: e.published_at, modified: e.updated_at,
+    path: entryUrl(e), type: "article", published: e.published_at, modified: maisNova(e.updated_at, arte),
+    imagem: arte && { url: caminhoDeCompartilhar(arte), alt: arte.alt },
   });
 }
 
@@ -130,17 +135,25 @@ export default async function EntryPage({ params }: Props) {
   const videosLd = (entry.app_ref ? doCanal.slice(0, 1) : doCanal).map((v) => videoDoGuiaLd(v, entry.direct_answer || entry.summary, !entry.app_ref)).filter((v) => v !== null);
   const videoLd = videosLd.length > 1 ? videosLd : videosLd[0] ?? null;
   const apelidos = apelidosDe(entry.app_ref);
+  const arte = arteDoArtigo(entry.id);
+  const imagensLd = [
+    ...(arte ? [
+      imagemLd({ url: caminhoDaArte(arte), largura: LADO, altura: LADO, alt: arte.alt, legenda: arte.legenda }),
+      imagemLd({ url: caminhoDeCompartilhar(arte), largura: LADO, altura: ALTURA_COMPARTILHAR, alt: arte.alt }),
+    ] : []),
+    ...entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url),
+  ];
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
       breadcrumbLd(crumbs, path),
       {
         "@type": "Article", "@id": `${url}#article`, mainEntityOfPage: url, headline: entry.title, description: entry.direct_answer || entry.summary,
-        inLanguage: "pt-BR", datePublished: entry.published_at, dateModified: entry.updated_at, articleSection: entry.category_name,
+        inLanguage: "pt-BR", datePublished: entry.published_at, dateModified: maisNova(entry.updated_at, arte), articleSection: entry.category_name,
         author: { "@type": "Organization", name: entry.author_name ?? site.name, url: abs("/sobre/") },
         publisher: { "@type": "Organization", name: site.name, url: abs("/") },
         about: { "@type": "VideoGame", name: "Grand Theft Auto VI" },
-        ...(entry.media.filter((m) => m.tipo === "imagem").length ? { image: entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url) } : {}),
+        ...(imagensLd.length ? { image: imagensLd } : {}),
         citation: entry.sources.map((s) => s.url),
         ...(videoLd ? { video: videoLd } : {}),
       },
@@ -196,6 +209,9 @@ export default async function EntryPage({ params }: Props) {
             {/* O código é o que a pessoa veio buscar: fica logo abaixo da resposta, antes de qualquer convite. */}
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
 
+            {/* Arte-resumo nossa: os números do artigo numa imagem, logo depois da resposta. */}
+            {arte && <ArteDoArtigo arte={arte} />}
+
             {/* Só no artigo de garagens: todas elas, com filtros. */}
             {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}
 
@@ -205,6 +221,9 @@ export default async function EntryPage({ params }: Props) {
               : doGuia && entry.app_ref
               ? <VideoDoGuia context={entry.id} videoId={doGuia.video_id} segundos={segundosDoVideo(doGuia.video_id)} title={tituloLimpo(doGuia.title)} href={`${(await appUrl()).replace(/\/$/, "")}/s/${encodeURIComponent(entry.app_ref)}?utm_source=site&utm_medium=video&utm_campaign=${encodeURIComponent(entry.app_ref)}`} />
               : <TipVideos videos={videos.map((v) => ({ id: v.id, platform: v.platform, video_id: v.video_id, url: v.url, title: v.title, creator_name: v.creator_name, creator_url: v.creator_url }))} context={entry.id} appHref={videos.length ? `${(await appUrl()).replace(/\/$/, "")}/app/treino?utm_source=site&utm_medium=dica&utm_campaign=treino_de_leonida#${encodeURIComponent(entry.id)}` : undefined} />}
+
+            {/* O mesmo assunto em Reel do nosso Instagram, quando existe. */}
+            <VerNoInstagram context={entry.id} />
 
             {/* Artigo (guia): o vídeo de apresentação do app toca aqui, logo depois da resposta. Nas fichas ele já vem no convite abaixo. */}
             {isGuideKind(entry) && <VideoDoApp slug={entry.slug} total={all.filter((x) => x.app_ref).length} context={entry.id} />}

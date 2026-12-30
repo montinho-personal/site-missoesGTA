@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { Callout, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
+import { ContadorDoFunil } from "@/components/ContadorDoFunil";
 import { BuyForm, WaitlistForm } from "@/components/Forms";
 import { ShareSheet } from "@/components/ShareSheet";
-import { saleConfig } from "@/server/mercadopago";
+import { cartaoLigado, saleConfig } from "@/server/mercadopago";
 import { getPublishedEntries } from "@/server/content";
 import { formatDate } from "@/lib/labels";
 import { Icon } from "@/components/Icon";
@@ -48,6 +49,7 @@ export default async function AppPage() {
   const videos = new Set(entries.flatMap((e) => e.sources.filter((s) => s.tipo === "video").map((s) => s.url))).size;
   const ultimaRevisao = entries.map((e) => e.last_verified_on).filter(Boolean).sort().at(-1) ?? null;
   const selling = sale.enabled;
+  const formas = cartaoLigado() ? "por Pix, cartão ou Mercado Pago" : "por Pix";
   const faq = [
   { q: "O aplicativo já está disponível?", a: selling || appConfig.stage === "a_venda" ? "Sim. Você compra nesta página, o app abre liberado na hora e já dá para instalar na tela de início." : "Ainda não. Estamos preparando o lançamento. Deixe seu e-mail e avisamos quando sair." },
   { q: "Quanto custa?", a: sale.isLaunchPrice ? `Sim: ${sale.priceLabel}, pagamento único. É o preço de lançamento e pode subir no futuro; quem compra agora paga uma vez só.` : sale.enabled ? `Sim: ${sale.priceLabel}, pagamento único. Depois de pagar, o app abre liberado na hora e a confirmação chega por e-mail.` : "Sim, o aplicativo será pago. O preço ainda não foi definido e vai aparecer nesta página, junto com a política de reembolso, antes de qualquer cobrança. As fichas continuam abertas e gratuitas aqui no portal." },
@@ -67,13 +69,14 @@ export default async function AppPage() {
       offers: { "@type": "Offer", price: sale.cents / 100, priceCurrency: "BRL", url: abs("/app/") } });
   }
   const primaryCta = selling
-    ? <a href="#avise-me" className="btn btn-app">Comprar por {sale.priceLabel}<Icon name="arrow" size={18} /></a>
+    ? <a href="#pagar" className="btn btn-app">Comprar por {sale.priceLabel}<Icon name="arrow" size={18} /></a>
     : <a href="#avise-me" className="btn btn-app">Quero ser avisado do lançamento<Icon name="arrow" size={18} /></a>;
 
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@graph": [...ld, trailerLd()] }} />
       <TrackView event="view_app_landing" />
+      <ContadorDoFunil />
       <section className="border-b border-ink-600 grid-paper">
         <div className="wrap pt-6 pb-14 sm:pb-20">
           <Breadcrumbs items={crumbs} />
@@ -179,10 +182,10 @@ export default async function AppPage() {
             <p className="label text-gold mb-2">Preço</p>
             <p className="font-display text-4xl font-black text-gold">{sale.priceLabel}</p>
             {sale.isLaunchPrice && <p className="mt-2 text-[0.97rem]">{appStory.joke.join(" ")}</p>}
-            <p className="mt-2 text-sm text-fg-muted">{sale.isLaunchPrice ? "Pagamento único, por Pix. Sem mensalidade. É o preço de lançamento e pode subir no futuro, conforme o arquivo cresce; quem compra agora paga uma vez e não paga a diferença depois." : "Pagamento único, por Pix. Sem mensalidade."}</p>
+            <p className="mt-2 text-sm text-fg-muted">{sale.isLaunchPrice ? `Pagamento único, ${formas}. Sem mensalidade. É o preço de lançamento e pode subir no futuro, conforme o arquivo cresce; quem compra agora paga uma vez e não paga a diferença depois.` : `Pagamento único, ${formas}. Sem mensalidade.`}</p>
           </div>
           <div className="card p-5"><p className="label text-fg-subtle mb-2">Compatibilidade</p><p>{appConfig.platforms ? appConfig.platforms.join(", ") + "." : <span className="text-fg-muted">A anunciar.</span>}</p></div>
-          <div className="card p-5"><p className="label text-fg-subtle mb-2">Reembolso e suporte</p><p className="text-fg-muted">{selling ? "Você pode desistir em até 7 dias depois da compra e receber o valor de volta, como prevê o Código de Defesa do Consumidor." : "A política de cancelamento e reembolso será publicada junto com o preço."} {!appConfig.supportContact && <>Enquanto isso, fale com a gente pelo <Link className="link" href="/contato/">contato</Link>.</>}</p></div>
+          <div className="card p-5"><p className="label text-fg-subtle mb-2">Reembolso e suporte</p><p className="text-fg-muted">{selling ? "Você pode desistir em até 7 dias depois da compra e receber o valor de volta, como prevê o Código de Defesa do Consumidor." : "A política de cancelamento e reembolso será publicada junto com o preço."} {!appConfig.supportContact && <>{selling ? "Precisa de ajuda? Fale" : "Enquanto isso, fale"} com a gente pelo <Link className="link" href="/contato/">contato</Link>.</>}</p></div>
         </section>
 
         {/* "#comprar" é o endereço que o app usa no botão de compra; "#avise-me" fica pelos links antigos. */}
@@ -194,7 +197,7 @@ export default async function AppPage() {
               <h2 id="h-avise" className="text-3xl sm:text-4xl font-extrabold">Seu próximo segredo está esperando para ser descoberto.</h2>
               <p className="mt-3 text-fg-muted">{selling ? `${appStory.price} O app abre liberado na hora e a confirmação chega no seu e-mail. ${appStory.perks.short} ${piada420(sale.priceLabel, 7)} ${appStory.signature}` : "Deixe seu e-mail e a gente avisa no dia do lançamento. Um aviso só. Quem manda dez e-mails por semana é a seguradora."}</p>
             </div>
-            {selling ? <BuyForm priceLabel={sale.priceLabel!} priceCents={sale.cents} /> : <WaitlistForm source="app_landing" />}
+            {selling ? <div id="pagar" className="scroll-mt-24"><BuyForm priceLabel={sale.priceLabel!} priceCents={sale.cents} cartao={cartaoLigado()} /></div> : <WaitlistForm source="app_landing" />}
           </div>
         </section>
 

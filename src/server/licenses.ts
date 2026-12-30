@@ -67,7 +67,7 @@ export type Validation = { valido: boolean; motivo?: "inexistente" | "cancelado"
 export async function checkCode(raw: string, device?: string | null): Promise<Validation> {
   const c = compactCode(raw);
   if (c.length < 4 || c.length > 24) return { valido: false, motivo: "inexistente" };
-  const [lic] = await q<{ code: string; max_uses: number | null; status: string; trial_hours: number | null; expires_at: string | Date | null; vencido: boolean }>(`select code, max_uses, status, trial_hours, expires_at, (expires_at is not null and expires_at <= now()) as vencido from licenses where regexp_replace(code, '[^A-Z0-9]', '', 'g') = $1`, [c]);
+  const [lic] = await q<{ code: string; origin: string; max_uses: number | null; status: string; trial_hours: number | null; expires_at: string | Date | null; vencido: boolean }>(`select code, origin, max_uses, status, trial_hours, expires_at, (expires_at is not null and expires_at <= now()) as vencido from licenses where regexp_replace(code, '[^A-Z0-9]', '', 'g') = $1`, [c]);
   if (!lic) return { valido: false, motivo: "inexistente" };
   if (lic.status !== "ativa") return { valido: false, motivo: "cancelado" };
   // Teste grátis: depois do prazo, não vale mais (o app mostra a compra).
@@ -78,7 +78,14 @@ export async function checkCode(raw: string, device?: string | null): Promise<Va
     const again = await q(`update license_uses set last_at = now() where code = $1 and device = $2 returning code`, [lic.code, dev]);
     if (!again.length) {
       // Ocupa a vaga só se ainda houver: a contagem e a inserção vão na mesma instrução.
-      const took = await q(`insert into license_uses (code, device) select $1, $2 where (select count(*) from license_uses where code = $1) < $3 on conflict do nothing returning code`, [lic.code, dev, lic.max_uses]);
+      const ocupa = () => q(`insert into license_uses (code, device) select $1, $2 where (select count(*) from license_uses where code = $1) < $3 on conflict do nothing returning code`, [lic.code, dev, lic.max_uses]);
+      let took = await ocupa();
+      // Compra com as vagas cheias: um aparelho parado há 14 dias (navegador antigo, celular trocado) cede a vaga.
+      // Quem usa não perde: o app renova a data a cada dia de uso.
+      if (!took.length && lic.origin === "compra") {
+        const saiu = await q(`delete from license_uses where code = $1 and device = (select device from license_uses where code = $1 and last_at < now() - interval '14 days' order by last_at limit 1) returning code`, [lic.code]);
+        if (saiu.length) took = await ocupa();
+      }
       if (!took.length) return { valido: false, motivo: "esgotado" };
     }
   }

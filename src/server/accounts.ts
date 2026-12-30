@@ -57,7 +57,14 @@ export async function redeemResetToken(token: string, pw: string): Promise<strin
   if (!email) return null;
   await q(`update password_resets set used_at = now() where token_hash = $1`, [tokenHash(token)]);
   await setPassword(email, pw);
+  // Senha nova zera as tentativas erradas: ninguém fica de fora por ter errado a antiga.
+  await q(`delete from rate_events where bucket = 'entrar' and key = $1`, [createHash("sha256").update(email).digest("hex")]);
   return email;
+}
+
+/** O e-mail tem uma compra ativa (cortesia e teste grátis não contam: quem está no teste pode comprar). */
+export async function hasActivePurchase(email: string): Promise<boolean> {
+  return (await q(`select 1 from licenses where lower(email) = $1 and origin = 'compra' and status = 'ativa' limit 1`, [email])).length > 0;
 }
 
 /** Acesso ativo mais recente do e-mail (compra primeiro, depois cortesia). */
