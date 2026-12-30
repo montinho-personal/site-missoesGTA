@@ -1971,4 +1971,20 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "185_short_proprio_brooks",
     sql: `select 1;`,
   },
+  {
+    // Conversão da página do app, pedido do dono em 30/12/2026. Só a contagem por dia, etapa e origem; "criado_em" diz quando a conta começou.
+    id: "186_conversao_do_app",
+    sql: `
+create table if not exists funil_app (
+  dia date not null,
+  etapa text not null check (etapa in ('visita','formulario','comprar')),
+  source text not null default '',
+  medium text not null default '',
+  campaign text not null default '',
+  total int not null default 0,
+  criado_em timestamptz not null default now(),
+  primary key (dia, etapa, source, medium, campaign)
+);
+`,
+  },
 ];

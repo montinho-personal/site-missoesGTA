@@ -109,3 +109,12 @@ Pedido do Montinho: "cadastrar aluno, gerar campanha, gerar cupons", numa área 
 - **Senha:** sem acesso ativo, vale a senha digitada na última compra. Quem já comprou não paga de novo. Quem tem cortesia ou teste só cria senha pelo link do e-mail.
 - **Aparelhos:** numa compra com as 5 vagas cheias, o aparelho parado há 14 dias cede a vaga.
 - **Devolução:** se há outro pagamento aprovado no mesmo pedido, o acesso continua. Contestação ganha devolve o acesso.
+
+## Conversão da página do app (30/12/2026)
+
+- Pedido do dono: saber quantos dos que abrem `/app/` compram. O Analytics só vê quem aceita os cookies e perde parte das aberturas, então a taxa dele não serve.
+- Tela `/admin/conversao/`: abriu a página, começou a preencher, tocou em comprar, gerou o pagamento e pagou, por período, por origem e por dia.
+- As três primeiras etapas vêm de `funil_app` (migração 186), só um número por dia, etapa e origem, gravado por `POST /api/funil/`. As duas últimas saem de `orders`.
+- Sem cookie e sem gravar nada no aparelho de quem visita. Não contam: robôs, a prévia da Vercel, recarregar a página e o aparelho que já abriu o painel.
+- Regras em `src/lib/funil-app.ts`. A taxa só aparece com 20 visitas ou mais, nunca com mais venda que visita, e a tela avisa que é cedo até 100 visitas.
+- É visita, não pessoa. Vendas anteriores à primeira visita contada não entram.

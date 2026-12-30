@@ -5,7 +5,7 @@ import { PixEmAberto } from "@/components/client";
 import { sugestaoDeEmail } from "@/lib/email-digitado";
 import { conferirCupom, forgotPassword, joinWaitlist, resetPassword, startCheckout, submitToTeam, type FormState } from "@/server/public-actions";
 import { ecommerce, track } from "@/lib/analytics";
-import { readOrigin } from "@/lib/attribution";
+import { avisarFunil, readOrigin } from "@/lib/attribution";
 import { Icon } from "./Icon";
 
 function Trap() {
@@ -146,10 +146,11 @@ export function BuyForm({ priceLabel, priceCents, cartao = false }: { priceLabel
     const botao = (e.nativeEvent as SubmitEvent).submitter;
     const metodo = botao instanceof HTMLButtonElement && botao.value === "cartao" ? "cartao" : "pix";
     setIndo(metodo);
+    avisarFunil("formulario"); avisarFunil("comprar");
     track("begin_checkout", ecommerce(valendo?.cents ?? priceCents, { payment_type: metodo, placement: "app_landing", ...(valendo && { coupon: valendo.code }) }));
   };
   return (
-    <form action={action} className="relative flex flex-col gap-3.5" noValidate onSubmit={onSubmit} aria-busy={pending}>
+    <form action={action} className="relative flex flex-col gap-3.5" noValidate onSubmit={onSubmit} onInput={() => avisarFunil("formulario")} aria-busy={pending}>
       <PixEmAberto />
       <input type="hidden" name="origem" defaultValue="" />
       <div>

@@ -366,6 +366,24 @@ try {
   await page.getByRole("button", { name: /Apagar gasto/ }).click();
   await page.getByText("Gasto apagado.").waitFor();
   ok("gasto apagado sai da lista", (await page.getByRole("button", { name: /Apagar gasto/ }).count()) === 0);
+  // Conversão da página do app: conta gente (sem o aceite dos cookies), não conta robô, recarregar nem o aparelho do dono.
+  const [robo] = await sql`select count(*)::int as n from funil_app`;
+  const gente = await browser.newContext({ viewport: { width: 390, height: 844 }, userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1" });
+  const visitante = await gente.newPage();
+  await visitante.goto(BASE + "/app/?utm_source=teste-funil&utm_medium=bio&utm_campaign=conta", { waitUntil: "networkidle" });
+  await visitante.getByLabel("Seu e-mail").fill("funil@exemplo.com");
+  await visitante.getByRole("button", { name: /Comprar por/ }).click();
+  await visitante.getByText("Falta corrigir o que está marcado").waitFor();
+  const gravado = await visitante.evaluate(() => [document.cookie, ...Object.keys(localStorage), ...Object.keys(sessionStorage)].join());
+  await visitante.reload({ waitUntil: "networkidle" });
+  await visitante.waitForTimeout(500);
+  const etapas = await sql`select etapa, source, medium, campaign, total from funil_app order by etapa`;
+  ok("conversão: conta visita, formulário e toque em comprar, com a origem, sem robô e sem contar o recarregar", robo.n === 0 && etapas.length === 3 && etapas.every((e) => e.source === "teste-funil" && e.medium === "bio" && e.campaign === "conta" && e.total === 1), JSON.stringify([robo, etapas]));
+  ok("conversão: não grava nada do contador no aparelho de quem visita", !/funil|etapa|dono/i.test(gravado), gravado);
+  await page.goto(BASE + "/admin/conversao/");
+  const conv = await page.locator("body").innerText();
+  ok("conversão: painel mostra os passos e a origem, sem taxa enquanto há pouca visita", /teste-funil \/ bio/.test(conv) && /Ainda é cedo/.test(conv) && (await page.locator("[data-etapa=visitas]").innerText()).includes("1") && (await page.evaluate(() => localStorage.getItem("gs:aparelho-do-dono"))) === "1", conv.replace(/\s+/g, " ").slice(0, 500));
+  await gente.close();
   await page.goto(BASE + "/admin/acessos/");
   ok("painel mostra quantas pessoas já usaram e que esgotou", /2 de 2 · esgotado/.test(await page.locator("tr", { hasText: "GRUPO-VIP" }).innerText()));
   // vários códigos de uma vez, numerados

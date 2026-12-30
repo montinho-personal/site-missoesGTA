@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Callout, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
+import { ContadorDoFunil } from "@/components/ContadorDoFunil";
 import { BuyForm, WaitlistForm } from "@/components/Forms";
 import { ShareSheet } from "@/components/ShareSheet";
 import { cartaoLigado, saleConfig } from "@/server/mercadopago";
@@ -75,6 +76,7 @@ export default async function AppPage() {
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@graph": [...ld, trailerLd()] }} />
       <TrackView event="view_app_landing" />
+      <ContadorDoFunil />
       <section className="border-b border-ink-600 grid-paper">
         <div className="wrap pt-6 pb-14 sm:pb-20">
           <Breadcrumbs items={crumbs} />
