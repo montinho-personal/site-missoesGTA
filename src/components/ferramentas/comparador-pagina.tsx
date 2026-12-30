@@ -15,18 +15,18 @@ import { ESTATISTICAS, ranking, type ItemComparavel, type TipoComparavel } from 
 import { faqDoComparador, plural, resumoDoComparador } from "@/lib/comparador-texto";
 import { convitesDoApp, ferramentas } from "@/lib/ferramentas";
 
-const CONF: Record<TipoComparavel, { id: string; nome: string; icone: string; finalidade: string; h1: (jogo: string) => string; intro: string; exemplos: string[]; prontas: string[][] }> = {
+const CONF: Record<TipoComparavel, { id: string; nome: string; icone: string; finalidade: string; h1: (jogo: string) => string; intro: string; notas: string; exemplos: string[]; prontas: string[][] }> = {
   veiculos: {
     id: "comparar-veiculos", nome: "Comparador de veículos", icone: "car", finalidade: "Carros e veículos",
     h1: (j) => `Comparador de veículos do ${j}: qual é melhor?`,
-    intro: "Toque numa vaga, escolha até três carros ou motos e veja, lado a lado, as cinco notas do registro de veículos do jogo: velocidade, aceleração, asfalto, fora de estrada e resistência.",
+    intro: "Até três carros ou motos lado a lado. Veja qual ficar, qual registrar e qual vender.", notas: "As cinco notas são do registro de veículos do jogo: velocidade, aceleração, asfalto, fora de estrada e resistência.",
     exemplos: ["Vitello", "Emerus", "Kamacho"],
     prontas: [["grotti-itali-rsx", "pegassi-vitello", "progen-emerus"], ["dantes-vitello", "black-widow-emerus", "andrew-nodes-thrax"], ["black-moth-kamacho", "canis-kamacho"], ["honeycomb-emerus", "seaspray-emerus"]],
   },
   armas: {
     id: "comparar-armas", nome: "Comparador de armas", icone: "target", finalidade: "Armas e equipamentos",
     h1: (j) => `Comparador de armas do ${j}: dano, precisão, manejo e alcance`,
-    intro: "Toque numa vaga, escolha até três armas e veja, lado a lado, as quatro notas de cada uma: dano, precisão, manejo e alcance.",
+    intro: "Até três armas lado a lado.", notas: "As quatro notas são as que o jogo mostra: dano, precisão, manejo e alcance.",
     exemplos: ["Laird 350", "556", "K17"],
     prontas: [["fincredible-laird-350", "internal-affairs-ff-sr", "cruel-huntsmans-sm-69"], ["clunker-556", "kolt-and-associates-556", "rauls-heist-556"], ["duke-1922", "hawk-and-little-38"]],
   },
@@ -56,14 +56,15 @@ export async function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }
       ] }} />
       <TrackView event="tool_view" params={{ tool: c.id, placement: "ferramenta" }} />
       <Breadcrumbs items={crumbs} />
-      <header className="mt-5 mb-6 max-w-3xl">
+      <header className="mt-4 mb-4 sm:mt-5 sm:mb-6 max-w-3xl">
         <p className="label text-gold mb-3 inline-flex items-center gap-2"><Icon name={c.icone} size={16} />Ferramenta · {c.finalidade}</p>
         <h1 className="text-[1.7rem] leading-[1.1] sm:text-5xl font-black">{c.h1(jogo)}</h1>
-        <p className="mt-3 sm:mt-4 sm:text-lg text-fg-muted">{c.intro} São <strong className="text-fg">{plural(r.total, tipo === "veiculos" ? "veículo" : "arma", tipo === "veiculos" ? "veículos" : "armas")}</strong>, {r.duas} com a nota conferida em duas fontes.</p>
-        <p className="mt-2 text-sm text-fg-subtle">{coletadoEm && <>Notas coletadas em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games.</p>
+        <p className="mt-2 sm:mt-4 text-[0.95rem] sm:text-lg text-fg-muted">{c.intro}</p>
       </header>
 
       <Comparador tipo={tipo} itens={comReal} ligacoes={ligacoes} exemplos={c.exemplos} sugestoesIniciais={prontas} />
+      <p className="mt-6 max-w-3xl text-fg-muted">{c.notas} São <strong className="text-fg">{plural(r.total, tipo === "veiculos" ? "veículo" : "arma", tipo === "veiculos" ? "veículos" : "armas")}</strong>, {r.duas} com a nota conferida em duas fontes.</p>
+      <p className="mt-2 text-sm text-fg-subtle">{coletadoEm && <>Notas coletadas em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games.</p>
       <div className="mt-10"><QualENaVidaReal tipo={tipo} game={game} placement="comparador" /></div>
 
       <section className="mt-14 max-w-3xl" aria-labelledby="h-metodo">

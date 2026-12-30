@@ -48,7 +48,7 @@ export const itensDoModelo = (c: CarroReal): string[] => (MAPA[tipoDe(c)].get(c.
 /** As notas do comparador para o carro (ou a arma) em destaque na página. */
 export const notasDoReal = (titulo: string, c: CarroReal) => c.tipo === "relogio" ? null : notasDaPagina(titulo, c, getEstatisticas(tipoDe(c)).itens, c.tipo === "arma" ? ARMAS : CARROS, MAPA[tipoDe(c)], tipoDe(c));
 
-export interface LigacaoDoItem { real: string | null; custo: string | null; lista: string; ficha: { url: string; titulo: string } | null }
+export interface LigacaoDoItem { real: string | null; custo: string | null; custos: CustosDoCarro | null; lista: string; ficha: { url: string; titulo: string } | null }
 /** Do comparador para fora: o carro real na lista e a ficha de onde achar. A ficha da própria versão ganha da do modelo. */
 export function ligacoesDoComparador(tipo: TipoComparavel, game: string, fichas: (TextosDaFicha & { id: string; url: string })[]): Record<string, LigacaoDoItem> {
   const modelos = tipo === "armas" ? ARMAS : CARROS, casa = tipo === "armas" ? "/armas-e-itens/" : "/veiculos/";
@@ -59,7 +59,8 @@ export function ligacoesDoComparador(tipo: TipoComparavel, game: string, fichas:
     // Só nome de duas palavras ou mais: "Baller" e "Riata" sozinhos cairiam na ficha de outra versão.
     const minhas = nome.trim().includes(" ") ? textos.filter((x) => x.t.includes(nome)).sort((a, b) => Number(b.titulo.includes(nome)) - Number(a.titulo.includes(nome)) || Number(b.f.url.includes(casa)) - Number(a.f.url.includes(casa))) : [];
     const ficha = minhas[0] ? { url: minhas[0].f.url, titulo: minhas[0].f.title } : null;
-    if (c?.leituras.length || ficha) out[i.id] = { real: c ? realCurto(c) : null, custo: minhas[0] && c && tipo === "veiculos" ? custoCurto(custosDaFicha(minhas[0].f)[c.id] ?? null) : null, lista: linkDaLista(game, c, tipo === "armas" ? "arma" : "carro"), ficha };
+    const custos = minhas[0] && c && tipo === "veiculos" ? custosDaFicha(minhas[0].f)[c.id] ?? null : null;
+    if (c?.leituras.length || ficha) out[i.id] = { real: c ? realCurto(c) : null, custo: custoCurto(custos), custos, lista: linkDaLista(game, c, tipo === "armas" ? "arma" : "carro"), ficha };
   }
   return out;
 }

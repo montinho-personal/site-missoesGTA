@@ -114,6 +114,14 @@ export function comparar(escolhidos: ItemComparavel[], tipo: TipoComparavel): Re
   return { melhores, veredito };
 }
 
+/** Quem está na frente numa estatística e por quanto (contra o segundo). Null quando falta nota ou só há um item; `lider` null é empate. */
+export function diferenca(escolhidos: ItemComparavel[], estat: string): { lider: ItemComparavel | null; valor: number } | null {
+  const ordem = escolhidos.filter((i) => typeof i.notas[estat] === "number").sort((a, b) => b.notas[estat] - a.notas[estat]);
+  if (ordem.length < 2) return null;
+  const valor = Math.round((ordem[0].notas[estat] - ordem[1].notas[estat]) * 10) / 10;
+  return { lider: valor > 0 ? ordem[0] : null, valor };
+}
+
 /** Os mais bem avaliados numa estatística (ou na média), para as sugestões de partida. */
 export function ranking(itens: ItemComparavel[], tipo: TipoComparavel, estat: string | "media", n = 10, classe?: string): ItemComparavel[] {
   const nota = (i: ItemComparavel) => (estat === "media" ? media(i, tipo) : i.notas[estat]) ?? -1;
