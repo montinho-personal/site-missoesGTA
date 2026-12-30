@@ -1992,4 +1992,9 @@ create table if not exists funil_app (
     id: "187_short_proprio_ej_k17",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha revista-1159: só o seed relê tip-videos.json.
+    id: "188_short_proprio_revista_1159",
+    sql: `select 1;`,
+  },
 ];
