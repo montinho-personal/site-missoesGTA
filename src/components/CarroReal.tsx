@@ -2,12 +2,13 @@
 import Link from "next/link";
 import { Icon } from "./Icon";
 import { TrackLink } from "./client";
-import { linkDaLista, nomeReal, realDe, type CarroReal, type Leitura } from "@/lib/carro-real";
+import { linkDaLista, nomeReal, realDe, type CarroReal, type Leitura, type NotasDaPagina } from "@/lib/carro-real";
+import { ESTATISTICAS, conferenciaNome, fmtNota, type TipoComparavel } from "@/lib/comparador";
 import type { FonteVR } from "@/lib/vida-real";
 
 const juntar = (i: number, n: number) => (i === 0 ? "" : i === n - 1 ? " e " : ", ");
 function Fontes({ fontes }: { fontes: FonteVR[] }) {
-  return <>{fontes.map((f, i) => <span key={f.url + f.nome}>{juntar(i, fontes.length)}<a className="underline underline-offset-2 hover:text-fg" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a></span>)}</>;
+  return <>{fontes.map((f, i) => <span key={f.url + f.nome}>{juntar(i, fontes.length)}{f.semLink ? f.nome : <a className="underline underline-offset-2 hover:text-fg" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a>}</span>)}</>;
 }
 const SeloVerificando = () => <span data-em-verificacao className="badge tone-gold"><Icon name="radar" size={12} />Em verificação</span>;
 
@@ -15,7 +16,29 @@ function Leituras({ leituras }: { leituras: Leitura[] }) {
   return <ul className="mt-2 flex flex-col gap-1 text-[0.95rem] text-fg-muted">{leituras.map((l) => <li key={nomeReal(l)}><strong className="text-fg">{nomeReal(l)}</strong>, segundo <Fontes fontes={l.fontes} />.</li>)}</ul>;
 }
 
-function Principal({ c }: { c: CarroReal }) {
+/** As notas do comparador ali mesmo, com o rival da mesma classe a um toque. */
+function Notas({ n, tipo, game, context }: { n: NotasDaPagina; tipo: TipoComparavel; game: string; context: string }) {
+  const rota = `/${game}/comparar-${tipo}/`;
+  return (
+    <div data-notas={n.item.id} className="mt-3.5 border-t border-ink-600 pt-3">
+      <p className="text-sm text-fg-subtle">Notas de <strong className="text-fg">{n.item.nome}</strong>, de 0 a 10</p>
+      <dl className="mt-2 grid gap-1.5 sm:grid-cols-2 sm:gap-x-6">
+        {ESTATISTICAS[tipo].map((e) => { const v = n.item.notas[e.id]; return typeof v !== "number" ? null : (
+          <div key={e.id} className="grid grid-cols-[6.5rem_1fr_2.2rem] items-center gap-2 text-sm">
+            <dt className="text-fg-muted">{e.curto}</dt>
+            <dd className="contents"><span className="h-2 rounded-full bg-ink-600 overflow-hidden" aria-hidden><span className="block h-full rounded-full bg-cyan" style={{ width: `${Math.max(2, v * 10)}%` }} /></span><strong className="text-right">{fmtNota(v)}</strong></dd>
+          </div>); })}
+      </dl>
+      <p className="mt-2 text-sm text-fg-subtle">{conferenciaNome[n.item.conferencia]}: <Fontes fontes={n.item.fontes} />.{n.item.divergencias ? ` Diferença em ${Object.entries(n.item.divergencias).map(([k, vs]) => `${ESTATISTICAS[tipo].find((e) => e.id === k)?.curto}: ${vs.map(fmtNota).join(" ou ")}`).join("; ")}. Em verificação.` : ""}</p>
+      <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1 no-print">
+        {n.rival && <TrackLink href={`${rota}?c=${n.item.id},${n.rival.id}`} className="link inline-flex items-center gap-1.5 py-1 font-semibold" event="article_tool_cta_clicked" params={{ tool: `comparar-${tipo}`, placement: "vida_real_rival", context }}>Comparar com {n.rival.nome}{n.rival.real ? ` (${n.rival.real})` : ""}<Icon name="arrow" size={15} /></TrackLink>}
+        <TrackLink href={`${rota}?c=${n.item.id}`} className="link inline-flex items-center gap-1.5 py-1" event="article_tool_cta_clicked" params={{ tool: `comparar-${tipo}`, placement: "vida_real_escolher", context }}>Escolher outro para comparar</TrackLink>
+      </p>
+    </div>
+  );
+}
+
+function Principal({ c, n, game, context }: { c: CarroReal; n: NotasDaPagina | null; game: string; context: string }) {
   const divergem = c.leituras.length > 1;
   return (
     <li data-carro-real={c.id} data-estado={c.estado} className="rounded-xl border border-ink-600 bg-ink-900/60 p-3.5 sm:p-4">
@@ -26,13 +49,14 @@ function Principal({ c }: { c: CarroReal }) {
           <p><span className="block text-xs text-fg-subtle">Na vida real, lembra</span><span className="font-display text-xl font-black leading-tight text-cyan">{realDe(c)}</span></p>
         </>}
       </div>
-      {c.estado === "conferido" && <p className="mt-2.5 text-sm text-fg-subtle">Fontes que concordam: <Fontes fontes={c.leituras[0].fontes} />.</p>}
+      {c.estado === "conferido" && <p className="mt-2.5 text-sm text-fg-subtle">Fontes que concordam: <Fontes fontes={c.leituras[0].fontes} />.{c.tipo === "arma" && c.nota ? ` ${c.nota}` : ""}</p>}
       {c.estado === "verificando" && <div className="mt-2.5"><SeloVerificando />
         {divergem ? <><p className="mt-2 text-[0.95rem] text-fg-muted">As fontes não concordam:</p><Leituras leituras={c.leituras} /></>
           : <p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? "Por enquanto, só uma origem aponta esse carro."} Quem diz: <Fontes fontes={c.leituras[0].fontes} />.</p>}
       </div>}
       {c.estado === "sem-fonte" && <div className="mt-2.5"><SeloVerificando /><p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? "Ainda não achamos fonte que diga qual é o carro de verdade."}</p></div>}
       {c.tambem && <p className="mt-1.5 text-sm text-fg-subtle">Também citam: {c.tambem}.</p>}
+      {n && <Notas n={n} tipo={c.tipo === "arma" ? "armas" : "veiculos"} game={game} context={context} />}
     </li>
   );
 }
@@ -41,27 +65,28 @@ function Citado({ c, game }: { c: CarroReal; game: string }) {
   return (
     <li data-carro-real={c.id} data-estado={c.estado} className="py-2.5">
       <span className="font-semibold">{c.nome}</span>{" "}
-      {c.leituras.length > 0 ? <><span className="text-fg-subtle">lembra</span> <Link href={linkDaLista(game, c)} className="link">{realDe(c)}</Link></> : <span className="text-fg-subtle">ainda sem fonte do carro real</span>}
+      {c.leituras.length > 0 ? <><span className="text-fg-subtle">lembra</span> <Link href={linkDaLista(game, c, c.tipo)} className="link">{realDe(c)}</Link></> : <span className="text-fg-subtle">ainda sem fonte do carro real</span>}
       {c.estado === "verificando" && <span className="block text-sm text-fg-subtle">Em verificação: {c.leituras.map((l, i) => <span key={nomeReal(l)}>{i > 0 && "; "}{c.leituras.length > 1 && `${nomeReal(l)}, segundo `}<Fontes fontes={l.fontes} /></span>)}.</span>}
     </li>
   );
 }
 
 /** Na ficha e no artigo. O carro da ficha vem grande; os outros citados vêm em lista. */
-export function CarroNaVidaReal({ principais, citados, game, context }: { principais: CarroReal[]; citados: CarroReal[]; game: string; context: string }) {
+export function CarroNaVidaReal({ principais, citados, notas = {}, game, context }: { notas?: Record<string, NotasDaPagina | null>; principais: CarroReal[]; citados: CarroReal[]; game: string; context: string }) {
   if (principais.length + citados.length === 0) return null;
   const abertos = citados.slice(0, principais.length ? 3 : 5), resto = citados.slice(abertos.length);
-  const um = principais.length + citados.length === 1;
+  const todos = [...principais, ...citados], um = todos.length === 1;
+  const tipos = [...new Set(todos.map((c) => c.tipo))];
   return (
     <section id="vida-real" data-vida-real aria-labelledby="h-vida-real" className="card border-cyan/50 p-5 sm:p-6 max-w-3xl scroll-mt-24">
-      <h2 id="h-vida-real" className="label text-cyan inline-flex items-center gap-2"><Icon name="car" size={16} />{um ? "Qual é na vida real?" : "Quais são na vida real?"}</h2>
-      {principais.length > 0 && <ul className="mt-3 flex flex-col gap-3">{principais.map((c) => <Principal key={c.id} c={c} />)}</ul>}
+      <h2 id="h-vida-real" className="label text-cyan inline-flex items-center gap-2"><Icon name={tipos[0] === "arma" ? "target" : "car"} size={16} />{um ? "Qual é na vida real?" : "Quais são na vida real?"}</h2>
+      {principais.length > 0 && <ul className="mt-3 flex flex-col gap-3">{principais.map((c) => <Principal key={c.id} c={c} n={notas[c.id] ?? null} game={game} context={context} />)}</ul>}
       {citados.length > 0 && <>
         {principais.length > 0 && <p className="mt-4 text-sm text-fg-subtle">Também citados aqui:</p>}
         <ul className="mt-1 divide-y divide-ink-600">{abertos.map((c) => <Citado key={c.id} c={c} game={game} />)}</ul>
         {resto.length > 0 && <details><summary className="cursor-pointer py-2.5 font-semibold text-cyan">Ver mais {resto.length}</summary><ul className="divide-y divide-ink-600">{resto.map((c) => <Citado key={c.id} c={c} game={game} />)}</ul></details>}
       </>}
-      <p className="mt-3"><TrackLink href={linkDaLista(game, principais[0])} className="link inline-flex items-center gap-1.5 py-1.5 font-semibold" event="article_tool_cta_clicked" params={{ tool: "vida-real", placement: "ficha_vida_real", context }}>Ver todos os carros e o nome real<Icon name="arrow" size={15} /></TrackLink></p>
+      <div className="mt-3 flex flex-wrap gap-x-6">{tipos.map((t) => <TrackLink key={t} href={linkDaLista(game, principais.find((c) => c.tipo === t), t)} className="link inline-flex items-center gap-1.5 py-1.5 font-semibold" event="article_tool_cta_clicked" params={{ tool: t === "arma" ? "vida-real-armas" : "vida-real", placement: "ficha_vida_real", context }}>{t === "arma" ? "Ver todas as armas" : "Ver todos os carros"} e o nome real<Icon name="arrow" size={15} /></TrackLink>)}</div>
       <p className="text-sm text-fg-subtle">É semelhança apontada pela imprensa, não licença oficial.</p>
     </section>
   );

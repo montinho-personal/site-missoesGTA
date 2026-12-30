@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Icon } from "../Icon";
 import { track } from "@/lib/analytics";
@@ -19,7 +20,7 @@ const TOOL: Record<TipoComparavel, string> = { veiculos: "comparador_veiculos", 
 type Vagas = (string | null)[];
 const VAZIAS: Vagas = Array(MAX_COMPARAR).fill(null);
 
-export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo: TipoComparavel; itens: ItemComparavel[]; exemplos: string[]; sugestoesIniciais: string[] }) {
+export function Comparador({ tipo, itens, ligacoes = {}, exemplos, sugestoesIniciais }: { tipo: TipoComparavel; ligacoes?: Record<string, { real: string | null; lista: string; ficha: { url: string; titulo: string } | null }>; itens: ItemComparavel[]; exemplos: string[]; sugestoesIniciais: string[] }) {
   const id = useId();
   const estats = ESTATISTICAS[tipo];
   const porId = useMemo(() => new Map(itens.map((i) => [i.id, i])), [itens]);
@@ -152,6 +153,7 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
                                 <strong>{r.nome}{ja && <span className="text-fg-subtle font-normal"> · já está em outra vaga</span>}</strong>
                                 <span className="text-sm text-fg-subtle">{r.classe}</span>
                               </span>
+                              {ligacoes[r.id]?.real && <span className="block text-sm text-cyan">Lembra {ligacoes[r.id].real}</span>}
                               <span className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-sm text-fg-muted">
                                 {estats.map((e) => <span key={e.id}>{e.curto} <strong className="text-fg">{typeof r.notas[e.id] === "number" ? fmtNota(r.notas[e.id]) : "—"}</strong></span>)}
                               </span>
@@ -215,6 +217,17 @@ export function Comparador({ tipo, itens, exemplos, sugestoesIniciais }: { tipo:
               </div>
             ))}
           </div>
+
+          {selecionados.some((it) => ligacoes[it.id]) && (
+            <ul data-ligacoes-do-comparador className="mt-6 grid gap-2.5 sm:grid-cols-3">
+              {selecionados.filter((it) => ligacoes[it.id]).map((it) => { const l = ligacoes[it.id]; return (
+                <li key={it.id} className="rounded-xl border border-ink-600 p-3.5">
+                  <p className={`font-semibold leading-tight ${cor(it.id).texto}`}>{it.nome}</p>
+                  {l.real && <p className="mt-1 text-sm text-fg-muted">Na vida real, lembra: <Link className="link font-semibold" href={l.lista} onClick={() => track("real_car_result_clicked", { tool: TOOL[tipo], item_id: it.id, placement: "comparador" })}>{l.real}</Link></p>}
+                  {l.ficha && <p className="mt-1.5 text-sm"><Link className="link inline-flex items-start gap-1.5" href={l.ficha.url}><Icon name="pin" size={15} /><span>Onde achar: {l.ficha.titulo}</span></Link></p>}
+                </li>); })}
+            </ul>
+          )}
 
           {res.veredito.length > 0 && (
             <div className="mt-6 rounded-2xl border border-ink-600 p-4">

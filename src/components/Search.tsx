@@ -26,27 +26,28 @@ const subHist = (cb: () => void) => { window.addEventListener("gs:hist", cb); re
 
 /** Os carros que casam com a busca: nome no jogo, carro real e onde achar. Até 3; o resto está na lista. */
 function CarrosNaBusca({ carros, query, onNavigate }: { carros: CarroNaBusca[]; query: string; onNavigate: () => void }) {
-  const marca = marcaDaBusca(carros, query);
-  const lista = marca ? `/gta-6/carros-da-vida-real/#${ancoraDaMarca(marca)}` : `/gta-6/carros-da-vida-real/?q=${encodeURIComponent(query.slice(0, 60))}`;
+  const marca = marcaDaBusca(carros, query), armas = carros[0].tipo === "arma";
+  const rota = `/gta-6/${armas ? "armas" : "carros"}-da-vida-real/`;
+  const lista = marca ? `${rota}#${ancoraDaMarca(marca)}` : `${rota}?q=${encodeURIComponent(query.slice(0, 60))}`;
   const clicou = (id: string) => { track("real_car_result_clicked", { tool: "vida-real", item_id: id, placement: "busca_global" }); onNavigate(); };
   return (
-    <section data-carros-na-busca aria-label="Carros com esse nome, no jogo ou na vida real" className="mb-3">
+    <section data-carros-na-busca aria-label="Carros e armas com esse nome, no jogo ou na vida real" className="mb-3">
       <ul className="flex flex-col gap-2">
         {carros.slice(0, 3).map((c) => (
           <li key={c.id}>
-            <Link href={c.url ?? `/gta-6/carros-da-vida-real/?q=${encodeURIComponent(c.nome)}`} onClick={() => clicou(c.id)} className="card border-cyan/60 flex gap-3.5 p-3.5 sm:p-4 items-start">
-              <span className="text-cyan mt-0.5 shrink-0"><Icon name="car" size={22} /></span>
+            <Link href={c.url ?? `/gta-6/${c.tipo === "arma" ? "armas" : "carros"}-da-vida-real/?q=${encodeURIComponent(c.nome)}`} onClick={() => clicou(c.id)} className="card border-cyan/60 flex gap-3.5 p-3.5 sm:p-4 items-start">
+              <span className="text-cyan mt-0.5 shrink-0"><Icon name={c.tipo === "arma" ? "target" : "car"} size={22} /></span>
               <span className="min-w-0 grow">
                 <span className="block font-display font-bold text-lg leading-snug">{c.nome}</span>
                 <span className="block text-[0.97rem]">{c.real ? <><span className="text-fg-subtle">Na vida real, lembra:</span> <strong className="text-cyan">{c.real}</strong></> : <span className="text-fg-subtle">Ainda sem fonte do carro real.</span>}</span>
                 {c.estado !== "conferido" && <span className="block text-sm text-gold">Em verificação</span>}
-                <span className="mt-1 block text-sm text-fg-muted">{c.titulo ? `Onde achar: ${c.titulo}${c.mais > 0 ? ` e mais ${c.mais}` : ""}` : "Ver na lista de carros reais"}</span>
+                <span className="mt-1 block text-sm text-fg-muted">{c.titulo ? `Onde achar: ${c.titulo}${c.mais > 0 ? ` e mais ${c.mais}` : ""}` : (c.tipo === "arma" ? "Ver na lista de armas reais" : "Ver na lista de carros reais")}</span>
               </span>
             </Link>
           </li>
         ))}
       </ul>
-      <Link href={lista} onClick={() => clicou("lista")} className="link inline-flex items-center gap-1.5 py-2.5 font-semibold">{marca ? `${marca} no GTA 6: ver ${carros.length > 3 ? `os ${carros.length} carros` : "a lista"}` : "Todos os carros e o nome real"}<Icon name="arrow" size={15} /></Link>
+      <Link href={lista} onClick={() => clicou("lista")} className="link inline-flex items-center gap-1.5 py-2.5 font-semibold">{marca ? `${marca} no GTA 6: ver ${carros.length > 3 ? (armas ? `as ${carros.length} armas` : `os ${carros.length} carros`) : "a lista"}` : armas ? "Todas as armas e o nome real" : "Todos os carros e o nome real"}<Icon name="arrow" size={15} /></Link>
     </section>
   );
 }

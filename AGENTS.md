@@ -84,7 +84,7 @@ Antes de publicar, sempre:
 - Qualquer coisa que não tenha volta.
 
 ## Nome real em todo lugar de carro (regra permanente do Montinho, 30/12/2026)
-Todo lugar que fala de carro do jogo diz qual carro da vida real ele lembra. Fontes que discordam: citar as duas e avisar que está em verificação. Nunca "é", sempre "lembra"; sem fonte, dizer que ainda não achamos. O dado mora em `content/vida-real/modelos.json` e a regra em `src/lib/carro-real.ts`. Detalhes: `docs/27-carros-da-vida-real.md`, seção 7.
+Todo lugar que fala de carro do jogo diz qual carro da vida real ele lembra (e o mesmo para arma). Em página de carro ou de arma, isso aparece logo na entrada. Fontes que discordam: citar as duas e avisar que está em verificação. Nunca "é", sempre "lembra"; sem fonte, dizer que ainda não achamos. O dado mora em `content/vida-real/modelos.json` e a regra em `src/lib/carro-real.ts`. Detalhes: `docs/27-carros-da-vida-real.md`, seção 7.
 
 ## Carro sempre na melhor imagem (regra permanente do Montinho, 28/12/2026)
 

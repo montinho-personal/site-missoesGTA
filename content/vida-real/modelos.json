@@ -1429,6 +1429,7 @@
    "achar": [
     "spiderweb coquette",
     "oubliette coquette",
+    "coquette classic",
     "coquette 64",
     "64 invetero coquette"
    ],
@@ -1775,6 +1776,57 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vapid-dominator-asp",
+   "nome": "Vapid Dominator ASP",
+   "classe": "Muscle",
+   "achar": [
+    "dominator asp"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Mustang SVT Cobra R (New Edge)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/dominator-asp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vapid-dominator-65",
+   "nome": "Vapid Dominator '65",
+   "classe": "Muscle",
+   "achar": [
+    "65 vapid dominator",
+    "65 dominator",
+    "dominator 65"
+   ],
+   "leituras": []
+  },
+  {
+   "id": "bravado-bison-900-95",
+   "nome": "Bravado Bison 900 '95",
+   "classe": "Picape",
+   "achar": [
+    "95 bravado bison 900",
+    "bison 900"
+   ],
+   "leituras": []
+  },
+  {
+   "id": "declasse-impaler-sz-95",
+   "nome": "Declasse Impaler SZ '95",
+   "classe": "Sedã",
+   "achar": [
+    "95 declasse impaler sz",
+    "impaler sz"
+   ],
+   "leituras": []
   },
   {
    "id": "vapid-stanier-55",

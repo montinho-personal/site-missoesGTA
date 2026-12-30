@@ -30,9 +30,9 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
-import { CarroNaVidaReal } from "@/components/CarroReal";
-import { carrosDaFicha, faqDoCarroReal } from "@/lib/carro-real";
-import { comCarroReal, getCarrosReais } from "@/server/carro-real";
+import { CarroNaVidaReal, QualENaVidaReal } from "@/components/CarroReal";
+import { faqDoCarroReal, reaisDaPagina } from "@/lib/carro-real";
+import { comCarroReal, getArmasReais, getCarrosReais, notasDoReal } from "@/server/carro-real";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
 import { achadoDaFicha, montarAchados, regioesComPaginaDeAchados } from "@/lib/grana";
@@ -98,7 +98,7 @@ export default async function EntryPage({ params }: Props) {
   // Radar de carros raros: a ficha com veículo catalogado mostra o quadro dele; guia ou ficha de veículo sem registro leva o convite.
   const veiculos = comCarroReal(montarVeiculos(all).filter((v) => v.ficha === entry.id));
   // Carro real que cada carro citado lembra: na ficha, o dela em destaque; no artigo, a lista dos citados.
-  const reais = entry.verification_status !== "desmentido" ? carrosDaFicha(entry, getCarrosReais(game)) : { principais: [], citados: [] };
+  const reais = entry.verification_status !== "desmentido" ? reaisDaPagina(entry, getCarrosReais(game), getArmasReais(game), entry.category_slug === "armas-e-itens") : { principais: [], citados: [] };
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
   const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
@@ -118,19 +118,24 @@ export default async function EntryPage({ params }: Props) {
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
+  const temReal = reais.principais.length + reais.citados.length > 0;
+  const naEntrada = !isGuide || entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens";
+  // Relógio, carta e faca não são assunto do tradutor de armas: só quem tem arma no Arsenal recebe o convite.
+  const convidaReal = game !== "gta-6" || entry.verification_status === "desmentido" ? null : entry.category_slug === "veiculos" ? "veiculos" as const : entry.category_slug === "armas-e-itens" && armaBruta && !entry.app_ref?.includes("relogio") && !/faca|knife|relógio|carta/i.test(entry.title) ? "armas" as const : null;
   const crumbs = [{ name: "Início", href: "/" }, { name: "GTA 6", href: `/${game}/` }, { name: entry.category_name, href: `/${game}/${categoria}/` }, { name: entry.title }];
   const url = abs(path);
   const shareCtx = { kind: "ficha" as const, url, title: entry.title, category: categoria, spoiler: entry.spoiler_level };
 
-  const faq = [...entryFaq(entry), ...faqDoCarroReal(reais.principais, entry.category_slug === "veiculos")];
+  const faq = [...entryFaq(entry), ...faqDoCarroReal(reais.principais, entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens")];
   const toc = [
     codigos.length > 0 && { id: "codigos", label: codigos.length === 1 ? "Código" : "Códigos" },
+    temReal && naEntrada && { id: "vida-real", label: "Na vida real" },
     !isGuide && { id: "ficha", label: "Ficha da descoberta" },
     entry.steps.length > 0 && { id: "passo-a-passo", label: "Passo a passo" },
     corpo && { id: "detalhes", label: "Detalhes" },
     entry.common_mistakes.length > 0 && { id: "erros-comuns", label: "Erros comuns" },
     entry.troubleshooting.length > 0 && { id: "problemas", label: "Se não funcionar" },
-    reais.principais.length + reais.citados.length > 0 && { id: "vida-real", label: "Na vida real" },
+    temReal && !naEntrada && { id: "vida-real", label: "Na vida real" },
     { id: "verificacao", label: "Como sabemos" },
     faq.length > 0 && { id: "perguntas", label: "Perguntas frequentes" },
   ].filter(Boolean) as { id: string; label: string }[];
@@ -221,7 +226,9 @@ export default async function EntryPage({ params }: Props) {
             {/* Só no artigo de garagens: todas elas, com filtros. */}
             {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}
 
-            {!isGuide && <CarroNaVidaReal principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />}
+            {/* Página de carro ou de arma: o nome real logo na entrada (dono, 30/12/2026). Sem nenhum citado, entra o convite do tradutor. */}
+            {naEntrada && (temReal ? <CarroNaVidaReal notas={Object.fromEntries(reais.principais.map((c) => [c.id, notasDoReal(`${entry.title} . ${entry.reward ?? ""}`, c)]))} principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />
+              : convidaReal && <div className="max-w-3xl"><QualENaVidaReal tipo={convidaReal} game={game} placement="entrada_do_guia" /></div>)}
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
             {doGuia && !entry.app_ref
@@ -326,8 +333,8 @@ export default async function EntryPage({ params }: Props) {
               </section>
             )}
 
-            {/* No artigo, a tradução vem depois do assunto dele. */}
-            {isGuide && <CarroNaVidaReal principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />}
+            {/* Artigo de outro assunto que só cita carro: a tradução vem depois do assunto dele. */}
+            {isGuide && !naEntrada && <CarroNaVidaReal principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />}
 
             {entry.common_mistakes.length > 0 && (
               <section aria-labelledby="erros-comuns" className="max-w-3xl">

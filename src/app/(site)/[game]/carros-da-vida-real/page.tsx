@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getGames, getPublishedEntries } from "@/server/content";
 import { getEstatisticas } from "@/server/estatisticas";
 import { getFamosos, getVidaReal } from "@/server/vida-real";
-import { getCarrosReais } from "@/server/carro-real";
+import { getCarrosReais, itensDoModelo } from "@/server/carro-real";
 import { carrosDaFicha, linhasDosCarros } from "@/lib/carro-real";
 import { requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
@@ -32,7 +32,7 @@ async function montar(game: string) {
   const doCarro = new Map<string, string[]>();
   for (const e of entradas) if (e.verification_status !== "desmentido") for (const c of carrosDaFicha(e, carros).principais) doCarro.set(c.id, [...(doCarro.get(c.id) ?? []), e.id]);
   // Primeiro os do tradutor (duas fontes); depois os outros modelos do arquivo, com o aviso quando ainda estão em verificação.
-  const linhas = [...montarLinhas(dados, getEstatisticas("veiculos", game).itens, catalogoDeVeiculos), ...linhasDosCarros(carros, (c) => doCarro.get(c.id) ?? [])];
+  const linhas = [...montarLinhas(dados, getEstatisticas("veiculos", game).itens, catalogoDeVeiculos), ...linhasDosCarros(carros, (c) => doCarro.get(c.id) ?? [], itensDoModelo)];
   const grupos = agrupar(dados, linhas, catalogoDeVeiculos);
   const publicadas = new Map(entradas.map((e) => [e.id, e]));
   const fichas: Record<string, FichaVR> = {};

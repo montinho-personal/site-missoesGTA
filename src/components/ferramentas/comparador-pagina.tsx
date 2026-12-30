@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { QualENaVidaReal } from "@/components/CarroReal";
-import { itensComReal } from "@/server/carro-real";
+import { entryUrl, getPublishedEntries } from "@/server/content";
+import { itensComReal, ligacoesDoComparador } from "@/server/carro-real";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
@@ -20,7 +21,7 @@ const CONF: Record<TipoComparavel, { id: string; nome: string; icone: string; fi
     h1: (j) => `Comparador de veículos do ${j}: qual é melhor?`,
     intro: "Toque numa vaga, escolha até três carros ou motos e veja, lado a lado, as cinco notas do registro de veículos do jogo: velocidade, aceleração, asfalto, fora de estrada e resistência.",
     exemplos: ["Vitello", "Emerus", "Kamacho"],
-    prontas: [["dantes-vitello", "black-widow-emerus", "andrew-nodes-thrax"], ["black-moth-kamacho", "canis-kamacho"], ["honeycomb-emerus", "seaspray-emerus"]],
+    prontas: [["grotti-itali-rsx", "pegassi-vitello", "progen-emerus"], ["dantes-vitello", "black-widow-emerus", "andrew-nodes-thrax"], ["black-moth-kamacho", "canis-kamacho"], ["honeycomb-emerus", "seaspray-emerus"]],
   },
   armas: {
     id: "comparar-armas", nome: "Comparador de armas", icone: "target", finalidade: "Armas e equipamentos",
@@ -31,11 +32,13 @@ const CONF: Record<TipoComparavel, { id: string; nome: string; icone: string; fi
   },
 };
 
-export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { tipo: TipoComparavel; game: string; jogo: string; itens: ItemComparavel[]; coletadoEm: string | null }) {
+export async function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { tipo: TipoComparavel; game: string; jogo: string; itens: ItemComparavel[]; coletadoEm: string | null }) {
   const c = CONF[tipo];
   const path = `/${game}/${c.id}/`;
   // Só o que vai para a tela ganha o nome real: contas e perguntas seguem com os dados puros.
-  const comReal = tipo === "veiculos" ? itensComReal(itens) : itens;
+  const comReal = itensComReal(itens, tipo);
+  const fichas = (await getPublishedEntries(game)).filter((e) => e.verification_status !== "desmentido" && e.spoiler_level !== "historia").map((e) => ({ ...e, url: entryUrl(e) }));
+  const ligacoes = ligacoesDoComparador(tipo, game, fichas);
   const r = resumoDoComparador(itens);
   const faq = faqDoComparador(itens, tipo);
   const crumbs = [{ name: "Início", href: "/" }, { name: jogo, href: `/${game}/` }, { name: "Ferramentas", href: `/${game}/ferramentas/` }, { name: c.nome }];
@@ -60,7 +63,7 @@ export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { ti
         <p className="mt-2 text-sm text-fg-subtle">{coletadoEm && <>Notas coletadas em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games.</p>
       </header>
 
-      <Comparador tipo={tipo} itens={comReal} exemplos={c.exemplos} sugestoesIniciais={prontas} />
+      <Comparador tipo={tipo} itens={comReal} ligacoes={ligacoes} exemplos={c.exemplos} sugestoesIniciais={prontas} />
       <div className="mt-10"><QualENaVidaReal tipo={tipo} game={game} placement="comparador" /></div>
 
       <section className="mt-14 max-w-3xl" aria-labelledby="h-metodo">

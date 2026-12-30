@@ -1,13 +1,18 @@
 import { describe, expect, test } from "vitest";
 import modelos from "../content/vida-real/modelos.json";
+import estatA from "../content/estatisticas/armas.json";
+import estatV from "../content/estatisticas/veiculos.json";
+import armas from "../content/vida-real/armas.json";
 import veiculos from "../content/vida-real/veiculos.json";
 import entries from "../content/seed/entries.json";
 import radar from "../content/seed/radar-entries.json";
-import { buscarCarros, carrosDaFicha, carrosDoTexto, faqDoCarroReal, linhasDosCarros, marcaDaBusca, montarCarros, origemDa, paraBusca, quaseIgual, realCurto, realDe, realDoCartao, type ModeloBruto, type TextosDaFicha } from "@/lib/carro-real";
-import type { ModeloVR } from "@/lib/vida-real";
+import { buscarCarros, carrosDaFicha, carrosDoTexto, faqDoCarroReal, itensPorModelo, linhasDosCarros, marcaDaBusca, melhorPrimeiro, modeloDoItem, montarArmas, montarCarros, notasDaPagina, origemDa, paraBusca, quaseIgual, reaisDaPagina, realCurto, realDe, realDoCartao, type ModeloBruto, type TextosDaFicha } from "@/lib/carro-real";
+import type { ItemComparavel } from "@/lib/comparador";
+import type { ModeloArmaVR, ModeloVR } from "@/lib/vida-real";
 
 const brutos = modelos.modelos as ModeloBruto[];
 const C = montarCarros(brutos, veiculos.modelos as ModeloVR[]);
+const A = montarArmas(armas.modelos as ModeloArmaVR[]);
 const por = (id: string) => C.find((c) => c.id === id)!;
 type E = TextosDaFicha & { id: string; category_id: string; workflow_status: string };
 const fichas = ([...entries, ...radar] as unknown as E[]).filter((e) => e.workflow_status === "publicado");
@@ -63,8 +68,43 @@ describe("carro real: fichas", () => {
   });
 });
 
+describe("arma real: fichas", () => {
+  const nomes = (id: string, pag = true) => { const r = reaisDaPagina(ficha(id), C, A, pag); return { p: r.principais.map((c) => c.id), c: r.citados.map((c) => c.id) }; };
+  test("a ficha da arma mostra a dela, e gente chamada Morgan não vira revólver", () => {
+    expect(nomes("gta6-ej-k17").p).toEqual(["arma-k17"]);
+    expect(nomes("gta6-laperle-trap").p).toEqual(["toros"]);
+    expect(carrosDoTexto("Dexter Morgan e John Morgan", A)).toEqual([]);
+    expect(realDoCartao(ficha("gta6-drug-mule"), A)).toBe("AK-47");
+  });
+  test("no máximo três em destaque; arma só citada fica nas páginas de arma", () => {
+    for (const e of fichas) expect(reaisDaPagina(e, C, A, true).principais.length, e.id).toBeLessThanOrEqual(3);
+    expect(nomes("gta6-toros", false).c.filter((x) => x.startsWith("arma-"))).toEqual([]);
+  });
+});
+
+describe("ligação com o comparador", () => {
+  const itens = estatV.itens as unknown as ItemComparavel[], itensA = estatA.itens as unknown as ItemComparavel[];
+  const mapa = itensPorModelo(itens, C), mapaA = itensPorModelo(itensA, A);
+  const modelo = (nome: string) => modeloDoItem(itens.find((i) => i.nome === nome)!, C)?.id;
+  test("versão de outro ano não herda o carro errado", () => {
+    expect(modelo("'65 Vapid Dominator")).toBe("vapid-dominator-65"); expect(modelo("'95 Bravado Bison 900")).toBe("bravado-bison-900-95"); expect(modelo("'95 Declasse Impaler SZ")).toBe("declasse-impaler-sz-95");
+    expect(modelo("Raul's Coquette Classic")).toBe("invetero-coquette-64"); expect(modelo("Dominator ASP")).toBe("vapid-dominator-asp"); expect(modelo("Vapid Dominator")).toBe("vapid-dominator");
+  });
+  test("a versão de série vem primeiro, e a página mostra as notas da versão dela", () => {
+    expect(mapa.get("progen-emerus")![0].nome).toBe("Progen Emerus");
+    expect(mapa.get("dinka-enduro-72")![0].nome).toBe("'72 Dinka Enduro");
+    expect(notasDaPagina("Black Widow Emerus na garagem", por("progen-emerus"), itens, C, mapa, "veiculos")!.item.nome).toBe("Black Widow Emerus");
+    expect(notasDaPagina("Emerus de graça", por("progen-emerus"), itens, C, mapa, "veiculos")!.item.nome).toBe("Progen Emerus");
+    expect(notasDaPagina("EJ's K17", A.find((a) => a.id === "arma-k17")!, itensA, A, mapaA, "armas")!.item.nome).toBe("EJ's K17");
+  });
+  test("o rival é de outro modelo, da mesma classe e existe no comparador", () => {
+    for (const c of C) { const n = notasDaPagina("", c, itens, C, mapa, "veiculos"); if (!n?.rival) continue;
+      const r = itens.find((i) => i.id === n.rival!.id)!; expect(r.classe, c.id).toBe(n.item.classe); expect(modeloDoItem(r, C)!.id).not.toBe(c.id); }
+  });
+});
+
 describe("carro real: busca", () => {
-  const B = C.map((c) => paraBusca(c, [{ url: `/x/${c.id}/`, title: c.nome }]));
+  const B = [...C, ...A].map((c) => paraBusca(c, [{ url: `/x/${c.id}/`, title: c.nome }]));
   const ids = (q: string) => buscarCarros(B, q).map((c) => c.id);
   test("acha pelo nome real, pelo do jogo, com pergunta e com erro de digitação", () => {
     expect(ids("urus")).toEqual(["toros"]); expect(ids("Toros")).toEqual(["toros"]);
@@ -75,6 +115,13 @@ describe("carro real: busca", () => {
   });
   test("busca que não é de carro fica como estava", () => {
     for (const q of ["cofre", "casa", "dinheiro", "bunker", "missão da milícia", "cor", "arma", "natal", "gta 6", "carro", "moto", "praia", "dre", "relógio"]) expect(ids(q), q).toEqual([]);
+  });
+  test("a busca abre a ficha do próprio carro antes da que só dá o carro de prêmio", () => {
+    const f = [{ url: "/gta-6/armas-e-itens/laperle-trap/", title: "La Perle Trap House" }, { url: "/gta-6/veiculos/x/", title: "Garagem" }, { url: "/gta-6/veiculos/toros/", title: "Pegassi Toros" }];
+    expect(melhorPrimeiro(por("toros"), f).map((x) => x.title)).toEqual(["Pegassi Toros", "Garagem", "La Perle Trap House"]);
+  });
+  test("arma também: nome do jogo ou de verdade", () => {
+    expect(ids("ak-47")).toEqual(["arma-kz-59"]); expect(ids("kz-59")).toEqual(["arma-kz-59"]); expect(ids("glock")).toContain("arma-k17"); expect(ids("desert eagle")).toEqual(["arma-kalinga-50"]);
   });
   test("marca inteira leva à prateleira dela", () => {
     expect(marcaDaBusca(buscarCarros(B, "ferrari"), "ferrari")).toBe("Ferrari");
