@@ -213,9 +213,9 @@ export default async function EntryPage({ params }: Props) {
         <div className="spoiler-content grid gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
           <div className="min-w-0 flex flex-col gap-10">
             {carroGrande && (
-              <figure data-foto-do-carro className="max-w-3xl">
+              <figure data-foto-do-carro className="max-w-3xl" style={carroGrande.lado && { maxWidth: carroGrande.lado[0] }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={carroGrande.src} alt={carroGrande.alt} width={1080} height={810} fetchPriority="high" decoding="async" className="w-full h-auto rounded-2xl border border-ink-600 bg-ink-900" />
+                <img src={carroGrande.src} alt={carroGrande.alt} width={carroGrande.lado?.[0] ?? 1080} height={carroGrande.lado?.[1] ?? 810} fetchPriority="high" decoding="async" className="w-full h-auto rounded-2xl border border-ink-600 bg-ink-900" />
                 <figcaption className="mt-2 text-sm text-fg-subtle">{carroGrande.nome}. Imagem do jogo: Rockstar Games.</figcaption>
               </figure>
             )}

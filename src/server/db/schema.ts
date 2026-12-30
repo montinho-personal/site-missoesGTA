@@ -2007,4 +2007,42 @@ create table if not exists funil_app (
     id: "190_short_proprio_delegacia_hamlet",
     sql: `select 1;`,
   },
+  {
+    // Códigos de cofre da Carta Vanessa (7869) e da Covgari (0502, só na dica do Yasmani), com o "pode" do dono em 30/12/2026.
+    id: "191_codigos_vanessa_e_covgari",
+    sql: `
+      update entries set direct_answer = $s$A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica no cofre da sala dos fundos da loja de bebidas Uncle Jack's Liquor, em Bayside (Vice City). O código do cofre é 7869. Recompensa: carta colecionável.$s$, location_text = $s$Loja Uncle Jack's Liquor, na esquina da Velo Fino Dr com a Catalan Blvd, em Bayside, a poucos metros a leste do apartamento de Vice City$s$, steps = $s$["Vá à Uncle Jack's Liquor de Bayside, na esquina da Velo Fino Dr com a Catalan Blvd.", "Entre pela porta dos fundos, não pela frente. Uma fonte abre com a ferramenta do Yasmani; outra não cita ferramenta nenhuma.", "No corredor, vire na primeira à esquerda até as duas portas brancas e entre na da direita.", "O cofre fica no canto direito da sala. Digite 7869 e pegue a carta e o dinheiro."]$s$::jsonb, body_md = $s$## Códigos
+
+- **7869**: Cofre da sala dos fundos da Uncle Jack's Liquor de Bayside
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## Bom saber
+
+- O código 7869 é o mesmo na PowerPyx, na ActuGaming, na GamingDeputy, na LibertyCity e na PatchCrazy.
+- Pistas do código, segundo a GamingDeputy: o 7 está num banquinho, junto de um par de saltos azuis, e os outros três números vêm de pistas na parede direita da sala.
+- A Vanessa tem três cartas: bronze (nº 28), prata (nº 29) e ouro (nº 30). A prateada fica no alto de um prédio de Salton, e as fontes divergem sobre qual.
+- A coleção tem 36 cartas: 12 dançarinas, com 3 cartas cada.
+- Nenhuma fonte diz por quanto a carta é vendida.
+- Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).$s$, seo_description = $s$A carta dourada da Vanessa fica no cofre da Uncle Jack's Liquor, em Bayside. Código 7869, o caminho pela porta dos fundos e a coleção Jack of Hearts.$s$, sources = $s$[{"nome": "KeenGamer: todas as cartas colecionáveis", "url": "https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "The Click: cartas do Jack of Hearts", "url": "https://www.theclick.gg/?p=126419", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: cartas colecionáveis", "url": "https://www.gtaboss.gg/gta-6/collectibles/collectible-cards", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "LibertyCity: caixa com carta na loja", "url": "https://libertycity.net/map/gta6/3653-lockbox-may-hold-a-card.html", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTABoss: Uncle Jack's Liquor, Bayside", "url": "https://www.gtaboss.gg/gta-6/map/liquor-stores-uncle-jack-s-liquor-bayside", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6 - All 36 Jack of Hearts Dancers Card Locations", "url": "https://www.youtube.com/watch?v=LTbw8B0DQHA", "tipo": "video", "data": null, "nota": "Em inglês"}, {"nome": "PowerPyx: cartas das dançarinas do Jack of Hearts", "url": "https://powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "ActuGaming: cartas do Jack of Hearts (em francês)", "url": "https://www.actugaming.net/?p=833993", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GamingDeputy: código do cofre da Uncle Jack's Liquor (em francês)", "url": "https://www.gamingdeputy.com/france/gta-6-code-coffre-uncle-jacks-liquor-bayside/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "LibertyCity: cofre 'Stormy' (7869) no mapa", "url": "https://libertycity.net/map/gta6/4592-safe-stormy.html", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "PatchCrazy: cofre da Uncle Jack's Liquor de Bayside", "url": "https://patchcrazy.co.uk/uncle-jacks-liquor-bayside-safe-code-location-gta-6/", "tipo": "imprensa", "data": null, "nota": null}]$s$::jsonb, last_verified_on = $s$2026-12-30$s$, updated_at = now() where id = 'gta6-carta-vanessa-dourada';
+      update entries set direct_answer = $s$Joalheria pequena e de alto padrão no Decor District, em Vice-Dale: é a mais ao norte do grupo, em frente ao Leaf Links, perto da Blanc & Giroux e da Roval. O código do cofre é 0502 só na dica do Yasmani, Steal the Crowex Watch; no roubo livre ele muda a cada vez. O jogo estima de US$ 14 mil a 25 mil em joias.$s$, location_text = $s$Covgari, na Decor Plaza, Decor District (Vice-Dale): a mais ao norte das três joalherias, em frente ao Leaf Links, entre a Robinsons Bakery e a Sipster$s$, steps = $s$["Estacione na via principal, perto da entrada, e cubra o rosto antes de entrar pela porta da frente.", "Contenha os guardas (dois na frente; uma fonte viu um terceiro ao lado da porta branca) e renda os funcionários.", "Abra a porta branca atrás do balcão com a Snap Gun ou arrombando. Logo na entrada da sala dos fundos, desligue o alarme.", "No cofre, digite 0502 se estiver na dica Steal the Crowex Watch, do Yasmani. No roubo livre o código muda: ameace o atendente ou procure o código anotado na loja.", "Quebre as vitrines, pegue as joias, fuja da polícia e venda num receptador."]$s$::jsonb, body_md = $s$## Códigos
+
+- **0502**: Cofre da sala dos fundos, só na dica do Yasmani (Steal the Crowex Watch). No roubo livre o código muda a cada vez
+
+Os códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.
+
+## Bom saber
+
+- O 0502 foi digitado no jogo pela GTA BOOM e pela MetaForge, e aparece nas Notas do celular durante a dica. O 5200 que circula não tem apoio em outra fonte.
+- O relógio Crowex cai numa das três joalherias do distrito: a GTA BOOM achou aqui, a MetaForge não.
+- O valor de US$ 14 mil a 25 mil é a estimativa do cartão do mapa, não uma venda testada.
+- Depois do roubo a loja paga bem menos e se recompõe em alguns dias de jogo.
+- Marcador verde-escuro no mapa quer dizer que falta terminar a sala dos fundos.
+- Veja as vizinhas [Blanc & Giroux e Roval](/gta-6/dinheiro/joalherias-blanc-giroux-e-roval/).
+
+## Risco
+
+Médio: guardas armados e polícia se o alarme tocar.$s$, seo_description = $s$Covgari, no Decor District: código 0502 na dica do Yasmani, como abrir o cofre no roubo livre e quanto rende (US$ 14 mil a 25 mil em joias).$s$, sources = $s$[{"nome": "GTABase: mapa de roubos de joalheria", "url": "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GAMES.GG: guia das joalherias", "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MeowDB: roubos de GTA 6", "url": "https://meowdb.com/gta6/robberies", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MetaForge: guia de roubos", "url": "https://metaforge.app/gta-6/gta-6-robberies-heists-guide", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA 6: Covgari Jewelry Robbery Safe Location & Loot", "url": "https://www.youtube.com/watch?v=InzO8DdeUf4", "tipo": "video", "data": null, "nota": "Em inglês"}, {"nome": "KeenGamer: as 20 joalherias", "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA BOOM: Steal the Crowex Watch (testado)", "url": "https://www.gtaboom.com/gta-6-steal-the-crowex-watch-yasmani-robbery-acd4", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "MetaForge: Steal the Crowex Watch (testado)", "url": "https://metaforge.app/gta-6/gta-6-steal-the-crowex-watch", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "GTA Boss: códigos de cofre", "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes", "tipo": "imprensa", "data": null, "nota": null}, {"nome": "Magic Game World: Covgari, Roval e Blanc & Giroux", "url": "https://www.magicgameworld.com/gta-6-how-to-tell-covgari-roval-and-blanc-giroux-apart-in-the-decor-district/", "tipo": "imprensa", "data": null, "nota": null}]$s$::jsonb, last_verified_on = $s$2026-12-30$s$, updated_at = now() where id = 'gta6-covgari';
+    `,
+  },
 ];
