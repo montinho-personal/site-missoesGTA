@@ -1952,4 +1952,9 @@ update entries set body_md = replace(body_md, '## Leia também
     id: "182_short_proprio_animais_mutantes",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha russo: só o seed relê tip-videos.json.
+    id: "183_short_proprio_russo",
+    sql: `select 1;`,
+  },
 ];
