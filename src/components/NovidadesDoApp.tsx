@@ -11,6 +11,7 @@ import { formatDate } from "@/lib/labels";
 import { thumbUrl } from "@/lib/video-url";
 import { categoryArt } from "@/lib/art";
 import { QUADRO, recorteDoMapa } from "@/lib/mapa-recorte";
+import { fotoDoPremio } from "@/lib/premios";
 import { Icon } from "./Icon";
 import { TrackLink } from "./client";
 
@@ -48,6 +49,7 @@ export async function NovidadesDoApp({ entries }: { entries: Entry[] }) {
             const exato = e.pin_precision === "exato" || e.pin_precision === "perto";
             const arte = categoryArt[e.category_slug];
             const selo = historia ? null : seloDoPremio(e);
+            const foto = historia ? null : fotoDoPremio(e.app_ref);
             return (
               // No celular, 4 cartões bastam; as 6 aparecem a partir do tablet.
               <li key={e.id} className={i >= 4 ? "hidden sm:block" : undefined}>
@@ -63,7 +65,8 @@ export async function NovidadesDoApp({ entries }: { entries: Entry[] }) {
                       : <span className="absolute size-20 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-dashed border-white bg-pink/35" style={{ left: `${QUADRO.pinoX * 100}%`, top: `${QUADRO.pinoY * 100}%` }} />)}
                     <span className="absolute left-2.5 top-2.5 rounded-full bg-pink px-2 py-0.5 text-[0.7rem] font-bold uppercase tracking-wide text-ink-950">Nova · {formatDate(e.published_at, true)}</span>
                     {selo && <span data-novidade-selo className="absolute bottom-2.5 left-2.5 inline-flex items-center gap-1.5 rounded-lg border border-gold bg-ink-950/90 px-2.5 py-1 font-display text-base font-black text-gold shadow-lg"><span className="text-sm">🏆</span>{selo}</span>}
-                    {capa && <span className="absolute bottom-2 right-2 top-2 aspect-[9/16] overflow-hidden rounded-md border border-white/70 bg-ink-900 shadow-lg"><img src={capa} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" /><span className="absolute inset-x-0 bottom-0 bg-ink-950/85 py-0.5 text-center text-[0.65rem] font-bold text-gold">Vídeo</span></span>}
+                    {foto && <span data-novidade-foto className="absolute bottom-2 right-2.5 size-[5.75rem] overflow-hidden rounded-full border-[3px] border-gold bg-ink-900 shadow-[0_4px_14px_rgba(0,0,0,0.6)]"><img src={foto} alt="" width={400} height={400} loading="lazy" decoding="async" className="size-full object-cover" /></span>}
+                    {capa && !foto && <span className="absolute bottom-2 right-2 top-2 aspect-[9/16] overflow-hidden rounded-md border border-white/70 bg-ink-900 shadow-lg"><img src={capa} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" /><span className="absolute inset-x-0 bottom-0 bg-ink-950/85 py-0.5 text-center text-[0.65rem] font-bold text-gold">Vídeo</span></span>}
                     {/* eslint-enable @next/next/no-img-element */}
                   </span>
                   <span className="flex min-w-0 flex-col gap-1 p-3.5">
