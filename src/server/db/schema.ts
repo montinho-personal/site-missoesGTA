@@ -1987,4 +1987,9 @@ create table if not exists funil_app (
 );
 `,
   },
+  {
+    // Short do próprio canal na ficha ej-k17: só o seed relê tip-videos.json.
+    id: "187_short_proprio_ej_k17",
+    sql: `select 1;`,
+  },
 ];
