@@ -196,6 +196,16 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   await page.getByRole("button", { name: /^Em garagem/ }).click();
   const naGaragem = await page.locator("main article").count();
   ok("filtro 'Em garagem' reduz a lista e não muda a URL", naGaragem > 30 && naGaragem < before && !page.url().includes("?"), `${before} → ${naGaragem}`);
+  // filtro de animais: pelo botão da página do jogo (já chega ligado) e desligando na lista
+  await page.goto(BASE + "/gta-6/", { waitUntil: "networkidle" });
+  await page.locator('main a[href$="/segredos/#animais"]').click();
+  const botaoAnimais = page.getByRole("button", { name: /^Animais/ });
+  await botaoAnimais.waitFor();
+  await page.waitForTimeout(800);
+  const deAnimal = await page.locator("main article").count(), ligado = await botaoAnimais.getAttribute("aria-pressed");
+  await botaoAnimais.click();
+  const semFiltro = await page.locator("main article").count();
+  ok("filtro 'Animais': o link já abre ligado, com 17 páginas, e o toque desliga", ligado === "true" && deAnimal === 17 && semFiltro === before && !page.url().includes("?"), `${ligado} ${deAnimal} ${semFiltro}`);
   await page.goto(BASE + "/gta-6/veiculos/garagens/", { waitUntil: "networkidle" });
   const gar = page.locator("[data-garagem]"), totalGar = await gar.count();
   await page.locator("[data-quadro-garagens]").getByRole("button", { name: /^De segredo/ }).click();

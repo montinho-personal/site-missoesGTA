@@ -116,6 +116,7 @@ export default async function Home() {
         <ul className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
           {categories.map((c) => <li key={c.id}><CategoryCard c={c} /></li>)}
         </ul>
+        <p className="mt-4 flex flex-wrap items-center gap-2.5"><span className="text-fg-muted">Procura um bicho?</span><Link href="/gta-6/segredos/#animais" className="chip"><Icon name="paw" size={16} />Animais</Link></p>
       </section>
 
       {/* 2b. Ferramentas: para quem está com o controle na mão e quer resolver uma coisa só */}

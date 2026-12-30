@@ -19,6 +19,7 @@ const paths: Record<string, React.ReactNode> = {
   star: <><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8L12 3.5Z" /></>,
   share: <><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="6" r="2.5" /><circle cx="18" cy="18" r="2.5" /><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6" /></>,
   shield: <><path d="M12 3 4.5 6v5.5c0 4.5 3 8 7.5 9.5 4.5-1.5 7.5-5 7.5-9.5V6L12 3Z" /><path d="m8.5 12 2.5 2.5 4.5-5" /></>,
+  paw: <><ellipse cx="5.2" cy="11" rx="1.7" ry="2.2" /><ellipse cx="9.4" cy="6.2" rx="1.8" ry="2.5" /><ellipse cx="14.6" cy="6.2" rx="1.8" ry="2.5" /><ellipse cx="18.8" cy="11" rx="1.7" ry="2.2" /><path d="M12 11.5c-2.8 0-5 2.6-5 5 0 1.8 1.3 3 2.8 3 .9 0 1.4-.4 2.2-.4s1.3.4 2.2.4c1.5 0 2.8-1.2 2.8-3 0-2.4-2.2-5-5-5Z" /></>,
   clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" /></>,
   file: <><path d="M6 3h8l4 4v14H6V3Z" /><path d="M14 3v4h4M9 12h6M9 16h6" /></>,
   flag: <><path d="M5 21V4M5 4h11l-2 4 2 4H5" /></>,
