@@ -66,7 +66,7 @@ describe("tradutor de carros da vida real: regra", () => {
   });
   test("resumo, âncora e textos só com o que os dados dizem", () => {
     expect(agrupar(DADOS, linhas, [cat("gta6-ch", "Grotti Cheetah", null, { fabricante: "Grotti" }), cat("gta6-rsx", "Itali RSX rosa", null, { fabricante: "Grotti" })]).find((g) => g.marcaReal === "Ferrari")!.fichasDaMarca).toEqual(["gta6-ch"]);
-    expect(resumoVR(grupos)).toEqual({ marcas: 4, modelos: 3, comModelo: 3, comFicha: 2 });
+    expect(resumoVR(grupos)).toEqual({ marcas: 4, modelos: 3, comModelo: 3, comFicha: 2, verificando: 0 });
     expect(ancoraDaMarca("Mercedes-Benz")).toBe("mercedes-benz");
     expect(exemplosVR(grupos)).toEqual(["Ferrari", "Lamborghini", "Porsche", "Nissan"]);
     const faq = faqVR(grupos, "GTA 6");

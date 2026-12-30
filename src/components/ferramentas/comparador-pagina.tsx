@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { QualENaVidaReal } from "@/components/CarroReal";
+import { itensComReal } from "@/server/carro-real";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
@@ -32,6 +34,8 @@ const CONF: Record<TipoComparavel, { id: string; nome: string; icone: string; fi
 export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { tipo: TipoComparavel; game: string; jogo: string; itens: ItemComparavel[]; coletadoEm: string | null }) {
   const c = CONF[tipo];
   const path = `/${game}/${c.id}/`;
+  // Só o que vai para a tela ganha o nome real: contas e perguntas seguem com os dados puros.
+  const comReal = tipo === "veiculos" ? itensComReal(itens) : itens;
   const r = resumoDoComparador(itens);
   const faq = faqDoComparador(itens, tipo);
   const crumbs = [{ name: "Início", href: "/" }, { name: jogo, href: `/${game}/` }, { name: "Ferramentas", href: `/${game}/ferramentas/` }, { name: c.nome }];
@@ -56,7 +60,8 @@ export function PaginaDoComparador({ tipo, game, jogo, itens, coletadoEm }: { ti
         <p className="mt-2 text-sm text-fg-subtle">{coletadoEm && <>Notas coletadas em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games.</p>
       </header>
 
-      <Comparador tipo={tipo} itens={itens} exemplos={c.exemplos} sugestoesIniciais={prontas} />
+      <Comparador tipo={tipo} itens={comReal} exemplos={c.exemplos} sugestoesIniciais={prontas} />
+      <div className="mt-10"><QualENaVidaReal tipo={tipo} game={game} placement="comparador" /></div>
 
       <section className="mt-14 max-w-3xl" aria-labelledby="h-metodo">
         <h2 id="h-metodo" className="text-2xl sm:text-3xl font-extrabold mb-3">De onde vêm as notas</h2>

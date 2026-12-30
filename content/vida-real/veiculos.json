@@ -527,17 +527,21 @@
   {
    "id": "andrew-nodes-thrax",
    "marcaReal": "Bugatti",
-   "modeloReal": null,
-   "tambem": null,
+   "modeloReal": "Divo",
+   "tambem": "Italdesign Zerouno",
    "divergencia": null,
    "fontes": [
     {
-     "nome": "KeenGamer",
-     "url": "https://www.keengamer.com/articles/guides/gta-6-15-best-supercars-and-where-to-find-them/"
-    },
-    {
      "nome": "GTABase",
      "url": "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax"
+    },
+    {
+     "nome": "ANTI/HYPE",
+     "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+    },
+    {
+     "nome": "VGC",
+     "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/"
     }
    ],
    "fichas": [

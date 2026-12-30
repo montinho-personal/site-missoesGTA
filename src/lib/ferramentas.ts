@@ -110,7 +110,7 @@ export const ferramentas: Ferramenta[] = [
   },
   {
     id: "vida-real", nome: "Carros da vida real", finalidade: "veiculos",
-    descricao: "O jogo não tem Ferrari, Lamborghini nem Skyline com esse nome. Digite o carro de verdade e veja como ele se chama no GTA 6, as notas e onde achar. Só entra o que duas fontes confirmam.",
+    descricao: "O jogo não tem Ferrari, Lamborghini nem Skyline com esse nome. Digite o carro de verdade e veja como ele se chama no GTA 6, as notas e onde achar. Quando as fontes discordam, a lista mostra as duas.",
     rota: "/carros-da-vida-real/", icone: "car", status: "disponivel", tipo: "ferramenta",
     palavrasChave: ["carros do gta 6 na vida real", "ferrari no gta 6", "qual o nome da lamborghini no gta 6", "skyline gta 6", "porsche gta 6", "carros reais gta 6", "gta 6 cars real life counterparts"],
     entidades: { tags: [], categorias: [] }, // as equivalências não vêm das fichas: o convite fica nas páginas de carros, não por tag

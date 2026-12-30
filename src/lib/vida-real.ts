@@ -36,6 +36,12 @@ export interface LinhaVR {
   comparar?: string[];
   /** Outros jeitos de procurar a arma de verdade ("colt 1911", "calibre 12"). Só para a busca: não aparece na tela. */
   busca?: string[];
+  /** Uma fonte só, ou fontes que discordam: a tela mostra e diz que ainda está sendo verificado (docs/27, seção 7). */
+  verificando?: boolean;
+  /** O que outra fonte diz que o carro lembra. */
+  outras?: { real: string; fontes: FonteVR[] }[];
+  /** Não tem página de notas própria no comparador. */
+  semNotas?: boolean;
 }
 export interface GrupoVR { marcaReal: string; ancora: string; marcasDoJogo: string[]; fontesDaMarca: FonteVR[]; linhas: LinhaVR[];
   /** Fichas de outros carros da marca do jogo (a ligação é só de marca, não de modelo). */
@@ -43,8 +49,8 @@ export interface GrupoVR { marcaReal: string; ancora: string; marcasDoJogo: stri
 
 export const MIN_FONTES = 2;
 
-const limpar = (s: string) => normalize(s).replace(/['’`´]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
-export const ancoraDaMarca = (marca: string) => limpar(marca).replace(/ /g, "-");
+export const limparVR = (s: string) => normalize(s).replace(/['’`´]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+export const ancoraDaMarca = (marca: string) => limparVR(marca).replace(/ /g, "-");
 
 /** Do jeito que o brasileiro chama: o termo digitado vira também o nome que a fonte usa. */
 const SINONIMOS: Record<string, string[]> = {
@@ -52,13 +58,14 @@ const SINONIMOS: Record<string, string[]> = {
   merc: ["mercedes"], mercedes: ["mercedes benz"], bmw: ["bmw"], lambo: ["lamborghini"], lamborguini: ["lamborghini"], ferari: ["ferrari"], porshe: ["porsche"], porche: ["porsche"],
   ak: ["ak 47", "akm", "kalashnikov"], ak47: ["ak 47", "akm", "kalashnikov"], ar15: ["ar 15"], ar: ["ar 15"], m4: ["m4", "ar 15"], m16: ["m16", "ar 15"],
   deagle: ["desert eagle"], colt: ["colt"], "1911": ["1911", "m1911"], doze: ["12"], calibre: ["gauge"], bazuca: ["rpg"], fuzil: ["fuzil", "rifle"], "38": ["38"], trintaeoito: ["38"],
+  wagon: ["classe g"], gwagon: ["classe g"], g63: ["classe g"], r34: ["skyline"], corveta: ["corvette"], vette: ["corvette"], toretto: ["charger"], dom: ["charger", "chevelle"],
   skyline: ["gt r", "gtr"], gtr: ["gt r", "skyline"], harley: ["harley davidson"], camaro: ["camaro"], mustang: ["mustang"], rolls: ["rolls royce"], land: ["land rover"],
 };
 
 /** Palavras do nome que não são o modelo: o fabricante e o ano ('70, 1965). */
 function palavrasDoModelo(nome: string, fabricante: string | null): string[] {
-  const fab = new Set(limpar(fabricante ?? "").split(" ").filter(Boolean));
-  return limpar(nome).split(" ").filter((w) => w && !fab.has(w) && !/^\d{2,4}$/.test(w));
+  const fab = new Set(limparVR(fabricante ?? "").split(" ").filter(Boolean));
+  return limparVR(nome).split(" ").filter((w) => w && !fab.has(w) && !/^\d{2,4}$/.test(w));
 }
 
 /** Fichas do catálogo que têm esse modelo ou uma versão dele: todas as palavras do modelo aparecem no nome ou no "versão de". */
@@ -69,7 +76,7 @@ export function fichasDoModelo(item: ItemComparavel, catalogo: VeiculoBase[]): s
   const out: string[] = [];
   for (const c of catalogo) {
     if (c.semNome || c.incerto) continue;
-    const alvo = new Set(limpar(`${c.nome} ${c.versaoDe ?? ""}`).split(" "));
+    const alvo = new Set(limparVR(`${c.nome} ${c.versaoDe ?? ""}`).split(" "));
     if (modelo.every((w) => alvo.has(w)) && !out.includes(c.ficha)) out.push(c.ficha);
   }
   return out;
@@ -115,10 +122,10 @@ export function montarLinhasDeArmas(dados: DadosArmasVR, itens: ItemComparavel[]
 
 /** Fichas cuja recompensa ou título cita uma versão da arma pelo nome inteiro ("EJ's K17"). Nome de uma palavra só é genérico demais e não conta. */
 export function fichasDaArma(versoes: string[], fichas: { id: string; texto: string }[], limite = 6): string[] {
-  const nomes = versoes.map(limpar).filter((n) => n.split(" ").length >= 2);
+  const nomes = versoes.map(limparVR).filter((n) => n.split(" ").length >= 2);
   const out: string[] = [];
   for (const f of fichas) {
-    const t = ` ${limpar(f.texto)} `;
+    const t = ` ${limparVR(f.texto)} `;
     if (nomes.some((n) => t.includes(` ${n} `)) && !out.includes(f.id)) out.push(f.id);
     if (out.length === limite) break;
   }
@@ -147,30 +154,33 @@ export function agrupar(dados: { marcas: MarcaVR[] }, linhas: LinhaVR[], catalog
   return [...grupos.values()].sort((a, b) => b.linhas.length - a.linhas.length || a.marcaReal.localeCompare(b.marcaReal, "pt-BR"));
 }
 
-const termosDe = (q: string) => limpar(q).split(" ").filter((t) => t && !["gta", "6", "vi", "no", "do", "da", "de", "o", "a", "qual", "nome", "carro", "moto", "tem", "arma", "e"].includes(t));
-const casa = (chave: string, palavras: string[], t: string) => [t, ...(SINONIMOS[t] ?? [])].some((s) => (s.includes(" ") ? chave.includes(s) : palavras.some((w) => w.startsWith(s))));
+export const termosDaPergunta = (q: string) => limparVR(q).split(" ").filter((t) => t && !["gta", "6", "vi", "no", "do", "da", "de", "o", "a", "qual", "nome", "carro", "moto", "tem", "arma", "e"].includes(t));
+export const casaTermo = (chave: string, palavras: string[], t: string) => [t, ...(SINONIMOS[t] ?? [])].some((s) => (s.includes(" ") ? chave.includes(s) : palavras.some((w) => w.startsWith(s))));
+
+/** Só pelo jeito brasileiro de chamar ("gtr", "ak"), sem casar por começo de palavra. */
+export const casaSinonimo = (chave: string, palavras: string[], t: string) => (SINONIMOS[t] ?? []).some((s) => (s.includes(" ") ? chave.includes(s) : palavras.includes(s)));
 
 /** Procura pelo carro de verdade (marca ou modelo) ou pelo nome no jogo. Todas as palavras têm de aparecer; quem casa pelo nome real vem antes. */
 export function buscarVidaReal(linhas: LinhaVR[], q: string, limite = 30): LinhaVR[] {
-  const termos = termosDe(q);
+  const termos = termosDaPergunta(q);
   if (termos.length === 0) return [];
   const out: { l: LinhaVR; p: number }[] = [];
   for (const l of linhas) {
-    const real = limpar(`${l.real} ${(l.busca ?? []).join(" ")}`), jogo = limpar(`${l.nomeJogo} ${l.classe} ${(l.versoes ?? []).join(" ")}`);
+    const real = limparVR(`${l.real} ${(l.busca ?? []).join(" ")}`), jogo = limparVR(`${l.nomeJogo} ${l.classe} ${(l.versoes ?? []).join(" ")}`);
     const pr = real.split(" "), pj = jogo.split(" ");
-    if (!termos.every((t) => casa(real, pr, t) || casa(jogo, pj, t))) continue;
+    if (!termos.every((t) => casaTermo(real, pr, t) || casaTermo(jogo, pj, t))) continue;
     // Casar no nome de verdade vale mais do que casar só no apelido de busca.
-    const nome = limpar(l.real), pn = nome.split(" ");
-    out.push({ l, p: termos.filter((t) => casa(real, pr, t)).length * 2 + termos.filter((t) => casa(nome, pn, t)).length * 2 + (l.modeloReal ? 1 : 0) + (l.fichas.length ? 0.5 : 0) });
+    const nome = limparVR(l.real), pn = nome.split(" ");
+    out.push({ l, p: termos.filter((t) => casaTermo(real, pr, t)).length * 2 + termos.filter((t) => casaTermo(nome, pn, t)).length * 2 + (l.modeloReal ? 1 : 0) + (l.fichas.length ? 0.5 : 0) });
   }
   return out.sort((a, b) => b.p - a.p || a.l.real.localeCompare(b.l.real, "pt-BR") || a.l.nomeJogo.localeCompare(b.l.nomeJogo, "pt-BR")).slice(0, limite).map((x) => x.l);
 }
 
 /** As marcas (prateleiras) que casam com a busca, para responder "qual é a Ferrari do jogo" mesmo sem modelo conferido. */
 export function buscarMarcas(grupos: GrupoVR[], q: string): GrupoVR[] {
-  const termos = termosDe(q);
+  const termos = termosDaPergunta(q);
   if (termos.length === 0) return [];
-  return grupos.filter((g) => { const c = limpar(`${g.marcaReal} ${g.marcasDoJogo.join(" ")}`), p = c.split(" "); return termos.some((t) => casa(c, p, t)); });
+  return grupos.filter((g) => { const c = limparVR(`${g.marcaReal} ${g.marcasDoJogo.join(" ")}`), p = c.split(" "); return termos.some((t) => casaTermo(c, p, t)); });
 }
 
 /** Carro de filme, de jogo antigo ou de gente famosa: quem diz é a FICHA do arquivo (com as fontes dela). `prova` são as palavras que têm de estar no texto da ficha. */
@@ -191,12 +201,12 @@ export function montarFamosos(itens: FamosoVR[], fichasOk: ReadonlySet<string>):
 
 /** Procura pelo filme, pelo personagem ou pelo carro famoso. Todas as palavras têm de aparecer no nome da obra ou no rótulo. */
 export function buscarFamosos(grupos: GrupoFamosos[], q: string): { obra: string; ficha: string; rotulo: string }[] {
-  const termos = termosDe(q);
+  const termos = termosDaPergunta(q);
   if (termos.length === 0) return [];
   const out: { obra: string; ficha: string; rotulo: string }[] = [];
   for (const g of grupos) for (const i of g.itens) {
-    const c = limpar(`${g.obra} ${i.rotulo}`), p = c.split(" ");
-    if (termos.every((t) => casa(c, p, t))) out.push({ obra: g.obra, ...i });
+    const c = limparVR(`${g.obra} ${i.rotulo}`), p = c.split(" ");
+    if (termos.every((t) => casaTermo(c, p, t))) out.push({ obra: g.obra, ...i });
   }
   return out;
 }
@@ -205,5 +215,5 @@ export const pluralVR = (n: number, um: string, varios: string) => `${n.toLocale
 
 export function resumoVR(grupos: GrupoVR[]) {
   const linhas = grupos.flatMap((g) => g.linhas);
-  return { marcas: grupos.length, modelos: linhas.length, comModelo: linhas.filter((l) => l.modeloReal).length, comFicha: linhas.filter((l) => l.fichas.length > 0).length };
+  return { marcas: grupos.length, modelos: linhas.filter((l) => !l.verificando).length, comModelo: linhas.filter((l) => l.modeloReal).length, comFicha: linhas.filter((l) => l.fichas.length > 0).length, verificando: linhas.filter((l) => l.verificando).length };
 }

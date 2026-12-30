@@ -2,6 +2,8 @@ import Link from "next/link";
 import { getGames, getPublishedEntries } from "@/server/content";
 import { getEstatisticas } from "@/server/estatisticas";
 import { getFamosos, getVidaReal } from "@/server/vida-real";
+import { getCarrosReais } from "@/server/carro-real";
+import { carrosDaFicha, linhasDosCarros } from "@/lib/carro-real";
 import { requireGame } from "@/server/route-helpers";
 import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
 import { abs } from "@/lib/site";
@@ -24,10 +26,15 @@ type Props = PageProps<"/[game]/carros-da-vida-real">;
 
 async function montar(game: string) {
   const { dados, coletadoEm } = getVidaReal(game);
-  const linhas = montarLinhas(dados, getEstatisticas("veiculos", game).itens, catalogoDeVeiculos);
-  const grupos = agrupar(dados, linhas, catalogoDeVeiculos);
   // Só ficha publicada vira "onde achar".
-  const publicadas = new Map((await getPublishedEntries(game)).map((e) => [e.id, e]));
+  const entradas = await getPublishedEntries(game);
+  const carros = getCarrosReais(game);
+  const doCarro = new Map<string, string[]>();
+  for (const e of entradas) if (e.verification_status !== "desmentido") for (const c of carrosDaFicha(e, carros).principais) doCarro.set(c.id, [...(doCarro.get(c.id) ?? []), e.id]);
+  // Primeiro os do tradutor (duas fontes); depois os outros modelos do arquivo, com o aviso quando ainda estão em verificação.
+  const linhas = [...montarLinhas(dados, getEstatisticas("veiculos", game).itens, catalogoDeVeiculos), ...linhasDosCarros(carros, (c) => doCarro.get(c.id) ?? [])];
+  const grupos = agrupar(dados, linhas, catalogoDeVeiculos);
+  const publicadas = new Map(entradas.map((e) => [e.id, e]));
   const fichas: Record<string, FichaVR> = {};
   for (const l of linhas) for (const id of l.fichas) { const e = publicadas.get(id); if (e) fichas[id] = { url: `/${e.game_slug}/${e.category_slug}/${e.slug}/`, titulo: e.title }; }
   for (const g of grupos) for (const id of g.fichasDaMarca) { const e = publicadas.get(id); if (e && e.verification_status !== "desmentido") fichas[id] = { url: `/${e.game_slug}/${e.category_slug}/${e.slug}/`, titulo: e.title }; }
@@ -46,7 +53,7 @@ export async function generateMetadata({ params }: Props) {
   if (!g) return {};
   const { r } = await montar(g.slug);
   return pageMeta({ title: `Carros do ${g.short_name} na vida real: qual é o nome de cada um no jogo`, absoluteTitle: true,
-    description: `Procure pelo carro de verdade (Ferrari, Lamborghini, Porsche, Skyline) ou pelo carro de filme (Velozes e Furiosos, Barbie) e veja o nome dele no ${g.short_name} e onde achar. ${pluralVR(r.modelos, "carro", "carros")} de ${pluralVR(r.marcas, "marca", "marcas")}, cada um conferido em duas fontes.`,
+    description: `Procure pelo carro de verdade (Ferrari, Lamborghini, Porsche, Skyline) ou pelo carro de filme (Velozes e Furiosos, Barbie) e veja o nome dele no ${g.short_name} e onde achar. ${pluralVR(r.modelos, "carro", "carros")} de ${pluralVR(r.marcas, "marca", "marcas")}, conferidos em mais de uma fonte, e outros em verificação.`,
     path: `/${g.slug}/carros-da-vida-real/`, noindex: r.modelos === 0 });
 }
 
@@ -59,7 +66,7 @@ export default async function CarrosDaVidaReal({ params }: Props) {
   const faq = faqVR(grupos, jogo, famosos);
   const crumbs = [{ name: "Início", href: "/" }, { name: jogo, href: `/${g.slug}/` }, { name: "Ferramentas", href: `/${g.slug}/ferramentas/` }, { name: "Carros da vida real" }];
   const outras = ferramentas.filter((f) => f.status === "disponivel" && ["comparar-veiculos", "veiculos", "venda"].includes(f.id));
-  const linhas = grupos.flatMap((x) => x.linhas);
+  const linhas = grupos.flatMap((x) => x.linhas).filter((l) => !l.verificando);
   return (
     <div className="wrap pt-6">
       <JsonLd data={{ "@context": "https://schema.org", "@graph": [
@@ -74,8 +81,8 @@ export default async function CarrosDaVidaReal({ params }: Props) {
       <header className="mt-5 mb-6 max-w-3xl">
         <p className="label text-gold mb-3 inline-flex items-center gap-2"><Icon name="car" size={16} />Ferramenta · Carros e veículos</p>
         <h1 className="text-[1.7rem] leading-[1.1] sm:text-5xl font-black">Carros do {jogo} na vida real: qual é o nome de cada um no jogo</h1>
-        <p className="mt-3 sm:mt-4 sm:text-lg text-fg-muted">O {jogo} não tem Ferrari, Lamborghini nem Skyline com esse nome: cada carro ganha uma marca inventada. Digite o carro de verdade, ou o filme, e veja como ele se chama no jogo, as notas e onde achar. São <strong className="text-fg">{pluralVR(r.modelos, "carro", "carros")}</strong> de {pluralVR(r.marcas, "marca de verdade", "marcas de verdade")}.</p>
-        <p className="mt-2 text-sm text-fg-subtle">Semelhança apontada por duas fontes, não licença oficial. {coletadoEm && <>Conferido em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games nem com as montadoras.</p>
+        <p className="mt-3 sm:mt-4 sm:text-lg text-fg-muted">O {jogo} não tem Ferrari, Lamborghini nem Skyline com esse nome: cada carro ganha uma marca inventada. Digite o carro de verdade, ou o filme, e veja como ele se chama no jogo, as notas e onde achar. São <strong className="text-fg">{pluralVR(r.modelos, "carro", "carros")}</strong> de {pluralVR(r.marcas, "marca de verdade", "marcas de verdade")}{r.verificando > 0 && <>, e mais <strong className="text-fg">{r.verificando}</strong> em verificação</>}.</p>
+        <p className="mt-2 text-sm text-fg-subtle">Semelhança apontada pela imprensa, não licença oficial. {coletadoEm && <>Conferido em <time dateTime={coletadoEm}>{formatDate(coletadoEm)}</time>. </>}Guia não oficial, sem ligação com a Rockstar Games nem com as montadoras.</p>
       </header>
 
       <TradutorVidaReal game={g.slug} grupos={grupos} fichas={fichas} famosos={famosos} exemplos={[...exemplosVR(grupos, 4), ...famosos.slice(0, 2).map((f) => f.obra)]} />
@@ -84,10 +91,11 @@ export default async function CarrosDaVidaReal({ params }: Props) {
         <h2 id="h-metodo" className="text-2xl sm:text-3xl font-extrabold mb-3">Como a gente sabe qual carro é qual</h2>
         <p className="text-fg-muted">A Rockstar nunca diz em qual carro se inspirou. Quem aponta a semelhança é a imprensa de carros e de jogos. Por isso a regra aqui é simples:</p>
         <ul className="mt-3 flex flex-col gap-1.5 text-fg-muted list-disc pl-5">
-          <li>Um carro só entra quando <strong className="text-fg">duas fontes escritas</strong> dizem a mesma coisa. Vídeo, fórum e rede social não contam.</li>
+          <li>Um carro só vale como conferido quando <strong className="text-fg">duas fontes escritas</strong> dizem a mesma coisa. Vídeo, fórum e rede social não contam.</li>
           <li>A página escreve <strong className="text-fg">“lembra”</strong>, nunca “é”. Muitos carros do jogo misturam dois ou três modelos de verdade.</li>
-          <li>Quando as fontes concordam só na marca, a gente mostra só a marca. Quando discordam no modelo, a linha avisa.</li>
-          <li>O que ninguém conferiu fica de fora. Aqui, desconhecido não vira chute.</li>
+          <li>Quando as fontes concordam só na marca, a gente mostra só a marca. Quando discordam, a gente mostra as duas.</li>
+          <li>O selo <strong className="text-fg">“Em verificação”</strong> marca o carro que só uma origem aponta, ou em que as fontes discordam.</li>
+          <li>Carro sem nenhuma fonte fica de fora. Aqui, desconhecido não vira chute.</li>
         </ul>
         <p className="mt-3 text-fg-muted">Sabe de um carro que falta ou viu um erro? <Link className="link" href="/enviar-descoberta/?tipo=correcao&assunto=veiculo">Avise a gente</Link>.</p>
       </section>

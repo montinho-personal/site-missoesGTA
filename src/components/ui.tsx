@@ -66,6 +66,7 @@ export function EntryCard({ e, headingLevel = 3 }: { e: EntryCardData; headingLe
             <Link href={e.url} className="card-cover hover:text-pink spoiler-hide">{e.title}</Link>
           </H>
           <p className="text-[0.97rem] text-fg-muted line-clamp-3">{e.answer}</p>
+          {e.real && <p data-real className="text-sm font-semibold text-cyan"><span className="font-normal text-fg-subtle">Na vida real, lembra:</span> {e.real}</p>}
         </div>
         <div className="spoiler-veil absolute inset-0 z-10 flex-col items-start justify-center gap-2">
           <p className="font-semibold">Segura essa fita: tem spoiler da história</p>

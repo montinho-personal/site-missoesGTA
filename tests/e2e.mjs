@@ -157,7 +157,7 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   const page = await newPage(390, 844);
   await page.goto(BASE + "/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: /O que você quer descobrir/ }).click();
-  const input = page.getByRole("searchbox");
+  const input = page.getByRole("searchbox", { name: "Buscar no site" });
   await input.fill("bigfot");
   await page.waitForSelector("dialog[aria-label=Busca] a.card");
   ok("busca tolera erro de digitação (bigfot)", /Pé-Grande|Skunk/i.test(await page.locator("dialog[aria-label=Busca] a.card").first().innerText()));
@@ -581,7 +581,7 @@ if (PW) {
   const vis = page.locator("[data-veiculo]:visible");
   const total = await vis.count();
   const primeiro = async () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) > [data-veiculo]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order))[0]?.getAttribute("data-veiculo"));
-  const busca = page.getByRole("searchbox");
+  const busca = page.getByRole("searchbox").first();
   await busca.fill("infernuz"); await page.waitForTimeout(400);
   ok("busca tolera erro de digitação", (await primeiro()) === "pegassi-infernus-1996", String(await primeiro()));
   await busca.fill("parecido com porsche"); await page.waitForTimeout(1300);
@@ -686,6 +686,18 @@ if (PW) {
     await pv.fill('input[type="search"]', "fusca");
     await pv.waitForTimeout(300);
     ok("vida real: carro sem fonte não vira chute", await pv.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));
+    // Nome real em todo lugar de carro (docs/27, seção 7).
+    const txt = async (p) => (await fetch(BASE + p)).text();
+    const [fToros, fDom, artigo, cat, armasCat, ini, hub] = await Promise.all(["/gta-6/veiculos/toros/", "/gta-6/veiculos/gauntlet-dom/", "/gta-6/veiculos/lista-de-desejos-do-randy/", "/gta-6/veiculos/", "/gta-6/armas-e-itens/", "/", "/gta-6/"].map(txt));
+    ok("nome real: a ficha do carro diz qual é, com as fontes, e o artigo lista os citados", /data-carro-real="toros" data-estado="conferido"/.test(fToros) && fToros.includes("Lamborghini Urus") && (artigo.match(/data-carro-real=/g) ?? []).length >= 8);
+    ok("nome real: fontes que discordam aparecem as duas, com o aviso de verificação", /data-estado="verificando"/.test(fDom) && fDom.includes("Dodge Charger") && fDom.includes("Dodge Challenger") && /data-em-verificacao/.test(fDom) && fDom.includes("As fontes não concordam"));
+    ok("nome real: cartões da categoria e convite em Carros, Armas, home e página do jogo", (cat.match(/data-real/g) ?? []).length > 40 && [cat, ini, hub].every((x) => /data-qual-na-vida-real="veiculos"/.test(x)) && /data-qual-na-vida-real="armas"/.test(armasCat));
+    await pv.goto(BASE + "/busca/", { waitUntil: "networkidle" });
+    const primeiro = async (q) => { await pv.fill('main input[type="search"]', q); await pv.waitForTimeout(900); return pv.evaluate(() => { const s = document.querySelector("main [data-carros-na-busca]"); const a = document.querySelector('main [aria-live="polite"] a'); return { t: s?.textContent ?? "", topo: Boolean(s && a && s.contains(a)) }; }); };
+    { const a = await primeiro("ferrari"), b = await primeiro("banshee"), c = await primeiro("lamborgini"), d = await primeiro("cofre");
+      ok("busca: carro real ou do jogo vem em primeiro, com a tradução", a.topo && a.t.includes("Itali RSX") && b.topo && b.t.includes("Dodge Viper") && c.topo && c.t.includes("Lamborghini") && d.t === "", JSON.stringify([a.topo, b.topo, c.topo, d.t.slice(0, 40)])); }
+    await pv.goto(BASE + R + "?q=skyline", { waitUntil: "networkidle" });
+    ok("vida real: o convite com busca abre já com o resultado", await pv.evaluate(() => (document.querySelector('main [aria-live="polite"]')?.textContent ?? "").includes("Elegy")));
     await pv.close();
   }
   const page = await newPage(390, 844);
@@ -1142,7 +1154,7 @@ if (PW) {
   const primeiros = async (n) => page.evaluate((k) => [...document.querySelectorAll("li:not([hidden]) > [data-arma]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order)).slice(0, k).map((e) => e.getAttribute("data-arma")), n);
   const ls = (k) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) || "null"), k);
   ok("a que dá para perder vem primeiro", (await primeiros(1))[0] === "gta6-donnie-revolver");
-  const busca = page.getByRole("searchbox");
+  const busca = page.getByRole("searchbox").first();
   await busca.fill("pistola com silenciador"); await page.waitForTimeout(500);
   ok("busca: 'pistola com silenciador' acha a Nipper silenciada e explica", (await primeiros(5)).includes("gta6-permit-nipper") && (await vis.count()) < total && /Casou com/.test(await page.locator('[data-arma="gta6-permit-nipper"]').innerText()));
   await busca.fill("shotgun"); await page.waitForTimeout(500);

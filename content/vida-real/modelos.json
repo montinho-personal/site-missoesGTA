@@ -1,0 +1,2022 @@
+{
+ "coletado_em": "2026-12-30",
+ "modelos": [
+  {
+   "id": "toros",
+   "nome": "Pegassi Toros",
+   "achar": [
+    "toros"
+   ],
+   "ref": "toros",
+   "leituras": []
+  },
+  {
+   "id": "penumbra-paul-walker-tribute",
+   "nome": "Maibatsu Penumbra",
+   "achar": [
+    "penumbra"
+   ],
+   "ref": "penumbra-paul-walker-tribute",
+   "leituras": []
+  },
+  {
+   "id": "cypher",
+   "nome": "Übermacht Cypher",
+   "achar": [
+    "cypher"
+   ],
+   "ref": "cypher",
+   "leituras": []
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "nome": "Übermacht Rebla GTS",
+   "achar": [
+    "rebla"
+   ],
+   "ref": "ubermacht-rebla-gts",
+   "leituras": []
+  },
+  {
+   "id": "invetero-coquette",
+   "nome": "Invetero Coquette",
+   "achar": [
+    "coquette"
+   ],
+   "ref": "invetero-coquette",
+   "leituras": []
+  },
+  {
+   "id": "coquette-d10",
+   "nome": "Invetero Coquette D10",
+   "achar": [
+    "coquette d10",
+    "vice vinyl coquette",
+    "enforcer coquette"
+   ],
+   "ref": "coquette-d10",
+   "leituras": []
+  },
+  {
+   "id": "emperor-sultan",
+   "nome": "Emperor Sultan",
+   "achar": [
+    "sultan"
+   ],
+   "ref": "emperor-sultan",
+   "leituras": []
+  },
+  {
+   "id": "progen-emerus",
+   "nome": "Progen Emerus",
+   "achar": [
+    "emerus"
+   ],
+   "ref": "progen-emerus",
+   "leituras": []
+  },
+  {
+   "id": "pfister-growler",
+   "nome": "Pfister Growler",
+   "achar": [
+    "growler"
+   ],
+   "ref": "pfister-growler",
+   "leituras": []
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "nome": "Albany Cavalcade XL",
+   "achar": [
+    "cavalcade"
+   ],
+   "ref": "albany-cavalcade-xl",
+   "leituras": []
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "nome": "Declasse Vigero ZX",
+   "achar": [
+    "vigero zx",
+    "twinstripe vigero"
+   ],
+   "ref": "declasse-vigero-zx-convertible",
+   "leituras": []
+  },
+  {
+   "id": "pmp-700",
+   "nome": "PMP 700",
+   "achar": [
+    "pmp 700"
+   ],
+   "ref": "pmp-700",
+   "leituras": []
+  },
+  {
+   "id": "bravado-banshee",
+   "nome": "Bravado Banshee",
+   "achar": [
+    "banshee"
+   ],
+   "ref": "bravado-banshee",
+   "leituras": []
+  },
+  {
+   "id": "gauntlet-hellfire",
+   "nome": "Bravado Gauntlet Hellfire",
+   "achar": [
+    "gauntlet hellfire"
+   ],
+   "ref": "gauntlet-hellfire",
+   "leituras": []
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "nome": "Grotti Itali RSX",
+   "achar": [
+    "rsx"
+   ],
+   "ref": "grotti-itali-rsx",
+   "leituras": []
+  },
+  {
+   "id": "67-vapid-dominator-buggy",
+   "nome": "Vapid '67 Dominator Buggy",
+   "achar": [
+    "dominator buggy"
+   ],
+   "ref": "67-vapid-dominator-buggy",
+   "leituras": []
+  },
+  {
+   "id": "70-vapid-ganado",
+   "nome": "Vapid '70 Ganado",
+   "achar": [
+    "ganado"
+   ],
+   "ref": "70-vapid-ganado",
+   "leituras": []
+  },
+  {
+   "id": "caracara-4x4",
+   "nome": "Vapid Caracara 4x4",
+   "achar": [
+    "caracara"
+   ],
+   "ref": "caracara-4x4",
+   "leituras": []
+  },
+  {
+   "id": "stanier-g2",
+   "nome": "Vapid Stanier G2",
+   "achar": [
+    "stanier g2"
+   ],
+   "ref": "stanier-g2",
+   "leituras": []
+  },
+  {
+   "id": "vapid-dominator",
+   "nome": "Vapid Dominator",
+   "achar": [
+    "dominator"
+   ],
+   "ref": "vapid-dominator",
+   "leituras": []
+  },
+  {
+   "id": "zorrusso",
+   "nome": "Granforma Zorrusso",
+   "achar": [
+    "zorrusso"
+   ],
+   "ref": "zorrusso",
+   "leituras": []
+  },
+  {
+   "id": "pegassi-tempesta",
+   "nome": "Pegassi Tempesta",
+   "achar": [
+    "tempesta"
+   ],
+   "ref": "pegassi-tempesta",
+   "leituras": []
+  },
+  {
+   "id": "pegassi-vitello",
+   "nome": "Pegassi Vitello",
+   "achar": [
+    "vitello"
+   ],
+   "ref": "pegassi-vitello",
+   "leituras": []
+  },
+  {
+   "id": "baller",
+   "nome": "Gallivanter Baller",
+   "achar": [
+    "baller"
+   ],
+   "ref": "baller",
+   "leituras": []
+  },
+  {
+   "id": "emperor-vectre",
+   "nome": "Emperor Vectre",
+   "achar": [
+    "vectre"
+   ],
+   "ref": "emperor-vectre",
+   "leituras": []
+  },
+  {
+   "id": "benefactor-dubsta",
+   "nome": "Benefactor Dubsta",
+   "achar": [
+    "dubsta"
+   ],
+   "ref": "benefactor-dubsta",
+   "leituras": []
+  },
+  {
+   "id": "90-annis-elegy",
+   "nome": "Annis Elegy '90",
+   "achar": [
+    "elegy"
+   ],
+   "ref": "90-annis-elegy",
+   "leituras": []
+  },
+  {
+   "id": "astron",
+   "nome": "Pfister Astron",
+   "achar": [
+    "pfister astron",
+    "astron"
+   ],
+   "ref": "astron",
+   "leituras": []
+  },
+  {
+   "id": "pfister-neon",
+   "nome": "Pfister Neon",
+   "achar": [
+    "pfister neon"
+   ],
+   "ref": "pfister-neon",
+   "leituras": []
+  },
+  {
+   "id": "bravado-bison-1800",
+   "nome": "Bravado Bison 1800",
+   "achar": [
+    "bravado bison"
+   ],
+   "ref": "bravado-bison-1800",
+   "leituras": []
+  },
+  {
+   "id": "coil-raiden",
+   "nome": "Coil Raiden",
+   "achar": [
+    "raiden"
+   ],
+   "ref": "coil-raiden",
+   "leituras": []
+  },
+  {
+   "id": "andrew-nodes-thrax",
+   "nome": "Truffade Thrax",
+   "achar": [
+    "thrax"
+   ],
+   "ref": "andrew-nodes-thrax",
+   "leituras": []
+  },
+  {
+   "id": "driveshaft-gauntlet",
+   "nome": "Bravado DriveShaft Gauntlet",
+   "classe": "Muscle",
+   "achar": [
+    "driveshaft gauntlet",
+    "charger do dom"
+   ],
+   "leituras": [
+    {
+     "marca": "Dodge",
+     "modelo": "Charger R/T 1970",
+     "fontes": [
+      {
+       "nome": "O Vício",
+       "url": "https://ovicio.com.br/gta-vi-como-encontrar-o-carro-de-toretto-de-velozes-furiosos/"
+      },
+      {
+       "nome": "KeenGamer",
+       "url": "https://www.keengamer.com/articles/guides/gta-6-doms-dodge-charger-and-chevelle-locations/"
+      }
+     ]
+    },
+    {
+     "marca": "Dodge",
+     "modelo": "Challenger de primeira geração",
+     "fontes": [
+      {
+       "nome": "HotCars",
+       "url": "https://www.hotcars.com/gta-6s-doms-charger-is-actually-a-dodge-challenger/"
+      },
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet"
+      }
+     ]
+    }
+   ],
+   "ref": "driveshaft-gauntlet"
+  },
+  {
+   "id": "obey-tailgater-s",
+   "nome": "Obey Tailgater S",
+   "classe": "Sedã",
+   "achar": [
+    "tailgater s"
+   ],
+   "leituras": [
+    {
+     "marca": "Audi",
+     "modelo": "RS3 Sedan",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/vehicles/gta-6/tailgater-s"
+      }
+     ]
+    },
+    {
+     "marca": "Audi",
+     "modelo": "A6",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      }
+     ]
+    }
+   ],
+   "ref": "obey-tailgater-s"
+  },
+  {
+   "id": "canis-kamacho",
+   "nome": "Canis Kamacho",
+   "classe": "Picape",
+   "achar": [
+    "kamacho"
+   ],
+   "leituras": [
+    {
+     "marca": "Jeep",
+     "modelo": "Crew Chief 715",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/vehicles/gta-6/kamacho"
+      }
+     ]
+    }
+   ],
+   "ref": "canis-kamacho",
+   "nota": "Duas fontes concordam na marca, a Jeep. O modelo ainda vem de uma só."
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "nome": "Grotti Carbonizzare",
+   "classe": "Esportivo",
+   "achar": [
+    "carbonizzare"
+   ],
+   "leituras": [
+    {
+     "marca": "Ferrari",
+     "modelo": "458 Italia",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/carbonizzare"
+      }
+     ]
+    }
+   ],
+   "ref": "grotti-carbonizzare",
+   "nota": "Duas fontes concordam na marca, a Ferrari. O modelo ainda vem de uma só, que vê também traços do Nissan GT-R."
+  },
+  {
+   "id": "grotti-cheetah-95",
+   "nome": "Grotti Cheetah '95",
+   "classe": "Superesportivo",
+   "achar": [
+    "cheetah"
+   ],
+   "leituras": [
+    {
+     "marca": "Ferrari",
+     "modelo": "Testarossa",
+     "fontes": [
+      {
+       "nome": "Autoesporte",
+       "url": "https://autoesporte.globo.com/carros/entretenimento-e-carros-de-famosos/noticia/2026/11/gta-vi-clones-carros-famosos-tesla-policia.ghtml"
+      },
+      {
+       "nome": "Autoranking",
+       "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-e-registrar-o-grotti-cheetah-95/"
+      }
+     ]
+    }
+   ],
+   "tambem": "Ferrari 512 BB"
+  },
+  {
+   "id": "pegassi-infernus-96",
+   "nome": "Pegassi Infernus '96",
+   "classe": "Superesportivo",
+   "achar": [
+    "infernus"
+   ],
+   "leituras": [
+    {
+     "marca": "Lamborghini",
+     "modelo": "Diablo",
+     "fontes": [
+      {
+       "nome": "ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-o-pegassi-infernus-96/"
+      }
+     ]
+    },
+    {
+     "marca": "Lamborghini",
+     "modelo": "Countach",
+     "fontes": [
+      {
+       "nome": "outra lista, citada pelo ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfister-comet-88",
+   "nome": "Pfister Comet '88",
+   "classe": "Esportivo",
+   "achar": [
+    "comet retro",
+    "88 comet",
+    "comet 88",
+    "class act comet",
+    "88 pfister comet"
+   ],
+   "leituras": [
+    {
+     "marca": "Porsche",
+     "modelo": "911 Turbo (930)",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-o-pfister-comet-88/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfister-comet-s2",
+   "nome": "Pfister Comet S2",
+   "classe": "Esportivo",
+   "achar": [
+    "comet s2",
+    "gentrifier comet"
+   ],
+   "leituras": [
+    {
+     "marca": "Porsche",
+     "modelo": "911 Turbo S",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/gentrifier-comet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buckingham-windsor",
+   "nome": "Buckingham Windsor",
+   "classe": "Cupê",
+   "achar": [
+    "windsor"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolls-Royce",
+     "modelo": "Dawn",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/bourbon-windsor"
+      }
+     ]
+    }
+   ],
+   "tambem": "Rolls-Royce Ghost"
+  },
+  {
+   "id": "buckingham-jubilee",
+   "nome": "Buckingham Jubilee",
+   "classe": "SUV",
+   "achar": [
+    "jubilee"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolls-Royce",
+     "modelo": "Cullinan",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/jubilee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ocelot-jugular",
+   "nome": "Ocelot Jugular",
+   "classe": "Sedã",
+   "achar": [
+    "jugular"
+   ],
+   "leituras": [
+    {
+     "marca": "Jaguar",
+     "modelo": "XE SV Project 8",
+     "fontes": [
+      {
+       "nome": "ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      },
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/jugular"
+      }
+     ]
+    },
+    {
+     "marca": "Jaguar",
+     "modelo": "F-Type",
+     "fontes": [
+      {
+       "nome": "outra lista, citada pelo ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "piccia-furia",
+   "nome": "Piccia Furia",
+   "classe": "Superesportivo",
+   "achar": [
+    "piccia furia",
+    "furia dragon gate",
+    "dragon gate furia",
+    "big cat furia",
+    "carro furia",
+    "furia"
+   ],
+   "leituras": [
+    {
+     "marca": "Pininfarina",
+     "modelo": "Battista",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/furia"
+      }
+     ]
+    }
+   ],
+   "nota": "A PakWheels também cita o Battista, mas só como uma influência possível."
+  },
+  {
+   "id": "benefactor-schafter-s",
+   "nome": "Benefactor Schafter S",
+   "classe": "Sedã",
+   "achar": [
+    "schafter"
+   ],
+   "leituras": [
+    {
+     "marca": "Mercedes-Benz",
+     "modelo": "Classe C (W205)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/lagoon-schafter"
+      }
+     ]
+    },
+    {
+     "marca": "Mercedes-Benz",
+     "modelo": "Classe E (W212)",
+     "fontes": [
+      {
+       "nome": "Autoranking",
+       "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/"
+      },
+      {
+       "nome": "ArabWheels",
+       "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "benefactor-schutzen",
+   "nome": "Benefactor Schutzen",
+   "classe": "Conversível",
+   "achar": [
+    "schutzen"
+   ],
+   "leituras": [
+    {
+     "marca": "Mercedes-Maybach",
+     "modelo": "Vision 6 Cabriolet",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/schutzen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ascot-paragon",
+   "nome": "Ascot Paragon",
+   "classe": "Cupê",
+   "achar": [
+    "paragon"
+   ],
+   "leituras": [
+    {
+     "marca": "Bentley",
+     "modelo": "Continental GT 2018",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-queen-bee-paragon/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubermacht-fcr-1000",
+   "nome": "Übermacht FCR 1000",
+   "classe": "Moto",
+   "achar": [
+    "fcr 1000"
+   ],
+   "leituras": [
+    {
+     "marca": "BMW",
+     "modelo": "R100",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/booty-fcr-1000"
+      }
+     ]
+    },
+    {
+     "marca": "BMW",
+     "modelo": "R nineT",
+     "fontes": [
+      {
+       "nome": "games.gg",
+       "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "nome": "Nagasaki Carbon RS",
+   "classe": "Moto",
+   "achar": [
+    "carbon rs"
+   ],
+   "leituras": [
+    {
+     "marca": "Ducati",
+     "modelo": "1199 Panigale",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/hung-carbon-rs"
+      }
+     ]
+    }
+   ],
+   "tambem": "EBR 1190RS"
+  },
+  {
+   "id": "principe-lectro",
+   "nome": "Principe Lectro",
+   "classe": "Moto",
+   "achar": [
+    "lectro"
+   ],
+   "leituras": [
+    {
+     "marca": "Ducati",
+     "modelo": "Streetfighter S",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/emilios-lectro"
+      }
+     ]
+    }
+   ],
+   "tambem": "MV Agusta Brutale S"
+  },
+  {
+   "id": "principe-alvino-v1",
+   "nome": "Principe Alvino V1",
+   "classe": "Moto",
+   "achar": [
+    "alvino"
+   ],
+   "leituras": [
+    {
+     "marca": "Ducati",
+     "modelo": "Panigale V2",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-principe-burnished-alvino/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "principe-esskey",
+   "nome": "Principe Esskey",
+   "classe": "Moto",
+   "achar": [
+    "esskey"
+   ],
+   "leituras": [
+    {
+     "marca": "Ducati",
+     "modelo": "Scrambler",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/esskey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nagasaki-sfb-1000",
+   "nome": "Nagasaki SFB 1000",
+   "classe": "Moto",
+   "achar": [
+    "sfb 1000"
+   ],
+   "leituras": [
+    {
+     "marca": "Suzuki",
+     "modelo": "GSX-R1000",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/kds-sfb-1000"
+      }
+     ]
+    }
+   ],
+   "tambem": "a traseira da Ducati Panigale V2"
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "nome": "Maibatsu Sanchez",
+   "classe": "Moto de trilha",
+   "achar": [
+    "sanchez"
+   ],
+   "leituras": [
+    {
+     "marca": "Yamaha",
+     "modelo": "YZ450F",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/memorial-sanchez"
+      }
+     ]
+    }
+   ],
+   "tambem": "Kawasaki KX450F e Honda CRF450X"
+  },
+  {
+   "id": "tropical-manchez",
+   "nome": "Maibatsu Manchez",
+   "classe": "Moto de trilha",
+   "achar": [
+    "manchez"
+   ],
+   "leituras": [
+    {
+     "marca": "KTM",
+     "modelo": "500 cc",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-obter-a-tropical-manchez/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "western-sovereign-107",
+   "nome": "Western Sovereign 107",
+   "classe": "Moto",
+   "achar": [
+    "sovereign"
+   ],
+   "leituras": [
+    {
+     "marca": "Harley-Davidson",
+     "modelo": "Road King",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/peacock-sovereign"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "western-zombie-bobber",
+   "nome": "Western Zombie Bobber",
+   "classe": "Moto",
+   "achar": [
+    "zombie bobber"
+   ],
+   "leituras": [
+    {
+     "marca": "Harley-Davidson",
+     "modelo": "Fat Bob",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-malibu-zombie-bobber/"
+      }
+     ]
+    }
+   ],
+   "tambem": "Harley-Davidson Iron 883"
+  },
+  {
+   "id": "western-nightblade",
+   "nome": "Western Nightblade",
+   "classe": "Moto",
+   "achar": [
+    "nightblade"
+   ],
+   "leituras": [
+    {
+     "marca": "Harley-Davidson",
+     "modelo": "Night Rod Special",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-cultist-nightblade/"
+      }
+     ]
+    }
+   ],
+   "tambem": "Harley-Davidson Dyna Street Bob"
+  },
+  {
+   "id": "western-cliffhanger-72",
+   "nome": "Western Cliffhanger '72",
+   "classe": "Moto",
+   "achar": [
+    "cliffhanger"
+   ],
+   "leituras": [
+    {
+     "marca": "Harley-Davidson",
+     "modelo": "XR-750",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/magma-cliffhanger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dinka-enduro-72",
+   "nome": "Dinka Enduro '72",
+   "classe": "Moto de trilha",
+   "achar": [
+    "dinka enduro",
+    "72 enduro",
+    "dinka 72 enduro"
+   ],
+   "leituras": [
+    {
+     "marca": "Honda",
+     "modelo": "XL350",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/gta-6-como-conseguir-a-dinka-enduro-72/"
+      }
+     ]
+    }
+   ],
+   "tambem": "Honda XR500 e a série CB"
+  },
+  {
+   "id": "dinka-double-t",
+   "nome": "Dinka Double-T",
+   "classe": "Moto",
+   "achar": [
+    "double t"
+   ],
+   "leituras": [
+    {
+     "marca": "Honda",
+     "modelo": "CBR",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-localizacao-da-crushed-velvet-double-t/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dinka-blista-85",
+   "nome": "Dinka Blista '85",
+   "classe": "Compacto",
+   "achar": [
+    "blista"
+   ],
+   "leituras": [
+    {
+     "marca": "Honda",
+     "modelo": "CRX de primeira geração",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/vehicles/gta-6/blista"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dinka-sugoi",
+   "nome": "Dinka Sugoi",
+   "classe": "Esportivo",
+   "achar": [
+    "sugoi"
+   ],
+   "leituras": [
+    {
+     "marca": "Honda",
+     "modelo": "Civic Type R (FK8)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/vehicles/gta-6/sugoi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fathom-fr36",
+   "nome": "Fathom FR36",
+   "classe": "Cupê",
+   "achar": [
+    "fr36"
+   ],
+   "leituras": [
+    {
+     "marca": "Infiniti",
+     "modelo": "G35 Coupe",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/vehicles/gta-6/fr36"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karin-futo-85",
+   "nome": "Karin Futo '85",
+   "classe": "Esportivo",
+   "achar": [
+    "futo"
+   ],
+   "leituras": [
+    {
+     "marca": "Toyota",
+     "modelo": "Corolla AE86",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/futo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karin-rebel-84",
+   "nome": "Karin Rebel '84",
+   "classe": "Picape",
+   "achar": [
+    "cheater rebel",
+    "karin rebel",
+    "rebel do bret",
+    "brets rebel",
+    "trash rebel"
+   ],
+   "leituras": [
+    {
+     "marca": "Toyota",
+     "modelo": "Hilux",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/busted-cheater-rebel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-picador-72",
+   "nome": "Declasse Picador '72",
+   "classe": "Picape",
+   "achar": [
+    "picador"
+   ],
+   "leituras": [
+    {
+     "marca": "Chevrolet",
+     "modelo": "El Camino",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/caliente-picador"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-tulip-m100",
+   "nome": "Declasse Tulip M-100 '78",
+   "classe": "Muscle",
+   "achar": [
+    "gin tulip",
+    "tulip m 100"
+   ],
+   "leituras": [
+    {
+     "marca": "Chevrolet",
+     "modelo": "Malibu de quarta geração",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/pink-gin-tulip"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-vamos-74",
+   "nome": "Declasse Vamos '74",
+   "classe": "Muscle",
+   "achar": [
+    "declasse vamos",
+    "74 vamos",
+    "vamos do moses",
+    "marthas vamos",
+    "vamos da martha",
+    "vamos do dom",
+    "chevelle do dom"
+   ],
+   "leituras": [
+    {
+     "marca": "Chevrolet",
+     "modelo": "Nova",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/marthas-vamos"
+      },
+      {
+       "nome": "BeatCop",
+       "url": "https://beatcopgame.com/how-to-get-declasse-vamos-in-gta-6-chevrolet-nova-location/"
+      }
+     ]
+    },
+    {
+     "marca": "Chevrolet",
+     "modelo": "Chevelle",
+     "fontes": [
+      {
+       "nome": "KeenGamer",
+       "url": "https://www.keengamer.com/articles/guides/gta-6-doms-dodge-charger-and-chevelle-locations/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imponte-phoenix-77",
+   "nome": "Imponte Phoenix '77",
+   "classe": "Muscle",
+   "achar": [
+    "imponte phoenix",
+    "blazin phoenix",
+    "bloodbath phoenix",
+    "soaring phoenix"
+   ],
+   "leituras": [
+    {
+     "marca": "Pontiac",
+     "modelo": "Firebird",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix"
+      }
+     ]
+    }
+   ],
+   "tambem": "Chevrolet Camaro"
+  },
+  {
+   "id": "imponte-ruiner-82",
+   "nome": "Imponte Ruiner '82",
+   "classe": "Muscle",
+   "achar": [
+    "ruiner"
+   ],
+   "leituras": [
+    {
+     "marca": "Pontiac",
+     "modelo": "Firebird Trans Am",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-o-turbo-ruiner/"
+      }
+     ]
+    }
+   ],
+   "tambem": "Chevrolet Camaro"
+  },
+  {
+   "id": "albany-devanity-59",
+   "nome": "Albany Devanity '59",
+   "classe": "Clássico",
+   "achar": [
+    "devanity"
+   ],
+   "leituras": [
+    {
+     "marca": "Cadillac",
+     "modelo": "Coupe de Ville 1959",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/cotton-candy-devanity"
+      }
+     ]
+    },
+    {
+     "marca": "Cadillac",
+     "modelo": "Eldorado 1959",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/games/gta-6-tera-muscle-car-albany-driveshaft-devanity-inspirado-em-cadillac/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albany-manana-77",
+   "nome": "Albany Manana '77",
+   "classe": "Conversível",
+   "achar": [
+    "teniente manana",
+    "cereza manana",
+    "albany manana"
+   ],
+   "leituras": [
+    {
+     "marca": "Buick",
+     "modelo": "LeSabre",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/cereza-manana"
+      }
+     ]
+    }
+   ],
+   "tambem": "Cadillac Eldorado"
+  },
+  {
+   "id": "albany-hermes-50",
+   "nome": "Albany Hermes '50",
+   "classe": "Clássico",
+   "achar": [
+    "cuban hermes",
+    "albany hermes"
+   ],
+   "leituras": [
+    {
+     "marca": "Mercury",
+     "modelo": "Eight 1949",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/hermes-50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albany-buccaneer",
+   "nome": "Albany Buccaneer",
+   "classe": "Muscle",
+   "achar": [
+    "buccaneer"
+   ],
+   "leituras": [
+    {
+     "marca": "Buick",
+     "modelo": "Riviera",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-verdant-buccaneer/"
+      }
+     ]
+    }
+   ],
+   "tambem": "Ford Fairlane"
+  },
+  {
+   "id": "declasse-parkland-71",
+   "nome": "Declasse Parkland '71",
+   "classe": "Perua",
+   "achar": [
+    "parkland"
+   ],
+   "leituras": [
+    {
+     "marca": "Buick",
+     "modelo": "Estate (1971 a 1976)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/parkland-71"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-walton-81",
+   "nome": "Declasse Walton '81",
+   "classe": "Picape",
+   "achar": [
+    "gravekeeper walton",
+    "fruit outlet walton",
+    "tap tap walton",
+    "declasse walton"
+   ],
+   "leituras": [
+    {
+     "marca": "Chevrolet",
+     "modelo": "S-10 (1991 a 1993)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/tap-tap-walton"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-akane",
+   "nome": "Declasse Akane",
+   "classe": "Compacto",
+   "achar": [
+    "akane"
+   ],
+   "leituras": [
+    {
+     "marca": "Chevrolet",
+     "modelo": "Sonic",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-onde-encontrar-a-akane-do-primo-carlo/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-mamba-gt-64",
+   "nome": "Declasse Mamba GT '64",
+   "classe": "Clássico",
+   "achar": [
+    "mamba gt"
+   ],
+   "leituras": [
+    {
+     "marca": "Shelby",
+     "modelo": "Daytona Coupe",
+     "fontes": [
+      {
+       "nome": "ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      },
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-e-desbloquear-a-endurance-mamba-gt/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "invetero-coquette-64",
+   "nome": "Invetero Coquette '64",
+   "classe": "Clássico",
+   "achar": [
+    "spiderweb coquette",
+    "oubliette coquette",
+    "coquette 64",
+    "64 invetero coquette"
+   ],
+   "leituras": [
+    {
+     "marca": "Chevrolet",
+     "modelo": "Corvette C2",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/oubliette-coquette"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bravado-gauntlet-custom-69",
+   "nome": "Bravado Gauntlet Custom '69",
+   "classe": "Muscle",
+   "achar": [
+    "bullion gauntlet",
+    "69 gauntlet custom",
+    "gauntlet custom 69"
+   ],
+   "leituras": [
+    {
+     "marca": "Dodge",
+     "modelo": "Challenger de primeira geração",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bravado-gauntlet",
+   "nome": "Bravado Gauntlet",
+   "classe": "Muscle",
+   "achar": [
+    "devils rope gauntlet",
+    "copperheads gauntlet"
+   ],
+   "leituras": [
+    {
+     "marca": "Dodge",
+     "modelo": "Challenger SRT Demon 2018",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/games/os-30-carros-mais-rapidos-de-gta-6-no-ranking-provisorio-de-velocidade/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bravado-buffalo-stx",
+   "nome": "Bravado Buffalo STX",
+   "classe": "Muscle",
+   "achar": [
+    "buffalo stx"
+   ],
+   "leituras": [
+    {
+     "marca": "Dodge",
+     "modelo": "Charger (2015 a 2023)",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/games/os-7-carros-mais-rapidos-de-gta-6-para-encontrar-primeiro/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bravado-youga-xl-79",
+   "nome": "Bravado Youga XL '79",
+   "classe": "Van",
+   "achar": [
+    "circles of hell youga",
+    "tropic dawn youga",
+    "youga xl"
+   ],
+   "leituras": [
+    {
+     "marca": "Dodge",
+     "modelo": "Ram Van de segunda geração",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/circles-of-hell-youga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youga-74",
+   "nome": "Bravado Youga '74",
+   "classe": "Van",
+   "achar": [
+    "third eye youga",
+    "love fist youga",
+    "youga 74"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Econoline de segunda geração",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/third-eye-youga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schyster-deviant-72",
+   "nome": "Schyster Deviant '72",
+   "classe": "Muscle",
+   "achar": [
+    "deviant"
+   ],
+   "leituras": [
+    {
+     "marca": "AMC",
+     "modelo": "Javelin",
+     "fontes": [
+      {
+       "nome": "ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      },
+      {
+       "nome": "PakWheels",
+       "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/"
+      },
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sirius-transgressor-67",
+   "nome": "Sirius Transgressor '67",
+   "classe": "Muscle",
+   "achar": [
+    "transgressor"
+   ],
+   "leituras": [
+    {
+     "marca": "Mercury",
+     "modelo": "Cougar 1970",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/axanthic-transgressor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sirius-sungrazer-61",
+   "nome": "Sirius Sungrazer '61",
+   "classe": "Clássico",
+   "achar": [
+    "sungrazer"
+   ],
+   "leituras": [
+    {
+     "marca": "Mercury",
+     "modelo": "Comet (1960 a 1961)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/holdout-sungrazer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "classique-stallion-68",
+   "nome": "Classique Stallion '68",
+   "classe": "Muscle",
+   "achar": [
+    "stallion"
+   ],
+   "leituras": [
+    {
+     "marca": "Oldsmobile",
+     "modelo": "Cutlass",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/emancipator-stallion"
+      }
+     ]
+    }
+   ],
+   "tambem": "Plymouth Barracuda de 1970"
+  },
+  {
+   "id": "dundreary-chino-65",
+   "nome": "Dundreary Chino '65",
+   "classe": "Clássico",
+   "achar": [
+    "chino"
+   ],
+   "leituras": [
+    {
+     "marca": "Lincoln",
+     "modelo": "Continental 1965",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/cherry-bomb-chino"
+      }
+     ]
+    }
+   ],
+   "tambem": "Chrysler Imperial 1965 e Ford Thunderbird"
+  },
+  {
+   "id": "dundreary-landstalker-xl",
+   "nome": "Dundreary Landstalker XL",
+   "classe": "SUV",
+   "achar": [
+    "landstalker"
+   ],
+   "leituras": [
+    {
+     "marca": "Lincoln",
+     "modelo": "Navigator de quarta geração",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/landstalker-xl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vapid-hustler-32",
+   "nome": "Vapid Hustler '32",
+   "classe": "Clássico",
+   "achar": [
+    "32 hustler",
+    "vapid hustler",
+    "hustler"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Coupe 1932",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/red-hot-hustler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vapid-sandking-xt",
+   "nome": "Vapid Sandking XT",
+   "classe": "Picape",
+   "achar": [
+    "sandking"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Super Duty",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/cultivator-sandking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vapid-marshall",
+   "nome": "Vapid Marshall",
+   "classe": "Monster truck",
+   "achar": [
+    "marshall"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Super Duty",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/driveshaft-marshall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vapid-riata-70",
+   "nome": "Vapid Riata '70",
+   "classe": "SUV",
+   "achar": [
+    "riata"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Bronco de primeira geração",
+     "fontes": [
+      {
+       "nome": "MotorBiscuit (Yahoo Autos)",
+       "url": "https://autos.yahoo.com/people-and-culture/articles/42-gta-6-cars-real-170016754.html"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-conseguir-o-vapid-riata-70/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vapid-stanier-55",
+   "nome": "Vapid Stanier '55",
+   "classe": "Clássico",
+   "achar": [
+    "stanier 55",
+    "55 stanier",
+    "55 vapid stanier"
+   ],
+   "leituras": [
+    {
+     "marca": "Ford",
+     "modelo": "Fairlane 1956",
+     "fontes": [
+      {
+       "nome": "PakWheels",
+       "url": "https://www.pakwheels.com/blog/gta-6-cars-real-life-counterparts/"
+      },
+      {
+       "nome": "ArabWheels",
+       "url": "https://www.arabwheels.ae/blog/gta-6-cars-real-life-inspirations/"
+      },
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-vapid-stanier-55/"
+      }
+     ]
+    },
+    {
+     "marca": "Oldsmobile",
+     "modelo": "88 de 1955",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/gta-6-todos-os-carros-e-veiculos-confirmados-ate-agora/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubermacht-sentinel-85",
+   "nome": "Übermacht Sentinel '85",
+   "classe": "Conversível",
+   "achar": [
+    "sentinel"
+   ],
+   "leituras": [
+    {
+     "marca": "BMW",
+     "modelo": "Série 3 E30 conversível",
+     "fontes": [
+      {
+       "nome": "games.gg",
+       "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+      },
+      {
+       "nome": "ANTI/HYPE",
+       "url": "https://antihype.com.br/c/games/carros-reais-gta-6-qual-carro-de-verdade-cada-um/"
+      },
+      {
+       "nome": "Autoranking",
+       "url": "https://autoranking.com.br/gta-vi-cinco-carros-do-jogo-e-modelos-que-serviram-de-inspiracao-na-vida-real/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubermacht-apoc",
+   "nome": "Übermacht Apoc",
+   "classe": "Conversível",
+   "achar": [
+    "ubermacht apoc",
+    "glitterbomb apoc"
+   ],
+   "leituras": [
+    {
+     "marca": "BMW",
+     "modelo": "Série 6 (E64)",
+     "fontes": [
+      {
+       "nome": "games.gg",
+       "url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-bmw-car-in-gta-6/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "canis-crawler-82",
+   "nome": "Canis Crawler '82",
+   "classe": "Off-road",
+   "achar": [
+    "crawler"
+   ],
+   "leituras": [
+    {
+     "marca": "Jeep",
+     "modelo": "Wrangler",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/gta-6-como-encontrar-os-veiculos-de-jurassic-park/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "canis-mesa",
+   "nome": "Canis Mesa",
+   "classe": "Off-road",
+   "achar": [
+    "canis mesa"
+   ],
+   "leituras": [
+    {
+     "marca": "Jeep",
+     "modelo": "Wrangler",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/vehicles/gta-6/mesa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "annis-hellion-95",
+   "nome": "Annis Hellion '95",
+   "classe": "Off-road",
+   "achar": [
+    "hellion"
+   ],
+   "leituras": [
+    {
+     "marca": "Nissan",
+     "modelo": "Patrol Safari (Y60)",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/hellion"
+      }
+     ]
+    }
+   ],
+   "tambem": "Jeep Cherokee"
+  },
+  {
+   "id": "reynolds-kit-car",
+   "nome": "Reynolds Kit Car",
+   "classe": "Clássico",
+   "achar": [
+    "kit car"
+   ],
+   "leituras": [
+    {
+     "marca": "Kellison",
+     "modelo": "J4",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-o-reynolds-kit-car/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maibatsu-boomazoom",
+   "nome": "Maibatsu Boomazoom",
+   "classe": "Scooter elétrica",
+   "achar": [
+    "boomazoom"
+   ],
+   "leituras": [
+    {
+     "marca": "Pride",
+     "modelo": "Maxima 3",
+     "fontes": [
+      {
+       "nome": "Critical Hits",
+       "url": "https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-encontrar-a-nugget-boomazoom-dourada/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calder-torlan",
+   "nome": "Calder Torlan",
+   "classe": "Barco",
+   "achar": [
+    "torlan"
+   ],
+   "leituras": [
+    {
+     "marca": "Azimut",
+     "modelo": "Atlantis 45",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/ambergris-torlan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "declasse-impaler-80",
+   "nome": "Declasse Impaler '80",
+   "classe": "Muscle",
+   "achar": [
+    "impaler 80",
+    "impaler unico",
+    "declasse impaler"
+   ],
+   "leituras": []
+  },
+  {
+   "id": "lcc-avarus",
+   "nome": "LCC Avarus",
+   "classe": "Moto",
+   "achar": [
+    "avarus"
+   ],
+   "leituras": [],
+   "nota": "A GTABase diz só que é uma chopper genérica, sem apontar o modelo."
+  },
+  {
+   "id": "maibatsu-caddy",
+   "nome": "Maibatsu Caddy",
+   "classe": "Carrinho de golfe",
+   "achar": [
+    "glamor caddy",
+    "partytime caddy",
+    "maibatsu caddy"
+   ],
+   "leituras": []
+  }
+ ]
+}

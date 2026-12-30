@@ -7,7 +7,7 @@ Endereço: `/gta-6/carros-da-vida-real/`. Pedido do Montinho em 22/12/2026 ("Pod
 ## O que faz
 - **Procurar pelo carro de verdade:** o jogador digita a marca ou o modelo ("Ferrari", "Urus", "qual o nome da Lamborghini no GTA 6") e vê o nome no jogo, a classe, as fontes, o link para as notas (comparador) e **onde achar** (fichas do arquivo).
 - **Lista por marca de verdade:** uma seção por marca (`#lamborghini`, `#porsche`…), com a marca do jogo que as fontes ligam a ela e os modelos conferidos. Marca sem modelo conferido aparece só com a ligação de marca e as fichas dos carros dessa marca do jogo.
-- **Sem chute:** carro que não está na lista recebe "Ainda não temos esse carro conferido em duas fontes".
+- **Sem chute:** carro que não está na lista recebe "Ainda não achamos fonte que ligue esse carro ao jogo".
 
 ## Carros de filmes, de jogos e de famosos (pedido do Montinho em 23/12)
 - Seção `#filmes-e-famosos` na mesma página, e a busca aceita o filme ou o personagem ("velozes e furiosos", "barbie", "toretto").
@@ -18,11 +18,11 @@ Endereço: `/gta-6/carros-da-vida-real/`. Pedido do Montinho em 22/12/2026 ("Pod
 
 ## A regra das fontes
 - A Rockstar nunca diz em que carro se inspirou. Toda equivalência é **semelhança apontada pela imprensa**: a tela escreve "lembra", nunca "é", e diz "não licença oficial".
-- Só entra o que **duas fontes escritas de origens independentes** dizem igual. Vídeo, fórum, rede social e wiki de fãs não contam (o teste barra os domínios).
+- Só vale como conferido o que **duas fontes escritas de origens independentes** dizem igual. Vídeo, fórum, rede social e wiki de fãs não contam (o teste barra os domínios).
 - **Independente de verdade:** na pesquisa de 23/12, a maior parte das páginas repete o campo "Based on (Real Life)" da GTABase (as fichas de veículo do Critical Hits e a lista do allthings.how). Página que repete a GTABase conta como a mesma origem. Por isso, de 54 veículos com duas publicações, só **10** entraram.
 - Quando as fontes concordam só na marca, `modeloReal` fica `null`. Quando discordam no modelo, a linha mostra a divergência (DriveShaft Gauntlet: Challenger ou Charger).
 - Outros modelos que uma fonte cita vão em `tambem` ("Uma das fontes também cita…").
-- Variante não herda a equivalência do modelo base: só entra se uma fonte falar dela pelo nome.
+- No tradutor por marca (`veiculos.json`), variante não herda a equivalência do modelo base. Nas fichas herda, porque o quadro fala do modelo (seção 7).
 
 ## Dados
 - `content/vida-real/veiculos.json`: `marcas` (marca do jogo → marca real) e `modelos` (id de `content/estatisticas/veiculos.json` → marca e modelo reais, fontes, `fichas` conferidas à mão).
@@ -31,9 +31,18 @@ Endereço: `/gta-6/carros-da-vida-real/`. Pedido do Montinho em 22/12/2026 ("Pod
 - **Origens que contam como GTABase** (repetem a ficha dela): as fichas de veículo do Critical Hits, allthings.how, Beebom, as listas de carros da The Tab e a tabela de marcas do GameRant. PakWheels e ArabWheels são um grupo só.
 - **Ficaram de fora por dúvida:** Pfister Comet S2 (as fontes falam do "Comet S2 Cabrio"), Jubilee (uma lista aponta outro carro), e os nomes ambíguos entre vários veículos (Schafter, Futo '85, Phoenix '77).
 - **Sem fonte suficiente ainda:** Toyota Supra e Corolla, Honda Civic, Fusca e Kombi, Harley-Davidson, Ferrari Testarossa (o Cheetah '95 não está no comparador).
-- **Candidatos guardados, fora do site:** 163 veículos com uma origem só.
+- **Candidatos com uma origem só:** 163 veículos guardados; desde 30/12, os modelos usados nas fichas aparecem como "Em verificação" (seção 7).
 - O Grande Prêmio respondeu 429 duas vezes e não foi lido. O Rock Paper Shotgun não pôde ser liberado.
 - A GTABase proíbe copiar parte substancial do banco dela. O site cita ficha por ficha, com link, e não republica a lista inteira.
+
+## 7. Nome real em todo lugar de carro (pedido do Montinho em 30/12)
+Pedido: "Qualquer lugar que fala do carro, precisa falar qual ele representa na vida real. Se tiver outras fontes dizendo que é outra, você cita as duas... e diga que esta sendo verificado". Isto muda a regra: **carro com uma origem só, ou com fontes que discordam, agora aparece, sempre com o selo "Em verificação" e com o nome de quem disse.** Sem nenhuma fonte, a ficha diz que ainda não achamos.
+- **Dados:** `content/vida-real/modelos.json`, um registro por MODELO do jogo (as versões especiais herdam o modelo base). `achar` são os nomes que o texto usa; `leituras` é o que cada fonte diz; `ref` aponta para `veiculos.json` quando o modelo já está no tradutor (o dado mora num lugar só). Os 107 modelos cobrem as fichas do site; não é a base da GTABase.
+- **Estado** é calculado, nunca digitado: `conferido` (duas origens independentes, uma leitura), `verificando` (uma origem ou fontes que discordam) e `sem-fonte`. Regra em `src/lib/carro-real.ts`, testes em `tests/carro-real.test.ts`.
+- **Onde aparece:** quadro "Qual é na vida real?" em toda ficha e artigo que cita carro (`src/components/CarroReal.tsx`), linha nos cartões e nas novidades da home, pergunta frequente da ficha, carros raros, comparador e a lista desta página. O texto das fichas do app não é editado: o carro é achado pelo nome.
+- **Busca do site:** nome real ou do jogo põe o carro em primeiro, antes de tudo (`/carros-index.json`). Todas as palavras têm de casar com o mesmo carro, para a busca de "cofre" ou "casa" ficar como estava.
+- **Convites:** "Que carro é esse na vida real?" em Carros, home, página do jogo, carros raros, calculadora de venda e comparador; "Que arma é essa na vida real?" em Armas, armas secretas e comparador de armas.
+- **Ficha nova de carro:** se o teste de cobertura falhar, acrescentar o modelo em `modelos.json` com a fonte lida (ou sem leitura, se não houver).
 
 ## Código
 - Regra: `src/lib/vida-real.ts` (puro) e `src/lib/vida-real-texto.ts` (perguntas e exemplos montados dos dados). Testes: `tests/vida-real.test.ts`.

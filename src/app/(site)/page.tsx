@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { QualENaVidaReal } from "@/components/CarroReal";
 import { heroArt } from "@/lib/art";
 import { Icon } from "@/components/Icon";
 import { SearchTrigger } from "@/components/Search";
@@ -126,6 +127,9 @@ export default async function Home() {
           {ferramentas.filter((f) => f.status === "disponivel").slice(0, 3).map((f) => <li key={f.id}><CartaoFerramenta f={f} placement="home" destaque={f.id === "cofres" && cofres.codigos > 0 ? `${plural(cofres.codigos, "código", "códigos")} em ${plural(cofres.comCodigo, "lugar", "lugares")}` : undefined} /></li>)}
         </ul>
       </section>
+
+      {/* 2c. A dúvida que todo mundo tem: qual é o carro de verdade */}
+      <div className="wrap pt-14 sm:pt-20"><QualENaVidaReal placement="home" /></div>
 
       {/* 3. Destaques */}
       {featured.length > 0 && (

@@ -30,6 +30,9 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
+import { CarroNaVidaReal } from "@/components/CarroReal";
+import { carrosDaFicha, faqDoCarroReal } from "@/lib/carro-real";
+import { comCarroReal, getCarrosReais } from "@/server/carro-real";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
 import { achadoDaFicha, montarAchados, regioesComPaginaDeAchados } from "@/lib/grana";
@@ -93,7 +96,9 @@ export default async function EntryPage({ params }: Props) {
   const convidaCofres = codigos.length === 0 && falaDeCofre(entry);
   const guiaDeDinheiro = isGuideKind(entry) && (entry.category_slug === "dinheiro" || entry.tags.some((t) => t === "dinheiro" || t === "tema:dinheiro"));
   // Radar de carros raros: a ficha com veículo catalogado mostra o quadro dele; guia ou ficha de veículo sem registro leva o convite.
-  const veiculos = montarVeiculos(all).filter((v) => v.ficha === entry.id);
+  const veiculos = comCarroReal(montarVeiculos(all).filter((v) => v.ficha === entry.id));
+  // Carro real que cada carro citado lembra: na ficha, o dela em destaque; no artigo, a lista dos citados.
+  const reais = entry.verification_status !== "desmentido" ? carrosDaFicha(entry, getCarrosReais(game)) : { principais: [], citados: [] };
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
   const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
@@ -117,7 +122,7 @@ export default async function EntryPage({ params }: Props) {
   const url = abs(path);
   const shareCtx = { kind: "ficha" as const, url, title: entry.title, category: categoria, spoiler: entry.spoiler_level };
 
-  const faq = entryFaq(entry);
+  const faq = [...entryFaq(entry), ...faqDoCarroReal(reais.principais, entry.category_slug === "veiculos")];
   const toc = [
     codigos.length > 0 && { id: "codigos", label: codigos.length === 1 ? "Código" : "Códigos" },
     !isGuide && { id: "ficha", label: "Ficha da descoberta" },
@@ -125,6 +130,7 @@ export default async function EntryPage({ params }: Props) {
     corpo && { id: "detalhes", label: "Detalhes" },
     entry.common_mistakes.length > 0 && { id: "erros-comuns", label: "Erros comuns" },
     entry.troubleshooting.length > 0 && { id: "problemas", label: "Se não funcionar" },
+    reais.principais.length + reais.citados.length > 0 && { id: "vida-real", label: "Na vida real" },
     { id: "verificacao", label: "Como sabemos" },
     faq.length > 0 && { id: "perguntas", label: "Perguntas frequentes" },
   ].filter(Boolean) as { id: string; label: string }[];
@@ -214,6 +220,8 @@ export default async function EntryPage({ params }: Props) {
 
             {/* Só no artigo de garagens: todas elas, com filtros. */}
             {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}
+
+            {!isGuide && <CarroNaVidaReal principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />}
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
             {doGuia && !entry.app_ref
@@ -317,6 +325,9 @@ export default async function EntryPage({ params }: Props) {
                 <div className="prose"><Markdown remarkPlugins={[remarkGfm]} components={{ h1: "h3", a: ({ href, children }) => <a href={href} rel={href?.startsWith("http") ? "noopener nofollow" : undefined}>{children}</a> }}>{corpo}</Markdown></div>
               </section>
             )}
+
+            {/* No artigo, a tradução vem depois do assunto dele. */}
+            {isGuide && <CarroNaVidaReal principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />}
 
             {entry.common_mistakes.length > 0 && (
               <section aria-labelledby="erros-comuns" className="max-w-3xl">

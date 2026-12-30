@@ -1,4 +1,5 @@
 import "server-only";
+import { realDaFicha } from "./carro-real";
 import { temRelogio } from "@/lib/relogio";
 import { ficaEmGaragem } from "@/lib/garagens";
 import { ehDeAnimal } from "@/lib/animais";
@@ -118,7 +119,7 @@ export function toCard(e: Entry): EntryCardData {
     cat: e.category_slug, catName: e.category_name, icon: e.category_icon,
     region: e.region_slug, regionName: e.region_name, status: e.verification_status, spoiler: e.spoiler_level,
     rewardType: e.reward_type, character: e.character_req && e.character_req.toLowerCase() !== "n/a" ? e.character_req : null,
-    updated: e.updated_at, tags: e.tags, watch: temRelogio(e), garagem: ficaEmGaragem(e), animal: ehDeAnimal(e),
+    updated: e.updated_at, tags: e.tags, watch: temRelogio(e), garagem: ficaEmGaragem(e), animal: ehDeAnimal(e), real: realDaFicha(e),
   };
 }
 

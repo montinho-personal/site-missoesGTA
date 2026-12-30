@@ -21,6 +21,8 @@ function Linha({ l, game, fichas, origem, tipo }: { l: LinhaVR; game: string; fi
       <p className="mt-1 text-xl font-extrabold leading-tight">{l.nomeJogo}</p>
       <p className="mt-0.5 text-sm text-fg-muted">{l.classe} · nome no jogo</p>
       {l.versoes && l.versoes.length > 1 && <p className="mt-2 text-sm text-fg-muted">{l.versoes.length} versões no jogo: {l.versoes.slice(0, 6).join(", ")}{l.versoes.length > 6 ? ` e mais ${l.versoes.length - 6}` : ""}.</p>}
+      {l.verificando && <p className="mt-2 text-sm text-fg-muted"><span data-em-verificacao className="badge tone-gold mr-1.5"><Icon name="radar" size={12} />Em verificação</span>{l.outras?.length ? "As fontes não concordam." : "Por enquanto, só uma origem aponta esse carro."}</p>}
+      {l.outras?.map((o) => <p key={o.real} className="mt-2 text-sm text-fg-muted">Para outra fonte, lembra <strong className="text-fg">{o.real}</strong> ({o.fontes.map((f, i) => <span key={f.url + f.nome}>{i > 0 && ", "}<a className="underline" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a></span>)}).</p>)}
       {l.tambem && <p className="mt-2 text-sm text-fg-muted">Uma das fontes também cita: {l.tambem}.</p>}
       {l.divergencia && <p className="mt-2 text-sm text-orange">{l.divergencia}</p>}
       {onde.length > 0 && (
@@ -29,7 +31,7 @@ function Linha({ l, game, fichas, origem, tipo }: { l: LinhaVR; game: string; fi
         </ul>
       )}
       <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
-        <Link className="link" href={`/${game}/${t.comparar}/?c=${(l.comparar ?? [l.id]).join(",")}`}>Ver as notas</Link>
+        {!l.semNotas && <Link className="link" href={`/${game}/${t.comparar}/?c=${(l.comparar ?? [l.id]).join(",")}`}>Ver as notas</Link>}
         <span className="text-fg-subtle">Fontes: {l.fontes.map((f, i) => <span key={f.url}>{i > 0 && ", "}{f.semLink ? f.nome : <a className="underline" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a>}</span>)}</span>
       </p>
     </li>
@@ -40,6 +42,12 @@ export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos, tipo
   const id = useId();
   const t = T[tipo];
   const [q, setQ] = useState("");
+  // A busca do site e os convites chegam aqui com ?q=.
+  useEffect(() => {
+    const inicial = new URLSearchParams(window.location.search).get("q")?.slice(0, 60);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- a URL só existe no navegador; ler uma vez ao abrir é o caso de uso
+    if (inicial) setQ(inicial);
+  }, []);
   const linhas = useMemo(() => grupos.flatMap((g) => g.linhas), [grupos]);
   const achados = useMemo(() => buscarVidaReal(linhas, q), [linhas, q]);
   const marcas = useMemo(() => buscarMarcas(grupos, q), [grupos, q]);
@@ -81,7 +89,7 @@ export function TradutorVidaReal({ game, grupos, fichas, famosos, exemplos, tipo
             </ul>
           )}
           {buscando && achados.length > 0 && <ul className="mt-4 grid gap-3 sm:grid-cols-2">{achados.map((l) => <Linha key={l.id} l={l} game={game} fichas={fichas} origem="busca" tipo={tipo} />)}</ul>}
-          {nada && <p className="mt-4 text-fg-muted">{tipo === "armas" ? "Ainda não temos essa arma conferida em duas fontes." : "Ainda não temos esse carro conferido em duas fontes."} Não vamos chutar: veja a lista por marca aqui embaixo ou <Link className="link" href={`/enviar-descoberta/?tipo=correcao&assunto=${t.assunto}`}>avise a gente</Link> se você sabe qual é.</p>}
+          {nada && <p className="mt-4 text-fg-muted">{tipo === "armas" ? "Ainda não temos essa arma conferida em duas fontes." : "Ainda não achamos fonte que ligue esse carro ao jogo."} Não vamos chutar: veja a lista por marca aqui embaixo ou <Link className="link" href={`/enviar-descoberta/?tipo=correcao&assunto=${t.assunto}`}>avise a gente</Link> se você sabe qual é.</p>}
         </div>
       </section>
 

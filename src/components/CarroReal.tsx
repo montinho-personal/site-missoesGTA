@@ -1,0 +1,98 @@
+// "Na vida real": o carro de verdade que cada carro do jogo lembra, em toda página que fala de carro (docs/27, seção 7).
+import Link from "next/link";
+import { Icon } from "./Icon";
+import { TrackLink } from "./client";
+import { linkDaLista, nomeReal, realDe, type CarroReal, type Leitura } from "@/lib/carro-real";
+import type { FonteVR } from "@/lib/vida-real";
+
+const juntar = (i: number, n: number) => (i === 0 ? "" : i === n - 1 ? " e " : ", ");
+function Fontes({ fontes }: { fontes: FonteVR[] }) {
+  return <>{fontes.map((f, i) => <span key={f.url + f.nome}>{juntar(i, fontes.length)}<a className="underline underline-offset-2 hover:text-fg" href={f.url} rel="noopener nofollow" target="_blank">{f.nome}</a></span>)}</>;
+}
+const SeloVerificando = () => <span data-em-verificacao className="badge tone-gold"><Icon name="radar" size={12} />Em verificação</span>;
+
+function Leituras({ leituras }: { leituras: Leitura[] }) {
+  return <ul className="mt-2 flex flex-col gap-1 text-[0.95rem] text-fg-muted">{leituras.map((l) => <li key={nomeReal(l)}><strong className="text-fg">{nomeReal(l)}</strong>, segundo <Fontes fontes={l.fontes} />.</li>)}</ul>;
+}
+
+function Principal({ c }: { c: CarroReal }) {
+  const divergem = c.leituras.length > 1;
+  return (
+    <li data-carro-real={c.id} data-estado={c.estado} className="rounded-xl border border-ink-600 bg-ink-900/60 p-3.5 sm:p-4">
+      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-4">
+        <p><span className="block text-xs text-fg-subtle">No jogo</span><span className="font-display text-lg font-extrabold leading-tight">{c.nome}</span></p>
+        {c.leituras.length > 0 && <>
+          <Icon name="arrow" size={20} className="text-cyan rotate-90 sm:rotate-0 shrink-0" />
+          <p><span className="block text-xs text-fg-subtle">Na vida real, lembra</span><span className="font-display text-xl font-black leading-tight text-cyan">{realDe(c)}</span></p>
+        </>}
+      </div>
+      {c.estado === "conferido" && <p className="mt-2.5 text-sm text-fg-subtle">Fontes que concordam: <Fontes fontes={c.leituras[0].fontes} />.</p>}
+      {c.estado === "verificando" && <div className="mt-2.5"><SeloVerificando />
+        {divergem ? <><p className="mt-2 text-[0.95rem] text-fg-muted">As fontes não concordam:</p><Leituras leituras={c.leituras} /></>
+          : <p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? "Por enquanto, só uma origem aponta esse carro."} Quem diz: <Fontes fontes={c.leituras[0].fontes} />.</p>}
+      </div>}
+      {c.estado === "sem-fonte" && <div className="mt-2.5"><SeloVerificando /><p className="mt-2 text-[0.95rem] text-fg-muted">{c.nota ?? "Ainda não achamos fonte que diga qual é o carro de verdade."}</p></div>}
+      {c.tambem && <p className="mt-1.5 text-sm text-fg-subtle">Também citam: {c.tambem}.</p>}
+    </li>
+  );
+}
+
+function Citado({ c, game }: { c: CarroReal; game: string }) {
+  return (
+    <li data-carro-real={c.id} data-estado={c.estado} className="py-2.5">
+      <span className="font-semibold">{c.nome}</span>{" "}
+      {c.leituras.length > 0 ? <><span className="text-fg-subtle">lembra</span> <Link href={linkDaLista(game, c)} className="link">{realDe(c)}</Link></> : <span className="text-fg-subtle">ainda sem fonte do carro real</span>}
+      {c.estado === "verificando" && <span className="block text-sm text-fg-subtle">Em verificação: {c.leituras.map((l, i) => <span key={nomeReal(l)}>{i > 0 && "; "}{c.leituras.length > 1 && `${nomeReal(l)}, segundo `}<Fontes fontes={l.fontes} /></span>)}.</span>}
+    </li>
+  );
+}
+
+/** Na ficha e no artigo. O carro da ficha vem grande; os outros citados vêm em lista. */
+export function CarroNaVidaReal({ principais, citados, game, context }: { principais: CarroReal[]; citados: CarroReal[]; game: string; context: string }) {
+  if (principais.length + citados.length === 0) return null;
+  const abertos = citados.slice(0, principais.length ? 3 : 5), resto = citados.slice(abertos.length);
+  const um = principais.length + citados.length === 1;
+  return (
+    <section id="vida-real" data-vida-real aria-labelledby="h-vida-real" className="card border-cyan/50 p-5 sm:p-6 max-w-3xl scroll-mt-24">
+      <h2 id="h-vida-real" className="label text-cyan inline-flex items-center gap-2"><Icon name="car" size={16} />{um ? "Qual é na vida real?" : "Quais são na vida real?"}</h2>
+      {principais.length > 0 && <ul className="mt-3 flex flex-col gap-3">{principais.map((c) => <Principal key={c.id} c={c} />)}</ul>}
+      {citados.length > 0 && <>
+        {principais.length > 0 && <p className="mt-4 text-sm text-fg-subtle">Também citados aqui:</p>}
+        <ul className="mt-1 divide-y divide-ink-600">{abertos.map((c) => <Citado key={c.id} c={c} game={game} />)}</ul>
+        {resto.length > 0 && <details><summary className="cursor-pointer py-2.5 font-semibold text-cyan">Ver mais {resto.length}</summary><ul className="divide-y divide-ink-600">{resto.map((c) => <Citado key={c.id} c={c} game={game} />)}</ul></details>}
+      </>}
+      <p className="mt-3"><TrackLink href={linkDaLista(game, principais[0])} className="link inline-flex items-center gap-1.5 py-1.5 font-semibold" event="article_tool_cta_clicked" params={{ tool: "vida-real", placement: "ficha_vida_real", context }}>Ver todos os carros e o nome real<Icon name="arrow" size={15} /></TrackLink></p>
+      <p className="text-sm text-fg-subtle">É semelhança apontada pela imprensa, não licença oficial.</p>
+    </section>
+  );
+}
+
+const PARES = {
+  veiculos: { rota: "carros-da-vida-real", titulo: "Que carro é esse na vida real?", texto: "O jogo troca o nome de todos. Digite o real ou o do jogo e a gente traduz.", ex: "Ex.: Ferrari, Skyline ou Banshee", botao: "Ver todos os carros reais", tool: "vida-real", icone: "car",
+    pares: [["Ferrari SF90", "Itali RSX", "ferrari"], ["Lamborghini Urus", "Toros", "lamborghini"], ["McLaren Senna", "Emerus", "mclaren"], ["Skyline GT-R", "Elegy '90", "nissan"]] },
+  armas: { rota: "armas-da-vida-real", titulo: "Que arma é essa na vida real?", texto: "O jogo troca o nome de todas. Digite a real ou a do jogo e a gente traduz.", ex: "Ex.: AK-47, Glock ou KZ-59", botao: "Ver todas as armas reais", tool: "vida-real-armas", icone: "target",
+    pares: [["AK-47", "KZ-59", "ak-47"], ["Glock 17", "K17", "glock"], ["Desert Eagle", "Kalinga .50", "desert-eagle"], ["Uzi", "Vatra", "uzi"]] },
+} as const;
+
+/** O convite que aparece em todo lugar de carro (e de arma): quatro traduções prontas e a busca. */
+export function QualENaVidaReal({ tipo = "veiculos", game = "gta-6", placement }: { tipo?: keyof typeof PARES; game?: string; placement: string }) {
+  const p = PARES[tipo], rota = `/${game}/${p.rota}/`, id = `vr-${tipo}-${placement}`;
+  return (
+    <aside data-qual-na-vida-real={tipo} aria-labelledby={id} className="card border-cyan/50 p-4 sm:p-6 no-print">
+      <p id={id} className="font-display text-xl sm:text-2xl font-extrabold leading-tight flex items-center gap-2.5"><Icon name={p.icone} size={22} className="text-cyan shrink-0" />{p.titulo}</p>
+      <p className="mt-1.5 text-fg-muted">{p.texto}</p>
+      <ul className="mt-3.5 grid grid-cols-2 lg:grid-cols-4 gap-2">
+        {p.pares.map(([real, jogo, ancora]) => (
+          <li key={real}><TrackLink href={`${rota}#${ancora}`} className="flex h-full flex-col rounded-xl border border-ink-600 bg-ink-900/60 px-3 py-2.5 no-underline hover:border-cyan" event="article_tool_cta_clicked" params={{ tool: p.tool, placement, context: ancora }}>
+            <span className="text-sm text-fg-subtle">{real}</span><span className="font-display font-extrabold leading-tight text-fg"><span className="text-cyan" aria-hidden="true">→ </span>{jogo}</span></TrackLink></li>
+        ))}
+      </ul>
+      <form action={rota} role="search" className="mt-3.5 flex gap-2">
+        <label className="sr-only" htmlFor={`${id}-q`}>{p.titulo}</label>
+        <input id={`${id}-q`} name="q" type="search" className="field grow min-w-0" placeholder={p.ex} autoComplete="off" enterKeyHint="search" />
+        <button type="submit" className="btn btn-primary shrink-0">Traduzir</button>
+      </form>
+      <p className="mt-2.5"><TrackLink href={rota} className="link inline-flex items-center gap-1.5 py-1.5" event="article_tool_cta_clicked" params={{ tool: p.tool, placement, context: "todos" }}>{p.botao}<Icon name="arrow" size={15} /></TrackLink></p>
+    </aside>
+  );
+}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { QualENaVidaReal } from "@/components/CarroReal";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
@@ -72,6 +73,7 @@ export default async function CarrosRaros({ params }: Props) {
       </header>
 
       <RadarDeVeiculos veiculos={vs} game={g.slug} exemplos={EXEMPLOS_DE_VEICULO} appBase={(await appUrl()).replace(/\/$/, "")} somaveis={somaveis} />
+      <div className="mt-10"><QualENaVidaReal game={g.slug} placement="carros_raros" /></div>
 
       {(grupos.length > 0 || regioes.length > 0) && (
         <section className="mt-14" aria-labelledby="h-grupos">
