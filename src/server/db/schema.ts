@@ -1966,4 +1966,9 @@ update entries set body_md = replace(body_md, '## Leia também
       update entries set body_md = replace(body_md, '5. **No fim:** acrobacias, drones e desafios.', '5. **No fim:** acrobacias, como os [25 saltos BASE](/gta-6/dicas/base-jump/), drones e desafios.'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/gta-6/dicas/base-jump/%';
     `,
   },
+  {
+    // Short do próprio canal na ficha brooks: só o seed relê tip-videos.json.
+    id: "185_short_proprio_brooks",
+    sql: `select 1;`,
+  },
 ];
