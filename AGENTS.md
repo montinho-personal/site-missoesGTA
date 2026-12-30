@@ -93,6 +93,18 @@ Vale para foto, vídeo, capa e imagem de carro (e moto, barco, picape) em tudo d
 - As capas vêm do YouTube. Quando a de lá não mostra bem o carro, o site usa uma capa própria (`public/arte/capas/`, lista `CAPAS_PROPRIAS` em `src/lib/video-url.ts`), feita na sessão do app e aprovada pelo dono. O canal não muda. É exceção à regra do mapa, abaixo, só para essas capas (decisão do dono em 29/12/2026).
 - Trocar imagem já publicada: só depois de o dono ver a lista. A de 28/12 está em `docs/pesquisa/2026-12-28-capas-de-carros.md`.
 
+## Arte-resumo dos artigos (pedido do Montinho, 30/12/2026)
+
+Artigo sem foto ganha uma imagem nossa com os números dele. "Pensa sempre nela como vai ficar nos compartilhamentos e também no SEO."
+
+- Dados em `src/lib/artes-resumo.ts`; imagens geradas com `npm run artes` (precisa de Playwright). Sem migração.
+- Sempre duas versões: a quadrada (1200×1200), dentro do artigo, e a deitada (1200×630), que é a imagem do link no WhatsApp, Instagram, Facebook e X. A deitada leva só três dados, em letra grande, com a ilustração à mostra.
+- Cada arte entra sozinha no artigo (com alt e legenda), no schema `Article.image`, no `og:image` e no sitemap de imagens.
+- Nome do arquivo e alt dizem o que a imagem mostra, sem encher de palavra-chave. Todo número precisa estar no texto do artigo (há teste).
+- Mudou o número no artigo: mude na arte, gere de novo e suba a `versao`, porque os aplicativos guardam a imagem antiga pelo endereço.
+- Fundo só com ilustração nossa (`public/arte/` e `arte-fontes/`). Nada de cena do jogo.
+- Olhe as duas versões no tamanho de celular antes de publicar.
+
 ## Mapa oficial de Leonida (decisão do dono em 23/12/2026)
 - O Montinho decidiu usar o mapa do jogo ("É decisão minha, pode fazer!"), avisado do risco de pedido de retirada. No app é a D-083.
 - No site, só a página `/gta-6/mapa/` mostra a imagem (`public/arte/mapa-leonida.webp`, montada com os ladrilhos do app), com crédito "Mapa de Leonida: Rockstar Games" e botão para o mapa do app.

@@ -9,6 +9,8 @@ import { entryUrl, getCtas, getEntry, getEntryChanges, getPublishedEntries, near
 import { TipVideos } from "@/components/TipVideos";
 import { VideoDoCanal } from "@/components/VideoDoCanal";
 import { VerNoInstagram } from "@/components/VerNoInstagram";
+import { ArteDoArtigo } from "@/components/ArteDoArtigo";
+import { ALTURA_COMPARTILHAR, arteDoArtigo, caminhoDaArte, caminhoDeCompartilhar, LADO, maisNova } from "@/lib/artes-resumo";
 import { QuadroDeGaragens } from "@/components/QuadroDeGaragens";
 import { MontinhoTreino } from "@/components/MontinhoTreino";
 import { campanhaDoTreino } from "@/lib/treino";
@@ -23,7 +25,7 @@ import { saleConfig } from "@/server/mercadopago";
 import { AppPitch } from "@/components/AppPitch";
 import { AppQuickPitch } from "@/components/AppQuickPitch";
 import { notFoundOrRedirect } from "@/server/route-helpers";
-import { breadcrumbLd, faqLd, pageMeta } from "@/lib/seo";
+import { breadcrumbLd, faqLd, imagemLd, pageMeta } from "@/lib/seo";
 import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/seo-entry";
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, canal, site } from "@/lib/site";
@@ -51,9 +53,11 @@ export async function generateMetadata({ params }: Props) {
   const { game, categoria, slug } = await params;
   const e = await getEntry(game, categoria, slug);
   if (!e) return {};
+  const arte = arteDoArtigo(e.id);
   return pageMeta({
     title: withBrand(entrySeoTitle(e)), absoluteTitle: true, description: entrySeoDescription(e),
-    path: entryUrl(e), type: "article", published: e.published_at, modified: e.updated_at,
+    path: entryUrl(e), type: "article", published: e.published_at, modified: maisNova(e.updated_at, arte),
+    imagem: arte && { url: caminhoDeCompartilhar(arte), alt: arte.alt },
   });
 }
 
@@ -131,17 +135,25 @@ export default async function EntryPage({ params }: Props) {
   const videosLd = (entry.app_ref ? doCanal.slice(0, 1) : doCanal).map((v) => videoDoGuiaLd(v, entry.direct_answer || entry.summary, !entry.app_ref)).filter((v) => v !== null);
   const videoLd = videosLd.length > 1 ? videosLd : videosLd[0] ?? null;
   const apelidos = apelidosDe(entry.app_ref);
+  const arte = arteDoArtigo(entry.id);
+  const imagensLd = [
+    ...(arte ? [
+      imagemLd({ url: caminhoDaArte(arte), largura: LADO, altura: LADO, alt: arte.alt, legenda: arte.legenda }),
+      imagemLd({ url: caminhoDeCompartilhar(arte), largura: LADO, altura: ALTURA_COMPARTILHAR, alt: arte.alt }),
+    ] : []),
+    ...entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url),
+  ];
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
       breadcrumbLd(crumbs, path),
       {
         "@type": "Article", "@id": `${url}#article`, mainEntityOfPage: url, headline: entry.title, description: entry.direct_answer || entry.summary,
-        inLanguage: "pt-BR", datePublished: entry.published_at, dateModified: entry.updated_at, articleSection: entry.category_name,
+        inLanguage: "pt-BR", datePublished: entry.published_at, dateModified: maisNova(entry.updated_at, arte), articleSection: entry.category_name,
         author: { "@type": "Organization", name: entry.author_name ?? site.name, url: abs("/sobre/") },
         publisher: { "@type": "Organization", name: site.name, url: abs("/") },
         about: { "@type": "VideoGame", name: "Grand Theft Auto VI" },
-        ...(entry.media.filter((m) => m.tipo === "imagem").length ? { image: entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url) } : {}),
+        ...(imagensLd.length ? { image: imagensLd } : {}),
         citation: entry.sources.map((s) => s.url),
         ...(videoLd ? { video: videoLd } : {}),
       },
@@ -196,6 +208,9 @@ export default async function EntryPage({ params }: Props) {
 
             {/* O código é o que a pessoa veio buscar: fica logo abaixo da resposta, antes de qualquer convite. */}
             <CodigosDaFicha entryId={entry.id} itens={codigos} game={game} regiao={regiaoDosCofres} />
+
+            {/* Arte-resumo nossa: os números do artigo numa imagem, logo depois da resposta. */}
+            {arte && <ArteDoArtigo arte={arte} />}
 
             {/* Só no artigo de garagens: todas elas, com filtros. */}
             {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}

@@ -957,6 +957,14 @@ if (PW) {
   const liga = async (pth) => (await (await fetch(BASE + pth)).text()).includes("/gta-6/missoes-e-eventos/");
   ok("categoria de missões secretas, perdíveis, mapa, cofres, calculadora, dinheiro escondido e carros raros ligam para o localizador", (await Promise.all(["/gta-6/missoes-secretas/", "/gta-6/perdiveis/", "/gta-6/mapa/vice-city/", "/gta-6/codigos-de-cofres/", "/gta-6/calculadora-de-dinheiro/", "/gta-6/dinheiro-escondido/", "/gta-6/carros-raros/"].map(liga))).every(Boolean));
   ok("a categoria de missões secretas continua dona do próprio título", /<title>[^<]*Missões secretas/i.test(await (await fetch(BASE + "/gta-6/missoes-secretas/")).text()) && !/<title>[^<]*Missões secretas de/i.test(mh));
+  {
+    const h = await (await fetch(BASE + "/gta-6/dicas/base-jump/")).text(), arq = "/arte/artigos/base-jump-gta-6-onde-ficam-25-saltos";
+    const og = /<meta property="og:image" content="([^"]+)"/.exec(h)?.[1] ?? "", figura = /<figure data-arte-resumo[\s\S]*?<\/figure>/.exec(h)?.[0] ?? "";
+    ok("artigo com arte-resumo: imagem com alt e legenda, no schema, no sitemap e no link compartilhado", figura.includes(arq + ".webp") && /alt="[^"]{60,}"/.test(figura) && figura.includes("<figcaption") && og.endsWith(arq + "-compartilhar.jpg") && h.includes('"@type":"ImageObject"') && sm.includes(arq + ".webp</image:loc>"));
+    const pega = await Promise.all([arq + ".webp", arq + "-compartilhar.jpg"].map((c) => fetch(BASE + c)));
+    ok("arquivos da arte-resumo respondem como imagem", pega.every((r) => r.status === 200 && /^image\//.test(r.headers.get("content-type") ?? "")));
+    ok("artigo sem arte-resumo continua com a imagem de compartilhamento gerada", /<meta property="og:image" content="[^"]*\/og\/\?p=/.test(await (await fetch(BASE + "/gta-6/dicas/roupas-secretas/")).text()));
+  }
   const fc = await (await fetch(BASE + "/gta-6/missoes-secretas/cool-dog/")).text();
   ok("ficha de missão mostra o quadro do corre no lugar do quadro do achado, sem segunda página", fc.includes('id="corre"') && !fc.includes('id="achado"') && (fc.match(/<h1[\s>]/g) || []).length === 1);
   ok("ficha que é só lugar com dinheiro continua com o quadro do achado", (await (await fetch(BASE + "/gta-6/dinheiro/quatro-cavaleiros/")).text()).includes('id="achado"'));
