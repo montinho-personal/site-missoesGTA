@@ -589,6 +589,12 @@ if (PW) {
   await busca.fill("zzzqqq xyzw"); await page.waitForTimeout(1200);
   ok("busca sem resultado não inventa e convida a enviar o achado", (await vis.count()) === 0 && (await page.getByText("Essa nave ainda não apareceu no nosso radar.").count()) === 1);
   await busca.fill(""); await page.waitForTimeout(300);
+  // Rastreador (dono, 30/12/2026): filtro por tipo, etiqueta em cada veículo e a linha do veículo antes da missão.
+  await page.getByRole("button", { name: /^Filtros/ }).click();
+  await page.getByRole("button", { name: /^Rastreador avançado/ }).click(); await page.waitForTimeout(300);
+  { const n = await vis.count(); const comEtiqueta = await page.locator('li:not([hidden]) > [data-veiculo]:has([data-rastreador="avancado"])').count();
+    ok("filtro de rastreador: só quem a ficha diz, com a etiqueta e a missão em segundo plano", n > 0 && n < total && comEtiqueta === n && (await page.locator('li:not([hidden]) > [data-veiculo] [data-onde-encontrar] a').count()) === n, `${n}/${total}, ${comEtiqueta}`); }
+  await page.getByRole("button", { name: /^Rastreador avançado/ }).click(); await page.getByRole("button", { name: /^Filtros/ }).click(); await page.waitForTimeout(300);
   await page.getByRole("tab", { name: /Que carro/ }).click();
   await page.getByRole("button", { name: "Rosa", exact: true }).click(); await page.waitForTimeout(300);
   const rosas = ["pfister-growler-rosa", "declasse-gin-tulip", "invetero-vice-vinyl-coquette"]; // todos os rosas do catálogo: empatam em primeiro

@@ -47,9 +47,29 @@ export interface Veiculo extends VeiculoBase {
   /** true/false = a ficha diz; null = a ficha não diz. */
   perdivel: boolean | null; voltaAAparecer: boolean | null;
   precisao: PinPrecision | null; selo: VerificationStatus; spoiler: SpoilerLevel; conferidoEm: string | null; atualizado: string; appRef: string | null;
+  /** Rastreador: o do catálogo ou, na ficha de um veículo só, o das linhas "Ficha técnica". Vazio = a ficha não diz. Dois = as fontes discordam. */
+  rastreadores: Rastreador[];
   /** Id que o comparador do app aceita: só fichas da categoria Veículos (confirmado com a sessão do app em 08/12/2026). */
   refComparador: string | null;
 }
+
+export type Rastreador = NonNullable<VeiculoBase["rastreador"]>;
+/** Na ordem do menos para o mais arriscado. Pedido do dono em 30/12/2026: saber de cara se tem rastreador e de que tipo. */
+export const RASTREADORES: readonly { id: Rastreador; nome: string; curto: string; tom: string }[] = [
+  { id: "nao", nome: "Sem rastreador", curto: "sem rastreador", tom: "ok" },
+  { id: "sim", nome: "Rastreador comum", curto: "rastreador comum", tom: "gold" },
+  { id: "avancado", nome: "Rastreador avançado", curto: "rastreador avançado", tom: "orange" },
+];
+const TIPO_DO_RASTREADOR: Record<string, Rastreador> = { "não": "nao", nao: "nao", sim: "sim", "avançado": "avancado", avancado: "avancado" };
+/** Lê "- Ficha técnica: ...; rastreador avançado; ..." (cada linha é uma fonte). Sem a linha, devolve vazio: nada é deduzido. */
+export function rastreadoresDoTexto(corpo: string | null | undefined): Rastreador[] {
+  const achados = new Set<Rastreador>();
+  for (const m of (corpo ?? "").matchAll(/- Ficha técnica: [^\n]*/g)) { const t = /rastreador (não|nao|sim|avançado|avancado)/i.exec(m[0])?.[1].toLowerCase(); if (t) achados.add(TIPO_DO_RASTREADOR[t]); }
+  return RASTREADORES.map((r) => r.id).filter((id) => achados.has(id));
+}
+const juntarRastreadores = (doCatalogo: Rastreador | null, doTexto: Rastreador[]) => RASTREADORES.map((r) => r.id).filter((id) => id === doCatalogo || doTexto.includes(id));
+/** "sem rastreador", "rastreador comum ou rastreador avançado". Nulo quando a ficha não diz. */
+export const rotuloDoRastreador = (rs: Rastreador[]): string | null => (rs.length ? rs.map((id) => RASTREADORES.find((r) => r.id === id)!.curto).join(" ou ") : null);
 
 const simNao = (t: string | null | undefined): boolean | null => { const s = (t ?? "").trim().toLowerCase(); return s.startsWith("sim") ? true : s.startsWith("não") || s.startsWith("nao") ? false : null; };
 const semNa = (t: string | null) => (t && t.trim().toLowerCase() !== "n/a" ? t : null);
@@ -67,6 +87,7 @@ export function montarVeiculos(fichas: FichaDeVeiculo[], catalogo: VeiculoBase[]
       requisitos: semNa(f.requirements), condicoes: semNa(f.conditions), personagem: semNa(f.character_req),
       perdivel: simNao(f.missable), voltaAAparecer: simNao(f.repeatable),
       precisao: f.pin_precision, selo: f.verification_status, spoiler: f.spoiler_level, conferidoEm: f.last_verified_on, atualizado: f.updated_at, appRef: f.app_ref ?? null,
+      rastreadores: juntarRastreadores(b.rastreador, catalogo.filter((x) => x.ficha === b.ficha).length === 1 ? rastreadoresDoTexto(f.body_md) : []),
       refComparador: f.category_slug === "veiculos" ? f.app_ref ?? null : null,
     });
   }
@@ -113,7 +134,7 @@ const GENERICAS = new Set(["carro", "carros", "carango", "nave", "naves", "maqui
 interface Doc { id: string; nome: string; fabricante: string; estilo: string; cores: string; marcas: string; lembra: string; regiao: string; onde: string; apoio: string }
 const paraDoc = (v: Veiculo): Doc => ({
   id: v.id, nome: `${v.nome} ${v.versaoDe ?? ""}`, fabricante: v.fabricante ?? "", estilo: `${v.estilo ? estiloNome[v.estilo] : ""} ${tipoNome[v.tipo]}`, cores: v.cores.map((c) => corNome[c]).join(" "),
-  marcas: v.marcas.join(" "), lembra: v.lembra ?? "", regiao: v.regiaoNome ?? "", onde: `${v.onde ?? ""} ${v.referencia ?? ""}`,
+  marcas: `${v.marcas.join(" ")} ${rotuloDoRastreador(v.rastreadores) ?? ""}`, lembra: v.lembra ?? "", regiao: v.regiaoNome ?? "", onde: `${v.onde ?? ""} ${v.referencia ?? ""}`,
   apoio: `${v.fichaTitulo} veiculo de destaque standout ${v.unico ? "unico exclusivo" : ""} ${v.raridade === "especial" ? "versao especial" : ""}`,
 });
 export function indiceDeVeiculos(veiculos: Veiculo[]) {
@@ -148,16 +169,17 @@ export function buscarVeiculos(ms: MiniSearch<Doc>, q: string): { id: string; ca
 }
 
 // ---------- Filtros (só o que os dados sustentam) ----------
-export interface Filtro { tipo?: TipoDeVeiculo; estilo?: Estilo; cor?: Cor; regiao?: string; raridade?: Raridade; fabricante?: string; comVenda?: boolean }
+export interface Filtro { tipo?: TipoDeVeiculo; estilo?: Estilo; cor?: Cor; regiao?: string; raridade?: Raridade; fabricante?: string; comVenda?: boolean; rastreador?: Rastreador }
 export function filtrar(vs: Veiculo[], f: Filtro): Veiculo[] {
   return vs.filter((v) => (!f.tipo || v.tipo === f.tipo) && (!f.estilo || v.estilo === f.estilo) && (!f.cor || v.cores.includes(f.cor)) && (!f.regiao || v.regiao === f.regiao)
-    && (!f.raridade || v.raridade === f.raridade) && (!f.fabricante || v.fabricante === f.fabricante) && (!f.comVenda || v.venda !== null));
+    && (!f.raridade || v.raridade === f.raridade) && (!f.fabricante || v.fabricante === f.fabricante) && (!f.comVenda || v.venda !== null) && (!f.rastreador || v.rastreadores.includes(f.rastreador)));
 }
 /** As opções de cada filtro com a contagem. Opção sem nenhum veículo não aparece. */
 export function opcoes(vs: Veiculo[]) {
   const conta = <K extends string>(chaves: (v: Veiculo) => K[]) => { const m = new Map<K, number>(); for (const v of vs) for (const k of chaves(v)) m.set(k, (m.get(k) ?? 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
   return {
     tipos: conta((v) => [v.tipo]), estilos: conta((v) => (v.estilo ? [v.estilo] : [])), cores: conta((v) => v.cores), raridades: conta((v) => [v.raridade]),
+    rastreadores: RASTREADORES.map((r) => [r.id, vs.filter((v) => v.rastreadores.includes(r.id)).length] as [Rastreador, number]).filter(([, n]) => n > 0),
     fabricantes: conta((v) => (v.fabricante ? [v.fabricante] : [])).filter(([, n]) => n >= 2),
     regioes: [...new Map(vs.filter((v) => v.regiao).map((v) => [v.regiao!, v.regiaoNome ?? v.regiao!]))].map(([slug, nome]) => ({ slug, nome, total: vs.filter((v) => v.regiao === slug).length })).sort((a, b) => b.total - a.total),
   };

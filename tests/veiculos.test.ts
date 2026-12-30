@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { catalogoDeVeiculos } from "../src/lib/veiculos-catalogo";
-import { linkDoComparador, objetivoDoVeiculo, identificar, buscarVeiculos, corNome, estiloNome, filtrar, gruposComPagina, indiceDeVeiculos, montarVeiculos, opcoes, planejarCacada, progressoDaColecao, raridadeDe, regioesComPaginaDeVeiculos, type FichaDeVeiculo } from "../src/lib/veiculos";
+import { rastreadoresDoTexto, rotuloDoRastreador, linkDoComparador, objetivoDoVeiculo, identificar, buscarVeiculos, corNome, estiloNome, filtrar, gruposComPagina, indiceDeVeiculos, montarVeiculos, opcoes, planejarCacada, progressoDaColecao, raridadeDe, regioesComPaginaDeVeiculos, type FichaDeVeiculo } from "../src/lib/veiculos";
 import entries from "../content/seed/entries.json";
 import radar from "../content/seed/radar-entries.json";
 import regions from "../content/seed/regions.json";
@@ -149,5 +149,26 @@ describe("comparador do app", () => {
     for (const v of vs) expect(v.refComparador, v.id).toBe(v.url.includes("/veiculos/") ? v.appRef : null);
     expect(vs.find((v) => v.appRef === "portal-vice-city")?.refComparador ?? null).toBeNull();
     expect(vs.find((v) => v.appRef === "growler-vanessa")?.refComparador).toBe("growler-vanessa");
+  });
+});
+
+describe("rastreador do veículo (dono, 30/12/2026)", () => {
+  it("lê só as linhas Ficha técnica, sem deduzir", () => {
+    expect(rastreadoresDoTexto("- Ficha técnica: venda US$ 1.000; rastreador avançado; alarme sim (fonte: a)")).toEqual(["avancado"]);
+    expect(rastreadoresDoTexto("- Ficha técnica: rastreador não (fonte: a)\n- Ficha técnica: rastreador sim (fonte: b)")).toEqual(["nao", "sim"]);
+    expect(rastreadoresDoTexto("O carro não tem rastreador nenhum.")).toEqual([]);
+    expect(rastreadoresDoTexto(null)).toEqual([]);
+    expect(rotuloDoRastreador(["nao", "avancado"])).toBe("sem rastreador ou rastreador avançado");
+    expect(rotuloDoRastreador([])).toBeNull();
+  });
+  it("filtro e contagem batem, e quem a ficha não diz fica de fora dos três", () => {
+    const o = opcoes(vs).rastreadores;
+    expect(o.length).toBe(3);
+    for (const [k, n] of o) { const f = filtrar(vs, { rastreador: k }); expect(f.length).toBe(n); for (const v of f) expect(v.rastreadores).toContain(k); }
+    expect(vs.filter((v) => v.rastreadores.length === 0).length).toBeGreaterThan(5);
+    expect(vs.find((v) => v.id === "bravado-youga-xl-canarinho")!.rastreadores).toEqual(["nao"]);
+    // ficha com mais de um veículo no catálogo: a linha técnica não diz de qual é, então só vale o catálogo
+    for (const v of vs.filter((x) => vs.filter((y) => y.ficha === x.ficha).length > 1)) expect(v.rastreadores).toEqual(v.rastreador ? [v.rastreador] : []);
+    expect(primeiro("sem rastreador")).toBeTruthy();
   });
 });
