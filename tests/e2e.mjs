@@ -47,6 +47,7 @@ ok("admin/entradas exige login", [302, 303, 307].includes(await status("/admin/e
 {
   const pg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text();
   const home = await (await fetch(BASE + "/")).text();
+  ok("home: cada novidade tem imagem (mapa com pino ou ilustração), nunca só o ícone, e o crédito do mapa", (home.match(/data-novidade-imagem="(mapa|arte)"/g) ?? []).length === (home.match(/data-novidade=/g) ?? []).length && /data-novidade-imagem="mapa"[\s\S]{0,400}\/arte\/mapa\/2\/\d-\d\.webp/.test(home) && /data-novidade-premio/.test(home) && /data-novidade-selo/.test(home) && home.includes("Mapa de Leonida: Rockstar Games"));
   { const idx = await (await fetch(BASE + "/search-index.json")).json(); const capri = idx.find((d) => d.id === "gta6-policiais-de-capri"); ok("busca: apelido popular no índice (milícia -> Capri Cops), sem aparecer no cartão", !!capri && capri.aliases.includes("milícia") && !String(capri.title).toLowerCase().includes("milícia")); }
   ok("home: novidades do app em destaque, com data, até 6 missões e link rastreável para o app", /data-novidades/.test(home) && (home.match(/data-novidade=/g) ?? []).length >= 3 && (home.match(/data-novidade=/g) ?? []).length <= 6 && home.includes("utm_medium=home_novidades") && home.indexOf("data-novidades") < home.indexOf("h-quem"));
   { const cg = await (await fetch(BASE + "/gta-6/dinheiro/caranguejo/")).text(); const cp = await (await fetch(BASE + "/gta-6/missoes-secretas/missao-secreta-policiais-de-capri/")).text();

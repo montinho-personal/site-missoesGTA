@@ -20,3 +20,12 @@ export function novasDaSemana(fichas: FichaNova[]): number {
   const corte = new Date(Date.parse(`${ultima}T12:00:00Z`) - 6 * 86400000).toISOString().slice(0, 10);
   return datas.filter((d) => d >= corte).length;
 }
+
+/** Selo curto do prêmio, para ir em cima da imagem do cartão. Só diz o tipo e o valor que a ficha tem; sem tipo conhecido, não há selo. */
+const TIPO_DO_PREMIO: Record<string, string> = { veiculo: "Veículo", arma: "Arma", item: "Item", dinheiro: "Dinheiro", conquista: "Conquista" };
+export function seloDoPremio(f: { reward_type: string | null; reward_value?: number | null }): string | null {
+  const tipo = TIPO_DO_PREMIO[f.reward_type ?? ""];
+  if (!tipo) return null;
+  const valor = typeof f.reward_value === "number" && f.reward_value > 0 ? `US$ ${Math.round(f.reward_value).toLocaleString("pt-BR")}` : "";
+  return f.reward_type === "dinheiro" ? valor || "Prêmio: dinheiro" : valor ? `${tipo} · ${valor}` : `Prêmio: ${tipo.toLowerCase()}`;
+}
