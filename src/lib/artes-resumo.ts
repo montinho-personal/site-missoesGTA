@@ -142,6 +142,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Os 5 níveis do perfil criminal do GTA 6, do melhor ao pior: Profissional, Hostil, Brutal, Psicopata e Irremediável, que é permanente.",
     legenda: "Os 5 níveis, do mais limpo ao que não tem volta.",
   },
+  "gta6-antes-do-fim-do-capitulo-5": {
+    arquivo: "antes-do-fim-do-capitulo-5-gta-6-o-que-deixar-pronto", versao: 1, data: "2026-12-31", fundo: "public/arte/missoes-secretas.webp", posicao: "50% 35%",
+    titulo: "Antes do fim do Capítulo 5", sub: "O que deixar pronto no GTA 6",
+    itens: [
+      { n: "1", t: "US$ 150.000", d: "Na conta, para pagar o Abe" }, { n: "2", t: "US$ 2 milhões", d: "Na poupança, para o melhor final" },
+      { n: "3", t: "Relacionamento", d: "No máximo: 4 de 4" }, { n: "4", t: "Perfil criminal", d: "Do Jason e da Lucia" },
+      { n: "5", t: "Salve à parte", d: "Antes de aceitar o aviso no escritório do Abe" },
+    ],
+    link: [["US$", "150 mil ao Abe"], ["US$", "2 mi na conta da família"], ["4/4", "No amor"]],
+    alt: "O que deixar pronto antes do fim do Capítulo 5 do GTA 6: US$ 150.000 para o Abe, US$ 2 milhões na poupança, relacionamento 4 de 4, perfil criminal dos dois e um salvamento à parte.",
+    legenda: "O que deixar pronto antes do último ponto sem volta.",
+  },
+  "gta6-depois-de-zerar": {
+    arquivo: "o-que-fazer-depois-de-zerar-gta-6", versao: 1, data: "2026-12-31", fundo: "public/arte/lugares-secretos.webp", posicao: "50% 40%",
+    titulo: "Zerou. E agora?", sub: "O que fazer depois da história do GTA 6",
+    itens: [
+      { n: "50%", t: "Já está feito", d: "É o peso da história nos 100%" }, { n: "8", t: "Cofres de banco", d: "O que mais paga" },
+      { n: "22", t: "Carros do Randy", d: "A lista começa com 16" }, { n: "39", t: "Bases de gangue", d: "Com armas que não se compram" },
+      { n: "1", t: "Missão que se repete", d: "Só a final. Salve antes de jogar de novo" },
+    ],
+    link: [["50%", "Já está feito"], ["8", "Cofres de banco"], ["22", "Carros do Randy"]],
+    alt: "O que fazer depois de zerar o GTA 6: a história vale 50% dos 100%, faltam 8 cofres de banco, até 22 carros da lista do Randy e 39 operações de gangue, e só a missão final se repete.",
+    legenda: "O que espera você depois dos créditos.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

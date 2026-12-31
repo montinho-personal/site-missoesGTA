@@ -529,6 +529,20 @@ Divergência: a GTABase e a MetaForge dizem que Dalton Island pede barco ou aero
 Ideias que apareceram: playlists escondidas (cinco cartazes), voos de faca, minigolfe.
 
 
+### Fim do Capítulo 5 e depois de zerar (31/12/2026)
+
+Com o ok do Montinho ("Pode fazer os dois artigos"). SerpApi: 10 consultas (6 para pauta e concorrência, 4 para conferir).
+
+| Artigo | Quem aparece na busca | Por que o nosso vale |
+|---|---|---|
+| `/gta-6/dicas/antes-do-fim-do-capitulo-5/` | Solo Jugadores, GamerGeek, vídeos; em inglês MetaForge, VGC, IGN, Mobalytics | Fecha a série dos capítulos; diz a ordem do dinheiro e o que trava, sem contar a história |
+| `/gta-6/dicas/depois-de-zerar/` | Solo Jugadores, Pizza Fria, MeUPS, Critical Hits; em inglês GTABase, IGN, Red Bull | Quadro do que muda e do que não muda, a ordem que rende e o que não volta |
+
+Divergências: o Solo Jugadores diz que o dinheiro da conta se perde no final, a Rare Thief mostrou saldo depois dos créditos; cheats liberados na hora, 3 (GTABase) ou 4 (Solo Jugadores); missões do capítulo, de 7 a 9.
+
+Ideias que apareceram: Andy e a Cellerica, missões do Billy, as 39 operações de gangue por região, os 22 bancos.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

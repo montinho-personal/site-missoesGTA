@@ -2065,4 +2065,30 @@ Médio: guardas armados e polícia se o alarme tocar.$s$, seo_description = $s$C
     id: "195_short_proprio_bloodless_jugular",
     sql: `select 1;`,
   },
+  {
+    // Artigos do fim do Capítulo 5 e do pós-jogo (31/12): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "196_artigos_capitulo_5_e_depois_de_zerar",
+    sql: `update entries set body_md = replace(body_md, '## Os outros capítulos
+
+', '## Os outros capítulos
+
+O próximo ponto sem volta é o último: veja [o que fazer antes do fim do Capítulo 5](/gta-6/dicas/antes-do-fim-do-capitulo-5/).
+
+'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%antes-do-fim-do-capitulo-5%';
+update entries set body_md = replace(body_md, '## Onde as fontes divergem', '## Antes e depois do final
+
+- [O que deixar pronto antes do fim do Capítulo 5](/gta-6/dicas/antes-do-fim-do-capitulo-5/)
+- [O que fazer depois de zerar](/gta-6/dicas/depois-de-zerar/)
+
+## Onde as fontes divergem'), updated_at = now() where id = 'gta6-finais' and body_md not like '%antes-do-fim-do-capitulo-5%';
+update entries set body_md = replace(body_md, '## Leia também
+
+', '## Leia também
+
+- [O que fazer depois de zerar o jogo](/gta-6/dicas/depois-de-zerar/)
+'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%dicas/depois-de-zerar%';
+update entries set body_md = replace(body_md, '## Os 21 cheats com sequência confirmada', 'Acabou a história agora? Veja [o que fazer depois de zerar](/gta-6/dicas/depois-de-zerar/).
+
+## Os 21 cheats com sequência confirmada'), updated_at = now() where id = 'gta6-cheats-e-codigos' and body_md not like '%dicas/depois-de-zerar%';`,
+  },
 ];
