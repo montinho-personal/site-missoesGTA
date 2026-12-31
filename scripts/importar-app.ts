@@ -32,6 +32,7 @@ const JA_NO_SITE: Record<string, string> = {
   "starlet-motel": "gta6-starlet-motel-capitulo-2",
   "meerwunder": "gta6-navio-meerwunder",
   "spiderweb-coquette": "gta6-spiderweb-coquette",
+  "van-canarinho": "gta6-van-canarinho",
 };
 // Fichas que o app ainda vai corrigir: ficam fora do site até o retrato seguinte (o motivo vai ao lado).
 const ESPERAR: Record<string, string> = {

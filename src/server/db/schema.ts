@@ -2055,4 +2055,9 @@ Médio: guardas armados e polícia se o alarme tocar.$s$, seo_description = $s$C
     id: "193_van_canarinho",
     sql: `select 1;`,
   },
+  {
+    // A Van Canarinho entrou no app (id van-canarinho) em 30/12/2026: liga as duas e o Short vira a capa "Assistir no app".
+    id: "194_van_canarinho_app_ref",
+    sql: `update entries set app_ref = 'van-canarinho' where id = 'gta6-van-canarinho' and app_ref is null;`,
+  },
 ];
