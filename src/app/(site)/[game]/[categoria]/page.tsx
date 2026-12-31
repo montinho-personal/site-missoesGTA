@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Markdown from "react-markdown";
+import { QualENaVidaReal } from "@/components/CarroReal";
 import { Explorer } from "@/components/Explorer";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { tiposDeVeiculo } from "@/lib/tipo-veiculo";
@@ -96,6 +97,8 @@ export default async function CategoryPage({ params }: PageProps<"/[game]/[categ
           </div>
         </section>
       )}
+
+      {(cat.slug === "veiculos" || cat.slug === "armas-e-itens") && <div className="mb-10"><QualENaVidaReal tipo={cat.slug === "veiculos" ? "veiculos" : "armas"} game={g.slug} placement={`categoria_${cat.slug}`} /></div>}
 
       <Explorer entries={cards} show={["region", "rewardType", "status", "character"]} tiposVeiculo={cat.slug === "veiculos"} />
 

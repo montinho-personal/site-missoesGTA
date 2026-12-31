@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { QualENaVidaReal } from "@/components/CarroReal";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { CategoryCard } from "@/components/CategoryCard";
 import { AppCta, Breadcrumbs, EntryGrid, FaqList, JsonLd, SectionHead } from "@/components/ui";
@@ -64,6 +65,8 @@ export default async function GamePage({ params }: PageProps<"/[game]">) {
         <ul className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">{categories.map((c) => <li key={c.id}><CategoryCard c={c} gameSlug={g.slug} /></li>)}</ul>
         {isGta6 && <p className="mt-4 flex flex-wrap items-center gap-2.5"><span className="text-fg-muted">Procura um bicho?</span><Link href={`/${g.slug}/segredos/#animais`} className="chip"><Icon name="paw" size={16} />Animais</Link></p>}
       </section>
+
+      {isGta6 && <div className="mt-14"><QualENaVidaReal game={g.slug} placement="game_hub" /></div>}
 
       {guides.length > 0 && (
         <section className="mt-16" aria-labelledby="h-guias">

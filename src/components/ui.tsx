@@ -62,10 +62,16 @@ export function EntryCard({ e, headingLevel = 3 }: { e: EntryCardData; headingLe
       </div>
       <div className="relative flex flex-col gap-2 grow">
         <div className="spoiler-content flex flex-col gap-2 grow">
-          <H className="text-xl font-bold leading-snug">
-            <Link href={e.url} className="card-cover hover:text-pink spoiler-hide">{e.title}</Link>
-          </H>
+          <div className="flex items-start justify-between gap-3">
+            <H className="min-w-0 text-xl font-bold leading-snug">
+              <Link href={e.url} className="card-cover hover:text-pink spoiler-hide">{e.title}</Link>
+            </H>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            {e.foto && <img data-premio-foto src={e.foto} alt="" width={400} height={400} loading="lazy" decoding="async" className="size-20 shrink-0 rounded-full border-2 border-gold object-cover bg-ink-900" />}
+          </div>
           <p className="text-[0.97rem] text-fg-muted line-clamp-3">{e.answer}</p>
+          {e.real && <p data-real className="text-sm font-semibold text-cyan"><span className="font-normal text-fg-subtle">Na vida real, lembra:</span> {e.real}</p>}
+          {e.custo && <p data-custo className="text-sm font-semibold text-gold">{e.custo}</p>}
         </div>
         <div className="spoiler-veil absolute inset-0 z-10 flex-col items-start justify-center gap-2">
           <p className="font-semibold">Segura essa fita: tem spoiler da história</p>

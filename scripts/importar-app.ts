@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execSync } from "node:child_process";
+import { semInterno, temInterno } from "../src/lib/texto-do-app";
 
 const dir = process.argv[2] ?? "../app-missoes-secretas-gta/conteudo";
 const ler = (f: string) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
@@ -31,6 +32,7 @@ const JA_NO_SITE: Record<string, string> = {
   "starlet-motel": "gta6-starlet-motel-capitulo-2",
   "meerwunder": "gta6-navio-meerwunder",
   "spiderweb-coquette": "gta6-spiderweb-coquette",
+  "van-canarinho": "gta6-van-canarinho",
 };
 // Fichas que o app ainda vai corrigir: ficam fora do site até o retrato seguinte (o motivo vai ao lado).
 const ESPERAR: Record<string, string> = {
@@ -66,15 +68,22 @@ const regioes = meta.regioes.filter((r) => r !== "Sem local fixo").map((r, i) =>
 
 // O app cita outra ficha pelo id ("ficha relogio-argonaut"); no site o leitor vê o nome dela.
 const semId = (s: string) => s.replace(/\b(fichas? )([a-z0-9]+(?:-[a-z0-9]+)*)(?![\w-])/g, (m, ini: string, id: string) => (nomeDe.has(id) && (id.includes("-") || ini === "ficha ") ? `${ini}"${nomeDe.get(id)!.replace(/ \([^)]*\)$/, "")}"` : m));
+// Id solto numa observação ("comet-buttermilk"): vira o nome da ficha. "porta-malas" também é palavra comum.
+const semIdSolto = (s: string) => s.replace(/(?<![\w/"'-])[a-z0-9]+(?:-[a-z0-9]+)+(?![\w/"'-])/g, (id) => (nomeDe.has(id) && id !== "porta-malas" ? `"${nomeDe.get(id)!.replace(/ \([^)]*\)$/, "")}"` : id));
+// Título de busca escrito à mão, só quando o nome da ficha não cabe inteiro.
+const TITULO_DE_BUSCA: Record<string, string> = {
+  "navio-gabriella": "Navio Gabriella afundado no GTA 6: cofre 0521 e saque",
+  "smokescreen-carbon-rs": "Smokescreen Carbon RS no GTA 6: onde fica a moto da SCOOP",
+};
 const usados = new Set<string>();
 const entradas = fichas.map((bruta) => {
-  const f = JSON.parse(JSON.stringify(bruta), (k, v) => (typeof v === "string" && k !== "id" && k !== "depende" && k !== "u" ? semId(v) : v)) as Ficha;
+  const f = JSON.parse(JSON.stringify(bruta), (k, v) => (typeof v === "string" && k !== "id" && k !== "depende" && k !== "u" ? semInterno(semId(v)) : v)) as Ficha;
   const partes: string[] = [];
   if (f.codigos?.length) partes.push("## Códigos\n\n" + f.codigos.map((c) => `- **${c.c}**: ${c.onde}`).join("\n") + "\n\nOs códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.");
-  if (f.obs?.length) partes.push("## Bom saber\n\n" + f.obs.map((o) => `- ${o}`).join("\n"));
+  if (f.obs?.length) partes.push("## Bom saber\n\n" + f.obs.map((o) => `- ${semIdSolto(o)}`).join("\n"));
   if (f.risco) partes.push(`## Risco\n\n${ponto(f.risco)}`);
   const requisitos = [f.leva?.length ? `Leve: ${f.leva.join(", ")}` : null, f.depende ? `Faça antes: ${nomeDe.get(f.depende) ?? f.depende}` : null].filter(Boolean).join(". ");
-  let seo = corta(`${f.nome} em GTA 6`, 62);
+  let seo = TITULO_DE_BUSCA[f.id] ?? corta(`${f.nome} em GTA 6`, 62);
   if (usados.has(seo)) seo = corta(`${f.nome} (${f.regiao}) em GTA 6`, 62);
   usados.add(seo);
   const fontes = [
@@ -110,6 +119,9 @@ const guias = atuais.filter((e) => e.kind === "guia").map((e) => ({
   ...e, pin_precision: null, pin_evidence: null, chapter: 0, reward_value: null, related: [], region_id: null,
   verification_status: ({ relato: "provavel", investigacao: "nao_verificado" } as Record<string, string>)[String(e.verification_status)] ?? e.verification_status,
 }));
+
+const internos = entradas.filter((e) => temInterno(JSON.stringify(e)));
+if (internos.length) throw new Error("Anotação interna no texto público:\n" + internos.map((e) => `${e.id}: ${/.{0,60}(?:Montinho|que você mandou).{0,60}/.exec(JSON.stringify(e))?.[0]}`).join("\n"));
 
 fs.writeFileSync("content/seed/entries.json", "[\n" + [...entradas, ...guias].map((e) => " " + JSON.stringify(e)).join(",\n") + "\n]\n");
 fs.writeFileSync("content/seed/regions.json", JSON.stringify(regioes, null, 1) + "\n");

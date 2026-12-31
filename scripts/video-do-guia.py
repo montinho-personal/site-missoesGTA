@@ -3,7 +3,7 @@
 Uso: python3 scripts/video-do-guia.py <id da ficha no app> <id do vídeo no YouTube> <nº da migração> [tema]
 Confere o canal pelo oEmbed, confere que a página /s/<id> do app já mostra o vídeo, grava em tip-videos.json
 e acrescenta a migração `select 1;` para o banco reler."""
-import json, re, sys, urllib.request, urllib.parse
+import json, re, sys, urllib.error, urllib.request, urllib.parse
 
 CANAL = "https://www.youtube.com/@missoessecretasgta"
 ref, vid, num = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -44,7 +44,11 @@ import time
 canal_p = "content/seed/videos-do-canal.json"
 canal = json.load(open(canal_p))
 for tentativa in range(5):
-    h = baixar(f"https://www.youtube.com/shorts/{vid}")
+    try:
+        h = baixar(f"https://www.youtube.com/shorts/{vid}")
+    except urllib.error.HTTPError:  # 429: o YouTube limitou os acessos; não insistir
+        print(f"AVISO: o YouTube recusou; acrescente a data de {vid} depois em {canal_p}")
+        break
     d, seg = re.search(r'"publishDate":"([^"]+)"', h), re.search(r'"lengthSeconds":"(\d+)"', h)
     if d and seg:
         canal[vid] = {"publicado": d.group(1), "segundos": int(seg.group(1))}

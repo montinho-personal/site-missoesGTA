@@ -1,0 +1,504 @@
+{
+ "coletado_em": "2026-12-30",
+ "modelos": [
+  {
+   "id": "relogio-ambassador",
+   "nome": "Crowex Ambassador",
+   "achar": [
+    "Crowex Ambassador",
+    "Ambassador"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Day-Date",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      },
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    },
+    {
+     "marca": "Rolex",
+     "modelo": "Datejust 31",
+     "fontes": [
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-ambassador-sprunk",
+   "nome": "Crowex Ambassador Sprunk",
+   "achar": [
+    "Ambassador Sprunk",
+    "Crowex Ambassador Sprunk"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Day-Date de mostrador verde",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    },
+    {
+     "marca": "Rolex",
+     "modelo": "Submariner",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-ambassador-breakfast",
+   "nome": "Crowex Ambassador Breakfast",
+   "achar": [
+    "Ambassador Breakfast",
+    "Crowex Ambassador Breakfast"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Day-Date de mostrador azul-gelo",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ],
+   "nota": "Por enquanto, só uma origem aponta esse modelo."
+  },
+  {
+   "id": "relogio-octane-kaleidoscope",
+   "nome": "Crowex Octane Kaleidoscope",
+   "achar": [
+    "Octane Kaleidoscope",
+    "Crowex Octane Kaleidoscope"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Daytona arco-íris",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      },
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-octane-midas",
+   "nome": "Crowex Octane Midas",
+   "achar": [
+    "Octane Midas",
+    "Crowex Octane Midas"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Day-Date",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      },
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    },
+    {
+     "marca": "Rolex",
+     "modelo": "Daytona",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-octane-bobby-ambrose",
+   "nome": "Crowex Octane Bobby Ambrose",
+   "achar": [
+    "Octane Bobby Ambrose",
+    "Crowex Octane Bobby Ambrose"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Daytona de ouro com mostrador verde",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      },
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-octane-orca",
+   "nome": "Crowex Octane Orca",
+   "achar": [
+    "Octane Orca",
+    "Crowex Octane Orca"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Daytona",
+     "fontes": [
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      },
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-octane-elite",
+   "nome": "Crowex Octane Elite",
+   "achar": [
+    "Octane Elite",
+    "Crowex Octane Elite"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Daytona",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ],
+   "nota": "Por enquanto, só uma origem aponta esse modelo."
+  },
+  {
+   "id": "relogio-octane-plutus",
+   "nome": "Crowex Octane Plutus",
+   "achar": [
+    "Octane Plutus",
+    "Crowex Octane Plutus"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Daytona de mostrador azul-gelo",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ],
+   "nota": "Por enquanto, só uma origem aponta esse modelo."
+  },
+  {
+   "id": "relogio-submerge",
+   "nome": "Crowex Submerge",
+   "achar": [
+    "Submerge",
+    "Crowex Submerge",
+    "Submerge Ratface",
+    "Crowex Submerge Ratface"
+   ],
+   "leituras": [
+    {
+     "marca": "Rolex",
+     "modelo": "Submariner",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ],
+   "nota": "Por enquanto, só uma origem aponta esse modelo."
+  },
+  {
+   "id": "relogio-argonaut",
+   "nome": "Novak Laurent Argonaut",
+   "achar": [
+    "Argonaut",
+    "Novak Laurent Argonaut"
+   ],
+   "leituras": [
+    {
+     "marca": "Patek Philippe",
+     "modelo": "Nautilus",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      },
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    },
+    {
+     "marca": "Patek Philippe",
+     "modelo": "Aquanaut",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-alcazar",
+   "nome": "Novak Laurent Alcázar",
+   "achar": [
+    "Alcázar",
+    "Novak Laurent Alcázar"
+   ],
+   "leituras": [
+    {
+     "marca": "Patek Philippe",
+     "modelo": "Calatrava",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ],
+   "nota": "Por enquanto, só uma origem aponta esse modelo."
+  },
+  {
+   "id": "relogio-haute-grandeur",
+   "nome": "Novak Laurent Haute Grandeur",
+   "achar": [
+    "Haute Grandeur",
+    "Novak Laurent Haute Grandeur"
+   ],
+   "leituras": [
+    {
+     "marca": "Patek Philippe",
+     "modelo": "Calatrava",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ],
+   "nota": "Por enquanto, só uma origem aponta esse modelo."
+  },
+  {
+   "id": "relogio-ark-royal-ashore",
+   "nome": "B&G Ark Royal Ashore",
+   "achar": [
+    "Ark Royal Ashore",
+    "B&G Ark Royal Ashore"
+   ],
+   "leituras": [
+    {
+     "marca": "Audemars Piguet",
+     "modelo": "Royal Oak",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      },
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    },
+    {
+     "marca": "Audemars Piguet",
+     "modelo": "Royal Oak Offshore",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-ark-royal-chrono",
+   "nome": "B&G Ark Royal Ashore Chrono",
+   "achar": [
+    "Ark Royal Ashore Chrono",
+    "B&G Ark Royal Ashore Chrono",
+    "Ark Royal Chrono"
+   ],
+   "leituras": [
+    {
+     "marca": "Audemars Piguet",
+     "modelo": "Royal Oak Chronograph",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      }
+     ]
+    },
+    {
+     "marca": "Audemars Piguet",
+     "modelo": "Royal Oak Offshore Chronograph",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-ark-royal-quantum",
+   "nome": "B&G Ark Royal Quantum",
+   "achar": [
+    "Ark Royal Quantum",
+    "B&G Ark Royal Quantum"
+   ],
+   "leituras": [
+    {
+     "marca": "Audemars Piguet",
+     "modelo": "Royal Oak Offshore Chronograph",
+     "fontes": [
+      {
+       "nome": "The Tab",
+       "url": "https://thetab.com/2026/11/26/rolex-to-patek-philippe-16-luxury-watches-you-can-get-in-gta-6-and-the-real-life-versions"
+      }
+     ]
+    },
+    {
+     "marca": "Audemars Piguet",
+     "modelo": "Royal Oak Concept",
+     "fontes": [
+      {
+       "nome": "GIGA",
+       "url": "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-34-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio-takio",
+   "nome": "Takio",
+   "achar": [
+    "relógio Takio"
+   ],
+   "leituras": [
+    {
+     "marca": "Casio",
+     "modelo": null,
+     "fontes": [
+      {
+       "nome": "SmartWorld",
+       "url": "https://www.smartworld.it/news/gta-vi-orologi-lusso-rolex-esquire.html"
+      },
+      {
+       "nome": "Man of Many",
+       "url": "https://manofmany.com/entertainment/gaming/gta-6-watch-locations-real-world-inspirations"
+      }
+     ]
+    }
+   ],
+   "nota": "As fontes concordam na marca. O modelo varia: Casio F-91W ou Casio Pro Trek."
+  },
+  {
+   "id": "relogio-kronos",
+   "nome": "Kronos",
+   "achar": [
+    "relógio Kronos"
+   ],
+   "leituras": [
+    {
+     "marca": "Casio",
+     "modelo": null,
+     "fontes": [
+      {
+       "nome": "WatchesOff5th",
+       "url": "https://watchesoff5th.com/blogs/news/gta-6-watches"
+      },
+      {
+       "nome": "Beebom",
+       "url": "https://beebom.com/gta-6-brands-real-life-parody-counterparts/"
+      }
+     ]
+    }
+   ],
+   "nota": "As fontes concordam na Casio. A Beebom cita também a Swatch."
+  },
+  {
+   "id": "relogio-covgari",
+   "nome": "Covgari",
+   "achar": [
+    "relógio Covgari"
+   ],
+   "leituras": [
+    {
+     "marca": "Audemars Piguet",
+     "modelo": null,
+     "fontes": [
+      {
+       "nome": "WatchesOff5th",
+       "url": "https://watchesoff5th.com/blogs/news/gta-6-watches"
+      },
+      {
+       "nome": "SmartWorld",
+       "url": "https://www.smartworld.it/news/gta-vi-orologi-lusso-rolex-esquire.html"
+      }
+     ]
+    }
+   ],
+   "nota": "As fontes concordam na marca, pelo desenho do relógio."
+  }
+ ]
+}

@@ -30,6 +30,10 @@ import { entryFaq, entrySeoDescription, entrySeoTitle, withBrand } from "@/lib/s
 import { evidenceLabel, factValue, formatDate, precisionInfo, rewardTypeLabel, statusInfo } from "@/lib/labels";
 import { abs, canal, site } from "@/lib/site";
 import { appConfig } from "@/lib/app-config";
+import { CarroNaVidaReal, QualENaVidaReal } from "@/components/CarroReal";
+import { fotoDoCarro, fotoDoPremio } from "@/lib/premios";
+import { faqDoCarroReal, reaisDaPagina } from "@/lib/carro-real";
+import { comCarroReal, getArmasReais, getCarrosReais, getRelogiosReais, custosDaFicha, notasDoReal, precoDoReal } from "@/server/carro-real";
 import { AchadoDaFicha, ArmaDaFicha, CodigosDaFicha, ConviteFerramenta, VeiculosDaFicha } from "@/components/ferramentas/ui";
 import { armaDaFicha, montarArsenal, regioesComPaginaDeArmas } from "@/lib/armas";
 import { achadoDaFicha, montarAchados, regioesComPaginaDeAchados } from "@/lib/grana";
@@ -93,7 +97,9 @@ export default async function EntryPage({ params }: Props) {
   const convidaCofres = codigos.length === 0 && falaDeCofre(entry);
   const guiaDeDinheiro = isGuideKind(entry) && (entry.category_slug === "dinheiro" || entry.tags.some((t) => t === "dinheiro" || t === "tema:dinheiro"));
   // Radar de carros raros: a ficha com veículo catalogado mostra o quadro dele; guia ou ficha de veículo sem registro leva o convite.
-  const veiculos = montarVeiculos(all).filter((v) => v.ficha === entry.id);
+  const veiculos = comCarroReal(montarVeiculos(all).filter((v) => v.ficha === entry.id));
+  // Carro real que cada carro citado lembra: na ficha, o dela em destaque; no artigo, a lista dos citados.
+  const reais = entry.verification_status !== "desmentido" ? reaisDaPagina(entry, getCarrosReais(game), getArmasReais(game), entry.category_slug === "armas-e-itens", getRelogiosReais(game)) : { principais: [], citados: [] };
   const convidaVeiculos = veiculos.length === 0 && (entry.category_slug === "veiculos" || entry.id === "gta6-0017" || entry.tags.some((t) => t === "tema:veiculos" || t === "veiculo"));
   // Ficha de veículo com valor de venda: o convite é a calculadora de venda já com o carro (um convite por ficha).
   const vendavel = entry.verification_status !== "desmentido" ? veiculos.find((v) => v.venda) ?? null : null;
@@ -113,18 +119,29 @@ export default async function EntryPage({ params }: Props) {
   const corpo = codigos.length > 0 ? semSecaoDeCodigos(entry.body_md) : entry.body_md;
   const st = statusInfo[entry.verification_status];
   const isGuide = entry.kind === "guia";
+  const notasReais = Object.fromEntries(reais.principais.map((c) => [c.id, notasDoReal(`${entry.title} . ${entry.reward ?? ""}`, c)]));
+  const carroGrande = fotoDoCarro(entry.app_ref);
+  // Com a foto grande no alto, o círculo do prêmio seria a mesma imagem duas vezes.
+  const foto = carroGrande ? null : fotoDoPremio(entry.app_ref);
+  const temReal = reais.principais.length + reais.citados.length > 0;
+  const naEntrada = !isGuide || entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens";
+  // Relógio, carta e faca não são assunto do tradutor de armas: só quem tem arma no Arsenal recebe o convite.
+  const convidaReal = game !== "gta-6" || entry.verification_status === "desmentido" ? null : entry.category_slug === "veiculos" ? "veiculos" as const : entry.category_slug === "armas-e-itens" && armaBruta && !entry.app_ref?.includes("relogio") && !/faca|knife|relógio|carta/i.test(entry.title) ? "armas" as const : null;
   const crumbs = [{ name: "Início", href: "/" }, { name: "GTA 6", href: `/${game}/` }, { name: entry.category_name, href: `/${game}/${categoria}/` }, { name: entry.title }];
   const url = abs(path);
   const shareCtx = { kind: "ficha" as const, url, title: entry.title, category: categoria, spoiler: entry.spoiler_level };
 
-  const faq = entryFaq(entry);
+  const faq = [...entryFaq(entry), ...faqDoCarroReal(reais.principais, entry.category_slug === "veiculos" || entry.category_slug === "armas-e-itens"),
+    ...(entry.id === "gta6-relogios-de-luxo" ? [{ q: "Os relógios do GTA 6 imitam marcas de verdade?", a: "Lembram, sim. Crowex lembra a Rolex, Novak Laurent lembra a Patek Philippe e B&G Ark Royal lembra a Audemars Piguet, segundo The Tab, Man of Many e GIGA. A Rockstar não confirma." }] : [])];
   const toc = [
     codigos.length > 0 && { id: "codigos", label: codigos.length === 1 ? "Código" : "Códigos" },
+    temReal && naEntrada && { id: "vida-real", label: "Na vida real" },
     !isGuide && { id: "ficha", label: "Ficha da descoberta" },
     entry.steps.length > 0 && { id: "passo-a-passo", label: "Passo a passo" },
     corpo && { id: "detalhes", label: "Detalhes" },
     entry.common_mistakes.length > 0 && { id: "erros-comuns", label: "Erros comuns" },
     entry.troubleshooting.length > 0 && { id: "problemas", label: "Se não funcionar" },
+    temReal && !naEntrada && { id: "vida-real", label: "Na vida real" },
     { id: "verificacao", label: "Como sabemos" },
     faq.length > 0 && { id: "perguntas", label: "Perguntas frequentes" },
   ].filter(Boolean) as { id: string; label: string }[];
@@ -141,6 +158,7 @@ export default async function EntryPage({ params }: Props) {
       imagemLd({ url: caminhoDaArte(arte), largura: LADO, altura: LADO, alt: arte.alt, legenda: arte.legenda }),
       imagemLd({ url: caminhoDeCompartilhar(arte), largura: LADO, altura: ALTURA_COMPARTILHAR, alt: arte.alt }),
     ] : []),
+    ...(carroGrande ? [abs(carroGrande.src)] : []), // só o endereço: a imagem é do jogo, não nossa
     ...entry.media.filter((m) => m.tipo === "imagem").map((m) => m.url),
   ];
   const ld = {
@@ -194,10 +212,24 @@ export default async function EntryPage({ params }: Props) {
 
         <div className="spoiler-content grid gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
           <div className="min-w-0 flex flex-col gap-10">
+            {carroGrande && (
+              <figure data-foto-do-carro className="max-w-3xl" style={carroGrande.lado && { maxWidth: carroGrande.lado[0] }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={carroGrande.src} alt={carroGrande.alt} width={carroGrande.lado?.[0] ?? 1080} height={carroGrande.lado?.[1] ?? 810} fetchPriority="high" decoding="async" className="w-full h-auto rounded-2xl border border-ink-600 bg-ink-900" />
+                <figcaption className="mt-2 text-sm text-fg-subtle">{carroGrande.nome}. Imagem do jogo: Rockstar Games.</figcaption>
+              </figure>
+            )}
             {/* Resposta primeiro */}
             <section aria-labelledby="h-resposta" className="card border-pink/50 p-5 sm:p-6 max-w-3xl">
               <h2 id="h-resposta" className="label text-pink mb-2">Resposta rápida</h2>
               <p className="text-lg sm:text-xl leading-relaxed">{entry.direct_answer || entry.summary}</p>
+              {foto && (
+                <div data-premio-foto className="mt-4 flex items-center gap-4">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={foto} alt={`Foto do prêmio: ${entry.reward ?? entry.title}`} width={400} height={400} decoding="async" className="size-28 sm:size-32 shrink-0 rounded-full border-[3px] border-gold object-cover bg-ink-900" />
+                  <p className="min-w-0"><span className="block text-sm text-fg-subtle">Prêmio</span><strong className="text-gold leading-snug line-clamp-4">{entry.reward ?? entry.title}</strong></p>
+                </div>
+              )}
               <div className="mt-4 flex flex-wrap gap-2.5 no-print">
                 <FavButton id={entry.id} title={entry.title} withLabel />
               </div>
@@ -214,6 +246,10 @@ export default async function EntryPage({ params }: Props) {
 
             {/* Só no artigo de garagens: todas elas, com filtros. */}
             {entry.id === "gta6-garagens" && <QuadroDeGaragens game={game} />}
+
+            {/* Página de carro ou de arma: o nome real logo na entrada (dono, 30/12/2026). Sem nenhum citado, entra o convite do tradutor. */}
+            {naEntrada && (temReal ? <CarroNaVidaReal notas={notasReais} custos={custosDaFicha(entry)} precos={Object.fromEntries(reais.principais.map((c) => [c.id, precoDoReal(c, notasReais[c.id]?.item ?? null)]))} leve={entry.requirements?.includes("US$") ? entry.requirements : null} unica={/[úu]nic[ao]/i.test(entry.reward ?? "")} principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />
+              : convidaReal && <div className="max-w-3xl"><QualENaVidaReal tipo={convidaReal} game={game} placement="entrada_do_guia" /></div>)}
 
             {/* Treino de Leonida: os vídeos aprovados desta dica, logo depois da resposta. */}
             {doGuia && !entry.app_ref
@@ -317,6 +353,9 @@ export default async function EntryPage({ params }: Props) {
                 <div className="prose"><Markdown remarkPlugins={[remarkGfm]} components={{ h1: "h3", a: ({ href, children }) => <a href={href} rel={href?.startsWith("http") ? "noopener nofollow" : undefined}>{children}</a> }}>{corpo}</Markdown></div>
               </section>
             )}
+
+            {/* Artigo de outro assunto que só cita carro: a tradução vem depois do assunto dele. */}
+            {isGuide && !naEntrada && <CarroNaVidaReal principais={reais.principais} citados={reais.citados} game={game} context={entry.id} />}
 
             {entry.common_mistakes.length > 0 && (
               <section aria-labelledby="erros-comuns" className="max-w-3xl">

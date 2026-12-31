@@ -1,4 +1,5 @@
 import MiniSearch from "minisearch";
+import type { CarroNaBusca } from "./carro-real";
 import type { EntryCardData } from "./types";
 
 export interface SearchDoc extends EntryCardData { text: string; aliases?: string }
@@ -75,4 +76,11 @@ let cached: Promise<MiniSearch<SearchDoc>> | null = null;
 export function loadIndex() {
   cached ??= fetch("/search-index.json").then((r) => r.json()).then((docs: SearchDoc[]) => buildIndex(docs)).catch((e) => { cached = null; throw e; });
   return cached;
+}
+
+/** Carros do jogo com o nome real (docs/27, seção 7). Baixa junto com o índice, só quando alguém busca. */
+let carros: Promise<CarroNaBusca[]> | null = null;
+export function loadCarros() {
+  carros ??= fetch("/carros-index.json").then((r) => r.json() as Promise<CarroNaBusca[]>).catch((e) => { carros = null; throw e; });
+  return carros;
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { QualENaVidaReal } from "@/components/CarroReal";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
@@ -70,6 +71,7 @@ export default async function CalculadoraDeVendaPage({ params }: Props) {
       </header>
 
       <CalculadoraDeVenda veiculos={veiculos} compradores={naTela} game={g.slug} regioes={regioes} />
+      <div className="mt-10"><QualENaVidaReal game={g.slug} placement="calculadora" /></div>
 
       {tabela.length > 0 && (
         <section className="mt-14" aria-labelledby="h-tabela">

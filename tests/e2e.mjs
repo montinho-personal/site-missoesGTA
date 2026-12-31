@@ -157,7 +157,7 @@ for (const [w, hh] of [[360, 740], [390, 844], [768, 1024], [1280, 800]]) {
   const page = await newPage(390, 844);
   await page.goto(BASE + "/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: /O que você quer descobrir/ }).click();
-  const input = page.getByRole("searchbox");
+  const input = page.getByRole("searchbox", { name: "Buscar no site" });
   await input.fill("bigfot");
   await page.waitForSelector("dialog[aria-label=Busca] a.card");
   ok("busca tolera erro de digitação (bigfot)", /Pé-Grande|Skunk/i.test(await page.locator("dialog[aria-label=Busca] a.card").first().innerText()));
@@ -581,7 +581,7 @@ if (PW) {
   const vis = page.locator("[data-veiculo]:visible");
   const total = await vis.count();
   const primeiro = async () => page.evaluate(() => [...document.querySelectorAll("li:not([hidden]) > [data-veiculo]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order))[0]?.getAttribute("data-veiculo"));
-  const busca = page.getByRole("searchbox");
+  const busca = page.getByRole("searchbox").first();
   await busca.fill("infernuz"); await page.waitForTimeout(400);
   ok("busca tolera erro de digitação", (await primeiro()) === "pegassi-infernus-1996", String(await primeiro()));
   await busca.fill("parecido com porsche"); await page.waitForTimeout(1300);
@@ -589,6 +589,12 @@ if (PW) {
   await busca.fill("zzzqqq xyzw"); await page.waitForTimeout(1200);
   ok("busca sem resultado não inventa e convida a enviar o achado", (await vis.count()) === 0 && (await page.getByText("Essa nave ainda não apareceu no nosso radar.").count()) === 1);
   await busca.fill(""); await page.waitForTimeout(300);
+  // Rastreador (dono, 30/12/2026): filtro por tipo, etiqueta em cada veículo e a linha do veículo antes da missão.
+  await page.getByRole("button", { name: /^Filtros/ }).click();
+  await page.getByRole("button", { name: /^Rastreador avançado/ }).click(); await page.waitForTimeout(300);
+  { const n = await vis.count(); const comEtiqueta = await page.locator('li:not([hidden]) > [data-veiculo]:has([data-rastreador="avancado"])').count();
+    ok("filtro de rastreador: só quem a ficha diz, com a etiqueta e a missão em segundo plano", n > 0 && n < total && comEtiqueta === n && (await page.locator('li:not([hidden]) > [data-veiculo] [data-onde-encontrar] a').count()) === n, `${n}/${total}, ${comEtiqueta}`); }
+  await page.getByRole("button", { name: /^Rastreador avançado/ }).click(); await page.getByRole("button", { name: /^Filtros/ }).click(); await page.waitForTimeout(300);
   await page.getByRole("tab", { name: /Que carro/ }).click();
   await page.getByRole("button", { name: "Rosa", exact: true }).click(); await page.waitForTimeout(300);
   const rosas = ["pfister-growler-rosa", "declasse-gin-tulip", "invetero-vice-vinyl-coquette"]; // todos os rosas do catálogo: empatam em primeiro
@@ -686,10 +692,36 @@ if (PW) {
     await pv.fill('input[type="search"]', "fusca");
     await pv.waitForTimeout(300);
     ok("vida real: carro sem fonte não vira chute", await pv.evaluate(() => (document.querySelector('[aria-live="polite"]')?.textContent ?? "").includes("Não vamos chutar")));
+    // Nome real em todo lugar de carro (docs/27, seção 7).
+    const txt = async (p) => (await fetch(BASE + p)).text();
+    const [fToros, fDom, artigo, cat, armasCat, ini, hub] = await Promise.all(["/gta-6/veiculos/toros/", "/gta-6/veiculos/gauntlet-dom/", "/gta-6/veiculos/lista-de-desejos-do-randy/", "/gta-6/veiculos/", "/gta-6/armas-e-itens/", "/", "/gta-6/"].map(txt));
+    ok("nome real: a ficha do carro diz qual é, com as fontes, e o artigo lista os citados", /data-carro-real="toros" data-estado="conferido"/.test(fToros) && fToros.includes("Lamborghini Urus") && (artigo.match(/data-carro-real=/g) ?? []).length >= 8);
+    ok("nome real: fontes que discordam aparecem as duas, com o aviso de verificação", /data-estado="verificando"/.test(fDom) && fDom.includes("Dodge Charger") && fDom.includes("Dodge Challenger") && /data-em-verificacao/.test(fDom) && fDom.includes("As fontes não concordam"));
+    ok("nome real: cartões da categoria e convite em Carros, Armas, home e página do jogo", (cat.match(/data-real/g) ?? []).length > 40 && [cat, ini, hub].every((x) => /data-qual-na-vida-real="veiculos"/.test(x)) && /data-qual-na-vida-real="armas"/.test(armasCat));
+    const [fArma, gGar] = await Promise.all(["/gta-6/armas-e-itens/ej-k17/", "/gta-6/veiculos/garagens/"].map(txt));
+    ok("nome real na entrada: ficha de arma, guia de carros e guia sem carro citado", /data-carro-real="arma-k17"/.test(fArma) && fArma.includes("Glock 17") && artigo.indexOf("data-vida-real") < artigo.indexOf("data-video-app") && (/data-vida-real/.test(gGar) || /data-qual-na-vida-real/.test(gGar)));
+    ok("carro real e comparador ligados: a ficha mostra as notas e o rival; o comparador leva à lista e à ficha", /data-notas="toros"/.test(fToros) && /comparar-veiculos\/\?c=toros,[a-z0-9-]+/.test(fToros));
+    const [fSuv, fRel, gRel] = await Promise.all(["/gta-6/veiculos/rsx/", "/gta-6/armas-e-itens/relogio-novak-laurent-argonaut-catalan-key/", "/gta-6/armas-e-itens/relogios-de-luxo/"].map(txt));
+    ok("quanto custa ficar com o prêmio: registro e venda no carro, preço na arma, e a linha do cartão", /data-custos/.test(fSuv) && fSuv.includes("40.650") && fSuv.includes("16.600") && /data-custos/.test(fArma) && (cat.match(/data-custo=/g) ?? []).length > 20, String((cat.match(/data-custo=/g) ?? []).length));
+    { const fFoto = await txt("/gta-6/easter-eggs/revista-1159/"), fCarro = await txt("/gta-6/veiculos/crimsonpalms/"); ok("foto grande do carro no alto da ficha, com alt, e sem o círculo repetido", /data-foto-do-carro/.test(fCarro) && /alt="Pegassi Gold Rush Tempesta no GTA 6/.test(fCarro) && !/Foto do prêmio: /.test(fCarro)); ok("foto do prêmio: na página da missão, com texto alternativo, e no cartão da lista", /data-premio-foto/.test(fFoto) && /alt="Foto do prêmio: /.test(fFoto) && /src="\/arte\/premios\//.test(cat) && /data-premio-foto/.test(cat)); }
+    ok("relógio: marca real na ficha com as duas versões, no artigo dos 34, e sem venda", /data-carro-real="relogio-argonaut" data-estado="verificando"/.test(fRel) && fRel.includes("Nautilus") && fRel.includes("Aquanaut") && fRel.includes("Não dá para vender") && (gRel.match(/data-carro-real="relogio-/g) ?? []).length >= 8);
+    await pv.goto(BASE + "/gta-6/comparar-veiculos/?c=toros,black-widow-emerus", { waitUntil: "networkidle" });
+    ok("comparador: mostra o carro real de cada um, com link para a lista e para onde achar", await pv.evaluate(() => { const s = document.querySelector("[data-ligacoes-do-comparador]"); return Boolean(s && s.textContent.includes("Lamborghini Urus") && s.textContent.includes("McLaren Senna") && s.querySelector('a[href*="/carros-da-vida-real/#"]') && s.textContent.includes("Onde achar")); }));
+    await pv.goto(BASE + "/busca/", { waitUntil: "networkidle" });
+    const primeiro = async (q) => { await pv.fill('main input[type="search"]', q); await pv.waitForTimeout(900); return pv.evaluate(() => { const s = document.querySelector("main [data-carros-na-busca]"); const a = document.querySelector('main [aria-live="polite"] a'); return { t: s?.textContent ?? "", topo: Boolean(s && a && s.contains(a)) }; }); };
+    { const a = await primeiro("ferrari"), b = await primeiro("banshee"), c = await primeiro("lamborgini"), d = await primeiro("cofre");
+      ok("busca: carro real ou do jogo vem em primeiro, com a tradução", a.topo && a.t.includes("Itali RSX") && b.topo && b.t.includes("Dodge Viper") && c.topo && c.t.includes("Lamborghini") && d.t === "" && (await primeiro("ak-47")).t.includes("KZ-59"), JSON.stringify([a.topo, b.topo, c.topo, d.t.slice(0, 40)])); }
+    { const t = (await (await fetch(BASE + "/carros-index.json")).json()).find((c) => c.id === "toros"); ok("busca: o cartão do carro abre a ficha dele", t.url === "/gta-6/veiculos/toros/", t.url); }
+    await pv.goto(BASE + R + "?q=skyline", { waitUntil: "networkidle" });
+    ok("vida real: o convite com busca abre já com o resultado", await pv.evaluate(() => (document.querySelector('main [aria-live="polite"]')?.textContent ?? "").includes("Elegy")));
     await pv.close();
   }
   const page = await newPage(390, 844);
   await page.goto(BASE + "/gta-6/comparar-veiculos/", { waitUntil: "networkidle" });
+  { const n = page.locator("[data-notas-lado-a-lado]"); const cx = await n.boundingBox(); const tx = await n.innerText();
+    ok("comparador: abre já com dois carros, as cinco notas lado a lado e a diferença, sem mexer no link", cx.y < 600 && ["Velocidade", "Aceleração", "Asfalto", "Terra", "Resistência"].every((x) => tx.includes(x)) && /\+\d,\d/.test(tx) && !page.url().includes("?c="), `y=${Math.round(cx.y)} ${tx.replace(/\s+/g, " ").slice(0, 200)}`); }
+  ok("comparador: diz qual ficar, registrar e vender, e sugere melhores", (await page.locator("[data-decisao-de]").count()) === 3 && /US\$/.test(await page.locator('[data-decisao-de="vender"]').innerText()) && (await page.locator("[data-sugestoes] li").count()) >= 1);
+  await page.getByRole("button", { name: "Limpar" }).click();
   const lista = () => page.getByRole("listbox", { name: "Resultados" }).getByRole("option");
   for (const [n, termo] of [["primeiro", "dante's"], ["segundo", "black widow"]]) {
     await page.getByRole("button", { name: `Escolher o ${n} veículo` }).click();
@@ -709,10 +741,11 @@ if (PW) {
   await page.keyboard.press("Escape");
   ok("comparador: Esc fecha a busca", (await page.getByRole("combobox", { name: /^Procurar (o|a) / }).count()) === 0);
   await page.goto(BASE + "/gta-6/comparar-armas/", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Limpar" }).click();
   await page.getByRole("button", { name: "Escolher a segunda arma" }).click();
   ok("comparador de armas: tocar na vaga abre a lista ali mesmo", (await lista().count()) >= 5);
   await lista().first().click();
-  ok("comparador de armas: a escolha entra na vaga tocada", /\?c=[a-z0-9-]+$/.test(page.url()) && (await page.locator('ul[aria-label="Escolhidos"] > li').nth(1).innerText()).includes("toque para trocar"));
+  ok("comparador de armas: a escolha entra na vaga tocada", /\?c=[a-z0-9-]+$/.test(page.url()) && (await page.locator('ul[aria-label="Escolhidos"] > li').nth(1).textContent()).includes("toque para trocar"));
   await page.goto(BASE + "/gta-6/comparar-armas/?c=fairview-ff-sr,xxx,clunker-556", { waitUntil: "networkidle" });
   const esc = await page.locator('ul[aria-label="Escolhidos"]').innerText();
   ok("comparador de armas: abre a escolha do link, ignora id desconhecido e mostra a divergência", esc.includes("Fairview FF-SR") && esc.includes("Clunker 556") && (await page.locator("body").innerText()).includes("Fontes divergem"));
@@ -1142,7 +1175,7 @@ if (PW) {
   const primeiros = async (n) => page.evaluate((k) => [...document.querySelectorAll("li:not([hidden]) > [data-arma]")].sort((a, b) => Number(a.parentElement.style.order) - Number(b.parentElement.style.order)).slice(0, k).map((e) => e.getAttribute("data-arma")), n);
   const ls = (k) => page.evaluate((key) => JSON.parse(localStorage.getItem(key) || "null"), k);
   ok("a que dá para perder vem primeiro", (await primeiros(1))[0] === "gta6-donnie-revolver");
-  const busca = page.getByRole("searchbox");
+  const busca = page.getByRole("searchbox").first();
   await busca.fill("pistola com silenciador"); await page.waitForTimeout(500);
   ok("busca: 'pistola com silenciador' acha a Nipper silenciada e explica", (await primeiros(5)).includes("gta6-permit-nipper") && (await vis.count()) < total && /Casou com/.test(await page.locator('[data-arma="gta6-permit-nipper"]').innerText()));
   await busca.fill("shotgun"); await page.waitForTimeout(500);

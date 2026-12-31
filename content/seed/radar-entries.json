@@ -412,7 +412,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.000",
-  "last_verified_on": "2026-12-03",
+  "last_verified_on": "2026-12-30",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -423,24 +423,25 @@
   "reviewed_by": "Montinho",
   "published_at": "2026-12-03T09:00:00Z",
   "created_at": "2026-12-03T09:00:00Z",
-  "updated_at": "2026-12-03T09:00:00Z",
+  "updated_at": "2026-12-30T12:00:00Z",
   "summary": "",
   "_change_note": "Ficha criada em 03/12/2026 a partir de pistas de um reel sobre o mapa do IGN, conferidas em fontes independentes. Ainda não está no guia do aplicativo.",
   "id": "gta6-carta-vanessa-dourada",
   "category_id": "gta6-armas-e-itens",
   "slug": "carta-vanessa-dourada",
   "title": "Carta Vanessa dourada (coleção Jack of Hearts)",
-  "direct_answer": "A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica dentro do cofre da sala dos fundos da loja de bebidas Uncle Jack's Liquor, em Bayside (Vice City). Recompensa: carta colecionável.",
-  "location_text": "Loja Uncle Jack's Liquor, em Bayside",
+  "direct_answer": "A carta dourada da Vanessa, da coleção das dançarinas do Jack of Hearts, fica no cofre da sala dos fundos da loja de bebidas Uncle Jack's Liquor, em Bayside (Vice City). O código do cofre é 7869. Recompensa: carta colecionável.",
+  "location_text": "Loja Uncle Jack's Liquor, na esquina da Velo Fino Dr com a Catalan Blvd, em Bayside, a poucos metros a leste do apartamento de Vice City",
   "landmark": "Dentro do cofre da sala dos fundos da loja.",
   "steps": [
-   "Vá até a Uncle Jack's Liquor, em Bayside.",
-   "Entre na sala dos fundos e abra o cofre.",
-   "Pegue a carta Vanessa dourada."
+   "Vá à Uncle Jack's Liquor de Bayside, na esquina da Velo Fino Dr com a Catalan Blvd.",
+   "Entre pela porta dos fundos, não pela frente. Uma fonte abre com a ferramenta do Yasmani; outra não cita ferramenta nenhuma.",
+   "No corredor, vire na primeira à esquerda até as duas portas brancas e entre na da direita.",
+   "O cofre fica no canto direito da sala. Digite 7869 e pegue a carta e o dinheiro."
   ],
   "reward": "Carta colecionável Vanessa (dourada)",
   "reward_type": "item",
-  "body_md": "## Bom saber\n\n- A coleção Jack of Hearts tem 36 cartas (12 dançarinas em 3 versões cada). A Vanessa prateada fica em outro lugar: Juliet Terrace Apartments, em South Salton.\n- O código do cofre que circula aparece num único comentário de leitor, então não está confirmado.\n- Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).",
+  "body_md": "## Códigos\n\n- **7869**: Cofre da sala dos fundos da Uncle Jack's Liquor de Bayside\n\nOs códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.\n\n## Bom saber\n\n- O código 7869 é o mesmo na PowerPyx, na ActuGaming, na GamingDeputy, na LibertyCity e na PatchCrazy.\n- Pistas do código, segundo a GamingDeputy: o 7 está num banquinho, junto de um par de saltos azuis, e os outros três números vêm de pistas na parede direita da sala.\n- A Vanessa tem três cartas: bronze (nº 28), prata (nº 29) e ouro (nº 30). A prateada fica no alto de um prédio de Salton, e as fontes divergem sobre qual.\n- A coleção tem 36 cartas: 12 dançarinas, com 3 cartas cada.\n- Nenhuma fonte diz por quanto a carta é vendida.\n- Veja a [coleção completa do Jack of Hearts](/gta-6/armas-e-itens/cartas-jack-of-hearts/).",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -484,6 +485,41 @@
     "tipo": "video",
     "data": null,
     "nota": "Em inglês"
+   },
+   {
+    "nome": "PowerPyx: cartas das dançarinas do Jack of Hearts",
+    "url": "https://powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "ActuGaming: cartas do Jack of Hearts (em francês)",
+    "url": "https://www.actugaming.net/?p=833993",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GamingDeputy: código do cofre da Uncle Jack's Liquor (em francês)",
+    "url": "https://www.gamingdeputy.com/france/gta-6-code-coffre-uncle-jacks-liquor-bayside/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "LibertyCity: cofre 'Stormy' (7869) no mapa",
+    "url": "https://libertycity.net/map/gta6/4592-safe-stormy.html",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "PatchCrazy: cofre da Uncle Jack's Liquor de Bayside",
+    "url": "https://patchcrazy.co.uk/uncle-jacks-liquor-bayside-safe-code-location-gta-6/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
    }
   ],
   "tags": [
@@ -494,7 +530,7 @@
    "unico"
   ],
   "seo_title": "Carta Vanessa dourada em GTA 6: onde achar (Jack of Hearts)",
-  "seo_description": "A carta dourada da Vanessa fica na Uncle Jack's Liquor, em Bayside. A coleção Jack of Hearts tem 36 cartas: veja onde procurar e o que se sabe."
+  "seo_description": "A carta dourada da Vanessa fica no cofre da Uncle Jack's Liquor, em Bayside. Código 7869, o caminho pela porta dos fundos e a coleção Jack of Hearts."
  },
  {
   "app_ref": "covgari",
@@ -515,7 +551,7 @@
   "troubleshooting": [],
   "platform_tested": null,
   "game_version": "1.003.000",
-  "last_verified_on": "2026-12-03",
+  "last_verified_on": "2026-12-30",
   "evidence_type": "relatos",
   "spoiler_level": "nenhum",
   "media": [],
@@ -526,25 +562,25 @@
   "reviewed_by": "Montinho",
   "published_at": "2026-12-03T10:00:00Z",
   "created_at": "2026-12-03T10:00:00Z",
-  "updated_at": "2026-12-03T10:00:00Z",
+  "updated_at": "2026-12-30T12:00:00Z",
   "summary": "",
   "_change_note": "Ficha criada em 03/12/2026 a partir de fontes independentes. Ainda não está no guia do aplicativo.",
   "id": "gta6-covgari",
   "category_id": "gta6-dinheiro",
   "slug": "joalheria-covgari",
   "title": "Roubo da joalheria Covgari",
-  "direct_answer": "Joalheria pequena e de alto padrão no Decor District, em Vice-Dale: é a mais ao norte do grupo, em frente ao Leaf Links, ao lado das joalherias Blanc & Giroux e Roval. É um roubo livre, liberado depois dos trabalhos de joalheria do Yasmani, no Capítulo 3. Segurança média. Recompensa: de US$ 14 mil a 25 mil em joias.",
-  "location_text": "Decor District, Vice-Dale: a mais ao norte do grupo de joalherias, em frente ao Leaf Links",
+  "direct_answer": "Joalheria pequena e de alto padrão no Decor District, em Vice-Dale: é a mais ao norte do grupo, em frente ao Leaf Links, perto da Blanc & Giroux e da Roval. O código do cofre é 0502 só na dica do Yasmani, Steal the Crowex Watch; no roubo livre ele muda a cada vez. O jogo estima de US$ 14 mil a 25 mil em joias.",
+  "location_text": "Covgari, na Decor Plaza, Decor District (Vice-Dale): a mais ao norte das três joalherias, em frente ao Leaf Links, entre a Robinsons Bakery e a Sipster",
   "steps": [
-   "Entre e ameace os funcionários para ninguém apertar o alarme.",
-   "Vá à sala dos fundos e desligue a segurança, ou destrua a gravação das câmeras.",
-   "Quebre as vitrines e pegue as joias.",
-   "Abra o cofre dos fundos: só as vitrines não contam como roubo concluído.",
-   "Fuja antes da polícia chegar e venda as joias num receptador."
+   "Estacione na via principal, perto da entrada, e cubra o rosto antes de entrar pela porta da frente.",
+   "Contenha os guardas (dois na frente; uma fonte viu um terceiro ao lado da porta branca) e renda os funcionários.",
+   "Abra a porta branca atrás do balcão com a Snap Gun ou arrombando. Logo na entrada da sala dos fundos, desligue o alarme.",
+   "No cofre, digite 0502 se estiver na dica Steal the Crowex Watch, do Yasmani. No roubo livre o código muda: ameace o atendente ou procure o código anotado na loja.",
+   "Quebre as vitrines, pegue as joias, fuja da polícia e venda num receptador."
   ],
   "reward": "De US$ 14 mil a 25 mil em joias",
   "reward_type": "dinheiro",
-  "body_md": "## Bom saber\n\n- O passo a passo acima é a regra geral das joalherias; porta dos fundos, posição do alarme e código do cofre da Covgari ainda não foram confirmados.\n- Veja as vizinhas [Blanc & Giroux e Roval](/gta-6/dinheiro/joalherias-blanc-giroux-e-roval/).\n- O teto do valor também diverge: a maioria fala em US$ 25 mil, um guia diz US$ 35 mil.\n- Não é a Donovan Banks: o reel que circulou com \"US$ 14 a 25 mil\" mostrava a loja errada.\n\n## Risco\n\nMédio: segurança média e polícia se o alarme tocar.",
+  "body_md": "## Códigos\n\n- **0502**: Cofre da sala dos fundos, só na dica do Yasmani (Steal the Crowex Watch). No roubo livre o código muda a cada vez\n\nOs códigos valem o que vale o selo desta ficha: confira o selo antes de atravessar o mapa.\n\n## Bom saber\n\n- O 0502 foi digitado no jogo pela GTA BOOM e pela MetaForge, e aparece nas Notas do celular durante a dica. O 5200 que circula não tem apoio em outra fonte.\n- O relógio Crowex cai numa das três joalherias do distrito: a GTA BOOM achou aqui, a MetaForge não.\n- O valor de US$ 14 mil a 25 mil é a estimativa do cartão do mapa, não uma venda testada.\n- Depois do roubo a loja paga bem menos e se recompõe em alguns dias de jogo.\n- Marcador verde-escuro no mapa quer dizer que falta terminar a sala dos fundos.\n- Veja as vizinhas [Blanc & Giroux e Roval](/gta-6/dinheiro/joalherias-blanc-giroux-e-roval/).\n\n## Risco\n\nMédio: guardas armados e polícia se o alarme tocar.",
   "verification_status": "confirmado",
   "sources": [
    {
@@ -588,6 +624,34 @@
     "tipo": "imprensa",
     "data": null,
     "nota": null
+   },
+   {
+    "nome": "GTA BOOM: Steal the Crowex Watch (testado)",
+    "url": "https://www.gtaboom.com/gta-6-steal-the-crowex-watch-yasmani-robbery-acd4",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "MetaForge: Steal the Crowex Watch (testado)",
+    "url": "https://metaforge.app/gta-6/gta-6-steal-the-crowex-watch",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "GTA Boss: códigos de cofre",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
+   },
+   {
+    "nome": "Magic Game World: Covgari, Roval e Blanc & Giroux",
+    "url": "https://www.magicgameworld.com/gta-6-how-to-tell-covgari-roval-and-blanc-giroux-apart-in-the-decor-district/",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": null
    }
   ],
   "tags": [
@@ -597,7 +661,7 @@
    "belville"
   ],
   "seo_title": "Roubo da joalheria Covgari em GTA 6: onde fica e quanto rende",
-  "seo_description": "Covgari, no Decor District: roubo livre depois do Yasmani, segurança média e de US$ 14 mil a 25 mil em joias. Passo a passo para não disparar o alarme."
+  "seo_description": "Covgari, no Decor District: código 0502 na dica do Yasmani, como abrir o cofre no roubo livre e quanto rende (US$ 14 mil a 25 mil em joias)."
  },
  {
   "app_ref": "yasmani-joias",
@@ -8541,5 +8605,104 @@
   "tags": [],
   "seo_title": "Como fazer 100% no GTA 6: lista completa e o que pular",
   "seo_description": "Os 35 itens dos 100% do GTA 6: o que pede tudo, o que dá para pular, o que não conta e a melhor ordem para fechar a lista sem perder tempo."
+ },
+ {
+  "app_ref": "van-canarinho",
+  "game_id": "gta6",
+  "region_id": "gta6-vice-beach",
+  "author_id": "redacao",
+  "kind": "descoberta",
+  "coords": null,
+  "character_req": null,
+  "requirements": null,
+  "chapter": 0,
+  "progress_required": null,
+  "conditions": null,
+  "reward_value": null,
+  "repeatable": "Ainda não sabemos se a van volta a aparecer depois de levada",
+  "missable": null,
+  "common_mistakes": [
+   "Procurar na avenida da praia: a van fica no beco atrás das lojas, ao lado da Ferruccio Tucci.",
+   "Vender sem pensar: o registro custa US$ 10.650 e a venda rende bem menos. Se quer a van, registre e guarde na garagem."
+  ],
+  "troubleshooting": [],
+  "platform_tested": null,
+  "game_version": null,
+  "last_verified_on": "2026-12-30",
+  "evidence_type": "teste_direto",
+  "spoiler_level": "nenhum",
+  "media": [],
+  "faq": [
+   {
+    "q": "Onde fica a van verde e amarela do GTA 6?",
+    "a": "No beco da Atlantic Court, em Ocean Beach (Vice Beach), atrás das lojas e ao lado da Ferruccio Tucci, em frente a uma garagem aberta. Achamos ali em 30/12/2026; ainda não sabemos se aparece sempre."
+   },
+   {
+    "q": "Quanto custa registrar a Van Canarinho?",
+    "a": "US$ 10.650, pelo painel do jogo e pela GTABase. Na venda, o painel mostrou US$ 2.800 com a carga."
+   },
+   {
+    "q": "A van tem alarme ou rastreador?",
+    "a": "Não. No nosso teste, o painel mostrou a van destrancada, sem alarme e sem rastreador."
+   }
+  ],
+  "related": [],
+  "workflow_status": "publicado",
+  "featured": false,
+  "reviewed_by": null,
+  "published_at": "2026-12-30T00:00:00Z",
+  "created_at": "2026-12-30T00:00:00Z",
+  "updated_at": "2026-12-30T00:00:00Z",
+  "summary": "",
+  "_change_note": "Ficha criada em 30/12/2026 a pedido do dono, a partir do teste no jogo dele (prints do painel e do mapa) e da ficha do modelo na GTABase.",
+  "id": "gta6-van-canarinho",
+  "category_id": "gta6-veiculos",
+  "slug": "van-canarinho-verde-e-amarela-ocean-beach",
+  "title": "Operação Van Canarinho: a van verde e amarela",
+  "direct_answer": "A van verde e amarela fica num beco da Atlantic Court, em Ocean Beach (Vice Beach), ao lado da loja Ferruccio Tucci. É uma Bravado Youga XL '79, destrancada, sem alarme e sem rastreador. O registro custa US$ 10.650.",
+  "location_text": "Beco da Atlantic Court, em Ocean Beach (Vice Beach), atrás das lojas e ao lado da Ferruccio Tucci. A van fica em frente a uma garagem aberta",
+  "steps": [
+   "Vá para Ocean Beach, no lado leste de Vice Beach, perto da praia.",
+   "Procure a loja de roupas Ferruccio Tucci e entre no beco da Atlantic Court, atrás das lojas.",
+   "A van amarela com faixas verdes fica parada em frente a uma garagem aberta.",
+   "Ela está destrancada, sem alarme e sem rastreador: é só entrar e sair dirigindo.",
+   "Para ficar com ela, registre por US$ 10.650 e guarde na garagem. Se preferir vender, o painel mostrou US$ 2.800 com a carga."
+  ],
+  "reward": "Bravado Youga XL '79 amarela com faixas verdes e teto verde-escuro (registro de US$ 10.650; venda de US$ 2.800 com a carga, no nosso teste)",
+  "reward_type": "veiculo",
+  "body_md": "## O que é\n\n\"Operação Van Canarinho\" é o apelido que a gente deu: o jogo não usa esse nome. No painel, ela aparece como **Bravado Youga XL '79**. A pintura é amarela, com faixas verdes e teto verde-escuro. Até o momento, é o único veículo com as cores do Brasil que a gente encontrou em Leonida.\n\n## Qual carro é na vida real\n\nA Youga XL '79 lembra a **Dodge Ram Van de segunda geração**, segundo a GTABase. É a única fonte que temos para essa comparação, e é semelhança apontada, não marca oficial.\n\n## Quanto custa ficar com ela\n\n- **Registro: US$ 10.650.** O painel do nosso jogo e a GTABase dão o mesmo valor.\n- **Venda: US$ 2.800** foi o que o painel mostrou no nosso teste, somando a van e a carga. A GTABase dá de US$ 1.350 a US$ 7.450 para a Youga XL '79, conforme o estado do veículo.\n- **Sem alarme e sem rastreador**, pelo painel do jogo. A GTABase também diz que o modelo não tem rastreador.\n\nFicar com a van custa bem mais do que ela rende na venda. Vale registrar se você quer a van na garagem, não pelo dinheiro.\n\n## O que tem dentro\n\nNo nosso teste havia um pouco de dinheiro e um pouco de cocaína. Não anotamos as quantias, e não sabemos se a carga é sempre a mesma.\n\n## O que ainda falta conferir\n\n- Se a van aparece sempre nesse beco ou só às vezes. Achamos uma vez, em 30/12/2026.\n- Se ela volta a aparecer depois que você leva.\n- Se existe outra igual pelo mapa. Um leitor da GTABase diz ter visto uma Youga verde-limão numa garagem atrás do Yuma's Tacos, em Vice Beach. Pode ser a mesma van, mas não conferimos.\n- Nas versões de destaque da Youga que a GTABase lista (Acid, Circles of Hell, DriveShaft, Elven Queen e Tropic Dawn), nenhuma é verde e amarela.\n\n## Risco\n\nBaixo: no nosso teste, a van estava destrancada e ninguém reagiu.",
+  "verification_status": "provavel",
+  "sources": [
+   {
+    "nome": "Nosso teste no jogo: Short do canal",
+    "url": "https://www.youtube.com/shorts/_0lojmaiIZU",
+    "tipo": "video",
+    "data": "2026-12-30",
+    "nota": "Gravado no nosso jogo em 30/12/2026. O lugar vem só deste teste"
+   },
+   {
+    "nome": "GTABase: Bravado Youga XL '79",
+    "url": "https://www.gtabase.com/gta-6/vehicles/youga-xl-79",
+    "tipo": "imprensa",
+    "data": null,
+    "nota": "Registro, rastreador, faixa de venda e o carro real"
+   }
+  ],
+  "tags": [
+   "van canarinho",
+   "operação van canarinho",
+   "van verde e amarela",
+   "van do brasil",
+   "cores do brasil",
+   "youga",
+   "bravado youga xl",
+   "youga xl 79",
+   "ocean beach",
+   "vice beach",
+   "ferruccio tucci",
+   "dodge ram van"
+  ],
+  "seo_title": "Van verde e amarela do GTA 6: onde achar a Van Canarinho",
+  "seo_description": "A van com as cores do Brasil fica num beco de Ocean Beach, ao lado da Ferruccio Tucci. Veja o caminho, o registro de US$ 10.650 e quanto rende na venda."
  }
 ]

@@ -53,4 +53,10 @@ export interface EntryCardData {
   animal?: boolean;
   /** Só na categoria de veículos: carro, moto ou outro (filtro do topo, D-076 do app). */
   vtipos?: ("carro" | "moto" | "outro")[];
+  /** O carro de verdade que o veículo da ficha lembra, já com o aviso "(em verificação)" (docs/27, seção 7). */
+  real?: string | null;
+  /** Foto redonda do prêmio, quando a ficha tem (src/lib/premios.ts). */
+  foto?: string | null;
+  /** Registro e venda do carro da ficha, já com "a" quando as fontes divergem. */
+  custo?: string | null;
 }

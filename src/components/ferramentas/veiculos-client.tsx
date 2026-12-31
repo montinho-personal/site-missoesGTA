@@ -11,7 +11,7 @@ import { fmtDinheiro } from "@/lib/dinheiro";
 import { linkDoComparador, objetivoDoVeiculo } from "@/lib/veiculos";
 import {
   aparicaoNome, buscarVeiculos, linkDaMeta, corNome, estiloNome, filtrar, fmtFaixa, identificar, indiceDeVeiculos, jaAchou, opcoes, planejarCacada, progressoDaColecao,
-  raridadeInfo, situacaoNome, temPista, tipoNome,
+  RASTREADORES, raridadeInfo, rotuloDoRastreador, situacaoNome, temPista, tipoNome,
   type Filtro, type ObjetivoDaCacada, type Pistas, type Situacao, type Valor, type Veiculo,
 } from "@/lib/veiculos";
 
@@ -63,16 +63,16 @@ export function BotoesDaColecao({ id, nome, origem }: { id: string; nome: string
 }
 
 /** O que a ficha registra do veículo, linha a linha. O que a ficha não diz aparece como "a ficha não diz". */
-export function DadosDoVeiculo({ v }: { v: Veiculo }) {
+export function DadosDoVeiculo({ v, semLembra }: { v: Veiculo; semLembra?: boolean }) {
   const linha = (rotulo: string, valor: React.ReactNode) => <div className="flex gap-2"><dt className="label text-fg-subtle shrink-0 w-24 pt-0.5">{rotulo}</dt><dd className="min-w-0">{valor}</dd></div>;
   const naoDiz = <span className="text-fg-subtle">a ficha não diz</span>;
   return (
     <dl className="flex flex-col gap-1.5 text-[0.95rem]">
-      {v.lembra && linha("Lembra", <>{v.lembra} <span className="text-fg-subtle">(comparação da fonte, não é licença oficial)</span></>)}
+      {v.lembra && !semLembra && linha("Lembra", <>{v.lembra} <span className="text-fg-subtle">(comparação da fonte, não é licença oficial)</span></>)}
       {v.marcas.length > 0 && linha("Detalhes", v.marcas.join(", "))}
       {linha("Registro", v.registro ? <><strong className="text-gold">{valorTexto(v.registro)}</strong> <span className="text-fg-subtle">para ficar com ele. Valor relatado.</span></> : naoDiz)}
       {linha("Venda", v.venda ? <><strong className="text-gold">{valorTexto(v.venda)}</strong> <span className="text-fg-subtle">{v.venda.umaFonte ? "segundo uma fonte só. " : ""}Muda com o estado do carro.</span></> : naoDiz)}
-      {(v.alarme !== null || v.rastreador !== null) && linha("Segurança", [v.alarme === true ? "tem alarme" : v.alarme === false ? "sem alarme" : null, v.rastreador === "avancado" ? "rastreador avançado" : v.rastreador === "sim" ? "tem rastreador" : v.rastreador === "nao" ? "sem rastreador" : null].filter(Boolean).join(", "))}
+      {(v.alarme !== null || v.rastreadores.length > 0) && linha("Segurança", [v.alarme === true ? "tem alarme" : v.alarme === false ? "sem alarme" : null, rotuloDoRastreador(v.rastreadores)].filter(Boolean).join(", "))}
       {v.requisitos && linha("Precisa de", v.requisitos)}
       {v.condicoes && linha("Quando", v.condicoes)}
       {v.perdivel === true && linha("Atenção", <span className="text-orange">dá para perder de vez. Veja a ficha antes de avançar na história.</span>)}
@@ -87,6 +87,9 @@ const Cartao = memo(function Cartao({ v, game, origem, nota, aviso, somavel, app
   return (
     <article className="card p-4 sm:p-5 h-full" data-spoiler={v.spoiler} data-veiculo={v.id}>
       <h2 className="text-xl sm:text-2xl font-extrabold leading-snug"><Link href={v.url} className="hover:text-pink" onClick={() => aoAbrir(v.id)}>{v.nome}</Link></h2>
+      {/* O veículo primeiro, a missão depois (dono, 30/12/2026): nome do jogo, o carro real que ele lembra e onde encontrar. */}
+      {v.lembra && <p className="mt-1.5 text-[0.97rem]" data-lembra><span className="label text-fg-subtle mr-2">Lembra</span><strong className="text-cyan">{v.lembra}</strong></p>}
+      <p className="mt-1 text-[0.97rem]" data-onde-encontrar><span className="label text-fg-subtle mr-2">Onde encontrar</span><Link href={v.url} className="link" onClick={() => aoAbrir(v.id)}>{v.fichaTitulo}</Link></p>
       <p className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm text-fg-subtle">
         <span className="inline-flex items-center gap-1"><Icon name="car" size={14} />{v.estilo ? estiloNome[v.estilo] : tipoNome[v.tipo]}</span>
         {v.cores.length > 0 && <span>{v.cores.map((c) => corNome[c]).join(" e ")}</span>}
@@ -97,6 +100,7 @@ const Cartao = memo(function Cartao({ v, game, origem, nota, aviso, somavel, app
         <span className={`badge tone-${r.tom}`} title={r.porque}>{r.nome}</span>
         <StatusBadge status={v.selo} /><SpoilerBadge level={v.spoiler} />
         <span className="badge tone-gray">{aparicaoNome[v.aparicao]}</span>
+        {v.rastreadores.map((id) => { const r = RASTREADORES.find((x) => x.id === id)!; return <span key={id} className={`badge tone-${r.tom}`} data-rastreador={id}>{r.nome}</span>; })}
       </div>
       {nota && <p className="mt-3 text-sm text-cyan">{nota}</p>}
       {aviso && <p className="mt-1.5 text-sm text-orange">{aviso}</p>}
@@ -104,7 +108,7 @@ const Cartao = memo(function Cartao({ v, game, origem, nota, aviso, somavel, app
       <div className="relative mt-3.5">
         <div className="spoiler-content flex flex-col gap-3">
           {v.onde && <p className="text-[0.95rem] text-fg-muted"><span className="label text-fg-subtle mr-2">Onde</span>{v.onde}{v.precisao && v.precisao !== "exato" ? <span className="text-fg-subtle"> (lugar {v.precisao === "perto" ? "aproximado" : "só pela região"})</span> : null}</p>}
-          <DadosDoVeiculo v={v} />
+          <DadosDoVeiculo v={v} semLembra />
         </div>
         <div className="spoiler-veil absolute inset-0 z-10 flex-col items-start justify-center gap-2">
           <p className="font-semibold">Este veículo entrega parte da história</p>
@@ -261,6 +265,7 @@ export function RadarDeVeiculos({ veiculos, game, exemplos, appBase, somaveis, f
               <Chips legenda="Cor" itens={o.cores.map(([k, n]) => ({ value: k, label: corNome[k], n }))} valor={filtro.cor} aoEscolher={(k) => filtrarPor({ cor: k }, "cor")} />
               <Chips legenda="Raridade (classificação do site)" itens={o.raridades.map(([k, n]) => ({ value: k, label: raridadeInfo[k].nome, n }))} valor={filtro.raridade} aoEscolher={(k) => filtrarPor({ raridade: k }, "raridade")} />
               <Chips legenda="Fabricante" itens={o.fabricantes.map(([k, n]) => ({ value: k, label: k, n }))} valor={filtro.fabricante} aoEscolher={(k) => filtrarPor({ fabricante: k }, "fabricante")} />
+              <Chips legenda="Rastreador" itens={o.rastreadores.map(([k, n]) => ({ value: k, label: RASTREADORES.find((r) => r.id === k)!.nome, n }))} valor={filtro.rastreador} aoEscolher={(k) => filtrarPor({ rastreador: k }, "rastreador")} dica="Só entra o veículo em que a ficha diz. Quando as fontes discordam, ele aparece nos dois tipos." />
               <fieldset><legend className="label text-fg-subtle mb-2">Dinheiro</legend>
                 <button type="button" className="chip" aria-pressed={Boolean(filtro.comVenda)} onClick={() => filtrarPor({ comVenda: filtro.comVenda ? undefined : true }, "com_venda")}><Icon name="cash" size={16} />Só com valor de venda relatado</button>
               </fieldset>

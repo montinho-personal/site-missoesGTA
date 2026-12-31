@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { QualENaVidaReal } from "@/components/CarroReal";
 import { SeguirCanal } from "@/components/SeguirCanal";
 import { AppCta, Breadcrumbs, FaqList, JsonLd } from "@/components/ui";
 import { TrackView } from "@/components/client";
@@ -67,6 +68,7 @@ export default async function ArmasSecretas({ params }: Props) {
       </header>
 
       <ArsenalEscondido armas={as} tags={tags} game={g.slug} exemplos={EXEMPLOS_DE_ARMA} appBase={(await appUrl()).replace(/\/$/, "")} />
+      <div className="mt-10"><QualENaVidaReal tipo="armas" game={g.slug} placement="armas_secretas" /></div>
 
       {(tipos.length > 0 || regioes.length > 0 || cap1) && (
         <section className="mt-14" aria-labelledby="h-recortes">

@@ -3,7 +3,9 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import { BotaoGrupo } from "./Grupo";
 import { Icon } from "./Icon";
-import { loadIndex, runSearch, type SearchHit } from "@/lib/search";
+import { buscarCarros, marcaDaBusca, TIPO_REAL, type CarroNaBusca } from "@/lib/carro-real";
+import { ancoraDaMarca } from "@/lib/vida-real";
+import { loadCarros, loadIndex, runSearch, type SearchHit } from "@/lib/search";
 import { history } from "@/lib/store";
 import { track } from "@/lib/analytics";
 import { statusInfo } from "@/lib/labels";
@@ -14,6 +16,7 @@ const QUICK = [
   { href: "/gta-6/codigos-de-cofres/", label: "Códigos de cofres" },
   { href: "/gta-6/dinheiro/", label: "Dinheiro escondido" },
   { href: "/gta-6/veiculos/", label: "Carros raros" },
+  { href: "/gta-6/carros-da-vida-real/", label: "Carros na vida real" },
   { href: "/gta-6/lugares-secretos/", label: "Bunkers" },
   { href: "/gta-6/easter-eggs/", label: "Easter eggs" },
   { href: "/gta-6/dicas/", label: "Dicas" },
@@ -21,9 +24,39 @@ const QUICK = [
 
 const subHist = (cb: () => void) => { window.addEventListener("gs:hist", cb); return () => window.removeEventListener("gs:hist", cb); };
 
+/** Os carros que casam com a busca: nome no jogo, carro real e onde achar. Até 3; o resto está na lista. */
+function CarrosNaBusca({ carros, query, onNavigate }: { carros: CarroNaBusca[]; query: string; onNavigate: () => void }) {
+  const marca = marcaDaBusca(carros, query), t = TIPO_REAL[carros[0].tipo];
+  const rota = `/gta-6/${t.rota}/`;
+  const lista = !t.buscaNaLista ? rota : marca ? `${rota}#${ancoraDaMarca(marca)}` : `${rota}?q=${encodeURIComponent(query.slice(0, 60))}`;
+  const clicou = (id: string) => { track("real_car_result_clicked", { tool: "vida-real", item_id: id, placement: "busca_global" }); onNavigate(); };
+  return (
+    <section data-carros-na-busca aria-label="Carros, armas e relógios com esse nome, no jogo ou na vida real" className="mb-3">
+      <ul className="flex flex-col gap-2">
+        {carros.slice(0, 3).map((c) => (
+          <li key={c.id}>
+            <Link href={c.url ?? `/gta-6/${TIPO_REAL[c.tipo].rota}/${TIPO_REAL[c.tipo].buscaNaLista ? `?q=${encodeURIComponent(c.nome)}` : ""}`} onClick={() => clicou(c.id)} className="card border-cyan/60 flex gap-3.5 p-3.5 sm:p-4 items-start">
+              <span className="text-cyan mt-0.5 shrink-0"><Icon name={TIPO_REAL[c.tipo].icone} size={22} /></span>
+              <span className="min-w-0 grow">
+                <span className="block font-display font-bold text-lg leading-snug">{c.nome}</span>
+                <span className="block text-[0.97rem]">{c.real ? <><span className="text-fg-subtle">Na vida real, lembra:</span> <strong className="text-cyan">{c.real}</strong></> : <span className="text-fg-subtle">Ainda sem fonte do carro real.</span>}</span>
+                {c.estado !== "conferido" && <span className="block text-sm text-gold">Em verificação</span>}
+                <span className="mt-1 block text-sm text-fg-muted">{c.titulo ? `Onde achar: ${c.titulo}${c.mais > 0 ? ` e mais ${c.mais}` : ""}` : TIPO_REAL[c.tipo].buscaNaLista ? `Ver na lista de ${TIPO_REAL[c.tipo].o}s reais` : "Ver onde ficam os 34 relógios"}</span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <Link href={lista} onClick={() => clicou("lista")} className="link inline-flex items-center gap-1.5 py-2.5 font-semibold">{marca && t.buscaNaLista ? `${marca} no GTA 6: ver ${carros.length > 3 ? `${carros[0].tipo === "arma" ? "as" : "os"} ${carros.length} ${t.o}s` : "a lista"}` : t.todos}<Icon name="arrow" size={15} /></Link>
+    </section>
+  );
+}
+
 export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?: string; autoFocus?: boolean; onNavigate?: () => void }) {
   const [query, setQuery] = useState(initial);
   const [found, setHits] = useState<SearchHit[] | null>(null);
+  const [carrosAchados, setCarros] = useState<CarroNaBusca[]>([]);
+  const carros = query.trim().length >= 2 ? carrosAchados : [];
   const hits = query.trim().length >= 2 ? found : null; // menos de 2 letras: volta aos atalhos
   const [failed, setFailed] = useState(false);
   const listId = useId();
@@ -38,13 +71,16 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
     let alive = true;
     const t = setTimeout(async () => {
       try {
-        const ms = await loadIndex();
+        // Se a lista de carros falhar, a busca do site continua normal.
+        const [ms, lista] = await Promise.all([loadIndex(), loadCarros().catch(() => [])]);
         if (!alive) return;
+        const nomes = buscarCarros(lista, term);
+        setCarros(nomes);
         const res = runSearch(ms, term);
         setHits(res); setFailed(false);
         if (lastTracked.current !== term && term.length >= 3) {
           lastTracked.current = term;
-          track(res.length ? "search" : "search_no_results", { search_term: term, results: res.length });
+          track(res.length || nomes.length ? "search" : "search_no_results", { search_term: term, results: res.length });
         }
       } catch { if (alive) setFailed(true); }
     }, 140);
@@ -86,6 +122,9 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
             </label>
           </div>
         )}
+
+        {/* Nome de carro, do jogo ou da vida real: a tradução vem antes de tudo (pedido do dono, 30/12/2026). */}
+        {carros.length > 0 && !failed && <CarrosNaBusca carros={carros} query={query.trim()} onNavigate={() => { history.add(query); onNavigate?.(); }} />}
 
         {/* Quem busca cofre, senha ou código quer o buscador de códigos: o atalho leva a busca junto. */}
         {query.trim().length >= 2 && /\b(cofres?|senhas?|c[oó]digos?|safe|combina[cç][aã]o)\b/i.test(query) && (
@@ -150,7 +189,7 @@ export function SearchPanel({ initial = "", autoFocus, onNavigate }: { initial?:
           </ul>
         )}
 
-        {hits && hits.length === 0 && (
+        {hits && hits.length === 0 && carros.length === 0 && (
           <div className="card p-5">
             <p className="font-display text-lg font-bold">Nem o Brian ouviu falar de “{query.trim()}”.</p>
             <p className="text-fg-muted mt-1.5">E olha que ele ouve de tudo. Ainda não temos nada sobre isso, e preferimos dizer a inventar. Achou algo no jogo? Conta para a gente que a Nina investiga.</p>
