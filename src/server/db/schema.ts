@@ -2091,4 +2091,14 @@ update entries set body_md = replace(body_md, '## Os 21 cheats com sequência co
 
 ## Os 21 cheats com sequência confirmada'), updated_at = now() where id = 'gta6-cheats-e-codigos' and body_md not like '%dicas/depois-de-zerar%';`,
   },
+  {
+    // Retrato do app de 31/12: 1 ficha nova (muckspreader-bandito) e as alteradas; só o seed relê os arquivos.
+    id: "197_retrato_do_app_31_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha muckspreader-bandito: só o seed relê tip-videos.json.
+    id: "198_short_proprio_muckspreader_bandito",
+    sql: `select 1;`,
+  },
 ];

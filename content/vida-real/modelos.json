@@ -2069,6 +2069,15 @@
     "maibatsu caddy"
    ],
    "leituras": []
+  },
+  {
+   "id": "bf-bandito-77",
+   "nome": "BF Bandito '77",
+   "classe": "Fora de estrada",
+   "achar": [
+    "bandito"
+   ],
+   "leituras": []
   }
  ]
 }
