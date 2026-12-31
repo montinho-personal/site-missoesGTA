@@ -2060,4 +2060,9 @@ Médio: guardas armados e polícia se o alarme tocar.$s$, seo_description = $s$C
     id: "194_van_canarinho_app_ref",
     sql: `update entries set app_ref = 'van-canarinho' where id = 'gta6-van-canarinho' and app_ref is null;`,
   },
+  {
+    // Short do próprio canal na ficha bloodless-jugular: só o seed relê tip-videos.json.
+    id: "195_short_proprio_bloodless_jugular",
+    sql: `select 1;`,
+  },
 ];
