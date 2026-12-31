@@ -171,7 +171,9 @@ export function faqDoCarroReal(principais: CarroReal[], ehVeiculo: boolean): { q
 /** A ficha que a busca abre: a do próprio carro (nome no título, categoria Carros) antes da que só dá o carro de prêmio. */
 export function melhorPrimeiro<T extends { url: string; title: string }>(c: CarroReal, fichas: T[]): T[] {
   const casa = c.tipo !== "carro" ? "/armas-e-itens/" : "/veiculos/";
-  const nota = (f: T) => (carrosDoTexto(f.title, [c]).length > 0 ? 2 : 0) + (f.url.includes(casa) ? 1 : 0);
+  // O nome completo no título desempata: "Pegassi Toros" abre a ficha do comum, não a do "Toros dourado".
+  const inteiro = (f: T) => (f.title.toLowerCase().includes(c.nome.toLowerCase()) ? 1 : 0);
+  const nota = (f: T) => (carrosDoTexto(f.title, [c]).length > 0 ? 4 : 0) + (f.url.includes(casa) ? 2 : 0) + inteiro(f);
   return [...fichas].sort((a, b) => nota(b) - nota(a));
 }
 

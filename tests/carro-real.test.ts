@@ -119,6 +119,8 @@ describe("carro real: busca", () => {
   test("a busca abre a ficha do próprio carro antes da que só dá o carro de prêmio", () => {
     const f = [{ url: "/gta-6/armas-e-itens/laperle-trap/", title: "La Perle Trap House" }, { url: "/gta-6/veiculos/x/", title: "Garagem" }, { url: "/gta-6/veiculos/toros/", title: "Pegassi Toros" }];
     expect(melhorPrimeiro(por("toros"), f).map((x) => x.title)).toEqual(["Pegassi Toros", "Garagem", "La Perle Trap House"]);
+    const empate = [{ url: "/gta-6/veiculos/casanova/", title: "Casanova Island: Toros dourado" }, { url: "/gta-6/veiculos/toros/", title: "Pegassi Toros do Pegassi Residences" }];
+    expect(melhorPrimeiro(por("toros"), empate)[0].url).toBe("/gta-6/veiculos/toros/");
   });
   test("arma também: nome do jogo ou de verdade", () => {
     expect(ids("ak-47")).toEqual(["arma-kz-59"]); expect(ids("kz-59")).toEqual(["arma-kz-59"]); expect(ids("glock")).toContain("arma-k17"); expect(ids("desert eagle")).toEqual(["arma-kalinga-50"]);
