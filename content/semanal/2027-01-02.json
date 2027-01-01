@@ -1,0 +1,21 @@
+{
+ "dia": "2027-01-02",
+ "liberado": false,
+ "assunto": "35 missões novas no seu app 🔥",
+ "titulo": "35 missões novas no seu app esta semana",
+ "abertura": "Salve, comparsa! Já estão liberadas para você, sem pagar nada a mais. Separei as melhores para o fim de semana.",
+ "carro": {
+  "ref": "furia-dragon-gate",
+  "nome": "Furia Dragon Gate",
+  "imagem": "/email/2027-01-02-carro.jpg",
+  "alt": "Piccia Dragon Gate Furia, supercarro com pintura de dragão",
+  "texto": "Supercarro com pintura de dragão, parado na porta do Y Hotel, com a chave dentro, a partir do Capítulo 4. Lembra o Pininfarina Battista. O Randy paga US$ 30.000; para ficar com ele, o registro custa US$ 36.250.",
+  "atencao": "pode ser chance única. Saia dirigindo sem parar, porque o rastreador chama a polícia."
+ },
+ "missoes": [
+  { "ref": "cogumelo-tallaloko", "icone": "🍄", "nome": "Viagem do cogumelo", "texto": "Fôlego maior para sempre. Leva de 5 a 7 minutos, sem luta, e dá para fazer desde o Capítulo 1." },
+  { "ref": "vila-gnomos", "icone": "🏡", "nome": "Vila dos gnomos", "texto": "Casinhas escondidas na mata, perto de Grayson, e uma tatuagem grátis para o Jason e a Lucia." },
+  { "ref": "muckspreader-bandito", "icone": "🏁", "nome": "Bugue do contêiner", "texto": "O Muckspreader Bandito, único no jogo, trancado num ferro-velho de Hamlet. Sem guardas. A partir do Capítulo 3." }
+ ],
+ "video": { "id": "gjRn12xliOg", "imagem": "/email/2027-01-02-video.jpg", "titulo": "O supercarro roxo com nitro escondido num contêiner" }
+}

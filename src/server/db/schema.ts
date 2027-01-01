@@ -2148,4 +2148,21 @@ update entries set body_md = replace(body_md, '- **39 operações de gangue:** a
     id: "206_lembrete_pix",
     sql: `alter table orders add column if not exists pix_reminder_at timestamptz;`,
   },
+  {
+    // E-mail semanal para quem comprou: quem recebeu cada edição (com o link de saída) e quem saiu da lista.
+    id: "207_email_semanal",
+    sql: `
+create table if not exists email_sends (
+  edition text not null,
+  email text not null,
+  token text not null unique,
+  sent_at timestamptz not null default now(),
+  primary key (edition, email)
+);
+create table if not exists email_optouts (
+  email text primary key,
+  created_at timestamptz not null default now()
+);
+`,
+  },
 ];

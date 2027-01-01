@@ -17,6 +17,7 @@ export async function GET() {
     await conferirPendentes();
     // Só depois de conferir quem pagou: o lembrete nunca pode passar na frente de um pagamento.
     await (await import("@/server/lembrete-pix")).lembrarPixVencido();
+    await (await import("@/server/semanal")).enviarSemanal();
   }
   return Response.json({ ok: true }, { headers: h });
 }
