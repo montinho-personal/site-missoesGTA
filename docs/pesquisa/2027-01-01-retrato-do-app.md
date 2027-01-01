@@ -14,3 +14,16 @@ Uma busca no Google (SerpApi, Brasil) por ficha nova; a do Blue Drake foi feita 
 | `robos-noveltease` | Espera | O dono aprovou sem a linha dos "robôs sexuais"; o app ainda não tirou |
 
 Short da `sneaker` (RLwgVqL4DCk): ligado em 01/01, na migração 201.
+
+## Segunda rodada (commit 74cad23 do app): 4 fichas novas, 28 alteradas
+
+Uma busca no Google (SerpApi, Brasil) por ficha nova.
+
+| Ficha | Situação | Quem aparece na busca |
+|---|---|---|
+| `cherry-popper` | Entrou como provável | Só vídeos, Reels e páginas do GTA Vice City: espaço aberto em português |
+| `garrafas-yordanis` | Entrou | YouTube, GTABase em português, VicePlay, Heist Atlas |
+| `vila-gnomos` | Entrou | Só Reels e vídeos: espaço aberto em português |
+| `robos-noveltease` | Saiu da espera: o app tirou a linha que o dono não quis | Reels e YouTube |
+
+Seguem na espera: `tsunami-zorrusso` e `zorrusso-giorgio`. A GTABase diz que o Boxville lembra o GMC Step Van e que o Cherry Popper não pode ser registrado (fonte única, fora da ficha).

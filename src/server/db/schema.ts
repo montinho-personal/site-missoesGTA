@@ -2138,4 +2138,9 @@ update entries set body_md = replace(body_md, '- **39 operações de gangue:** a
     id: "204_short_proprio_chatfield",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 01/01/2027, segunda rodada: 4 fichas novas e 28 alteradas; só o seed relê os arquivos.
+    id: "205_retrato_do_app_01_01_b",
+    sql: `select 1;`,
+  },
 ];
