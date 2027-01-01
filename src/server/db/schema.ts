@@ -2143,4 +2143,9 @@ update entries set body_md = replace(body_md, '- **39 operações de gangue:** a
     id: "205_retrato_do_app_01_01_b",
     sql: `select 1;`,
   },
+  {
+    // Lembrete de Pix vencido: guarda quando saiu, para cada pessoa receber uma vez só.
+    id: "206_lembrete_pix",
+    sql: `alter table orders add column if not exists pix_reminder_at timestamptz;`,
+  },
 ];

@@ -17,8 +17,8 @@ export async function appUrl(): Promise<string> {
 export const accessLink = (base: string, code: string, via: "email" | "site" = "email") =>
   `${base.replace(/\/$/, "")}/entrar?chave=${compactCode(code)}&utm_source=${via === "email" ? "email" : "site"}&utm_medium=${via === "email" ? "compra" : "obrigado"}&utm_campaign=acesso_app`;
 
-const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-const brl = (cents: number) => new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" }).format(cents / 100);
+export const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+export const brl = (cents: number) => new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" }).format(cents / 100);
 
 /** E-mail com o botão que abre o app liberado e o passo a passo para instalar. */
 export function accessEmail(o: { link: string; kind: "compra" | "link"; cents?: number; paidAt?: Date; orderId?: string; loginCode?: string }) {

@@ -49,6 +49,7 @@ Testado com um **Mercado Pago simulado** (`tests/pagamento.mjs`, 18 verificaçõ
 ## Limites conhecidos
 
 - **E-mail de confirmação** pelo Resend. Se falhar, a conferência automática tenta de novo e o painel mostra o motivo.
+- **Lembrete de Pix vencido** (`src/server/lembrete-pix.ts`): um e-mail por pessoa, para sempre. Sai de 15 minutos a 3 horas depois do vencimento, só com a venda aberta, e nunca para quem já pagou, tem acesso ou abriu outro pedido. No Analytics: `utm_source=email`, `utm_medium=lembrete`, `utm_campaign=pix_vencido`.
 - **Código individual não é preso a um aparelho.** Pode ser compartilhado. O painel mostra o último uso, e o dono pode revogar.
 - **Código com vagas** (ex.: NINA-VIP para 50 pessoas): cada aparelho novo ocupa uma vaga; o mesmo aparelho continua valendo sempre. Quando acabam as vagas, aparelhos novos recebem `{"valido": false, "motivo": "esgotado"}`.
 

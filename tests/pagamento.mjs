@@ -221,6 +221,22 @@ try {
   const [comEmail] = await sql`select access_email_at, access_email_error from orders where id = ${pedPerdido}`;
   ok("conferência automática libera quem pagou sem aviso e reenvia o e-mail que falhou", semEmail.status === "pago" && !semEmail.access_email_at && Boolean(semEmail.access_email_error) && Boolean(comEmail.access_email_at) && !comEmail.access_email_error && emails.filter((e) => e.to[0] === "perdido@example.com").length === 1);
 
+  // Lembrete de Pix vencido: uma vez por pessoa, nunca a quem pagou, tem acesso, abriu outro pedido ou está fora do prazo
+  const vencido = (id, email, min, extra = {}) => sql`insert into orders ${sql({ id: id.repeat(32), email, amount_cents: 1990, pix_qr: "x", pix_qr_b64: "x", created_at: new Date(Date.now() - (min + 30) * 6e4), pix_expires_at: new Date(Date.now() - min * 6e4), ...extra })}`;
+  const lembretes = (e) => emails.filter((m) => m.to[0] === e && /Seu Pix venceu/.test(m.subject));
+  await vencido("a", "esqueceu@example.com", 40); await vencido("b", "cedo@example.com", 5); await vencido("c", "tarde@example.com", 240);
+  await vencido("d", "pix@example.com", 40); await vencido("e", "pagou-agora@example.com", 40);
+  await vencido("f", "duas@example.com", 60); await vencido("3", "duas@example.com", 30);
+  pagamentos.set("790", { id: 790, status: "approved", external_reference: "e".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
+  pagamentos.set("791", { id: 791, status: "cancelled", external_reference: "a".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
+  await vencido("1", "analise@example.com", 40); pagamentos.set("792", { id: 792, status: "in_process", external_reference: "1".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
+  queda.email = 0; await conferir(); await conferir();
+  await vencido("2", "esqueceu@example.com", 20, { created_at: new Date() }); await conferir();
+  const lem = lembretes("esqueceu@example.com");
+  ok("lembrete de Pix vencido sai uma vez só por pessoa, com o preço e o link da compra", lem.length === 1 && lem[0].html.includes("19,90") && lem[0].html.includes("utm_campaign=pix_vencido#pagar") && lembretes("duas@example.com").length === 1, `${lem.length} ${lembretes("duas@example.com").length}`);
+  const semLembrete = ["cedo", "tarde", "pix", "pagou-agora", "analise"].filter((n) => lembretes(`${n}@example.com`).length);
+  ok("lembrete não vai a quem pagou, tem acesso, está em análise ou está fora do prazo", semLembrete.length === 0 && emails.some((m) => m.to[0] === "pagou-agora@example.com" && /Compra confirmada/.test(m.subject)), semLembrete.join(","));
+
   // Compra: relógio errado, senha de uma tentativa abandonada, quem já comprou e e-mail de cortesia
   const tenta = async (email, senha, pg = page) => {
     await pg.goto(BASE + "/app/", { waitUntil: "load" });

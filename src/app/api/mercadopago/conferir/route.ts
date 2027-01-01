@@ -13,6 +13,10 @@ export async function GET() {
   const h = { "Cache-Control": "no-store" };
   if (!(await saleConfig()).ready) return Response.json({ ok: true }, { headers: h });
   const vez = await q(`insert into settings (key, value) values ('mp_conferencia', '1') on conflict (key) do update set updated_at = now() where settings.updated_at < now() - interval '5 minutes' returning key`);
-  if (vez.length) await conferirPendentes();
+  if (vez.length) {
+    await conferirPendentes();
+    // Só depois de conferir quem pagou: o lembrete nunca pode passar na frente de um pagamento.
+    await (await import("@/server/lembrete-pix")).lembrarPixVencido();
+  }
   return Response.json({ ok: true }, { headers: h });
 }
