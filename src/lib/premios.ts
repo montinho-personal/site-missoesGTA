@@ -6,6 +6,7 @@ export const PREMIOS_COM_FOTO = new Set([
   "furia-dragon-gate", "growler-vanessa", "ovo", "revista-1159", "spiderweb-coquette",
   "bloodless-jugular", "smokescreen-carbon-rs", "starfish", "van-canarinho",
   "fonte-juventude", "muckspreader-bandito",
+  "armazem-bluegrass", "chameleon-elegy", "fr36-gellhorn", "status-rsx",
 ]);
 export const fotoDoPremio = (appRef: string | null) => (appRef && PREMIOS_COM_FOTO.has(appRef) ? `/arte/premios/${appRef}.webp` : null);
 
