@@ -63,8 +63,8 @@ describe("carro real: fichas", () => {
   test("quase toda ficha da categoria Carros tem o carro real ou o aviso", () => {
     const v = fichas.filter((e) => e.category_id === "gta6-veiculos" && e.kind !== "guia");
     const sem = v.filter((e) => { const r = carrosDaFicha(e, C); return r.principais.length + r.citados.length === 0; }).map((e) => e.id);
-    // Base militar (tanque e caças) e heliponto: não têm carro.
-    expect(sem.sort()).toEqual(["gta6-maven", "gta6-mile-zero"]);
+    // Iate, base militar (tanque e caças) e heliponto: não têm carro.
+    expect(sem.sort()).toEqual(["gta6-dot-matrix-dibnah", "gta6-maven", "gta6-mile-zero"]);
   });
 });
 
@@ -119,6 +119,8 @@ describe("carro real: busca", () => {
   test("a busca abre a ficha do próprio carro antes da que só dá o carro de prêmio", () => {
     const f = [{ url: "/gta-6/armas-e-itens/laperle-trap/", title: "La Perle Trap House" }, { url: "/gta-6/veiculos/x/", title: "Garagem" }, { url: "/gta-6/veiculos/toros/", title: "Pegassi Toros" }];
     expect(melhorPrimeiro(por("toros"), f).map((x) => x.title)).toEqual(["Pegassi Toros", "Garagem", "La Perle Trap House"]);
+    const empate = [{ url: "/gta-6/veiculos/casanova/", title: "Casanova Island: Toros dourado" }, { url: "/gta-6/veiculos/toros/", title: "Pegassi Toros do Pegassi Residences" }];
+    expect(melhorPrimeiro(por("toros"), empate)[0].url).toBe("/gta-6/veiculos/toros/");
   });
   test("arma também: nome do jogo ou de verdade", () => {
     expect(ids("ak-47")).toEqual(["arma-kz-59"]); expect(ids("kz-59")).toEqual(["arma-kz-59"]); expect(ids("glock")).toContain("arma-k17"); expect(ids("desert eagle")).toEqual(["arma-kalinga-50"]);

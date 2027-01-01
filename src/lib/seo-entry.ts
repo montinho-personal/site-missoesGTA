@@ -37,12 +37,12 @@ export interface SeoEntry {
   faq?: { q: string; a: string }[];
 }
 
-const baseName = (e: SeoEntry) => e.title.replace(/\s+(em|no|de)\s+GTA\s*6.*$/i, "").trim();
+const baseName = (e: SeoEntry) => e.title.replace(/\s+(em|no|do|de)\s+GTA\s*6.*$/i, "").trim();
 
 /** Título no formato de busca: "Hyde Island em GTA 6: onde fica e como fazer", sem passar de 60 caracteres. */
 export function entrySeoTitle(e: SeoEntry): string {
   const name = baseName(e);
-  if (e.kind === "guia") return e.title.length <= TITLE_MAX ? e.title : `${name} em GTA 6`;
+  if (e.kind === "guia") return e.title.length <= TITLE_MAX || /GTA\s*6/i.test(name) ? e.title : `${name} em GTA 6`;
   for (const i of intent[e.category_slug] ?? []) {
     const t = `${name} em GTA 6: ${i}`;
     if (t.length <= TITLE_MAX) return t;

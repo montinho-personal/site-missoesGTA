@@ -106,6 +106,14 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("benefactor-lagoon-schafter", "gta6-lagoon-schafter", "Benefactor Lagoon Schafter", "Benefactor", "carro", { unico: true, cores: ["verde"], versaoDe: "Schafter S", marcas: ["verde-água", "dentro de contêiner"] }),
   // Retrato do app de 29/12.
   v("dinka-blista-liv-as1", "gta6-blista-liv", "Dinka Blista '85", "Dinka", "carro", { unico: true, cores: ["rosa", "roxo"], marcas: ["placa LIV AS1", "borboletas"] }),
+  // Retrato do app de 01/01/2027.
+  v("maibatsu-blue-drake-penumbra", "gta6-blue-drake-penumbra", "Maibatsu Blue Drake Penumbra", "Maibatsu", "carro", { unico: true, cores: ["vermelho", "rosa"], marcas: ["Zenshin", "aerofólio alto", "nitro"], rastreador: "nao" }),
+  v("pfister-bubblegum-growler", "gta6-bubblegum-growler", "Pfister Bubblegum Growler", "Pfister", "carro", { cores: ["rosa"], marcas: ["Girlypop"], alarme: true }),
+  v("pfister-pink-licorice-astron", "gta6-bubblegum-growler", "Pfister Pink Licorice Astron", "Pfister", "carro", { estilo: "suv", cores: ["preto", "rosa"], marcas: ["Girlypop"], registro: um(15500, { umaFonte: true }), venda: um(4200, { umaFonte: true }), alarme: true }),
+  v("buckingham-princess-jubilee", "gta6-princess-jubilee", "Buckingham Princess Jubilee", "Buckingham", "carro", { cores: ["rosa"], marcas: ["Girlypop", "pneus mais grossos"] }),
+  v("calder-dot-matrix-dibnah", "gta6-dot-matrix-dibnah", "Calder Dot Matrix Dibnah", "Calder", "barco", { unico: true, marcas: ["pop art", "iate"] }),
+  // Retrato do app de 31/12.
+  v("bf-muckspreader-bandito", "gta6-muckspreader-bandito", "BF Muckspreader Bandito", "BF", "carro", { unico: true, versaoDe: "BF '77 Bandito", cores: ["verde"], marcas: ["bugue", "pneus traseiros enormes"], registro: um(4750, { umaFonte: true }), venda: um(650, { umaFonte: true }), rastreador: "nao" }),
   // Retrato do app de 30/12.
   v("ocelot-bloodless-jugular", "gta6-bloodless-jugular", "Ocelot Bloodless Jugular", "Ocelot", "carro", { versaoDe: "Ocelot Jugular", marcas: ["pintura branca", "preparado para corrida"], registro: um(28550), venda: um(5005, { umaFonte: true }), rastreador: "sim" }),
   v("nagasaki-smokescreen-carbon-rs", "gta6-smokescreen-carbon-rs", "Nagasaki Smokescreen Carbon RS", "Nagasaki", "moto", { unico: true, versaoDe: "Nagasaki Carbon RS", registro: um(2600), venda: um(6150), rastreador: "nao" }),

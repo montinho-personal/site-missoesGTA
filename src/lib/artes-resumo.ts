@@ -142,6 +142,78 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Os 5 níveis do perfil criminal do GTA 6, do melhor ao pior: Profissional, Hostil, Brutal, Psicopata e Irremediável, que é permanente.",
     legenda: "Os 5 níveis, do mais limpo ao que não tem volta.",
   },
+  "gta6-antes-do-fim-do-capitulo-5": {
+    arquivo: "antes-do-fim-do-capitulo-5-gta-6-o-que-deixar-pronto", versao: 1, data: "2026-12-31", fundo: "public/arte/missoes-secretas.webp", posicao: "50% 35%",
+    titulo: "Antes do fim do Capítulo 5", sub: "O que deixar pronto no GTA 6",
+    itens: [
+      { n: "1", t: "US$ 150.000", d: "Na conta, para pagar o Abe" }, { n: "2", t: "US$ 2 milhões", d: "Na poupança, para o melhor final" },
+      { n: "3", t: "Relacionamento", d: "No máximo: 4 de 4" }, { n: "4", t: "Perfil criminal", d: "Do Jason e da Lucia" },
+      { n: "5", t: "Salve à parte", d: "Antes de aceitar o aviso no escritório do Abe" },
+    ],
+    link: [["US$", "150 mil ao Abe"], ["US$", "2 mi na conta da família"], ["4/4", "No amor"]],
+    alt: "O que deixar pronto antes do fim do Capítulo 5 do GTA 6: US$ 150.000 para o Abe, US$ 2 milhões na poupança, relacionamento 4 de 4, perfil criminal dos dois e um salvamento à parte.",
+    legenda: "O que deixar pronto antes do último ponto sem volta.",
+  },
+  "gta6-depois-de-zerar": {
+    arquivo: "o-que-fazer-depois-de-zerar-gta-6", versao: 1, data: "2026-12-31", fundo: "public/arte/lugares-secretos.webp", posicao: "50% 40%",
+    titulo: "Zerou. E agora?", sub: "O que fazer depois da história do GTA 6",
+    itens: [
+      { n: "50%", t: "Já está feito", d: "É o peso da história nos 100%" }, { n: "8", t: "Cofres de banco", d: "O que mais paga" },
+      { n: "22", t: "Carros do Randy", d: "A lista começa com 16" }, { n: "39", t: "Bases de gangue", d: "Com armas que não se compram" },
+      { n: "1", t: "Missão que se repete", d: "Só a final. Salve antes de jogar de novo" },
+    ],
+    link: [["50%", "Já está feito"], ["8", "Cofres de banco"], ["22", "Carros do Randy"]],
+    alt: "O que fazer depois de zerar o GTA 6: a história vale 50% dos 100%, faltam 8 cofres de banco, até 22 carros da lista do Randy e 39 operações de gangue, e só a missão final se repete.",
+    legenda: "O que espera você depois dos créditos.",
+  },
+  "gta6-carros-nos-conteineres-scoop": {
+    arquivo: "conteineres-scoop-gta-6-onde-ficam-os-18-carros", versao: 1, data: "2027-01-01", fundo: "public/arte/veiculos.webp", posicao: "50% 50%",
+    titulo: "18 carros e motos de graça", sub: "Nos contêineres SCOOP do GTA 6",
+    itens: [
+      { n: "5", t: "Port Gellhorn", d: "E arredores: a melhor rota para começar" }, { n: "4", t: "Vice City", d: "Inclui o melhor: Black Widow Emerus" },
+      { n: "3", t: "Capri e Draper Island", d: "Um deles no alto da pilha" }, { n: "3", t: "Hamlet e Mariana", d: "Dois no mesmo pátio de trens" },
+      { n: "3", t: "Millport e Mount Kalaga", d: "Um carro e duas motos" },
+    ],
+    link: [["11", "Carros"], ["5", "Motos"], ["2", "Quadriciclos"]],
+    alt: "Onde ficam os 18 veículos grátis dos contêineres SCOOP do GTA 6: 5 em Port Gellhorn e arredores, 4 em Vice City, 3 em Capri e Draper Island, 3 em Hamlet e no norte de Mariana e 3 em Millport e Mount Kalaga.",
+    legenda: "Os 18 por região. A ferramenta de corte vem no Capítulo 3.",
+  },
+  "gta6-22-bancos": {
+    arquivo: "22-bancos-gta-6-onde-ficam-e-quanto-pagam", versao: 2, data: "2027-01-01", fundo: "public/arte/dinheiro.webp", posicao: "50% 45%",
+    titulo: "Os 22 bancos do GTA 6", sub: "Onde ficam e quanto pagam",
+    itens: [
+      { n: "14", t: "Bancos menores", d: "De US$ 5 mil a 45 mil. Capítulo 3" }, { n: "8", t: "Com cofre-forte", d: "De US$ 65 mil a 205 mil. Fim do Capítulo 4" },
+      { n: "4", t: "Cofres em Ocean Beach", d: "Os outros: Downtown, aeroporto e Tequesta" }, { n: "4", t: "Estrelas na hora", d: "Ao pegar o dinheiro do cofre-forte" },
+      { n: "22", t: "Contam para os 100%", d: "Esvazie a gaveta e o cofre de cada um" },
+    ],
+    link: [["14", "Menores"], ["8", "Com cofre-forte"], ["US$", "Até 205 mil"]],
+    alt: "Os 22 bancos do GTA 6: 14 menores, de US$ 5 mil a 45 mil, e 8 com cofre-forte, de US$ 65 mil a 205 mil. Quatro cofres ficam em Ocean Beach, e o roubo dá quatro estrelas na hora.",
+    legenda: "Os 14 menores abrem no Capítulo 3; os 8 grandes, no fim do 4.",
+  },
+  "gta6-operacoes-de-gangue": {
+    arquivo: "operacoes-de-gangue-gta-6-onde-ficam-as-39", versao: 1, data: "2027-01-01", fundo: "public/arte/armas-e-itens.webp", posicao: "50% 40%",
+    titulo: "39 operações de gangue", sub: "Onde fica cada uma no GTA 6",
+    itens: [
+      { n: "16", t: "Vice City", d: "San4San, PTT, Guardia e independentes" }, { n: "8", t: "Pântanos e Hamlet", d: "Kingfishers, M7 e La Polilla Negra" },
+      { n: "6", t: "Port Gellhorn", d: "Cinco são da Kolt: uma viagem só" }, { n: "6", t: "Ambrosia e arredores", d: "Quatro são da Final Chapter" },
+      { n: "3", t: "Lummox e Key Lento", d: "Duas no norte e uma perto do Jason" },
+    ],
+    link: [["9", "Grupos"], ["30", "Armas únicas"], ["39", "Para os 100%"]],
+    alt: "As 39 operações de gangue do GTA 6 por região: 16 em Vice City, 8 nos pântanos e em Hamlet, 6 em Port Gellhorn, 6 em Ambrosia e arredores e 3 em Lummox e Key Lento.",
+    legenda: "As 39 por região. Para o troféu, basta uma de cada um dos nove grupos.",
+  },
+  "gta6-lojas-de-emprestimo-e-carro-forte": {
+    arquivo: "lojas-de-emprestimo-e-carro-forte-gta-6", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 40%",
+    titulo: "Empréstimo e carro-forte", sub: "Onde ficam e quanto pagam no GTA 6",
+    itens: [
+      { n: "7", t: "Lojas de empréstimo", d: "De US$ 2 mil a 25 mil cada" }, { n: "4", t: "Em Vice City", d: "Little Cuba é a que mais paga" },
+      { n: "2", t: "Em Hamlet", d: "Bom começo: segurança média" }, { n: "8", t: "Bancos na rota", d: "O carro-forte só roda em Vice City" },
+      { n: "3", t: "Estrelas", d: "Ao explodir o carro-forte na rua" },
+    ],
+    link: [["7", "Lojas"], ["US$", "Até 25 mil"], ["3", "Estrelas no carro-forte"]],
+    alt: "Lojas de empréstimo e carro-forte no GTA 6: 7 lojas, de US$ 2 mil a 25 mil, sendo 4 em Vice City e 2 em Hamlet. O carro-forte passa por 8 bancos e dá três estrelas.",
+    legenda: "As lojas abrem no Capítulo 3. O carro-forte não tem horário fixo.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

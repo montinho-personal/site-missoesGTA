@@ -2065,4 +2065,77 @@ Médio: guardas armados e polícia se o alarme tocar.$s$, seo_description = $s$C
     id: "195_short_proprio_bloodless_jugular",
     sql: `select 1;`,
   },
+  {
+    // Artigos do fim do Capítulo 5 e do pós-jogo (31/12): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "196_artigos_capitulo_5_e_depois_de_zerar",
+    sql: `update entries set body_md = replace(body_md, '## Os outros capítulos
+
+', '## Os outros capítulos
+
+O próximo ponto sem volta é o último: veja [o que fazer antes do fim do Capítulo 5](/gta-6/dicas/antes-do-fim-do-capitulo-5/).
+
+'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%antes-do-fim-do-capitulo-5%';
+update entries set body_md = replace(body_md, '## Onde as fontes divergem', '## Antes e depois do final
+
+- [O que deixar pronto antes do fim do Capítulo 5](/gta-6/dicas/antes-do-fim-do-capitulo-5/)
+- [O que fazer depois de zerar](/gta-6/dicas/depois-de-zerar/)
+
+## Onde as fontes divergem'), updated_at = now() where id = 'gta6-finais' and body_md not like '%antes-do-fim-do-capitulo-5%';
+update entries set body_md = replace(body_md, '## Leia também
+
+', '## Leia também
+
+- [O que fazer depois de zerar o jogo](/gta-6/dicas/depois-de-zerar/)
+'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%dicas/depois-de-zerar%';
+update entries set body_md = replace(body_md, '## Os 21 cheats com sequência confirmada', 'Acabou a história agora? Veja [o que fazer depois de zerar](/gta-6/dicas/depois-de-zerar/).
+
+## Os 21 cheats com sequência confirmada'), updated_at = now() where id = 'gta6-cheats-e-codigos' and body_md not like '%dicas/depois-de-zerar%';`,
+  },
+  {
+    // Retrato do app de 31/12: 1 ficha nova (muckspreader-bandito) e as alteradas; só o seed relê os arquivos.
+    id: "197_retrato_do_app_31_12",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha muckspreader-bandito: só o seed relê tip-videos.json.
+    id: "198_short_proprio_muckspreader_bandito",
+    sql: `select 1;`,
+  },
+  {
+    // Retrato do app de 01/01/2027: 6 fichas novas e 9 alteradas; só o seed relê os arquivos.
+    id: "199_retrato_do_app_01_01",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha fonte-juventude: só o seed relê tip-videos.json.
+    id: "200_short_proprio_fonte_juventude",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha sneaker: só o seed relê tip-videos.json.
+    id: "201_short_proprio_sneaker",
+    sql: `select 1;`,
+  },
+  {
+    // Artigos dos contêineres SCOOP e dos 22 bancos (01/01/2027): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "202_artigos_scoop_e_22_bancos",
+    sql: `update entries set body_md = replace(body_md, 'com o trator que fica ali. Registro: US$ 2.600.', 'com o trator que fica ali. Registro: US$ 2.600. Há outras seis motos e quadriciclos assim nos [contêineres SCOOP](/gta-6/veiculos/carros-nos-conteineres-scoop/).'), updated_at = now() where id = 'gta6-melhores-motos' and body_md not like '%carros-nos-conteineres-scoop%';
+update entries set body_md = replace(body_md, 'os 22 bancos,', 'os [22 bancos](/gta-6/dinheiro/22-bancos-onde-ficam/),'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%22-bancos-onde-ficam%';
+update entries set body_md = replace(body_md, 'O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/).', 'O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/). Veja [os 22 bancos e quanto pagam](/gta-6/dinheiro/22-bancos-onde-ficam/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%22-bancos-onde-ficam%';
+update entries set body_md = replace(body_md, 'são os 22 dos 100%.', 'são os [22 bancos](/gta-6/dinheiro/22-bancos-onde-ficam/) dos 100%.'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%22-bancos-onde-ficam%';`,
+  },
+  {
+    // Artigos das operações de gangue e das lojas de empréstimo (01/01/2027): o seed relê os arquivos. Corrige a conta de Ocean Beach nos 22 bancos (são 4) e liga três páginas.
+    id: "203_artigos_gangues_e_emprestimo",
+    sql: `update entries set body_md = replace(body_md, 'Cinco deles estão em Ocean Beach.', 'Quatro deles estão em Ocean Beach.'), updated_at = now() where id = 'gta6-22-bancos' and body_md not like '%Quatro deles estão em Ocean Beach%';
+update entries set body_md = replace(body_md, 'depois que você rouba duas lojas de empréstimo.', 'depois que você rouba duas [lojas de empréstimo](/gta-6/dinheiro/lojas-de-emprestimo-e-carro-forte/).'), updated_at = now() where id = 'gta6-22-bancos' and body_md not like '%lojas-de-emprestimo-e-carro-forte%';
+update entries set body_md = replace(body_md, '- as 39 operações de gangue, os', '- as [39 operações de gangue](/gta-6/dinheiro/operacoes-de-gangue/), os'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/operacoes-de-gangue/%';
+update entries set body_md = replace(body_md, 'as 7 lojas de empréstimo e as 8', 'as 7 [lojas de empréstimo](/gta-6/dinheiro/lojas-de-emprestimo-e-carro-forte/) e as 8'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%lojas-de-emprestimo-e-carro-forte%';
+update entries set body_md = replace(body_md, '- **39 operações de gangue:** além', '- **[39 operações de gangue](/gta-6/dinheiro/operacoes-de-gangue/):** além'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%/operacoes-de-gangue/%';`,
+  },
+  {
+    // Short do próprio canal na ficha chatfield: só o seed relê tip-videos.json.
+    id: "204_short_proprio_chatfield",
+    sql: `select 1;`,
+  },
 ];
