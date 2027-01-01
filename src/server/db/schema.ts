@@ -2133,4 +2133,9 @@ update entries set body_md = replace(body_md, '- as 39 operações de gangue, os
 update entries set body_md = replace(body_md, 'as 7 lojas de empréstimo e as 8', 'as 7 [lojas de empréstimo](/gta-6/dinheiro/lojas-de-emprestimo-e-carro-forte/) e as 8'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%lojas-de-emprestimo-e-carro-forte%';
 update entries set body_md = replace(body_md, '- **39 operações de gangue:** além', '- **[39 operações de gangue](/gta-6/dinheiro/operacoes-de-gangue/):** além'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%/operacoes-de-gangue/%';`,
   },
+  {
+    // Short do próprio canal na ficha chatfield: só o seed relê tip-videos.json.
+    id: "204_short_proprio_chatfield",
+    sql: `select 1;`,
+  },
 ];

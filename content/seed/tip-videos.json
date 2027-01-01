@@ -1727,5 +1727,18 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-chatfield",
+  "platform": "youtube",
+  "video_id": "gjRn12xliOg",
+  "url": "https://www.youtube.com/watch?v=gjRn12xliOg",
+  "title": "O supercarro roxo com nitro escondido num contêiner do GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
