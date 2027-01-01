@@ -2178,4 +2178,14 @@ update entries set body_md = replace(body_md, 'Essa corrida também apresenta o 
     id: "209_tabela_estranhos_no_celular",
     sql: `select 1;`,
   },
+  {
+    // A 209 não bastou: o seed não troca o texto de artigo que já está no banco. Aqui vai a troca de verdade.
+    id: "210_tabela_estranhos_no_celular",
+    sql: `update entries set body_md = replace(body_md, '| História | Capítulo | Onde começa | Quem joga |', '| História | Cap. | Onde começa | Quem |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Qualquer um |', '| Os dois |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Os dois; a última, só Lucia |', '| Os dois; no fim, Lucia |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Os dois; as últimas, só Lucia |', '| Os dois; no fim, Lucia |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Jason; Lucia em verificação |', '| Jason |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '**A última da tabela é a dúvida.**', E'"No fim, Lucia" quer dizer que as últimas missões são só com ela. Em Capri, uma fonte diz que a Lucia também serve.\\n\\n**A última da tabela é a dúvida.**'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%No fim, Lucia" quer dizer%';`,
+  },
 ];
