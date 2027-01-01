@@ -652,3 +652,14 @@ Observação: em "carros raros" e "segredos", a maioria das fontes da visão de 
 | `/gta-6/missoes-secretas/estranhos-e-doidos/` | GTABase, Solo Jugadores, Insider Gaming, games.gg | O que conta cruzado entre as listas, onde começa cada história, o que se perde, a ordem mais rápida |
 
 Ideias que ficaram: animais, melhores carros, melhores armas, as quatro missões dos Dodos Rising, as seis do Papa Audacity, os cinco voos do Piloto Pete, Andy e a Cellerica.
+
+## 01/01/2027: carros mais rápidos e melhores armas
+
+7 buscas no SerpApi. Resumo em `docs/pesquisa/2027-01-01-carros-rapidos-e-melhores-armas.md`.
+
+| Página | Quem aparece no Google | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/veiculos/carros-mais-rapidos/` | GTABase, TechTudo, Solo Jugadores, OP.GG | Onde achar os dez (a GTABase diz "em breve"), registro e rastreador de cada um, o mais rápido por tipo e qual escolher |
+| `/gta-6/armas-e-itens/melhores-armas/` | Eurogamer, Pizza Fria, Solo Jugadores, Game8 | A melhor de cada tipo de graça e na loja, com nota e ficha; as silenciosas; ordem para o começo |
+
+Ideias que ficaram: todos os animais, Papa Audacity, Dodos Rising, Piloto Pete, Andy e a Cellerica, os kits de arrancada da Stockyard Speedshop.

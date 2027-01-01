@@ -238,6 +238,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Estranhos e Doidos no GTA 6: o troféu pede 8 histórias. Contam Dr. Merle, Freddie, Kirk, Kyle, Alvan West, Yago, Papa Audacity, Dodos Rising e Piloto Pete.",
     legenda: "Nove histórias contam, e você precisa de oito.",
   },
+  "gta6-carros-mais-rapidos": {
+    arquivo: "carros-mais-rapidos-gta-6-onde-achar", versao: 1, data: "2027-01-01", fundo: "public/arte/veiculos.webp", posicao: "50% 50%",
+    titulo: "Os carros mais rápidos", sub: "Nota de velocidade no GTA 6, de 0 a 10",
+    itens: [
+      { n: "9,2", t: "Andrew Node's Thrax", d: "Starfish Island. Não tem rastreador" }, { n: "8,9", t: "Black Widow Emerus", d: "No porto. Empata com outros dois Emerus" },
+      { n: "8,7", t: "Truffade Thrax", d: "Em Hamlet, já no Capítulo 1" }, { n: "8,6", t: "Dante's Vitello", d: "Starfish Island. O melhor para fugir" },
+      { n: "8,5", t: "Dragon Gate Furia", d: "Washington Beach, no Capítulo 4" }, { n: "9,9", t: "Fathom FR36 com kit", d: "Só na reta: quase não faz curva" },
+    ],
+    link: [["9,2", "Thrax do Node"], ["8,9", "Emerus"], ["9,9", "FR36 com kit"]],
+    alt: "Carros mais rápidos do GTA 6 pela nota: Andrew Node's Thrax 9,2, Black Widow Emerus 8,9, Truffade Thrax 8,7, Dante's Vitello 8,6 e Dragon Gate Furia 8,5. Com kit, o Fathom FR36 chega a 9,9.",
+    legenda: "Sem oficina, ganha o Thrax do Andrew Node. Com oficina, o FR36.",
+  },
+  "gta6-melhores-armas": {
+    arquivo: "melhores-armas-gta-6-por-tipo", versao: 1, data: "2027-01-01", fundo: "public/arte/armas-e-itens.webp", posicao: "50% 40%",
+    titulo: "A melhor arma de cada tipo", sub: "Dano no GTA 6, de 0 a 10. Todas de graça",
+    itens: [
+      { n: "8,0", t: "Sniper: Internal Affairs FF-SR", d: "Washington Beach, à noite" }, { n: "8,0", t: "Escopeta: Dirty Drifter", d: "Num carro soterrado em Bonanza" },
+      { n: "7,0", t: "Pistola: Gil's Kalinga .50", d: "No Capítulo 3. Dá para perder" }, { n: "6,2", t: "Fuzil tático: Black Eagle M306", d: "Em Balsero, com silenciador" },
+      { n: "5,8", t: "Automático: Guardia FRA", d: "Na Casa Guardia, em Little Cuba" }, { n: "4,2", t: "Submetralhadora: Guardia VF5", d: "Em Balsero, com silenciador" },
+    ],
+    link: [["8,0", "Sniper"], ["7,0", "Pistola"], ["6,2", "Fuzil tático"]],
+    alt: "Melhores armas do GTA 6 por tipo e dano: sniper FF-SR 8,0, escopeta Dirty Drifter 8,0, pistola Gil's Kalinga 7,0, fuzil Black Eagle M306 6,2, fuzil Guardia FRA 5,8 e submetralhadora Guardia VF5 4,2.",
+    legenda: "As seis são armas únicas e não custam nada.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;
