@@ -2101,4 +2101,14 @@ update entries set body_md = replace(body_md, '## Os 21 cheats com sequência co
     id: "198_short_proprio_muckspreader_bandito",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 01/01/2027: 6 fichas novas e 9 alteradas; só o seed relê os arquivos.
+    id: "199_retrato_do_app_01_01",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha fonte-juventude: só o seed relê tip-videos.json.
+    id: "200_short_proprio_fonte_juventude",
+    sql: `select 1;`,
+  },
 ];

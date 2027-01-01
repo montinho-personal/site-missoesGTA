@@ -63,8 +63,8 @@ describe("carro real: fichas", () => {
   test("quase toda ficha da categoria Carros tem o carro real ou o aviso", () => {
     const v = fichas.filter((e) => e.category_id === "gta6-veiculos" && e.kind !== "guia");
     const sem = v.filter((e) => { const r = carrosDaFicha(e, C); return r.principais.length + r.citados.length === 0; }).map((e) => e.id);
-    // Base militar (tanque e caças) e heliponto: não têm carro.
-    expect(sem.sort()).toEqual(["gta6-maven", "gta6-mile-zero"]);
+    // Iate, base militar (tanque e caças) e heliponto: não têm carro.
+    expect(sem.sort()).toEqual(["gta6-dot-matrix-dibnah", "gta6-maven", "gta6-mile-zero"]);
   });
 });
 

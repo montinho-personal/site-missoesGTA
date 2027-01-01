@@ -38,7 +38,7 @@ const JA_NO_SITE: Record<string, string> = {
 const ESPERAR: Record<string, string> = {
   "tsunami-zorrusso": "em 28/12/2026 ganhou fontes boas, mas ainda traz o Reel de conta que anuncia app concorrente e um truque de rastreador; espera o app tirar os dois",
   "robos-noveltease": "conteúdo adulto: o dono lê o texto antes de publicar",
-  "blue-drake-penumbra": "a ficha técnica traz as notas do Penumbra comum (velocidade 5,3); GTABase e Dexerto dão 6,3 para o Blue Drake; espera o app corrigir",
+  "zorrusso-giorgio": "os passos usam uma falha do jogo (exploit); a regra do site é não ensinar; espera a decisão do dono (01/01/2027)",
 };
 const todas: Ficha[] = ler("segredos.json");
 for (const [id, motivo] of Object.entries(ESPERAR)) if (todas.some((f) => f.id === id)) console.warn(`Esperando: ${id} (${motivo}).`);
