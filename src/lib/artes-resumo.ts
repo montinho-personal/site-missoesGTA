@@ -179,16 +179,40 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     legenda: "Os 18 por região. A ferramenta de corte vem no Capítulo 3.",
   },
   "gta6-22-bancos": {
-    arquivo: "22-bancos-gta-6-onde-ficam-e-quanto-pagam", versao: 1, data: "2027-01-01", fundo: "public/arte/dinheiro.webp", posicao: "50% 45%",
+    arquivo: "22-bancos-gta-6-onde-ficam-e-quanto-pagam", versao: 2, data: "2027-01-01", fundo: "public/arte/dinheiro.webp", posicao: "50% 45%",
     titulo: "Os 22 bancos do GTA 6", sub: "Onde ficam e quanto pagam",
     itens: [
       { n: "14", t: "Bancos menores", d: "De US$ 5 mil a 45 mil. Capítulo 3" }, { n: "8", t: "Com cofre-forte", d: "De US$ 65 mil a 205 mil. Fim do Capítulo 4" },
-      { n: "5", t: "Cofres em Ocean Beach", d: "Os outros: Downtown, aeroporto e Tequesta" }, { n: "4", t: "Estrelas na hora", d: "Ao pegar o dinheiro do cofre-forte" },
+      { n: "4", t: "Cofres em Ocean Beach", d: "Os outros: Downtown, aeroporto e Tequesta" }, { n: "4", t: "Estrelas na hora", d: "Ao pegar o dinheiro do cofre-forte" },
       { n: "22", t: "Contam para os 100%", d: "Esvazie a gaveta e o cofre de cada um" },
     ],
     link: [["14", "Menores"], ["8", "Com cofre-forte"], ["US$", "Até 205 mil"]],
-    alt: "Os 22 bancos do GTA 6: 14 menores, de US$ 5 mil a 45 mil, e 8 com cofre-forte, de US$ 65 mil a 205 mil. Cinco cofres ficam em Ocean Beach, e o roubo dá quatro estrelas na hora.",
+    alt: "Os 22 bancos do GTA 6: 14 menores, de US$ 5 mil a 45 mil, e 8 com cofre-forte, de US$ 65 mil a 205 mil. Quatro cofres ficam em Ocean Beach, e o roubo dá quatro estrelas na hora.",
     legenda: "Os 14 menores abrem no Capítulo 3; os 8 grandes, no fim do 4.",
+  },
+  "gta6-operacoes-de-gangue": {
+    arquivo: "operacoes-de-gangue-gta-6-onde-ficam-as-39", versao: 1, data: "2027-01-01", fundo: "public/arte/armas-e-itens.webp", posicao: "50% 40%",
+    titulo: "39 operações de gangue", sub: "Onde fica cada uma no GTA 6",
+    itens: [
+      { n: "16", t: "Vice City", d: "San4San, PTT, Guardia e independentes" }, { n: "8", t: "Pântanos e Hamlet", d: "Kingfishers, M7 e La Polilla Negra" },
+      { n: "6", t: "Port Gellhorn", d: "Cinco são da Kolt: uma viagem só" }, { n: "6", t: "Ambrosia e arredores", d: "Quatro são da Final Chapter" },
+      { n: "3", t: "Lummox e Key Lento", d: "Duas no norte e uma perto do Jason" },
+    ],
+    link: [["9", "Grupos"], ["30", "Armas únicas"], ["39", "Para os 100%"]],
+    alt: "As 39 operações de gangue do GTA 6 por região: 16 em Vice City, 8 nos pântanos e em Hamlet, 6 em Port Gellhorn, 6 em Ambrosia e arredores e 3 em Lummox e Key Lento.",
+    legenda: "As 39 por região. Para o troféu, basta uma de cada um dos nove grupos.",
+  },
+  "gta6-lojas-de-emprestimo-e-carro-forte": {
+    arquivo: "lojas-de-emprestimo-e-carro-forte-gta-6", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 40%",
+    titulo: "Empréstimo e carro-forte", sub: "Onde ficam e quanto pagam no GTA 6",
+    itens: [
+      { n: "7", t: "Lojas de empréstimo", d: "De US$ 2 mil a 25 mil cada" }, { n: "4", t: "Em Vice City", d: "Little Cuba é a que mais paga" },
+      { n: "2", t: "Em Hamlet", d: "Bom começo: segurança média" }, { n: "8", t: "Bancos na rota", d: "O carro-forte só roda em Vice City" },
+      { n: "3", t: "Estrelas", d: "Ao explodir o carro-forte na rua" },
+    ],
+    link: [["7", "Lojas"], ["US$", "Até 25 mil"], ["3", "Estrelas no carro-forte"]],
+    alt: "Lojas de empréstimo e carro-forte no GTA 6: 7 lojas, de US$ 2 mil a 25 mil, sendo 4 em Vice City e 2 em Hamlet. O carro-forte passa por 8 bancos e dá três estrelas.",
+    legenda: "As lojas abrem no Capítulo 3. O carro-forte não tem horário fixo.",
   },
 };
 

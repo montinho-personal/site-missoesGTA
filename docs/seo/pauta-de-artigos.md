@@ -555,6 +555,18 @@ Ideias que apareceram: Andy e a Cellerica, missões do Billy, as 39 operações 
 Ideias que ficaram: as 39 operações de gangue por região, as 7 lojas de empréstimo, carro-forte. Fichas que o app ainda não tem: Bullion Gauntlet, Oubliette Coquette, Burning Cypher, Monster Futo, Caliente Picador, Donk Verus, Chrome Street Blazer, Obsidian Sovereign, Royal Sanchez, Flipside Enduro e Sandblasted Cliffhanger.
 
 
+## 01/01/2027: operações de gangue e lojas de empréstimo com carro-forte
+
+7 buscas no SerpApi (português e inglês). Resumo em `docs/pesquisa/2027-01-01-gangues-e-emprestimo.md`.
+
+| Página | Quem aparece | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/dinheiro/operacoes-de-gangue/` | GTABase, Solo Jugadores, Pizza Fria, TechTudo, Leonidaverse | As 39 por região, com o que levar e link para o passo a passo de 37; por onde começar; nome real das armas |
+| `/gta-6/dinheiro/lojas-de-emprestimo-e-carro-forte/` | GTABase, bo3.gg, vídeos (lojas); ANTI/HYPE, Insider Gaming (carro-forte) | As duas coisas juntas, porque uma libera a dica da outra; rua ou banco; boato dos horários |
+
+Sem ficha no app: Gas Station Meth Front e Walker Farm. Ideias que ficaram: joalherias e penhores (34 nos 100%), onde vender o que rouba (parado a pedido do dono), 35 Smash 'n' Grabs.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

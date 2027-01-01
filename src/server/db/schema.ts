@@ -2124,4 +2124,13 @@ update entries set body_md = replace(body_md, 'os 22 bancos,', 'os [22 bancos](/
 update entries set body_md = replace(body_md, 'O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/).', 'O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/). Veja [os 22 bancos e quanto pagam](/gta-6/dinheiro/22-bancos-onde-ficam/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%22-bancos-onde-ficam%';
 update entries set body_md = replace(body_md, 'são os 22 dos 100%.', 'são os [22 bancos](/gta-6/dinheiro/22-bancos-onde-ficam/) dos 100%.'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%22-bancos-onde-ficam%';`,
   },
+  {
+    // Artigos das operações de gangue e das lojas de empréstimo (01/01/2027): o seed relê os arquivos. Corrige a conta de Ocean Beach nos 22 bancos (são 4) e liga três páginas.
+    id: "203_artigos_gangues_e_emprestimo",
+    sql: `update entries set body_md = replace(body_md, 'Cinco deles estão em Ocean Beach.', 'Quatro deles estão em Ocean Beach.'), updated_at = now() where id = 'gta6-22-bancos' and body_md not like '%Quatro deles estão em Ocean Beach%';
+update entries set body_md = replace(body_md, 'depois que você rouba duas lojas de empréstimo.', 'depois que você rouba duas [lojas de empréstimo](/gta-6/dinheiro/lojas-de-emprestimo-e-carro-forte/).'), updated_at = now() where id = 'gta6-22-bancos' and body_md not like '%lojas-de-emprestimo-e-carro-forte%';
+update entries set body_md = replace(body_md, '- as 39 operações de gangue, os', '- as [39 operações de gangue](/gta-6/dinheiro/operacoes-de-gangue/), os'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/operacoes-de-gangue/%';
+update entries set body_md = replace(body_md, 'as 7 lojas de empréstimo e as 8', 'as 7 [lojas de empréstimo](/gta-6/dinheiro/lojas-de-emprestimo-e-carro-forte/) e as 8'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%lojas-de-emprestimo-e-carro-forte%';
+update entries set body_md = replace(body_md, '- **39 operações de gangue:** além', '- **[39 operações de gangue](/gta-6/dinheiro/operacoes-de-gangue/):** além'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%/operacoes-de-gangue/%';`,
+  },
 ];
