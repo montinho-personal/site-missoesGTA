@@ -286,6 +286,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Papa Audacity no GTA 6: seis missões, sete acrobacias e 5.000 DacityCoin. No elevador, elas rendem uns US$ 22.500; no alto da rampa, US$ 25.250.",
     legenda: "Depois do salto, a moeda não vale nada. Venda antes.",
   },
+  "gta6-onde-comprar-balaclava": {
+    arquivo: "onde-comprar-balaclava-gta-6-preco", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "Onde comprar balaclava", sub: "Loja e preço no GTA 6",
+    itens: [
+      { n: "41", t: "Quickscope", d: "A mais barata, de 3 furos" }, { n: "115", t: "Suburban", d: "A preta lisa e a cinza" },
+      { n: "140", t: "Aline's", d: "O sorriso amarelo" }, { n: "19", t: "Bargain World", d: "Máscara de hóquei" },
+      { n: "4", t: "Máscaras de graça", d: "Escondidas no mapa" },
+    ],
+    link: [["4", "Lojas"], ["US$", "De 41 a 205"], ["4", "De graça"]],
+    alt: "Preço das balaclavas no GTA 6, em dólares: 41 na Quickscope, 115 na Suburban e 140 o sorriso amarelo da Aline's. Há quatro máscaras grátis.",
+    legenda: "Preços em dólares do jogo. A preta lisa fica na Suburban, no centro de Vice City.",
+  },
+  "gta6-zoologico-e-aquario": {
+    arquivo: "zoologico-e-aquario-gta-6-onde-fica", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "Zoológico e aquário", sub: "Onde ficam e o que fazer no GTA 6",
+    itens: [
+      { n: "1", t: "Wildland Zoo", d: "Waxman Island: tigres" }, { n: "2", t: "Oceanarium", d: "Catalan Key: orca" },
+      { n: "3", t: "Emerald Springs", d: "Perto de Port Gellhorn" }, { n: "4", t: "Missões dos Dodos", d: "Orca, chimpanzé e dodô" },
+      { n: "5.000", t: "Dólares no fim", d: "Ao terminar a história" },
+    ],
+    link: [["2", "Zoológicos"], ["1", "Aquário"], ["4", "Missões"]],
+    alt: "Onde ficam os zoológicos e o aquário do GTA 6: Wildland Zoo em Waxman Island, Oceanarium em Catalan Key e Emerald Springs perto de Port Gellhorn.",
+    legenda: "O dodô está em Emerald Springs, e não no zoológico de Vice City.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

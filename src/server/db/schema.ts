@@ -2205,4 +2205,11 @@ update entries set body_md = replace(body_md, '- **Papa Audacity:** seis. Na fes
 update entries set body_md = replace(body_md, '- Para o animal, basta o binóculo. Não precisa caçar.', '- Para o animal, basta o binóculo. Não precisa caçar. Veja [a lista dos 255 e onde achar](/gta-6/dicas/todos-os-animais/).'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/todos-os-animais/%';
 update entries set body_md = replace(body_md, '- [Como pescar no GTA 6](/gta-6/dicas/pesca/)', E'- [Todos os animais do GTA 6](/gta-6/dicas/todos-os-animais/)\\n- [Como pescar no GTA 6](/gta-6/dicas/pesca/)'), updated_at = now() where id = 'gta6-animais-do-snapmatic' and body_md not like '%/todos-os-animais/%';`,
   },
+  {
+    // Artigos da balaclava e do zoológico com o aquário (01/01/2027): o seed insere os novos; aqui vão os links nos já publicados.
+    id: "213_artigos_balaclava_e_zoologico",
+    sql: `update entries set body_md = replace(body_md, 'Máscaras de loja e preços ficam na ficha [onde pegar cada máscara](/gta-6/easter-eggs/mascaras-onde-pegar/).', 'Para as de loja, veja [onde comprar balaclava e o preço de cada máscara](/gta-6/dicas/onde-comprar-balaclava/) e a ficha [onde pegar cada máscara](/gta-6/easter-eggs/mascaras-onde-pegar/).'), updated_at = now() where id = 'gta6-roupas-secretas' and body_md not like '%/onde-comprar-balaclava/%';
+update entries set body_md = replace(body_md, '- **Tigre-de-Bengala:** preso no Wildland Zoo, em Waxman Island.', '- **Tigre-de-Bengala:** preso no Wildland Zoo, em Waxman Island. Veja [onde ficam o zoológico e o aquário](/gta-6/dicas/zoologico-e-aquario/).'), updated_at = now() where id = 'gta6-todos-os-animais' and body_md not like '%/zoologico-e-aquario/%';
+update entries set body_md = replace(body_md, '| Dodos Rising | 3 |', '| [Dodos Rising](/gta-6/dicas/zoologico-e-aquario/) | 3 |'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%/zoologico-e-aquario/%';`,
+  },
 ];

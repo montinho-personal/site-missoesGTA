@@ -674,3 +674,14 @@ Ideias que ficaram: todos os animais, Papa Audacity, Dodos Rising, Piloto Pete, 
 | `/gta-6/missoes-secretas/papa-audacity/` | Solo Jugadores, GTABase, EtalonGame, Push Square | As seis na mesma página, tabela da hora de vender, soma do que rende, divergências entre os guias |
 
 Ideias que ficaram: zoológico e aquário (onde ficam), Dodos Rising, Piloto Pete, Andy e a Cellerica, Yago, kits de arrancada da Stockyard Speedshop.
+
+## 01/01/2027: balaclava e zoológico com aquário
+
+15 buscas no SerpApi. Resumo em `docs/pesquisa/2027-01-01-balaclavas-e-zoologico.md`.
+
+| Página | Quem aparece no Google | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/dicas/onde-comprar-balaclava/` | Eurogamer Portugal, Solo Jugadores, OP.GG | Preço por estampa, da mais barata à mais cara, as quatro grátis e como cobrir o rosto de verdade |
+| `/gta-6/dicas/zoologico-e-aquario/` | Quase só vídeo; PC Gamer, TheGamer e Rackoon | Os dois zoológicos e o aquário na mesma página, os bichos de cada um, a orca e o ovo do dodô |
+
+Ideias que ficaram: Dodos Rising completo, Piloto Pete, Andy e a Cellerica, Yago, kits de arrancada da Stockyard Speedshop.
