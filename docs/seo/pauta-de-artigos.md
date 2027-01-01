@@ -641,3 +641,14 @@ Quase todas as respostas da visão de IA têm o mesmo desenho: **uma frase de re
 | `/gta-6/segredos/` e `/` | Listas com número no título ("44 mistérios", "25 detalhes") | Pôr no título o número real de segredos da lista (contado pela própria página, sem inflar) e uma lista curta dos destaques no topo |
 
 Observação: em "carros raros" e "segredos", a maioria das fontes da visão de IA é vídeo. Os vídeos do canal @missoessecretasgta podem ajudar mais nessas buscas do que o texto.
+
+## 01/01/2027: joalherias e penhores, Estranhos e Doidos
+
+10 buscas no SerpApi. Resumo em `docs/pesquisa/2027-01-01-joalherias-e-estranhos.md`.
+
+| Página | Quem aparece no Google | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/dinheiro/joalherias-e-lojas-de-penhores/` | GTABase, EtalonGame, República DG | As 35 por bairro com valor, onde está o bilhete de cada cofre, as sete sem cofre, por que não contou |
+| `/gta-6/missoes-secretas/estranhos-e-doidos/` | GTABase, Solo Jugadores, Insider Gaming, games.gg | O que conta cruzado entre as listas, onde começa cada história, o que se perde, a ordem mais rápida |
+
+Ideias que ficaram: animais, melhores carros, melhores armas, as quatro missões dos Dodos Rising, as seis do Papa Audacity, os cinco voos do Piloto Pete, Andy e a Cellerica.

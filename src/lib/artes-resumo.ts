@@ -214,6 +214,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Lojas de empréstimo e carro-forte no GTA 6: 7 lojas, de US$ 2 mil a 25 mil, sendo 4 em Vice City e 2 em Hamlet. O carro-forte passa por 8 bancos e dá três estrelas.",
     legenda: "As lojas abrem no Capítulo 3. O carro-forte não tem horário fixo.",
   },
+  "gta6-joalherias-e-penhores": {
+    arquivo: "joalherias-e-lojas-de-penhores-gta-6", versao: 1, data: "2027-01-01", fundo: "public/arte/dinheiro.webp", posicao: "50% 45%",
+    titulo: "35 joalherias e penhores", sub: "Onde ficam e quanto valem no GTA 6",
+    itens: [
+      { n: "20", t: "Joalherias", d: "Capítulo 3, depois do Yasmani" }, { n: "15", t: "Lojas de penhores", d: "Capítulo 2, depois de Coffee Break" },
+      { n: "10", t: "Na faixa mais alta", d: "De US$ 14 mil a 25 mil cada" }, { n: "7", t: "Sem cofre", d: "Basta a vitrine, segundo a República DG" },
+      { n: "34", t: "Contam para os 100%", d: "Dá para pular uma das 35" },
+    ],
+    link: [["20", "Joalherias"], ["15", "Penhores"], ["US$", "Até 25 mil"]],
+    alt: "As 35 lojas de joias do GTA 6: 20 joalherias e 15 penhores. Dez valem de US$ 14 mil a 25 mil, sete não têm cofre e os 100% pedem 34.",
+    legenda: "Esvazie a vitrine e o cofre: só assim o ícone fica verde vivo.",
+  },
+  "gta6-estranhos-e-doidos": {
+    arquivo: "estranhos-e-doidos-gta-6-quem-conta", versao: 1, data: "2027-01-01", fundo: "public/arte/missoes-secretas.webp", posicao: "50% 40%",
+    titulo: "Estranhos e Doidos", sub: "Quem conta para o troféu do GTA 6",
+    itens: [
+      { n: "8", t: "Histórias para o troféu", d: "A história conta depois da última missão" }, { n: "3", t: "No Capítulo 1", d: "Dr. Merle, Freddie e Kirk" },
+      { n: "2", t: "No Capítulo 2", d: "Kyle e Alvan West, no mesmo motel" }, { n: "3", t: "No Capítulo 3", d: "Yago, Papa Audacity e Dodos Rising" },
+      { n: "1", t: "No Capítulo 4", d: "Piloto Pete: cinco voos com o Jason" },
+    ],
+    link: [["8", "Para o troféu"], ["9", "Que contam"], ["1", "Com prazo"]],
+    alt: "Estranhos e Doidos no GTA 6: o troféu pede 8 histórias. Contam Dr. Merle, Freddie, Kirk, Kyle, Alvan West, Yago, Papa Audacity, Dodos Rising e Piloto Pete.",
+    legenda: "Nove histórias contam, e você precisa de oito.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

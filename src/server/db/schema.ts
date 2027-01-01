@@ -2165,4 +2165,12 @@ create table if not exists email_optouts (
 );
 `,
   },
+  {
+    // Artigos das 35 joalherias e penhores e dos Estranhos e Doidos (01/01/2027): o seed relê os arquivos. Liga os 100% e o depois de zerar.
+    id: "208_artigos_joalherias_e_estranhos",
+    sql: `update entries set body_md = replace(body_md, '| Joalherias e penhores | 34 | 35 |', '| [Joalherias e penhores](/gta-6/dinheiro/joalherias-e-lojas-de-penhores/) | 34 | 35 |'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/joalherias-e-lojas-de-penhores/%';
+update entries set body_md = replace(body_md, '| Tarefas opcionais | 100 | mais de 200 |', '| Tarefas opcionais, com os [Estranhos e Doidos](/gta-6/missoes-secretas/estranhos-e-doidos/) | 100 | mais de 200 |'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/estranhos-e-doidos/%';
+update entries set body_md = replace(body_md, '- A corrida contra o Yago, se o tempo acabou', '- A corrida contra o Yago, se o tempo acabou. Veja [os Estranhos e Doidos](/gta-6/missoes-secretas/estranhos-e-doidos/)'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%/estranhos-e-doidos/%';
+update entries set body_md = replace(body_md, 'Essa corrida também apresenta o Yago.', 'Essa corrida também apresenta o Yago, um dos [Estranhos e Doidos que contam para o troféu](/gta-6/missoes-secretas/estranhos-e-doidos/).'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%/estranhos-e-doidos/%';`,
+  },
 ];
