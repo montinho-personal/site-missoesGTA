@@ -46,25 +46,39 @@ ${p("A gente passa a visão. O corre é contigo.", "font-size:15px;font-weight:b
 }
 
 /**
+ * Pedido do dono em 01/01/2027: mandar também a quem deixou o Pix vencer antes de o lembrete existir.
+ * Pix vencido antes desta hora entra na fila sem o limite de 3 horas.
+ */
+const retroativoAte = () => process.env.LEMBRETE_RETROATIVO_ATE || "2027-01-01T20:00:00Z";
+/** O serviço de e-mail tem cota por dia, e a confirmação de compra vem primeiro. */
+const ANTIGOS_POR_DIA = 60, POR_VEZ = 20;
+
+/**
  * Manda o lembrete a quem deixou o Pix vencer. Roda logo depois da conferência automática (a cada 10 minutos).
- * Travas: venda aberta; Pix vencido há pelo menos 15 minutos e no máximo 3 horas; pedido ainda pendente; uma vez só por
+ * Travas: venda aberta; Pix vencido há pelo menos 15 minutos e no máximo 3 horas (fora os antigos, acima); pedido ainda pendente; uma vez só por
  * e-mail, para sempre; nunca a quem já tem acesso, pagou ou tem outro pedido mais novo. Antes de mandar, relê o
  * Mercado Pago: na dúvida (erro, pago ou em análise), não manda.
  */
 export async function lembrarPixVencido(): Promise<number> {
   const sale = await saleConfig();
   if (!sale.enabled) return 0;
-  const fila = await q<{ id: string; email: string; coupon_code: string | null }>(
-    `select o.id, o.email, o.coupon_code from orders o
+  const inicio = Date.now();
+  const [{ n: hoje }] = await q<{ n: number }>(`select count(*)::int as n from orders where pix_reminder_at > now() - interval '24 hours'`);
+  const fila = await q<{ id: string; email: string; coupon_code: string | null; antigo: boolean }>(
+    `select o.id, o.email, o.coupon_code, (o.pix_expires_at < now() - interval '3 hours') as antigo from orders o
       where o.status = 'pendente' and o.pix_qr is not null
-        and o.pix_expires_at between now() - interval '3 hours' and now() - interval '15 minutes'
+        and o.pix_expires_at < now() - interval '15 minutes'
+        and (o.pix_expires_at > now() - interval '3 hours' or o.pix_expires_at < $1::timestamptz)
         and not exists (select 1 from orders x where lower(x.email) = lower(o.email) and (x.status in ('pago', 'estornado') or x.pix_reminder_at is not null or x.created_at > o.created_at))
         and not exists (select 1 from licenses l where lower(l.email) = lower(o.email) and l.status = 'ativa' and (l.expires_at is null or l.expires_at > now()))
-      order by o.pix_expires_at limit 20`);
-  let enviados = 0;
+      order by o.pix_expires_at desc`, [retroativoAte()]);
+  let enviados = 0, recusados = 0, falhas = 0, pulados = 0, tentados = 0;
   for (const o of fila) {
+    if (tentados >= POR_VEZ || Date.now() - inicio > 25_000) break;
+    if (o.antigo && hoje + enviados >= ANTIGOS_POR_DIA) continue;
+    tentados++;
     try {
-      if ((await paymentsOfOrder(o.id)).some((p) => !["cancelled", "pending", "rejected"].includes(p.status))) continue;
+      if ((await paymentsOfOrder(o.id)).some((p) => !["cancelled", "pending", "rejected"].includes(p.status))) { pulados++; continue; }
       let cents = sale.cents, cupom: string | null = null;
       if (o.coupon_code) {
         const { avaliarCupom } = await import("./cupons");
@@ -75,8 +89,18 @@ export async function lembrarPixVencido(): Promise<number> {
       if (!(await q(`update orders set pix_reminder_at = now() where id = $1 and status = 'pendente' and pix_reminder_at is null returning id`, [o.id])).length) continue;
       const r = await sendEmail({ to: o.email, ...lembretePixEmail({ cents, cupom }), idem: `lembrete-pix-${o.id}` });
       if (r.ok) enviados++;
-      else await q(`update orders set pix_reminder_at = null where id = $1`, [o.id]); // tenta de novo na próxima, dentro das 3 horas
-    } catch {}
+      else if (/\((400|422)\)/.test(r.error)) recusados++; // endereço inválido: fica marcado, não adianta repetir
+      else {
+        falhas++;
+        await q(`update orders set pix_reminder_at = null where id = $1`, [o.id]); // tenta de novo na próxima
+        break; // cota ou serviço fora do ar: insistir agora só piora
+      }
+    } catch { falhas++; }
+  }
+  // Só números, nunca e-mails: é daqui que sai o relatório.
+  if (tentados) {
+    const [t] = await q<{ total: number; voltaram: number }>(`select count(distinct lower(o.email))::int as total, count(distinct lower(o.email)) filter (where exists (select 1 from orders x where lower(x.email) = lower(o.email) and x.status = 'pago' and x.paid_at > o.pix_reminder_at))::int as voltaram from orders o where o.pix_reminder_at is not null`);
+    console.warn(`[lembrete] fila ${fila.length}, enviados ${enviados}, recusados ${recusados}, falhas ${falhas}, pulados ${pulados}; total ${t.total}, compraram depois ${t.voltaram}`);
   }
   return enviados;
 }

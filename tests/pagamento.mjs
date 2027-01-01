@@ -48,7 +48,7 @@ const fake = http.createServer((req, res) => {
   });
 }).listen(FAKE);
 
-const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "", CARTAO_LIGADO: "1", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
+const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "", CARTAO_LIGADO: "1", LEMBRETE_RETROATIVO_ATE: "2026-01-01T00:00:00Z", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
 const server = spawn("npx", ["next", "start", "-p", String(PORT)], { env, stdio: "ignore", detached: true });
 // Encerra o grupo inteiro: um servidor esquecido regrava páginas antigas por cima do próximo build.
 const fim = (code) => { try { process.kill(-server.pid); } catch {} fake.close(); process.exit(code); };
@@ -225,6 +225,7 @@ try {
   const vencido = (id, email, min, extra = {}) => sql`insert into orders ${sql({ id: id.repeat(32), email, amount_cents: 1990, pix_qr: "x", pix_qr_b64: "x", created_at: new Date(Date.now() - (min + 30) * 6e4), pix_expires_at: new Date(Date.now() - min * 6e4), ...extra })}`;
   const lembretes = (e) => emails.filter((m) => m.to[0] === e && /Seu Pix venceu/.test(m.subject));
   await vencido("a", "esqueceu@example.com", 40); await vencido("b", "cedo@example.com", 5); await vencido("c", "tarde@example.com", 240);
+  await vencido("4", "antigo-pix@example.com", 40, { created_at: new Date("2025-12-01"), pix_expires_at: new Date("2025-12-01T00:30:00Z") });
   await vencido("d", "pix@example.com", 40); await vencido("e", "pagou-agora@example.com", 40);
   await vencido("f", "duas@example.com", 60); await vencido("3", "duas@example.com", 30);
   pagamentos.set("790", { id: 790, status: "approved", external_reference: "e".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
@@ -233,7 +234,7 @@ try {
   queda.email = 0; await conferir(); await conferir();
   await vencido("2", "esqueceu@example.com", 20, { created_at: new Date() }); await conferir();
   const lem = lembretes("esqueceu@example.com");
-  ok("lembrete de Pix vencido sai uma vez só por pessoa, com o preço e o link da compra", lem.length === 1 && lem[0].html.includes("19,90") && lem[0].html.includes("utm_campaign=pix_vencido#pagar") && lembretes("duas@example.com").length === 1, `${lem.length} ${lembretes("duas@example.com").length}`);
+  ok("lembrete de Pix vencido sai uma vez só por pessoa, com o preço e o link da compra", lem.length === 1 && lem[0].html.includes("19,90") && lem[0].html.includes("utm_campaign=pix_vencido#pagar") && lembretes("duas@example.com").length === 1 && lembretes("antigo-pix@example.com").length === 1, `${lem.length} ${lembretes("duas@example.com").length}`);
   const semLembrete = ["cedo", "tarde", "pix", "pagou-agora", "analise"].filter((n) => lembretes(`${n}@example.com`).length);
   ok("lembrete não vai a quem pagou, tem acesso, está em análise ou está fora do prazo", semLembrete.length === 0 && emails.some((m) => m.to[0] === "pagou-agora@example.com" && /Compra confirmada/.test(m.subject)), semLembrete.join(","));
 
