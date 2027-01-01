@@ -19,7 +19,7 @@ export function edicaoDaVez(agora: Date, edicoes: Edicao[] = EDICOES): Edicao | 
   return edicoes.find((e) => e.liberado && (e.dia === hoje || e.dia === ontem)) ?? null;
 }
 
-const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!).replace(/US\$ /g, "US$&nbsp;");
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!).replace(/US\$ /g, () => "US$&nbsp;");
 
 export function semanalEmail(e: Edicao, sair: string, app: string) {
   const link = (ref: string) => `${app.replace(/\/$/, "")}/app/s/${ref}?utm_source=email&utm_medium=semanal&utm_campaign=${e.dia}`;

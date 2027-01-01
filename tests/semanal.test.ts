@@ -21,6 +21,9 @@ describe("e-mail semanal", () => {
     expect(["2027-01-02T12:00:00Z", "2027-01-02T23:59:00Z", "2027-01-03T12:00:00Z"].map(sai)).toEqual([true, true, true]);
     expect(["2027-01-02T11:59:00Z", "2027-01-03T00:00:00Z", "2027-01-01T15:00:00Z", "2027-01-04T15:00:00Z"].map(sai)).toEqual([false, false, false, false]);
   });
+  it("o preço sai inteiro, sem quebrar a linha", () => {
+    expect(semanalEmail(liberada, "https://x.test/", "https://app.test").html).toContain("paga US$&nbsp;30.000;");
+  });
   it("tem o link de sair da lista, no HTML e no texto", () => {
     const m = semanalEmail(liberada, "https://x.test/sair-da-lista/?t=abc", "https://app.test");
     for (const c of [m.html, m.text]) { expect(c).toContain("https://x.test/sair-da-lista/?t=abc"); expect(c).toContain("não oficial"); }
