@@ -262,6 +262,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Melhores armas do GTA 6 por tipo e dano: sniper FF-SR 8,0, escopeta Dirty Drifter 8,0, pistola Gil's Kalinga 7,0, fuzil Black Eagle M306 6,2, fuzil Guardia FRA 5,8 e submetralhadora Guardia VF5 4,2.",
     legenda: "As seis são armas únicas e não custam nada.",
   },
+  "gta6-todos-os-animais": {
+    arquivo: "todos-os-animais-gta-6-lista", versao: 1, data: "2027-01-01", fundo: "public/arte/dicas.webp", posicao: "50% 45%",
+    titulo: "Todos os animais", sub: "Quantos tem no GTA 6 e quantos contam",
+    itens: [
+      { n: "255", t: "No registro do jogo", d: "Cada raça e cada cor conta" }, { n: "100", t: "Para os 100%", d: "Quaisquer que sejam" },
+      { n: "61", t: "De caça", d: "Basta o binóculo, sem caçar" }, { n: "60", t: "Aves", d: "Praias e margens abertas" },
+      { n: "34", t: "Cães e gatos", d: "Ruas e quintais" }, { n: "23", t: "Especiais", d: "Dodô, urso polar e mutantes" },
+    ],
+    link: [["255", "Animais"], ["100", "Para os 100%"], ["23", "Especiais"]],
+    alt: "Animais do GTA 6: 255 no registro e 100 para os 100%. São 61 de caça, 60 aves, 34 cães e gatos e 23 especiais, como o dodô e o urso polar.",
+    legenda: "Aves, cães e gatos somam 94: comece por eles.",
+  },
+  "gta6-papa-audacity": {
+    arquivo: "papa-audacity-gta-6-quando-vender", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "Papa Audacity", sub: "As missões e a hora de vender no GTA 6",
+    itens: [
+      { n: "6", t: "Missões", d: "A partir do Capítulo 3" }, { n: "7", t: "Acrobacias", d: "Cinco primeiro, duas depois" },
+      { n: "5.000", t: "DacityCoin", d: "Venda antes de subir na moto" }, { n: "22.500", t: "Dólares no elevador", d: "Dá para esperar mais" },
+      { n: "25.250", t: "Dólares no alto da rampa", d: "A melhor hora de vender" },
+    ],
+    link: [["6", "Missões"], ["7", "Acrobacias"], ["US$", "Até 25.250"]],
+    alt: "Papa Audacity no GTA 6: seis missões, sete acrobacias e 5.000 DacityCoin. No elevador, elas rendem uns US$ 22.500; no alto da rampa, US$ 25.250.",
+    legenda: "Depois do salto, a moeda não vale nada. Venda antes.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

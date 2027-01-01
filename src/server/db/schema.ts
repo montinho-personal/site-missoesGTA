@@ -2197,4 +2197,12 @@ update entries set body_md = replace(body_md, 'ponha dois carros lado a lado no 
 update entries set body_md = replace(body_md, 'Veja [todas as armas e o nome real](/gta-6/armas-da-vida-real/).', 'Veja [todas as armas e o nome real](/gta-6/armas-da-vida-real/) e [a melhor arma de cada tipo](/gta-6/armas-e-itens/melhores-armas/).'), updated_at = now() where id = 'gta6-operacoes-de-gangue' and body_md not like '%/melhores-armas/%';
 update entries set body_md = replace(body_md, 'Nos dois, o termo de responsabilidade custa **US$ 5** e o aluguel de cada arma, **US$ 10**.', 'Nos dois, o termo de responsabilidade custa **US$ 5** e o aluguel de cada arma, **US$ 10**. Para levar a sua, veja [as melhores armas do GTA 6](/gta-6/armas-e-itens/melhores-armas/).'), updated_at = now() where id = 'gta6-estande-de-tiro' and body_md not like '%/melhores-armas/%';`,
   },
+  {
+    // Artigos de todos os animais e do Papa Audacity (01/01/2027): o seed insere os novos; aqui vão os links nos já publicados.
+    id: "212_artigos_animais_e_papa_audacity",
+    sql: `update entries set body_md = replace(body_md, '| Papa Audacity | 3 |', '| [Papa Audacity](/gta-6/missoes-secretas/papa-audacity/) | 3 |'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%/papa-audacity/%';
+update entries set body_md = replace(body_md, '- **Papa Audacity:** seis. Na festa final,', '- **Papa Audacity:** seis, [passo a passo aqui](/gta-6/missoes-secretas/papa-audacity/). Na festa final,'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%passo a passo aqui%';
+update entries set body_md = replace(body_md, '- Para o animal, basta o binóculo. Não precisa caçar.', '- Para o animal, basta o binóculo. Não precisa caçar. Veja [a lista dos 255 e onde achar](/gta-6/dicas/todos-os-animais/).'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/todos-os-animais/%';
+update entries set body_md = replace(body_md, '- [Como pescar no GTA 6](/gta-6/dicas/pesca/)', E'- [Todos os animais do GTA 6](/gta-6/dicas/todos-os-animais/)\\n- [Como pescar no GTA 6](/gta-6/dicas/pesca/)'), updated_at = now() where id = 'gta6-animais-do-snapmatic' and body_md not like '%/todos-os-animais/%';`,
+  },
 ];

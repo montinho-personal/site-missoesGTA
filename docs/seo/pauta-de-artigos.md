@@ -663,3 +663,14 @@ Ideias que ficaram: animais, melhores carros, melhores armas, as quatro missões
 | `/gta-6/armas-e-itens/melhores-armas/` | Eurogamer, Pizza Fria, Solo Jugadores, Game8 | A melhor de cada tipo de graça e na loja, com nota e ficha; as silenciosas; ordem para o começo |
 
 Ideias que ficaram: todos os animais, Papa Audacity, Dodos Rising, Piloto Pete, Andy e a Cellerica, os kits de arrancada da Stockyard Speedshop.
+
+## 01/01/2027: todos os animais e Papa Audacity
+
+9 buscas no SerpApi. Resumo em `docs/pesquisa/2027-01-01-animais-e-papa-audacity.md`.
+
+| Página | Quem aparece no Google | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/dicas/todos-os-animais/` | GTABase, Solo Jugadores, Pizza Fria, games.gg | Os 255 por nome em português, a caça por tipo de lugar, onde estão os especiais, o caminho mais rápido para os 100 |
+| `/gta-6/missoes-secretas/papa-audacity/` | Solo Jugadores, GTABase, EtalonGame, Push Square | As seis na mesma página, tabela da hora de vender, soma do que rende, divergências entre os guias |
+
+Ideias que ficaram: zoológico e aquário (onde ficam), Dodos Rising, Piloto Pete, Andy e a Cellerica, Yago, kits de arrancada da Stockyard Speedshop.
