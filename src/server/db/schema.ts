@@ -2111,4 +2111,9 @@ update entries set body_md = replace(body_md, '## Os 21 cheats com sequência co
     id: "200_short_proprio_fonte_juventude",
     sql: `select 1;`,
   },
+  {
+    // Short do próprio canal na ficha sneaker: só o seed relê tip-videos.json.
+    id: "201_short_proprio_sneaker",
+    sql: `select 1;`,
+  },
 ];

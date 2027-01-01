@@ -13,4 +13,4 @@ Uma busca no Google (SerpApi, Brasil) por ficha nova; a do Blue Drake foi feita 
 | `zorrusso-giorgio` | Espera | Os passos usam uma falha do jogo: decisão do dono |
 | `robos-noveltease` | Espera | O dono aprovou sem a linha dos "robôs sexuais"; o app ainda não tirou |
 
-Short da `sneaker` (RLwgVqL4DCk): a página do app ainda não mostra o vídeo; ligar quando mostrar.
+Short da `sneaker` (RLwgVqL4DCk): ligado em 01/01, na migração 201.
