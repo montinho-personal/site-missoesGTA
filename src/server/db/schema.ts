@@ -2173,4 +2173,9 @@ update entries set body_md = replace(body_md, '| Tarefas opcionais | 100 | mais 
 update entries set body_md = replace(body_md, '- A corrida contra o Yago, se o tempo acabou', '- A corrida contra o Yago, se o tempo acabou. Veja [os Estranhos e Doidos](/gta-6/missoes-secretas/estranhos-e-doidos/)'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%/estranhos-e-doidos/%';
 update entries set body_md = replace(body_md, 'Essa corrida também apresenta o Yago.', 'Essa corrida também apresenta o Yago, um dos [Estranhos e Doidos que contam para o troféu](/gta-6/missoes-secretas/estranhos-e-doidos/).'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%/estranhos-e-doidos/%';`,
   },
+  {
+    // Tabela dos Estranhos e Doidos mais estreita, para caber no celular (01/01/2027): o seed relê os arquivos.
+    id: "209_tabela_estranhos_no_celular",
+    sql: `select 1;`,
+  },
 ];
