@@ -166,6 +166,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "O que fazer depois de zerar o GTA 6: a história vale 50% dos 100%, faltam 8 cofres de banco, até 22 carros da lista do Randy e 39 operações de gangue, e só a missão final se repete.",
     legenda: "O que espera você depois dos créditos.",
   },
+  "gta6-carros-nos-conteineres-scoop": {
+    arquivo: "conteineres-scoop-gta-6-onde-ficam-os-18-carros", versao: 1, data: "2027-01-01", fundo: "public/arte/veiculos.webp", posicao: "50% 50%",
+    titulo: "18 carros e motos de graça", sub: "Nos contêineres SCOOP do GTA 6",
+    itens: [
+      { n: "5", t: "Port Gellhorn", d: "E arredores: a melhor rota para começar" }, { n: "4", t: "Vice City", d: "Inclui o melhor: Black Widow Emerus" },
+      { n: "3", t: "Capri e Draper Island", d: "Um deles no alto da pilha" }, { n: "3", t: "Hamlet e Mariana", d: "Dois no mesmo pátio de trens" },
+      { n: "3", t: "Millport e Mount Kalaga", d: "Um carro e duas motos" },
+    ],
+    link: [["11", "Carros"], ["5", "Motos"], ["2", "Quadriciclos"]],
+    alt: "Onde ficam os 18 veículos grátis dos contêineres SCOOP do GTA 6: 5 em Port Gellhorn e arredores, 4 em Vice City, 3 em Capri e Draper Island, 3 em Hamlet e no norte de Mariana e 3 em Millport e Mount Kalaga.",
+    legenda: "Os 18 por região. A ferramenta de corte vem no Capítulo 3.",
+  },
+  "gta6-22-bancos": {
+    arquivo: "22-bancos-gta-6-onde-ficam-e-quanto-pagam", versao: 1, data: "2027-01-01", fundo: "public/arte/dinheiro.webp", posicao: "50% 45%",
+    titulo: "Os 22 bancos do GTA 6", sub: "Onde ficam e quanto pagam",
+    itens: [
+      { n: "14", t: "Bancos menores", d: "De US$ 5 mil a 45 mil. Capítulo 3" }, { n: "8", t: "Com cofre-forte", d: "De US$ 65 mil a 205 mil. Fim do Capítulo 4" },
+      { n: "5", t: "Cofres em Ocean Beach", d: "Os outros: Downtown, aeroporto e Tequesta" }, { n: "4", t: "Estrelas na hora", d: "Ao pegar o dinheiro do cofre-forte" },
+      { n: "22", t: "Contam para os 100%", d: "Esvazie a gaveta e o cofre de cada um" },
+    ],
+    link: [["14", "Menores"], ["8", "Com cofre-forte"], ["US$", "Até 205 mil"]],
+    alt: "Os 22 bancos do GTA 6: 14 menores, de US$ 5 mil a 45 mil, e 8 com cofre-forte, de US$ 65 mil a 205 mil. Cinco cofres ficam em Ocean Beach, e o roubo dá quatro estrelas na hora.",
+    legenda: "Os 14 menores abrem no Capítulo 3; os 8 grandes, no fim do 4.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

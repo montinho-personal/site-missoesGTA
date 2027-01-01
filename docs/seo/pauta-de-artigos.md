@@ -543,6 +543,18 @@ Divergências: o Solo Jugadores diz que o dinheiro da conta se perde no final, a
 Ideias que apareceram: Andy e a Cellerica, missões do Billy, as 39 operações de gangue por região, os 22 bancos.
 
 
+## 01/01/2027: contêineres SCOOP e os 22 bancos
+
+7 buscas no SerpApi (português e inglês).
+
+| Página | Quem aparece | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/veiculos/carros-nos-conteineres-scoop/` | HotCars, Mobalytics, GTABase, games.gg e bo3.gg (traduzidos), vídeos | Os 18 por região, o que trava cada porta, nome real, preço de venda e de registro, ficar ou vender |
+| `/gta-6/dinheiro/22-bancos-onde-ficam/` | GTABase, Pizza Fria, Leonidaverse, EtalonGame, games.gg, GameHall | Bairro dos 22 (a Pizza Fria não tem dois), por onde começar, soma total e o aviso de que o código do cofre muda |
+
+Ideias que ficaram: as 39 operações de gangue por região, as 7 lojas de empréstimo, carro-forte. Fichas que o app ainda não tem: Bullion Gauntlet, Oubliette Coquette, Burning Cypher, Monster Futo, Caliente Picador, Donk Verus, Chrome Street Blazer, Obsidian Sovereign, Royal Sanchez, Flipside Enduro e Sandblasted Cliffhanger.
+
+
 ## Rotina mensal de 16/12/2026: ideias da visão de IA
 
 Fontes: 8 buscas do Google no celular, em São Paulo, com a visão de IA, "as pessoas também perguntam" (PAA), as buscas relacionadas (REL) e o autocompletar (AC). 19 chamadas ao SerpApi. O registro completo está em `docs/seo/visao-de-ia.md`. O volume não foi medido, porque o SerpApi não traz esse dado.

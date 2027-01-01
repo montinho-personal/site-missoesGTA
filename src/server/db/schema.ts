@@ -2116,4 +2116,12 @@ update entries set body_md = replace(body_md, '## Os 21 cheats com sequência co
     id: "201_short_proprio_sneaker",
     sql: `select 1;`,
   },
+  {
+    // Artigos dos contêineres SCOOP e dos 22 bancos (01/01/2027): o seed relê os arquivos; quatro páginas ganham os links.
+    id: "202_artigos_scoop_e_22_bancos",
+    sql: `update entries set body_md = replace(body_md, 'com o trator que fica ali. Registro: US$ 2.600.', 'com o trator que fica ali. Registro: US$ 2.600. Há outras seis motos e quadriciclos assim nos [contêineres SCOOP](/gta-6/veiculos/carros-nos-conteineres-scoop/).'), updated_at = now() where id = 'gta6-melhores-motos' and body_md not like '%carros-nos-conteineres-scoop%';
+update entries set body_md = replace(body_md, 'os 22 bancos,', 'os [22 bancos](/gta-6/dinheiro/22-bancos-onde-ficam/),'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%22-bancos-onde-ficam%';
+update entries set body_md = replace(body_md, 'O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/).', 'O que mais paga é o [Lombank de Downtown](/gta-6/dinheiro/lombank-downtown/). Veja [os 22 bancos e quanto pagam](/gta-6/dinheiro/22-bancos-onde-ficam/).'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-4' and body_md not like '%22-bancos-onde-ficam%';
+update entries set body_md = replace(body_md, 'são os 22 dos 100%.', 'são os [22 bancos](/gta-6/dinheiro/22-bancos-onde-ficam/) dos 100%.'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%22-bancos-onde-ficam%';`,
+  },
 ];
