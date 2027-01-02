@@ -9,7 +9,7 @@ import "server-only";
  */
 export const emailConfigured = () => Boolean(process.env.RESEND_API_KEY);
 
-export async function sendEmail(m: { to: string; subject: string; html: string; text: string; /** Mesma chave = mesmo e-mail: repetir o envio não manda duas vezes. */ idem?: string }): Promise<{ ok: true } | { ok: false; error: string }> {
+export async function sendEmail(m: { to: string; subject: string; html: string; text: string; /** Mesma chave = mesmo e-mail: repetir o envio não manda duas vezes. */ idem?: string; from?: string; headers?: Record<string, string> }): Promise<{ ok: true } | { ok: false; error: string }> {
   const key = process.env.RESEND_API_KEY;
   if (!key) return { ok: false, error: "Envio de e-mail não configurado" };
   for (let vez = 1; ; vez++) {
@@ -20,8 +20,8 @@ export async function sendEmail(m: { to: string; subject: string; html: string; 
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json", ...(m.idem ? { "Idempotency-Key": m.idem } : {}) },
       signal: AbortSignal.timeout(8000),
       body: JSON.stringify({
-        from: process.env.EMAIL_FROM || "Missões Secretas GTA 6 <acesso@missoessecretasgta.com.br>",
-        to: [m.to], subject: m.subject, html: m.html, text: m.text,
+        from: m.from || process.env.EMAIL_FROM || "Missões Secretas GTA 6 <acesso@missoessecretasgta.com.br>",
+        to: [m.to], subject: m.subject, html: m.html, text: m.text, ...(m.headers ? { headers: m.headers } : {}),
         ...(process.env.EMAIL_REPLY_TO ? { reply_to: process.env.EMAIL_REPLY_TO } : {}),
       }),
     });

@@ -2078,6 +2078,26 @@
     "bandito"
    ],
    "leituras": []
+  },
+  {
+   "id": "brute-boxville",
+   "nome": "Brute Boxville",
+   "classe": "Van",
+   "achar": [
+    "boxville"
+   ],
+   "leituras": [
+    {
+     "marca": "GMC",
+     "modelo": "Step Van",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/boxville"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

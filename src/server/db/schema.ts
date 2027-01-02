@@ -2138,4 +2138,88 @@ update entries set body_md = replace(body_md, '- **39 operações de gangue:** a
     id: "204_short_proprio_chatfield",
     sql: `select 1;`,
   },
+  {
+    // Retrato do app de 01/01/2027, segunda rodada: 4 fichas novas e 28 alteradas; só o seed relê os arquivos.
+    id: "205_retrato_do_app_01_01_b",
+    sql: `select 1;`,
+  },
+  {
+    // Lembrete de Pix vencido: guarda quando saiu, para cada pessoa receber uma vez só.
+    id: "206_lembrete_pix",
+    sql: `alter table orders add column if not exists pix_reminder_at timestamptz;`,
+  },
+  {
+    // E-mail semanal para quem comprou: quem recebeu cada edição (com o link de saída) e quem saiu da lista.
+    id: "207_email_semanal",
+    sql: `
+create table if not exists email_sends (
+  edition text not null,
+  email text not null,
+  token text not null unique,
+  sent_at timestamptz not null default now(),
+  primary key (edition, email)
+);
+create table if not exists email_optouts (
+  email text primary key,
+  created_at timestamptz not null default now()
+);
+`,
+  },
+  {
+    // Artigos das 35 joalherias e penhores e dos Estranhos e Doidos (01/01/2027): o seed relê os arquivos. Liga os 100% e o depois de zerar.
+    id: "208_artigos_joalherias_e_estranhos",
+    sql: `update entries set body_md = replace(body_md, '| Joalherias e penhores | 34 | 35 |', '| [Joalherias e penhores](/gta-6/dinheiro/joalherias-e-lojas-de-penhores/) | 34 | 35 |'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/joalherias-e-lojas-de-penhores/%';
+update entries set body_md = replace(body_md, '| Tarefas opcionais | 100 | mais de 200 |', '| Tarefas opcionais, com os [Estranhos e Doidos](/gta-6/missoes-secretas/estranhos-e-doidos/) | 100 | mais de 200 |'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/estranhos-e-doidos/%';
+update entries set body_md = replace(body_md, '- A corrida contra o Yago, se o tempo acabou', '- A corrida contra o Yago, se o tempo acabou. Veja [os Estranhos e Doidos](/gta-6/missoes-secretas/estranhos-e-doidos/)'), updated_at = now() where id = 'gta6-depois-de-zerar' and body_md not like '%/estranhos-e-doidos/%';
+update entries set body_md = replace(body_md, 'Essa corrida também apresenta o Yago.', 'Essa corrida também apresenta o Yago, um dos [Estranhos e Doidos que contam para o troféu](/gta-6/missoes-secretas/estranhos-e-doidos/).'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%/estranhos-e-doidos/%';`,
+  },
+  {
+    // Tabela dos Estranhos e Doidos mais estreita, para caber no celular (01/01/2027): o seed relê os arquivos.
+    id: "209_tabela_estranhos_no_celular",
+    sql: `select 1;`,
+  },
+  {
+    // A 209 não bastou: o seed não troca o texto de artigo que já está no banco. Aqui vai a troca de verdade.
+    id: "210_tabela_estranhos_no_celular",
+    sql: `update entries set body_md = replace(body_md, '| História | Capítulo | Onde começa | Quem joga |', '| História | Cap. | Onde começa | Quem |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Qualquer um |', '| Os dois |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Os dois; a última, só Lucia |', '| Os dois; no fim, Lucia |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Os dois; as últimas, só Lucia |', '| Os dois; no fim, Lucia |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '| Jason; Lucia em verificação |', '| Jason |'), updated_at = now() where id = 'gta6-estranhos-e-doidos';
+update entries set body_md = replace(body_md, '**A última da tabela é a dúvida.**', E'"No fim, Lucia" quer dizer que as últimas missões são só com ela. Em Capri, uma fonte diz que a Lucia também serve.\\n\\n**A última da tabela é a dúvida.**'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%No fim, Lucia" quer dizer%';`,
+  },
+  {
+    // Artigos dos carros mais rápidos e das melhores armas (01/01/2027): o seed insere os novos; aqui vão os links nos já publicados.
+    id: "211_artigos_carros_rapidos_e_melhores_armas",
+    sql: `update entries set body_md = replace(body_md, 'Ponha a moto ao lado de qualquer carro no [comparador de veículos](/gta-6/comparar-veiculos/).', 'Ponha a moto ao lado de qualquer carro no [comparador de veículos](/gta-6/comparar-veiculos/), ou veja [os carros mais rápidos do GTA 6](/gta-6/veiculos/carros-mais-rapidos/).'), updated_at = now() where id = 'gta6-melhores-motos' and body_md not like '%/carros-mais-rapidos/%';
+update entries set body_md = replace(body_md, 'no comparador de veículos. As notas do Honeycomb vêm de uma fonte só.', 'no comparador de veículos. As notas do Honeycomb vêm de uma fonte só. Eles estão entre [os dez carros mais rápidos do GTA 6](/gta-6/veiculos/carros-mais-rapidos/).'), updated_at = now() where id = 'gta6-emerus-os-cinco' and body_md not like '%/carros-mais-rapidos/%';
+update entries set body_md = replace(body_md, 'ponha dois carros lado a lado no [comparador de veículos](/gta-6/comparar-veiculos/).', 'ponha dois carros lado a lado no [comparador de veículos](/gta-6/comparar-veiculos/) e veja [quais são os mais rápidos](/gta-6/veiculos/carros-mais-rapidos/).'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%/carros-mais-rapidos/%';
+update entries set body_md = replace(body_md, 'Veja [todas as armas e o nome real](/gta-6/armas-da-vida-real/).', 'Veja [todas as armas e o nome real](/gta-6/armas-da-vida-real/) e [a melhor arma de cada tipo](/gta-6/armas-e-itens/melhores-armas/).'), updated_at = now() where id = 'gta6-operacoes-de-gangue' and body_md not like '%/melhores-armas/%';
+update entries set body_md = replace(body_md, 'Nos dois, o termo de responsabilidade custa **US$ 5** e o aluguel de cada arma, **US$ 10**.', 'Nos dois, o termo de responsabilidade custa **US$ 5** e o aluguel de cada arma, **US$ 10**. Para levar a sua, veja [as melhores armas do GTA 6](/gta-6/armas-e-itens/melhores-armas/).'), updated_at = now() where id = 'gta6-estande-de-tiro' and body_md not like '%/melhores-armas/%';`,
+  },
+  {
+    // Artigos de todos os animais e do Papa Audacity (01/01/2027): o seed insere os novos; aqui vão os links nos já publicados.
+    id: "212_artigos_animais_e_papa_audacity",
+    sql: `update entries set body_md = replace(body_md, '| Papa Audacity | 3 |', '| [Papa Audacity](/gta-6/missoes-secretas/papa-audacity/) | 3 |'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%/papa-audacity/%';
+update entries set body_md = replace(body_md, '- **Papa Audacity:** seis. Na festa final,', '- **Papa Audacity:** seis, [passo a passo aqui](/gta-6/missoes-secretas/papa-audacity/). Na festa final,'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%passo a passo aqui%';
+update entries set body_md = replace(body_md, '- Para o animal, basta o binóculo. Não precisa caçar.', '- Para o animal, basta o binóculo. Não precisa caçar. Veja [a lista dos 255 e onde achar](/gta-6/dicas/todos-os-animais/).'), updated_at = now() where id = 'gta6-como-fazer-100' and body_md not like '%/todos-os-animais/%';
+update entries set body_md = replace(body_md, '- [Como pescar no GTA 6](/gta-6/dicas/pesca/)', E'- [Todos os animais do GTA 6](/gta-6/dicas/todos-os-animais/)\\n- [Como pescar no GTA 6](/gta-6/dicas/pesca/)'), updated_at = now() where id = 'gta6-animais-do-snapmatic' and body_md not like '%/todos-os-animais/%';`,
+  },
+  {
+    // Artigos da balaclava e do zoológico com o aquário (01/01/2027): o seed insere os novos; aqui vão os links nos já publicados.
+    id: "213_artigos_balaclava_e_zoologico",
+    sql: `update entries set body_md = replace(body_md, 'Máscaras de loja e preços ficam na ficha [onde pegar cada máscara](/gta-6/easter-eggs/mascaras-onde-pegar/).', 'Para as de loja, veja [onde comprar balaclava e o preço de cada máscara](/gta-6/dicas/onde-comprar-balaclava/) e a ficha [onde pegar cada máscara](/gta-6/easter-eggs/mascaras-onde-pegar/).'), updated_at = now() where id = 'gta6-roupas-secretas' and body_md not like '%/onde-comprar-balaclava/%';
+update entries set body_md = replace(body_md, '- **Tigre-de-Bengala:** preso no Wildland Zoo, em Waxman Island.', '- **Tigre-de-Bengala:** preso no Wildland Zoo, em Waxman Island. Veja [onde ficam o zoológico e o aquário](/gta-6/dicas/zoologico-e-aquario/).'), updated_at = now() where id = 'gta6-todos-os-animais' and body_md not like '%/zoologico-e-aquario/%';
+update entries set body_md = replace(body_md, '| Dodos Rising | 3 |', '| [Dodos Rising](/gta-6/dicas/zoologico-e-aquario/) | 3 |'), updated_at = now() where id = 'gta6-estranhos-e-doidos' and body_md not like '%/zoologico-e-aquario/%';`,
+  },
+  {
+    // Artigos da Nicole e dos itens de roubo (01/01/2027): o seed insere os novos; aqui vão os links nos já publicados.
+    id: "214_artigos_nicole_e_itens",
+    sql: `update entries set body_md = replace(body_md, 'o que muda o destino de uma personagem.', 'o que muda o destino de uma personagem. Veja [como fazer o golpe perfeito](/gta-6/missoes-secretas/como-salvar-a-nicole/), com spoiler.'), updated_at = now() where id = 'gta6-hidden-charges' and body_md not like '%/como-salvar-a-nicole/%';
+update entries set body_md = replace(body_md, 'Uma fonte diz que, se o golpe sai perfeito, o Felipe não foge e esta missão não aparece.', 'Se o [golpe sai perfeito](/gta-6/missoes-secretas/como-salvar-a-nicole/), o Felipe não foge e esta missão não aparece.'), updated_at = now() where id = 'gta6-bad-driver-felipe' and body_md not like '%/como-salvar-a-nicole/%';
+update entries set body_md = replace(body_md, 'você derrubar, mais tempo tem no banco.', 'você derrubar, mais tempo tem no banco. Para tudo dar certo, veja o [golpe perfeito](/gta-6/missoes-secretas/como-salvar-a-nicole/), com spoiler.'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%/como-salvar-a-nicole/%';
+update entries set body_md = replace(body_md, '1. **Compre bombas adesivas** na Ammu-Nation.', '1. **Compre [bombas adesivas](/gta-6/armas-e-itens/bomba-adesiva-adrenalina-clonador-de-chave/)** na Ammu-Nation, por US$ 185 cada, ou pegue de graça com o Yasmani.'), updated_at = now() where id = 'gta6-lojas-de-emprestimo-e-carro-forte' and body_md not like '%/bomba-adesiva-adrenalina%';
+update entries set body_md = replace(body_md, 'Para usar o scanner numa fuga,', E'Veja também [onde conseguir as outras ferramentas de roubo](/gta-6/armas-e-itens/bomba-adesiva-adrenalina-clonador-de-chave/).\\n\\nPara usar o scanner numa fuga,'), updated_at = now() where id = 'gta6-plug-ins-do-celular' and body_md not like '%/bomba-adesiva-adrenalina%';
+update entries set body_md = replace(body_md, 'Adrenalina enche a barra e reduz o gasto.', '[Adrenalina](/gta-6/armas-e-itens/bomba-adesiva-adrenalina-clonador-de-chave/) enche a barra e reduz o gasto.'), updated_at = now() where id = 'gta6-modo-foco' and body_md not like '%/bomba-adesiva-adrenalina%';`,
+  },
 ];

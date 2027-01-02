@@ -48,7 +48,7 @@ const fake = http.createServer((req, res) => {
   });
 }).listen(FAKE);
 
-const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "", CARTAO_LIGADO: "1", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
+const env = { ...process.env, PORT: String(PORT), MP_API_BASE: `http://localhost:${FAKE}`, MP_ACCESS_TOKEN: "TEST-token", MP_WEBHOOK_SECRET: SECRET, MP_PUBLIC_KEY: "", CARTAO_LIGADO: "1", SEMANAL_TESTE: "1", LEMBRETE_RETROATIVO_ATE: "2026-01-01T00:00:00Z", RESEND_API_KEY: "re_teste", RESEND_API_BASE: `http://localhost:${FAKE}`, APP_SITE_KEY: "chave-app-teste", ADMIN_PASSWORD: ADMIN, SESSION_SECRET: "0123456789abcdef0123456789abcdef", NEXT_PUBLIC_SITE_URL: BASE };
 const server = spawn("npx", ["next", "start", "-p", String(PORT)], { env, stdio: "ignore", detached: true });
 // Encerra o grupo inteiro: um servidor esquecido regrava páginas antigas por cima do próximo build.
 const fim = (code) => { try { process.kill(-server.pid); } catch {} fake.close(); process.exit(code); };
@@ -220,6 +220,40 @@ try {
   await conferir();
   const [comEmail] = await sql`select access_email_at, access_email_error from orders where id = ${pedPerdido}`;
   ok("conferência automática libera quem pagou sem aviso e reenvia o e-mail que falhou", semEmail.status === "pago" && !semEmail.access_email_at && Boolean(semEmail.access_email_error) && Boolean(comEmail.access_email_at) && !comEmail.access_email_error && emails.filter((e) => e.to[0] === "perdido@example.com").length === 1);
+
+  // Lembrete de Pix vencido: uma vez por pessoa, nunca a quem pagou, tem acesso, abriu outro pedido ou está fora do prazo
+  const vencido = (id, email, min, extra = {}) => sql`insert into orders ${sql({ id: id.repeat(32), email, amount_cents: 1990, pix_qr: "x", pix_qr_b64: "x", created_at: new Date(Date.now() - (min + 30) * 6e4), pix_expires_at: new Date(Date.now() - min * 6e4), ...extra })}`;
+  const lembretes = (e) => emails.filter((m) => m.to[0] === e && /Seu Pix venceu/.test(m.subject));
+  await vencido("a", "esqueceu@example.com", 40); await vencido("b", "cedo@example.com", 5); await vencido("c", "tarde@example.com", 240);
+  await vencido("4", "antigo-pix@example.com", 40, { created_at: new Date("2025-12-01"), pix_expires_at: new Date("2025-12-01T00:30:00Z") });
+  await vencido("d", "pix@example.com", 40); await vencido("e", "pagou-agora@example.com", 40);
+  await vencido("f", "duas@example.com", 60); await vencido("3", "duas@example.com", 30);
+  pagamentos.set("790", { id: 790, status: "approved", external_reference: "e".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
+  pagamentos.set("791", { id: 791, status: "cancelled", external_reference: "a".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
+  await vencido("1", "analise@example.com", 40); pagamentos.set("792", { id: 792, status: "in_process", external_reference: "1".repeat(32), transaction_amount: 19.9, currency_id: "BRL" });
+  queda.email = 0; await conferir(); await conferir();
+  await vencido("2", "esqueceu@example.com", 20, { created_at: new Date() }); await conferir();
+  const lem = lembretes("esqueceu@example.com");
+  ok("lembrete de Pix vencido sai uma vez só por pessoa, com o preço e o link da compra", lem.length === 1 && lem[0].html.includes("19,90") && lem[0].html.includes("utm_campaign=pix_vencido#pagar") && lembretes("duas@example.com").length === 1 && lembretes("antigo-pix@example.com").length === 1, `${lem.length} ${lembretes("duas@example.com").length}`);
+  const semLembrete = ["cedo", "tarde", "pix", "pagou-agora", "analise"].filter((n) => lembretes(`${n}@example.com`).length);
+  ok("lembrete não vai a quem pagou, tem acesso, está em análise ou está fora do prazo", semLembrete.length === 0 && emails.some((m) => m.to[0] === "pagou-agora@example.com" && /Compra confirmada/.test(m.subject)), semLembrete.join(","));
+
+  // E-mail semanal: só quem comprou há mais de um dia, uma vez por edição, e quem sai da lista não recebe mais
+  const semanais = (e) => emails.filter((m) => m.to[0] === e && /novidades@/.test(m.from));
+  const antesDeUmDia = emails.filter((m) => /novidades@/.test(m.from)).length;
+  await sql`update licenses set created_at = now() - interval '2 days' where lower(email) in ('pix@example.com', 'perdido@example.com')`;
+  await conferir(); await conferir();
+  const sem = semanais("pix@example.com"), sairUrl = /href="([^"]*sair-da-lista[^"]*)"/.exec(sem[0]?.html ?? "")?.[1] ?? BASE;
+  const local = (u) => u.replace(/^https?:\/\/[^/]+/, BASE); // o endereço do site é gravado no build
+  ok("semanal sai uma vez por pessoa, só para compra com mais de um dia, com cancelamento de um toque", antesDeUmDia === 0 && sem.length === 1 && semanais("perdido@example.com").length === 1 && semanais("esqueceu@example.com").length === 0 && /sair-da-lista/.test(sem[0].headers?.["List-Unsubscribe"] ?? ""), `${antesDeUmDia} ${sem.length}`);
+  await page.goto(local(sairUrl));
+  const [{ n: soAbrir }] = await sql`select count(*)::int as n from email_optouts`;
+  await page.getByRole("button", { name: "Sair da lista" }).click();
+  await page.getByText("Pronto, você saiu da lista").waitFor();
+  const umToque = await fetch(local(/<(.*)>/.exec(semanais("perdido@example.com")[0].headers["List-Unsubscribe"])[1]), { method: "POST", body: "List-Unsubscribe=One-Click" });
+  await sql`delete from email_sends where email = 'perdido@example.com'`; await sql`update email_sends set edition = 'outra'`;
+  await conferir();
+  ok("sair da lista: só abrir o link não tira; o botão e o cancelamento do Gmail tiram, e a pessoa não recebe mais", soAbrir === 0 && umToque.status === 200 && semanais("pix@example.com").length === 1 && semanais("perdido@example.com").length === 1, `${soAbrir} ${umToque.status}`);
 
   // Compra: relógio errado, senha de uma tentativa abandonada, quem já comprou e e-mail de cortesia
   const tenta = async (email, senha, pg = page) => {

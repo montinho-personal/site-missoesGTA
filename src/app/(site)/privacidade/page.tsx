@@ -9,14 +9,14 @@ export default function Privacidade() {
   return (
     <Shell title="Política de privacidade" path="/privacidade/" lead="Resumo honesto: dá para usar o portal inteiro sem cadastro, e a medição de audiência só liga se você aceitar.">
       <div className="prose text-fg-muted">
-        <p className="text-sm">Última atualização: 30 de dezembro de 2026.</p>
+        <p className="text-sm">Última atualização: 1º de janeiro de 2027.</p>
         <h2>O que fica só no seu aparelho</h2>
         <p>Favoritos, preferência de spoilers, histórico de buscas (se você ativar) e a sua escolha de consentimento e, por até 30 minutos, o atalho para um Pix que você ainda não pagou são guardados no armazenamento local do navegador. Esses dados não são enviados aos nossos servidores e somem se você limpar os dados do navegador.</p>
         <h2>O que recebemos quando você envia algo</h2>
         <ul>
           <li><strong>Envio de descoberta, correção ou contato:</strong> o texto que você escreveu, o link de evidência e, se você informar, nome e e-mail. Usamos para apurar, responder e dar crédito. Base legal: seu consentimento e nosso legítimo interesse em manter a informação correta.</li>
           <li><strong>Lista de aviso do aplicativo:</strong> seu e-mail e a data do consentimento, usados apenas para avisar sobre o lançamento. Você pode pedir a remoção a qualquer momento.</li>
-          <li><strong>Compra do aplicativo:</strong> seu e-mail, o valor e a situação do pedido, mais o acesso gerado e os aparelhos em que ele foi aberto (um identificador aleatório, sem dado pessoal). Usamos o e-mail para mandar a confirmação da compra e o link de entrada ou de nova senha quando você pedir. A senha nunca fica guardada: guardamos só um resumo dela que não dá para desfazer. O pagamento acontece na página do Mercado Pago; não recebemos nem guardamos dados de cartão. Guardamos o pedido pelo prazo exigido pela legislação fiscal e de consumo.</li>
+          <li><strong>Compra do aplicativo:</strong> seu e-mail, o valor e a situação do pedido, mais o acesso gerado e os aparelhos em que ele foi aberto (um identificador aleatório, sem dado pessoal). Usamos o e-mail para mandar a confirmação da compra e o link de entrada ou de nova senha quando você pedir. Se você gerar um Pix e ele vencer sem pagamento, mandamos um único lembrete para esse e-mail. Quem comprou também pode receber, no máximo uma vez por semana, um e-mail com as novidades do app; base legal: nosso legítimo interesse em avisar o cliente do que entrou no que ele comprou. Todo e-mail desses tem um link para sair da lista, e sair não muda a compra nem o acesso. A senha nunca fica guardada: guardamos só um resumo dela que não dá para desfazer. O pagamento acontece na página do Mercado Pago; não recebemos nem guardamos dados de cartão. Guardamos o pedido pelo prazo exigido pela legislação fiscal e de consumo.</li>
           <li><strong>Proteção contra abuso:</strong> para limitar envios em massa, guardamos por até 24 horas um identificador derivado do endereço IP de forma irreversível (hash). Não guardamos o IP em si.</li>
         </ul>
         <h2>Medição de audiência</h2>
