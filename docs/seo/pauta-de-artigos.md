@@ -685,3 +685,14 @@ Ideias que ficaram: zoológico e aquário (onde ficam), Dodos Rising, Piloto Pet
 | `/gta-6/dicas/zoologico-e-aquario/` | Quase só vídeo; PC Gamer, TheGamer e Rackoon | Os dois zoológicos e o aquário na mesma página, os bichos de cada um, a orca e o ovo do dodô |
 
 Ideias que ficaram: Dodos Rising completo, Piloto Pete, Andy e a Cellerica, Yago, kits de arrancada da Stockyard Speedshop.
+
+## 01/01/2027: Nicole e itens de roubo
+
+Resumo em `docs/pesquisa/2027-01-01-nicole-e-itens-de-roubo.md`.
+
+| Página | Quem aparece no Google | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/missoes-secretas/como-salvar-a-nicole/` | Eurogamer, IGN, Solo Jugadores, Critical Hits | O que se perde ao salvar (Bad Driver e o Impaler), tabela dos dois desfechos e o golpe parte por parte |
+| `/gta-6/armas-e-itens/bomba-adesiva-adrenalina-clonador-de-chave/` | SaveState, Solo Jugadores, GTABase | Os três itens numa página, o motivo do "esgotado" e as outras ferramentas |
+
+Ideias que ficaram: reforçar a página de guardar carros com "como registrar um carro"; "onde vender joias e espólios"; "última missão de cada capítulo"; "salvar o Yago".

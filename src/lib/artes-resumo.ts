@@ -310,6 +310,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Onde ficam os zoológicos e o aquário do GTA 6: Wildland Zoo em Waxman Island, Oceanarium em Catalan Key e Emerald Springs perto de Port Gellhorn.",
     legenda: "O dodô está em Emerald Springs, e não no zoológico de Vice City.",
   },
+  "gta6-como-salvar-nicole": {
+    arquivo: "como-salvar-a-nicole-gta-6-golpe-do-cartel", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "Como salvar a Nicole", sub: "O golpe do cartel perfeito no GTA 6",
+    itens: [
+      { n: "3", t: "Caixas do Brian", d: "Nenhuma pode cair" }, { n: "3", t: "Torres de celular", d: "Explosivo em todas" },
+      { n: "17", t: "Segundos no cabo", d: "Espere o toque" }, { n: "55", t: "Segundos no cofre", d: "Com 40, não dá" },
+      { n: "10", t: "Pilhas de dinheiro", d: "Pegue todas as grandes antes do alarme" },
+    ],
+    link: [["3", "Torres"], ["55", "Segundos"], ["10", "Pilhas"]],
+    alt: "Como salvar a Nicole no GTA 6: proteger 3 caixas, derrubar 3 torres, prender o cabo em até 17 segundos e pegar 10 pilhas em 55 segundos.",
+    legenda: "Não ouviu o toque depois do cabo? Volte ao ponto de controle na hora.",
+  },
+  "gta6-itens-de-roubo": {
+    arquivo: "bomba-adesiva-adrenalina-clonador-gta-6", versao: 1, data: "2027-01-01", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "Itens para roubar", sub: "Onde conseguir cada um no GTA 6",
+    itens: [
+      { n: "185", t: "Bomba adesiva", d: "Dólares, na Ammu-Nation" }, { n: "3", t: "Clonador de chave", d: "Capítulo 3, com o Randy" },
+      { n: "0", t: "Adrenalina", d: "De graça, em ambulância" }, { n: "15", t: "Zombix", d: "Dólares, na conveniência" },
+      { n: "1", t: "Snap Gun", d: "No primeiro trabalho do Yasmani" },
+    ],
+    link: [["3", "Itens"], ["US$", "Bomba: 185"], ["4", "Ferramentas"]],
+    alt: "Onde conseguir itens de roubo no GTA 6: bomba adesiva por 185 dólares, Zombix por 15, adrenalina de graça e clonador de chave no Capítulo 3.",
+    legenda: "Preços em dólares do jogo. O Yasmani também tem bomba adesiva de graça na garagem.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;
