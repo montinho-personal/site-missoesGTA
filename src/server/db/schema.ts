@@ -2233,4 +2233,9 @@ update entries set body_md = replace(body_md, E'depois Twin Flames e Dodo, Rise!
 update entries set body_md = replace(body_md, 'use o nitro na largada e empurre as motos.', 'use o [nitro](/gta-6/veiculos/como-usar-nitro/) na largada e empurre as motos.'), updated_at = now() where id = 'gta6-corridas-de-rua' and body_md not like '%/como-usar-nitro/%';
 update entries set body_md = replace(body_md, E'## O que ganha de todos na oficina\\n\\n', E'## O que ganha de todos na oficina\\n\\nPara um empurrão a mais em qualquer carro, veja [como instalar e usar o nitro](/gta-6/veiculos/como-usar-nitro/).\\n\\n'), updated_at = now() where id = 'gta6-carros-mais-rapidos' and body_md not like '%/como-usar-nitro/%';`,
   },
+  {
+    // Carros do Y Hotel (02/01/2027): o Furia do dragão é a exceção, só aparece no Capítulo 4 (GTABase).
+    id: "216_y_hotel_furia",
+    sql: `update entries set body_md = replace(body_md, '- **Carros da porta do Y Hotel:** roube agora os que quiser. No Capítulo 4, isso deixa de ser possível.', '- **Carros da porta do Y Hotel:** roube agora os que quiser. No Capítulo 4, quando o hotel vira a sua casa, isso deixa de ser possível. A exceção é o [Furia do dragão](/gta-6/veiculos/furia-dragon-gate/): ele só aparece no Capítulo 4, então você não perdeu nada.'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%/furia-dragon-gate/%';`,
+  },
 ];
