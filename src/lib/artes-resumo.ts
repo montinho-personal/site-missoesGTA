@@ -334,6 +334,30 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Onde conseguir itens de roubo no GTA 6: bomba adesiva por 185 dólares, Zombix por 15, adrenalina de graça e clonador de chave no Capítulo 3.",
     legenda: "Preços em dólares do jogo. O Yasmani também tem bomba adesiva de graça na garagem.",
   },
+  "gta6-como-usar-nitro": {
+    arquivo: "como-usar-nitro-gta-6", versao: 1, data: "2027-01-02", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "Nitro no GTA 6", sub: "Como instalar e usar",
+    itens: [
+      { n: "1", t: "Vá à oficina", d: "Carro dentro da engrenagem" }, { n: "2", t: "Abra Desempenho", d: "Depois, Impulso" },
+      { n: "3", t: "Pague US$ 5.000", d: "Carro ou moto" }, { n: "4", t: "Acelere", d: "R2 no PS5, RT no Xbox" },
+      { n: "5", t: "Segure L3 ou LS", d: "O analógico esquerdo" }, { n: "6", t: "Espere encher", d: "Recarrega sozinho, de graça" },
+    ],
+    link: [["L3", "No PS5"], ["LS", "No Xbox"], ["6", "Carros já têm"]],
+    alt: "Como usar nitro no GTA 6: instale na oficina por 5.000 dólares, acelere com R2 ou RT e segure L3 no PS5 ou LS no Xbox. Recarrega sozinho.",
+    legenda: "Preço em dólares do jogo. Seis carros do mapa já vêm com nitro.",
+  },
+  "gta6-animais-perdiveis": {
+    arquivo: "animais-que-da-para-perder-gta-6", versao: 1, data: "2027-01-02", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "3 animais que somem", sub: "Estude antes de perder no GTA 6",
+    itens: [
+      { n: "1", t: "Orca", d: "Antes de falar com a Rosebud" }, { n: "2", t: "Urso-polar", d: "Quando a porta abrir" },
+      { n: "3", t: "Dodô", d: "Durante a missão Voa, Dodo!" }, { n: "100", t: "Bastam para os 100%", d: "De 255 animais" },
+      { n: "0", t: "Troféus perdidos", d: "Nenhum depende deles" },
+    ],
+    link: [["1", "Orca"], ["2", "Urso-polar"], ["3", "Dodô"]],
+    alt: "Três animais que dá para perder no GTA 6: a orca, antes de falar com a Rosebud; o urso-polar, quando a porta abre; e o dodô, durante a missão.",
+    legenda: "Perder um deles não atrapalha os 100%: bastam 100 dos 255 animais.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

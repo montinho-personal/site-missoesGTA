@@ -696,3 +696,12 @@ Resumo em `docs/pesquisa/2027-01-01-nicole-e-itens-de-roubo.md`.
 | `/gta-6/armas-e-itens/bomba-adesiva-adrenalina-clonador-de-chave/` | SaveState, Solo Jugadores, GTABase | Os três itens numa página, o motivo do "esgotado" e as outras ferramentas |
 
 Ideias que ficaram: reforçar a página de guardar carros com "como registrar um carro"; "onde vender joias e espólios"; "última missão de cada capítulo"; "salvar o Yago".
+
+## 02/01/2027: nitro e animais que dá para perder
+
+Resumo em `docs/pesquisa/2027-01-02-nitro-e-animais-perdiveis.md`.
+
+| Página | Quem aparece no Google | O que a nossa tem a mais |
+|---|---|---|
+| `/gta-6/veiculos/como-usar-nitro/` | TechTudo, República DG, Beebom | Seis carros que já vêm com nitro, por que não funciona e quando vale gastar |
+| `/gta-6/dicas/animais-que-da-para-perder/` | Critical Hits, GTABase e vídeos, um bicho por página | Os três juntos, a ordem certa, o que fazer se já perdeu e os que só parecem perdíveis |
