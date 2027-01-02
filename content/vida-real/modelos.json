@@ -2098,6 +2098,26 @@
      ]
     }
    ]
+  },
+  {
+   "id": "willard-moocher-83",
+   "nome": "Willard Moocher '83",
+   "classe": "Motorhome",
+   "achar": [
+    "moocher"
+   ],
+   "leituras": [
+    {
+     "marca": "Fleetwood",
+     "modelo": "Southwind 1985",
+     "fontes": [
+      {
+       "nome": "GTABase",
+       "url": "https://www.gtabase.com/gta-6/vehicles/preachers-moocher"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -111,6 +111,7 @@ export const catalogoDeVeiculos: VeiculoBase[] = [
   v("pfister-bubblegum-growler", "gta6-bubblegum-growler", "Pfister Bubblegum Growler", "Pfister", "carro", { cores: ["rosa"], marcas: ["Girlypop"], alarme: true }),
   v("pfister-pink-licorice-astron", "gta6-bubblegum-growler", "Pfister Pink Licorice Astron", "Pfister", "carro", { estilo: "suv", cores: ["preto", "rosa"], marcas: ["Girlypop"], registro: um(15500, { umaFonte: true }), venda: um(4200, { umaFonte: true }), alarme: true }),
   v("buckingham-princess-jubilee", "gta6-princess-jubilee", "Buckingham Princess Jubilee", "Buckingham", "carro", { cores: ["rosa"], marcas: ["Girlypop", "pneus mais grossos"] }),
+  v("willard-preachers-moocher", "gta6-caminhao-olho", "Willard Preacher's Moocher", "Willard", "carro", { unico: true, versaoDe: "Willard Moocher '83", cores: ["verde"], marcas: ["motorhome", "olho pintado", "QR code"] }),
   v("calder-dot-matrix-dibnah", "gta6-dot-matrix-dibnah", "Calder Dot Matrix Dibnah", "Calder", "barco", { unico: true, marcas: ["pop art", "iate"] }),
   // Retrato do app de 01/01/2027, segunda rodada.
   v("brute-cherry-popper-boxville", "gta6-cherry-popper", "Brute Cherry Popper Boxville", "Brute", "carro", { unico: true, versaoDe: "Brute Boxville", cores: ["vermelho"], marcas: ["caminhão de sorvete", "casquinha no teto"], alarme: true, rastreador: "nao" }),

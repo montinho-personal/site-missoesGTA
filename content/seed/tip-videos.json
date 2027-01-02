@@ -814,9 +814,9 @@
   "creator_name": "Missões Secretas GTA",
   "creator_url": "https://www.youtube.com/@missoessecretasgta",
   "theme": null,
-  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "note": "Trocado em 02/01/2027 pelo Short completo x2t1oN5_chg, como no app. Não foi apagado.",
   "sort": -1,
-  "status": "aprovado"
+  "status": "rascunho"
  },
  {
   "entry_id": "gta6-apollo",
@@ -1734,6 +1734,45 @@
   "video_id": "gjRn12xliOg",
   "url": "https://www.youtube.com/watch?v=gjRn12xliOg",
   "title": "O supercarro roxo com nitro escondido num contêiner do GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-penumbra",
+  "platform": "youtube",
+  "video_id": "V1H7t6kAk-U",
+  "url": "https://www.youtube.com/watch?v=V1H7t6kAk-U",
+  "title": "O carro que lembra o Eclipse de Velozes e Furiosos está escondido no GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-weed-big-pine",
+  "platform": "youtube",
+  "video_id": "x2t1oN5_chg",
+  "url": "https://www.youtube.com/watch?v=x2t1oN5_chg",
+  "title": "Arma única, cofre e picape com guincho de graça no mesmo galpão do GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-fogos-kalaga",
+  "platform": "youtube",
+  "video_id": "4D0XGihvFTQ",
+  "url": "https://www.youtube.com/watch?v=4D0XGihvFTQ",
+  "title": "Já é Ano Novo no GTA 6: o show de fogos secreto que quase ninguém achou",
   "creator_name": "Missões Secretas GTA",
   "creator_url": "https://www.youtube.com/@missoessecretasgta",
   "theme": null,

@@ -2238,4 +2238,29 @@ update entries set body_md = replace(body_md, E'## O que ganha de todos na ofici
     id: "216_y_hotel_furia",
     sql: `update entries set body_md = replace(body_md, '- **Carros da porta do Y Hotel:** roube agora os que quiser. No Capítulo 4, isso deixa de ser possível.', '- **Carros da porta do Y Hotel:** roube agora os que quiser. No Capítulo 4, quando o hotel vira a sua casa, isso deixa de ser possível. A exceção é o [Furia do dragão](/gta-6/veiculos/furia-dragon-gate/): ele só aparece no Capítulo 4, então você não perdeu nada.'), updated_at = now() where id = 'gta6-antes-do-fim-do-capitulo-3' and body_md not like '%/furia-dragon-gate/%';`,
   },
+  {
+    // Retrato do app de 02/01/2027: 1 ficha nova e 8 alteradas; só o seed relê os arquivos.
+    id: "217_retrato_do_app_02_01",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha penumbra: só o seed relê tip-videos.json.
+    id: "218_short_proprio_penumbra",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha weed-big-pine: só o seed relê tip-videos.json.
+    id: "219_short_proprio_weed_big_pine",
+    sql: `select 1;`,
+  },
+  {
+    // Short do próprio canal na ficha fogos-kalaga: só o seed relê tip-videos.json.
+    id: "220_short_proprio_fogos_kalaga",
+    sql: `select 1;`,
+  },
+  {
+    // O galpão de Big Pine ganhou o Short completo: o antigo volta a "Para revisar", sem apagar.
+    id: "221_short_antigo_big_pine",
+    sql: `update tip_videos set status = 'rascunho', note = 'Trocado em 02/01/2027 pelo Short completo x2t1oN5_chg, como no app. Não foi apagado.' where platform = 'youtube' and video_id = 'Jxt8ICsyw2Q';`,
+  },
 ];
