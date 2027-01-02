@@ -358,6 +358,18 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Três animais que dá para perder no GTA 6: a orca, antes de falar com a Rosebud; o urso-polar, quando a porta abre; e o dodô, durante a missão.",
     legenda: "Perder um deles não atrapalha os 100%: bastam 100 dos 255 animais.",
   },
+  "gta6-looks-da-lucia": {
+    arquivo: "looks-da-lucia-gta-6-preco", versao: 1, data: "2027-01-02", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "5 looks para a Lucia", sub: "Quanto custa cada um no GTA 6",
+    itens: [
+      { n: "640", t: "Operadora silenciosa", d: "Tático, todo preto" }, { n: "499", t: "Rainha da caveira", d: "Colete e jeans, mais os óculos" },
+      { n: "3.110", t: "Chefona de vermelho", d: "Terninho da Ferruccio Tucci" }, { n: "1.565", t: "Viúva vermelha", d: "Couro preto" },
+      { n: "5.314", t: "Chefona risca de giz", d: "Com o colar de 3.200" },
+    ],
+    link: [["5", "Looks"], ["US$", "De 499 a 5.314"], ["14", "Lojas"]],
+    alt: "Preço de cinco looks para a Lucia no GTA 6, em dólares do jogo: 640 o tático, 499 o de colete, 3.110 o terninho vermelho, 1.565 o de couro e 5.314 o risca de giz.",
+    legenda: "Só roupa e acessório, em dólares do jogo. Cabelo é pago à parte.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;

@@ -2294,4 +2294,9 @@ create table if not exists acessos_site (
     id: "225_short_proprio_garagens_rialto",
     sql: `select 1;`,
   },
+  {
+    // Artigo novo dos looks da Lucia: só o seed relê radar-entries.json.
+    id: "226_artigo_looks_da_lucia",
+    sql: `select 1;`,
+  },
 ];

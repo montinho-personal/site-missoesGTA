@@ -79,7 +79,7 @@ Prioridade: **P1** fazer primeiro (volume alto ou núcleo do site), **P2** em se
 | 33 | P2 | **Quantas missões tem GTA 6 e quanto tempo para zerar**<br>`/gta-6/guia/missoes-e-duracao/` | quantas missoes tem gta 6 | 70 | 6 |  |
 | 34 | P2 | **Finais de GTA 6: como conseguir o melhor final**<br>`/gta-6/guia/finais/` | gta 6 final | 70 | 9 | Com proteção de spoiler |
 | 35 | P3 | **Loja de sapatos de GTA 6: o que é**<br>`/gta-6/guia/loja-de-sapatos/` | loja de sapato gta 6 | 1.600 | 14 | Precisa pesquisar antes: não sei o que é |
-| 36 | P3 | **Roupas de GTA 6 (os fits)**<br>`/gta-6/guia/roupas/` | gta 6 fits | 210 | 7 | Apareceu em alta no seu print do Google |
+| 36 | FEITO 02/01 (looks da Lucia em `/gta-6/dicas/looks-da-lucia/`) | **Roupas de GTA 6 (os fits)**<br>`/gta-6/guia/roupas/` | gta 6 fits | 210 | 7 | Apareceu em alta no seu print do Google |
 | 37 | P3 | **Easter eggs de GTA 6: alien, Pé-Grande e mais**<br>`/gta-6/easter-eggs/` | gta 6 easter egg | 20 | 4 | A categoria já existe com 16 fichas |
 
 ### Depois: área de GTA 5 (o termo "missões secretas" de hoje)
