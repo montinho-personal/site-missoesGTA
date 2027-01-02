@@ -2299,4 +2299,9 @@ create table if not exists acessos_site (
     id: "226_artigo_looks_da_lucia",
     sql: `select 1;`,
   },
+  {
+    // Artigo novo dos looks do Jason: só o seed relê radar-entries.json.
+    id: "227_artigo_looks_do_jason",
+    sql: `select 1;`,
+  },
 ];

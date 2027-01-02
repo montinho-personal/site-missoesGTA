@@ -370,6 +370,18 @@ export const ARTES_RESUMO: Record<string, ArteResumo> = {
     alt: "Preço de cinco looks para a Lucia no GTA 6, em dólares do jogo: 640 o tático, 499 o de colete, 3.110 o terninho vermelho, 1.565 o de couro e 5.314 o risca de giz.",
     legenda: "Só roupa e acessório, em dólares do jogo. Cabelo é pago à parte.",
   },
+  "gta6-looks-do-jason": {
+    arquivo: "looks-do-jason-gta-6-preco", versao: 1, data: "2027-01-02", fundo: "public/arte/hero.webp", posicao: "50% 50%",
+    titulo: "4 looks para o Jason", sub: "Quanto custa cada um no GTA 6",
+    itens: [
+      { n: "572", t: "Operador tático", d: "Colete, boné e bota" }, { n: "805", t: "Jaqueta e jeans", d: "Bomber de camurça" },
+      { n: "2.205", t: "Chefe risca de giz", d: "Terno da Ferruccio Tucci" }, { n: "7.139", t: "Linho de Vice City", d: "Com a corrente de 5.600" },
+      { n: "1.539", t: "Linho sem a corrente", d: "Camisa, calça e mocassim" },
+    ],
+    link: [["4", "Looks"], ["US$", "De 572 a 7.139"], ["9", "Lojas"]],
+    alt: "Preço de quatro looks para o Jason no GTA 6, em dólares do jogo: 572 o tático, 805 o de jaqueta e jeans, 2.205 o terno risca de giz e 7.139 o de linho com corrente.",
+    legenda: "Só roupa e acessório, em dólares do jogo. Seleção nossa, com preços da Dexerto.",
+  },
 };
 
 export const LADO = 1200, ALTURA_COMPARTILHAR = 630;
