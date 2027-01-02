@@ -417,6 +417,19 @@ try {
   await page.goto(BASE + "/admin/conversao/");
   const conv = await page.locator("body").innerText();
   ok("conversão: painel mostra os passos e a origem, sem taxa enquanto há pouca visita", /teste-funil \/ bio/.test(conv) && /Ainda é cedo/.test(conv) && (await page.locator("[data-etapa=visitas]").innerText()).includes("1") && (await page.evaluate(() => localStorage.getItem("gs:aparelho-do-dono"))) === "1", conv.replace(/\s+/g, " ").slice(0, 500));
+  // Relatórios: o contador do site todo conta a visita e as páginas, com a origem, e a tela junta isso com as vendas.
+  await visitante.goto(BASE + "/ajuda/", { waitUntil: "networkidle", referer: BASE + "/app/" });
+  await visitante.waitForTimeout(500);
+  const vistas = await sql`select pagina, source, medium, visitas, paginas from acessos_site order by pagina`;
+  ok("relatórios: conta visita e páginas vistas com a origem, sem robô e sem contar o recarregar", vistas.length === 2 && vistas.every((v) => v.paginas === 1) && JSON.stringify(vistas.find((v) => v.pagina === "/app/")) === '{"pagina":"/app/","source":"teste-funil","medium":"bio","visitas":1,"paginas":1}' && vistas.find((v) => v.pagina === "/ajuda/")?.visitas === 0, JSON.stringify(vistas));
+  await page.goto(BASE + "/admin/relatorios/?periodo=hoje");
+  const rel = (await page.locator("body").innerText()).replace(/\s+/g, " ");
+  const cartao = async (id) => (await page.locator(`[data-cartao=${id}] strong`).innerText()).trim();
+  const [{ n: pagosHoje }] = await sql`select count(*)::int as n from orders where status = 'pago'`;
+  ok("relatórios: painel mostra vendas, visitas, páginas e a origem", (await cartao("vendas")) === String(pagosHoje) && pagosHoje > 0 && (await cartao("visitas")) === "1" && (await cartao("paginas")) === "2" && /teste-funil \/ bio/.test(rel) && /\/ajuda\//.test(rel), rel.slice(0, 600));
+  await page.locator("select[name=origem]").selectOption("teste-funil / bio");
+  await page.waitForURL(/origem=teste-funil/);
+  ok("relatórios: filtro por origem muda os números e o gráfico responde ao toque", (await cartao("visitas")) === "1" && (await page.locator("[data-origem]").count()) === 1 && (await (async () => { await page.goto(page.url() + "&metrica=paginas"); await page.locator("[data-grafico] button").first().click(); return (await page.locator("[data-grafico] figcaption strong").first().innerText()).trim(); })()) === "1");
   await gente.close();
   await page.goto(BASE + "/admin/acessos/");
   ok("painel mostra quantas pessoas já usaram e que esgotou", /2 de 2 · esgotado/.test(await page.locator("tr", { hasText: "GRUPO-VIP" }).innerText()));

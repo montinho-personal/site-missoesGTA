@@ -5,6 +5,7 @@ import { saleConfig } from "@/server/mercadopago";
 import { BotaoFlutuante } from "@/components/BotaoFlutuante";
 import { StickyAppBar } from "@/components/StickyAppBar";
 import { appSecretCount } from "@/server/app-count";
+import { ContadorDeAcessos } from "@/components/ContadorDoFunil";
 
 export const revalidate = 600;
 
@@ -19,6 +20,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <StickyAppBar saleEnabled={sale.enabled} priceLabel={sale.priceLabel} secrets={secrets} />
       <BotaoFlutuante />
       <Consent />
+      <ContadorDeAcessos />
     </>
   );
 }

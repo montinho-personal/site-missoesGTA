@@ -2273,4 +2273,20 @@ update entries set body_md = replace(body_md, E'## O que ganha de todos na ofici
     id: "223_short_cofre_ocean_beach",
     sql: `update entries set body_md = replace(body_md, E'## O código do cofre muda\\n\\n', E'## Cofre aberto no tiro: a falha de Ocean Beach\\n\\nO nosso Short, no vídeo desta página, mostra uma **falha do jogo**: no Fleeca de Ocean Beach, a porta do cofre abre a tiro, sem carro-forte. Antes de tentar:\\n\\n- **Precisa do Capítulo 3.** A entrada é pelos fundos, com a pistola de arrombamento que o Yasmani dá.\\n- **São dois Fleeca em Ocean Beach.** Ainda não confirmamos em qual deles funciona.\\n- **Pode parar de funcionar.** Por ser falha, a Rockstar pode corrigir a qualquer momento.\\n- **É visto em vídeo.** Nós testamos e funcionou, mas ainda não achamos fonte escrita. Também não sabemos se o banco conta para os 100% desse jeito.\\n\\n## O código do cofre muda\\n\\n'), updated_at = now() where id = 'gta6-22-bancos' and body_md not like '%a falha de Ocean Beach%';`,
   },
+  {
+    // Contador de acessos do site todo, pedido do dono em 02/01/2027 (tela Relatórios). Só números por dia, página e origem.
+    id: "224_acessos_do_site",
+    sql: `
+create table if not exists acessos_site (
+  dia date not null,
+  pagina text not null,
+  source text not null default '',
+  medium text not null default '',
+  visitas int not null default 0,
+  paginas int not null default 0,
+  criado_em timestamptz not null default now(),
+  primary key (dia, pagina, source, medium)
+);
+`,
+  },
 ];

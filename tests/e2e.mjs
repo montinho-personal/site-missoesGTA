@@ -67,6 +67,9 @@ ok("visita por link: aceita UTM válido e ignora lixo sem erro", (await visita({
 { const funil = (b) => status("/api/funil/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
   ok("conversão do app: contador responde sem erro até para lixo, e a tela do painel exige login", (await funil({ etapa: "visita", source: "e2e" })) === 204 && (await funil("lixo")) === 204 && (await funil({ etapa: "x" })) === 204 && [302, 303, 307].includes(await status("/admin/conversao/"))); }
 
+{ const vista = (b) => status("/api/pagina-vista/", { method: "POST", body: typeof b === "string" ? b : JSON.stringify(b) });
+  ok("relatórios: contador de acessos responde sem erro até para lixo, e a tela do painel exige login", (await vista({ pagina: "/", visita: true, source: "e2e" })) === 204 && (await vista("lixo")) === 204 && (await vista({ pagina: "https://x.com" })) === 204 && [302, 303, 307].includes(await status("/admin/relatorios/"))); }
+
 // Compartilhamento no WhatsApp: toda página aponta para a própria arte, e a arte sai em PNG leve (WhatsApp corta acima de ~300 KB)
 for (const p of ["/", "/app/", ENTRY, "/gta-6/dinheiro/", "/sobre/"]) {
   const h = await (await fetch(BASE + p)).text();

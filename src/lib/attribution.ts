@@ -4,6 +4,7 @@
 // Primeiro toque: a primeira origem conhecida (90 dias). Último toque: a visita que trouxe a pessoa agora.
 import { origemDoFunil, type EtapaContada } from "./funil-app";
 import { chaveDaVisita, visitaDoEndereco } from "./visitas";
+import { origemDoAcesso, type Origem } from "./acessos";
 
 const FIRST = "gs:origem-primeira";
 const LAST = "gs:origem";
@@ -117,5 +118,33 @@ export function avisarFunil(etapa: EtapaContada) {
     const guardada = JSON.parse(readOrigin() || "null") as { ultimo?: Origin; primeiro?: Origin } | null;
     const o = origemDoFunil(daVisita ? { ...guardada, ultimo: daVisita } : guardada);
     navigator.sendBeacon("/api/funil/", new Blob([JSON.stringify({ etapa, ...o })], { type: "application/json" }));
+  } catch {}
+}
+
+/**
+ * Contador de acessos do site (pedido do dono em 02/01/2027): soma 1 página vista e, na primeira página, 1 visita.
+ * Não usa cookie, não grava nada no aparelho e só manda a página e a origem. Recarregar não conta, nem o aparelho do dono.
+ */
+let origemDaSessao: Origem | null = null;
+let ultimaPagina = "";
+export function avisarAcesso(caminho: string) {
+  try {
+    if (caminho === ultimaPagina) return;
+    ultimaPagina = caminho;
+    const primeira = origemDaSessao === null;
+    // Página carregada inteira a partir de outra página nossa é a mesma visita: conta a página, não uma visita nova.
+    let continua = false;
+    if (primeira) {
+      let host = "";
+      try { host = document.referrer ? new URL(document.referrer).hostname : ""; } catch {}
+      continua = host === window.location.hostname;
+      origemDaSessao = origemDoAcesso(new URL(window.location.href).searchParams, host);
+    }
+    try { if (localStorage.getItem(DONO)) return; } catch {}
+    if (primeira) {
+      const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+      if (nav && nav.type !== "navigate") return;
+    }
+    navigator.sendBeacon("/api/pagina-vista/", new Blob([JSON.stringify({ pagina: caminho, visita: primeira && !continua, ...origemDaSessao })], { type: "application/json" }));
   } catch {}
 }
