@@ -2289,4 +2289,9 @@ create table if not exists acessos_site (
 );
 `,
   },
+  {
+    // Short do próprio canal na ficha garagens-rialto: só o seed relê tip-videos.json.
+    id: "225_short_proprio_garagens_rialto",
+    sql: `select 1;`,
+  },
 ];

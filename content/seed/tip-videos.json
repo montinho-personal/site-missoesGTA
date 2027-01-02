@@ -1805,5 +1805,18 @@
   "note": "Vídeo próprio do canal (Short). Sem ficha no app: toca na própria página. Exceção à regra de não ensinar falha do jogo, autorizada pelo dono em 02/01/2027.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-garagens-rialto",
+  "platform": "youtube",
+  "video_id": "gQKScsDYIXI",
+  "url": "https://www.youtube.com/watch?v=gQKScsDYIXI",
+  "title": "3 ilhas, 12 veículos raros parados em garagens no GTA 6: o roteiro completo",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
