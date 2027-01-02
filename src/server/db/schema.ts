@@ -2263,4 +2263,14 @@ update entries set body_md = replace(body_md, E'## O que ganha de todos na ofici
     id: "221_short_antigo_big_pine",
     sql: `update tip_videos set status = 'rascunho', note = 'Trocado em 02/01/2027 pelo Short completo x2t1oN5_chg, como no app. Não foi apagado.' where platform = 'youtube' and video_id = 'Jxt8ICsyw2Q';`,
   },
+  {
+    // Short do próprio canal na ficha bubblegum-growler: só o seed relê tip-videos.json.
+    id: "222_short_proprio_bubblegum_growler",
+    sql: `select 1;`,
+  },
+  {
+    // Short do cofre de Ocean Beach na página dos 22 bancos, com o aviso de falha (ok do dono em 02/01/2027).
+    id: "223_short_cofre_ocean_beach",
+    sql: `update entries set body_md = replace(body_md, E'## O código do cofre muda\\n\\n', E'## Cofre aberto no tiro: a falha de Ocean Beach\\n\\nO nosso Short, no vídeo desta página, mostra uma **falha do jogo**: no Fleeca de Ocean Beach, a porta do cofre abre a tiro, sem carro-forte. Antes de tentar:\\n\\n- **Precisa do Capítulo 3.** A entrada é pelos fundos, com a pistola de arrombamento que o Yasmani dá.\\n- **São dois Fleeca em Ocean Beach.** Ainda não confirmamos em qual deles funciona.\\n- **Pode parar de funcionar.** Por ser falha, a Rockstar pode corrigir a qualquer momento.\\n- **É visto em vídeo.** Nós testamos e funcionou, mas ainda não achamos fonte escrita. Também não sabemos se o banco conta para os 100% desse jeito.\\n\\n## O código do cofre muda\\n\\n'), updated_at = now() where id = 'gta6-22-bancos' and body_md not like '%a falha de Ocean Beach%';`,
+  },
 ];

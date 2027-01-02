@@ -1779,5 +1779,31 @@
   "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
   "sort": -1,
   "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-bubblegum-growler",
+  "platform": "youtube",
+  "video_id": "i-hpaoIv3Jw",
+  "url": "https://www.youtube.com/watch?v=i-hpaoIv3Jw",
+  "title": "A garagem rosa com 2 carros raros escondida no GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). No site vira capa que leva ao app.",
+  "sort": -1,
+  "status": "aprovado"
+ },
+ {
+  "entry_id": "gta6-22-bancos",
+  "platform": "youtube",
+  "video_id": "cC5scFtVBy4",
+  "url": "https://www.youtube.com/watch?v=cC5scFtVBy4",
+  "title": "A falha do GTA 5 voltou: abra o cofre do banco no tiro no GTA 6",
+  "creator_name": "Missões Secretas GTA",
+  "creator_url": "https://www.youtube.com/@missoessecretasgta",
+  "theme": null,
+  "note": "Vídeo próprio do canal (Short). Sem ficha no app: toca na própria página. Exceção à regra de não ensinar falha do jogo, autorizada pelo dono em 02/01/2027.",
+  "sort": -1,
+  "status": "aprovado"
  }
 ]
